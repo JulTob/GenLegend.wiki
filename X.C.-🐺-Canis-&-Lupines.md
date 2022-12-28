@@ -35,6 +35,61 @@ Pack Tactics	|The wolf has advantage on attack rolls against a creature if at le
 ⚔️ Actions	||	
 Bite	|Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 -1) piercing damage.  
 
+# 🐶 MASTIFF
+Mastiffs are impressive hounds prized by humanoids for their loyalty and keen senses. Mastiffs can be trained as guard dogs, hunting dogs, and war dogs. Halflings and other Small humanoids ride them as mounts.
+|	|	🐶 MASTIFF|
+|-------|-----------------------------|
+🐺DOGS|	Medium beast, unaligned|
+🛡️ Armor Class|	12 
+💚 Hit Points|	5(1d8+1) 
+👞 Speed|	40 ft. 
+🟥 STR	|13 (+1)	
+🟧 DEX	|14 (+2) 	
+🟨 CON	|12 (+1) 	
+🟩 INT	|3 (-4) 	
+🟦 WIS	|12 (+1) 	 
+🟪 CHA	|7 (-2) 	
+👁️ Senses|	Passive Perception 13	 
+🇪🇺 Languages|	-	
+💀 Challenge| 	 1:8 (25 XP) 	
+♠️ Skills|	Perception +3
+Keen Hearing and Smell|	The mastiff has advantage on Wisdom (Perception) checks that rely on hearing or smell.
+⚔️ Actions	|	
+Bite	|Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 +1) piercing damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone.
+
+
+
+
+
+# 🐺 Blink Dog
+A blink dog takes its name from its ability to blink in and out of existence, a talent it uses to aid its attacks and to avoid harm. Blink dogs harbour a long-standing hatred for displacer beasts and attack them on sight.
+|	|	🐺 Blink Dog|
+|-------|------------------------------|
+🐺WOLVES|	Medium fey, lawful good|
+🛡️ Armor Class|	13 
+💚 Hit Points|	22(4d8+4) 
+👞 Speed|	40 ft. 
+🟥 STR	|12 (+1)	
+🟧 DEX	|17 (+3) 	
+🟨 CON	|12 (+1) 	
+🟩 INT	|10 (+0) 	
+🟦 WIS	|13 (+1) 	 
+🟪 CHA	|11 (+0) 	
+👁️ Senses|	Passive Perception 13	 
+🇪🇺 Languages|	Blink Dog, understands Sylvan but can't speak it
+💀 Challenge| 	 1:4 (50 XP) 	
+♠️ Skills|	Perception +3
+Keen Hearing and Smell|	The dog has advantage on wisdom (Perception) checks that rely on hearing or smell.
+⚔️ Actions	||	
+Bite	|Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 +1) piercing damage. 
+Teleport (Recharge 4-6)| The dog magically teleports, along with any equipment it is wearing or carrying, up to 40 feet to an unoccupied space it can see. Before or after teleporting, the dog can make one bite attack.
+
+
+
+
+
+
+
 # 🐺 WOLF & 🐺 DIREWOLF
 |	|🐺WOLF	|🐺 DIREWOLF |
 |-------|-------|------------|

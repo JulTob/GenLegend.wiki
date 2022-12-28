@@ -459,6 +459,7 @@ Tigsar Rotder Flunfum
 [3](https://www.fantasynamegenerators.com/modern-welsh-names.php)
 [4](https://www.fantasynamegenerators.com/celtic-welsh-names.php)
 [5](https://www.fantasynamegenerators.com/roma-gypsy-names.php)
+[6](https://www.fantasynamegenerators.com/manx-names.php)
 ```Ada
 Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu Glyn Boliver Licnos Adiatumarus  Lleulu Wren Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin
 ```

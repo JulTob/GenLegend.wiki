@@ -28,3 +28,419 @@ Bookmark My Word
 Fact and Fiction
 Folklore
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Classes
+```Ada
+Ancient -
+Arcanic -
+Alchemist -
+Alchemic -
+Army -
+Arithmantic -
+Astrological -
+Artificiery -
+Astral -
+Assassin -
+Basic-
+Barbaric -
+Bardic -
+Berserker -
+Clerical -
+Counter -
+Combat -
+Celestial -
+Charm -
+Curse -
+Cultic -
+Draconic -
+Dwarven -
+Duelist -
+Druidic -
+Draconic -
+Dimensional -
+Divine-
+Elven -
+Eldritch -
+Extraplanar -
+Elemental -
+Earthly-
+Fey -
+Fiendish -
+Genietic -
+God’s -
+Human-
+Hex -
+Hextic -
+Illusion -
+Lunar -
+Lycan -
+Magic-
+Magical -
+Monstrous -
+Musical -
+Mental -
+Mathematical -
+Military -
+Ninja -
+Orkish -
+Paladin -
+Phantom -
+Plane-
+Planar-
+Psychologic -
+Pyromantic-
+Ranger -
+Roguish -
+Raid -
+Samurai -
+Speechless -
+Shadow -
+Sorcery -
+Totemic -
+Thief -
+Undead -
+Warmonger -
+War -
+Ward -
+Wand -
+Wilderness -
+Zealotic -
+Zoologic -
+ 
+
+- Applied Mathematics
+- Arts
+- Archery
+- Anatomy
+- Alchemy
+- Anthropology
+- Astronomy
+- Biology
+- Bioengineering
+- Biochemistry
+- Business
+- Casting
+- Creation
+- Chemistry
+- Contracts
+- Crafting
+- Critical Studies
+- Culinary
+- Computing
+- Combat
+- Civilization
+- Criminal Justice
+- Calligraphy
+- Dialects
+- Dialectics
+- Duels
+- Dance
+- Drama
+- Disaster Management
+- Diplomacy
+- Enviroments
+- Endurance Training
+- Evolution
+- Economics
+- Ecology
+- Ethics
+- First Aid
+- Fashion
+- Forensic
+- Forestry
+- Genetics
+- Government Studies
+- Government
+- Gardening
+- Geography
+- Healthcare
+- Heritage
+- Handwriting
+- Herbalism
+- Handcrafts
+- Instruments
+- Leadership
+- Logistics
+- Life
+- Languages
+- Linguistics
+- Law and Politics
+- Law
+- Magic
+- Mathematics
+- Mathamancy
+- Metamagics
+- Medicine
+- Martial Arts
+- Modeling
+- Music
+- Manipulation
+- Meteorology
+- Mentalism
+- Nutrition
+- Neuroscience
+- Organic Chemistry
+- Physiology
+- Politics
+- Psychology
+- P.E.
+- Projection
+- Pathology
+- Potions
+- Religion
+- Riding
+- Resource Management
+- Survival
+- Social Studies
+- Sports
+- Sciences
+- Studies
+- Strategy
+- Speech
+- Services
+- Self Defence
+- Statistics
+- Spellcasting
+- Symbology
+- Stealth and Camouflage
+- Scavenging
+- Social Skills
+- Tactics and Strategy
+- Technology
+- Therapy
+- Training
+- Teleportation
+- Transformation
+- Transmutation
+- Terraforming
+- Travel
+- Weaponry
+- Zoology
+
+
++ Arts
++ Applications
+Advanced +
++ Mathematics
++ Theory
+Enhanced +
++ For Monsters
++ Modeling 
++ Crafting
++ Magic
++ Literature
++ Physics
++ Philosophy
++ Investigation
++ Finances
++ History
++ Studies
++ Sciences
++ For Beginners
+Extinct +
++ Culture
++ Legacy
++ Strategy
+
+```
+
+
+
+
+
+
+
+
+
+
+# [Books](https://www.fantasynamegenerators.com/magic-school-book-names.php)
+
+```Ada
+Accidents with -
+Arcane -
+Beginners Guide to -
+Brilliant -
+Compendium of -
+Compendium On -
+Common -
+Consequences of Mishandling -
+Details of -
+Distant -
+Data on -
+Details of -
+Details On -
+Deadly -
+Defensive -
+Dangers On -
+Dynamic -
+Encyclopedia on -
+Eldritch -
+Exotic -
+Enchanting -
+Ethereal -
+Effective Advice On -
+Fundamentals of -
+Fundamentals on -
+Fundamental lessons on -
+Fierce -
+Famous -
+Fabulous -
+Forgotten -
+Fantastic -
+Guide to -
+Guide To Learn About -
+Guidebook of -
+Gadgets of -
+History of -
+Handbook of -
+Harmless -
+Innovations on -
+Interesting -
+Magic -
+Memorials of Infamous -
+Mystical -
+Mystic -
+Magnificent -
+Magical -
+Manual Of -
+Novice -
+Nocturnal -
+Occult -
+Protected -
+Philosophy on -
+Powerful -
+Quantum -
+Risks of -
+Risks on -
+Rare -
+Standards on -
+Spiritual -
+Spiritism -
+Stories Of -
+The Art of -
+The Science of -
+The Last of the -
+The First -
+The Origins of the -
+Unknown -
+Uncommon -
+Voiceless -
+Wonders on -
+
+
+Effective +
+Grand +
+Simple +
++ Apocalyptic -
++ Arcane -
++ Aquatic -
++ Dark -
++ Forces
++ History
++ Strange -
++ Protection
++ Weird -
++  Magical -
++  Rune -
++  Wandless -
+- Counter +
++ Elemental -
++ Lunar -
++ Nocturnal -
++ Spectacular 
+
+- Angels
+- Astronomy
+- Astrology
+- Animals
+- Arts
+- Alchemy
+- Astral Projection
+- Body Snatchers
+- Blood Magic
+- Botany
+- Celestials
+- Constructs
+- Conjuration
+- Crystals
+- Conjuring
+- Curses
+- Charms
+- Creatures
+- Chi
+- Chronomancy
+- Counter Curses
+- Dragons
+- Drakes
+- Dragonkin
+- Devils
+- Demons
+- Defensive Arts
+- Dreams
+- Enchantments
+- Engineering
+- Fae
+- Fauns
+- Fey
+- Gargoyles
+- Griffins
+- Genies
+- Giants
+- Healing Rituals
+- Hypnosis
+- Herbology
+- Ice Magic
+- Inventions
+- Illusions
+- Infernals
+- Lizardfolk
+- Mind-stealers
+- Necromancy
+- Nymphs
+- Orcs
+- Performances
+- Portals
+- Plants
+- Pegasi
+- Rituals
+- Rocks
+- Summoning
+- Spellcasting
+- Spellmastering
+- Trees
+- Transfiguration
+- The Old Ones
+- Technomancy
+- Trolls
+- Unseen Locations
+- Vampiric Creatures
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+```

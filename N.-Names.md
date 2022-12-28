@@ -26,6 +26,7 @@ The Black -
 The Climate -
 The Chain -
 The Deadly -
+The Dawning -
 The Equinox -
 The Equivalence -
 The Emphasising -
@@ -92,6 +93,7 @@ The Wind -
 - Wizard
 - Witchhunter
 - Warlock
+- Wolf
 ```
 
 
@@ -107,7 +109,7 @@ The Wind -
 
 # Generally Cool Names
 ```Ada
-Nemo Ada Pascal Byron
+Nemo Ada Pascal Byron Arthurius
 ```
 
 
@@ -169,6 +171,7 @@ Destroyer of Life, the Fierce, the Clever, the White One, the Stubborn, the Stub
 [1](https://www.fantasynamegenerators.com/spanish-renaissance-names.php)
 [2](https://www.fantasynamegenerators.com/spanish-names.php)
 ```Ada
+Alatriste 
 ```
 ### Surnames
 ```Ada
@@ -225,8 +228,9 @@ Brox Alurxun Clarity Rainmist Lach Helwa Pink Spellspeller Scale Dragonwind Sona
 
 # Gnomes
 [1](https://www.fantasynamegenerators.com/italian-renaissance-names.php)
+[2](https://www.fantasynamegenerators.com/old-high-german-names.php)
 ```Ada
-Cristofano Bernardo Lando Fideli Jacopo Acerbi Orsini Domenico Montefeltro Zane Garzoni Orsa Rosso Masina Anzola Bonzi Martinella Caldarini Chola Novella Babilonio Calvis Contarini Antonia Barbolani Amideo Federigo Bonzi Malipiero Barbeta Fabiano Calis Vasari Ludovico Vittoria Caliara Flora Catalina Corner Mudazo Loredana Grana Fiorensi Joanna Bascio Nezetta Cecilia Canasi Basariona Maneli Candet
+Cristofano Bernardo Lando Fideli Jacopo Acerbi Orsini Domenico Montefeltro Zane Garzoni Orsa Rosso Masina Anzola Bonzi Martinella Caldarini Chola Novella Babilonio Calvis Contarini Antonia Barbolani Amideo Federigo Bonzi Malipiero Barbeta Fabiano Calis Vasari Ludovico Vittoria Caliara Flora Catalina Corner Mudazo Loredana Grana Fiorensi Joanna Bascio Nezetta Cecilia Canasi Basariona Maneli Candet Wedekind Romuald Guido Reinhold Hartwig Sunnhild Linde Gerlinde Huguette Engel Ralf Norbert Alberich Waldemar Markolf Guerino
 ```
 
 
@@ -283,6 +287,12 @@ Fleurdepomme
 
 
 
+# Human
+[1](https://www.fantasynamegenerators.com/british-english-names.php)
+[2](https://www.fantasynamegenerators.com/knight-names.php)
+```Ada
+Arthur Rawkin Conan Vigo Gales Emelot Issabella Jeremias Jean Frank Albertus Isildur Aragorn Theoden
+```
 
 
 
@@ -445,6 +455,13 @@ Tigsar Rotder Flunfum
 
 
 
+# Vampire Names
+[1](https://www.fantasynamegenerators.com/german-renaissance-names.php)
+[2](https://www.fantasynamegenerators.com/zoroastrian-names.php)
+[3](https://www.fantasynamegenerators.com/elizabethan-names.php)
+```Ada
+Dracula VonRichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia 
+```
 
 
 
@@ -460,6 +477,7 @@ Tigsar Rotder Flunfum
 [4](https://www.fantasynamegenerators.com/celtic-welsh-names.php)
 [5](https://www.fantasynamegenerators.com/roma-gypsy-names.php)
 [6](https://www.fantasynamegenerators.com/manx-names.php)
+[7](https://www.fantasynamegenerators.com/old-high-german-names.php)
 ```Ada
 Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu Glyn Boliver Licnos Adiatumarus  Lleulu Wren Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin
 ```

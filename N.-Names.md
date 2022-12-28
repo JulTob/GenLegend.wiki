@@ -303,8 +303,10 @@ Fleurdepomme
 # Human
 [1](https://www.fantasynamegenerators.com/british-english-names.php)
 [2](https://www.fantasynamegenerators.com/knight-names.php)
+[3](https://www.fantasynamegenerators.com/french-renaissance-names.php)
+[4](https://www.fantasynamegenerators.com/english-renaissance-names.php)
 ```Ada
-Arthur Rawkin Conan Vigo Gales Emelot Issabella Jeremias Jean Frank Albertus Isildur Aragorn Theoden
+Arthur Rawkin Conan Vigo Gales Emelot Issabella Jeremias Jean Frank Albertus Isildur Aragorn Theoden Lancellot Ansellus Tomas Nicole Herbin Elizabez Kazerina Beaux Reginaldus Erart Aubert Niel Cazal Denis Menard Sabilina Eufemia Rapace Lucy Sabilina Oda Neri Osanna Lazard Lazaro Blanchet Caterina Regina Jaspar Louis Anastasia Mathilda Sole Ansellus Brion George Colart Jaubert Jenas William Nathaniel Edric Edward Christopher Martin Emma Avis Wilmot Audrey Cecilia Joy Joan Tobias Mark Solomon Eve Alice Berthol 
 ```
 
 

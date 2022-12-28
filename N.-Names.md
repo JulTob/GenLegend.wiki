@@ -1,3 +1,488 @@
 # Names 
 [Markovian Generator](https://donjon.bin.sh/name/markov.html)
 
+[Random Miscellanea](https://www.aidedd.org/public/dnd-gen/index.php ) 
+
+[Fantasy Names](https://www.fantasynamegenerators.com/#fantasyNames)
+
+
+
+# Titles
+```Ada
+The Air -
+The Alcoholic -
+The Brass -
+The Bursting -
+The Blending -
+The Black -
+The Climate -
+The Chain -
+The Deadly -
+The Equinox -
+The Equivalence -
+The Emphasising -
+The Engine -
+The Energy -
+The Fleshwork -
+The Gas -
+The Green -
+The High -
+The Impulse -
+The Inkwork -
+The Ironbark -
+The Ice -
+The Icicle -
+The Ink -
+The Jewelcraft -
+The Life -
+The Lightning -
+The Mirror -
+The Mist -
+The Moon -
+The Orange -
+The Powder -
+The Purifying -
+The Rainstorm -
+The Red -
+The Storm -
+The Spark -
+The Spell -
+The Rainstorm -
+The Warping -
+The White -
+The Wind -
+
+- Alchemist
+- Arrow
+- Blade
+- Bard 
+- Diamond
+- Flutist
+- Hand
+- Horror
+- Hunter
+- Inquisitor
+- Knight
+- Killer
+- Licht
+- Lotus
+- Machine
+- Mage
+- Monk
+- Monster
+- Moon
+- Nomad
+- Prophet
+- Ruby
+- Sorcerer
+- Shadow
+- Terror
+- Wizard
+- Witchhunter
+- Warlock
+```
+
+
+
+
+
+
+
+
+
+
+
+
+# Generally Cool Names
+```Ada
+Nemo Ada Pascal Byron
+```
+
+
+
+
+
+
+
+
+
+# Aasimar (HALF ANGEL)
+[1](https://www.fantasynamegenerators.com/tibetan-names.php)
+[2](https://www.fantasynamegenerators.com/hellenic-names.php)
+```Ada
+Eir Brunhildr Kara Herja Rota Sanngriðr Sigrun Reginleif Séraphine
+```
+
+
+
+
+
+
+
+
+
+
+
+
+# Dragons / Dragonborns
+[1](https://www.fantasynamegenerators.com/dragon-names.php)
+[2](https://www.fantasynamegenerators.com/chinese-dragon-names.php)
+[3](https://www.fantasynamegenerators.com/japanese-dragon-names.php)
+[4](https://www.fantasynamegenerators.com/kobold-names.php)
+```Ada
+Dirgun Celintess Xailan Diarrin Marvur cegu tureol zudonis vesa orress daldrat dikynth xorrad Dalong Tulong Yanglong Shanteng Heilong Zizui Goulong Laolong Gouteng Xinglong Anlong Laoshe Huanxiong Xuelian Heixin Shilong Mulong Pushe Senlong Boyan Duanlong Malong Dalong Huashen Yunshen Houshen Zhiya Niaolong Nailong Houlong Baishe Relong Heilong Yuanshen Jinlong Goulong Langlong Huanlong Duanlong Shugeng Heilian Feilian Laolong Heiteng Hongteng Yunlong Wufu Yinshe Chonglong Zhilong Yulong Julong Haiya Shubei Lulong Hanlong Xuanshe Haixin Qilong Dishe Yuteng Tianshe Xingteng Haolian Jinglong Panyan Wuxiong  Danglon Hudran Xurrr Fenglon Ange Heilong Hesh Heshuan Henia Dunlon Simotatu Totomitatu Kurasi Kiritatu Nuarozi Amoritatu Falkor Toothless Tiamat Lockheed Igneel Fin Fang Foom Ridley Goro Dirk Haku Glaurung Ancalagon Endriago Kozuki Daemon Kazul Draco Komodo Sisu Norbert Whedon Agumon Maleficent Smaug Ghidorah Fafnir Shenron Saphira Mushu Bowser Megatron Cthulhu Porunga Neceron Vermitrax Kaido Corlys Balerion Drogon Errol Faranth Firnen Icefyre Katla Meraxes Moon Thorn Eldrax Viserion Vhagar Festus Zog Dulcy Buraki Draco Bathesh Yuang Faongu Lanitua Kongotu Hung Dungan Gong Huarran Baxilia Sitece Longur Tido Fanlil Fangl Manlong Dangon Shenglon Tonloong Heronga Duan Merleng Amari Maxiong Bons Dithura Maheng Falorun Falond Tuang
+```
+### Dragon Titles
+```Ada
+Destroyer of Life, the Fierce, the Clever, the White One, the Stubborn, the Stubborn, the Dark, the Eternal, the Powerful, the Bunny Killer, the Grumpy, the Mysterious, the Stubborn, the Evil One, Firebreath, the Strong, the Magnificent, the Calm, Lord of Ice, Icebreath, the Firestarter, the Jealous One, the Voiceless One, Gentle Mind, Lord of the Green, the Adorable, Protector of the Forest, the Hungry, the Kind, the Nocturnal, Champion of Dragons, the Warm, the Maximum, Lord of Fire, the Magnificent, The Coolest, The Awesome, Rex, 
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Dwarfs
+[1](https://www.fantasynamegenerators.com/spanish-renaissance-names.php)
+[2](https://www.fantasynamegenerators.com/spanish-names.php)
+```Ada
+```
+### Surnames
+```Ada
+```
+
+
+
+
+
+
+
+
+
+
+# Elfs
+[1](https://www.fantasynamegenerators.com/dnd-elf-names.php)
+[2](https://www.namegeneratorfun.com/elf)
+```Ada
+Alima Alagos Annon Melehtion Arzin Omurne Awaldiel Horneth Legolas Galadriel Celeborn Elrond Glorfindel Arwen GilGalad Luthien Beren Thranduil Celebrimbor Arondir Tauriel Erestor Aredhel Fingolfin Galdor Aegnor Amdir Elros Elwing Feanor Luthien Glorfindel Bella Dawnpath Brim Brueral Dramo Celtana Miazanal Curu Dineloth Doliel Pegnith Durgwen Noarnad Enna Autumnheart Autumn Heart Eregil Aralph Ettrian Elrieth Faelir Amberpath Fen Oceanwalker Foli Dawnwalker Holara Goldleaf Iannien Quildohtare Iorhel Mundil Ira Ilebellis Irion Thorn Irui Curulire Jay Kay Bookwhisperer Jynn Forestmoon Kari Vagolor Kern Starwhisper Lhe Cothiel Lirn Orelua Long Mistsong Lura Chaelana Morhel Gerngwen Morwen Lightheel Mykar Summerflow Myr Sunmoon Newa Alyssum Oen Elpetor Oi Leafpath Ol Raingaze Rain Starwatcher Riallim Forestflower Rithel Amartorn Evanescense Rym Sunmoon Sann Featherspark Saynal Mistwatcher Tris Lightwhisper Vadan Ravenwatcher Vadath Ravenflow Vanes Crimsonbreath Vanimial Tindecet Ver Nelexoston Vorima Gaeruiliel Wenion Maindaer Yeldan Fallbrook Yesstina Autumnfall Zay Forestheart Zelaerys Xyrkraken Jarvara Rumathran
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Fae
+[1](https://www.fantasynamegenerators.com/hellenic-names.php)
+[2](https://www.fantasynamegenerators.com/magical-plant-names.php)
+```Ada
+Brox Alurxun Clarity Rainmist Lach Helwa Pink Spellspeller Scale Dragonwind Sonam Wrink Spark Featherfall Wing Dreamhunter Wish Sparrowrider Zinthana  
+```
+
+
+
+
+
+
+
+
+
+
+
+
+# Gnomes
+[1](https://www.fantasynamegenerators.com/italian-renaissance-names.php)
+```Ada
+Cristofano Bernardo Lando Fideli Jacopo Acerbi Orsini Domenico Montefeltro Zane Garzoni Orsa Rosso Masina Anzola Bonzi Martinella Caldarini Chola Novella Babilonio Calvis Contarini Antonia Barbolani Amideo Federigo Bonzi Malipiero Barbeta Fabiano Calis Vasari Ludovico Vittoria Caliara Flora Catalina Corner Mudazo Loredana Grana Fiorensi Joanna Bascio Nezetta Cecilia Canasi Basariona Maneli Candet
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Goblins
+[1](https://www.fantasynamegenerators.com/goblin-names.php)
+```Ada
+Dobby Burk Chal Alsi Ax Pilb Eg Udag Pilsi Pil
+```
+
+
+
+
+
+
+
+
+
+# Golems
+[1](https://www.fantasynamegenerators.com/jewish-names.php)
+[2](https://www.fantasynamegenerators.com/hebrew-names.php)
+```Ada
+```
+
+
+
+
+
+
+
+
+
+
+# Halflings
+[1](https://www.fantasynamegenerators.com/hobbit-names.php)
+```Ada
+Samwise Gamwich Herleva Fairfoot Bertha Underfoot Pamphila Greenhand Adaldrida Leafwalker Regina Bracegirdle Jasmine Trym Sam Pippim
+```
+```Ada
+Fleurdepomme
+```
+
+
+
+
+
+
+
+
+
+
+# Kenku
+```Ada
+Kenku Murder Corvid Corvus Cuervo Raven Murderfoe Corvo Crow Kraai Taruja Sorre Krahe Alghurab Agrrav Qarga KaKasi Kaka Varona Kyaeekaann Vrana Kaek Kage Corb Uwak Khwangwala Wuya Kaputa Kamagwi Corbu Kok Krage Kaalhu Cuervo Korbo Vares Belea Akpavia Varis Corbeau Feannag Fran Corvo Kheree Choak Kavala Kaokao Cawla Caw Goaika Gagak Kakka Vrana Kraischen Nnamungoona Libata Varna Fung Zax Blak Bod Black Karga Igikona Qarga Manuk Gagak Karasu Corvo Kraka Preachan Crow Raven Rook Corax Burung Gagak Uwak Uko Varju Tsov Kaua Koo Hankaka Kagado Yryvu Koraki Qvavi Kaga Krake Qurruu Kam Wrona Corvo Cuervo Cioara Vorona Matuu Legokobu Vrana Lekgwaba Gunguwo Tuke Kunguru Gala Gagak Uwak Xika Kakam Kapra Zoq Kaki Vukuvuku Karga Garga Kwaakwaadabi Vorona Qarga Conqua Unomyayi Krou Kuroo Igwababa 
+Kror Kak Kakab Kargw Kri Karok Corak Kavue Kakur Karaga Kakor Kaerv Kagaka Comunko Corv Krueng Karak Kalaa Cabur Kara Kak Karvis Korvun Corvi Kukurv Haden Kanak Lera Krai Kabak
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Kitsune
+[1](https://www.fantasynamegenerators.com/kitsune-names.php)
+```Ada
+Akira Kai Akemi Tsuneo Zenkichi Bemei Fumio Hisashi Hyosuki Masanori Masayoshi Michi Nimiaki Nonabu Toshiaki Tsuyoshi Asako Ayako Chane Kalinda Michiko Mizuchi Namba Nittaya Nitya Nozomi Yayoi Akela Adele Azula Haruhi Himani Kirin Kotori Lynx Megumi Mia Michelle Naoki Primrose Suki Usagi Ushi Victoria Dawn Chinatsu Hita Komodo Ikumi Dai Jun Katsumi Kaeya Chrom Kimiko Minoru Kin Natsume Kiyoshi Chuang Kou Mokei Kuno Arisu Makao Ashinsen Mikel Takumi Nadi Nariyama Ryuu Aisiri Yuki Haruhi Kichiro Masaru Sohito Mika Ayumi Juma Kosay Kichio Chiku Tosa Chiro Mimbumi Yumia
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Nymph 
+[1](https://www.fantasynamegenerators.com/ancient-greek-names.php)
+[2](https://www.fantasynamegenerators.com/hellenic-names.php)
+```Ada
+Numia Nustia Talria Dalia Naussia Jussia
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Orc
+[1](https://www.fantasynamegenerators.com/viking-names.php)
+[2](https://www.fantasynamegenerators.com/orc-names.php)
+```Ada
+Hosvir Skegg Thorald Bjorn Thorkell Torrad Olof Asfrid Greiland Aldis Herdis Ingrid Gudlang Tyrfing Skuf Svafar Engli Vifil Steinolf Iuli Svein Thorlak Jor Balli Carguk Sarod Bulak Farkang York Gell Henk Holg Lagazi Trag Yurk Gorga Trag Gnarsh Grigi
+```
+### Surname
+```Ada
+Arnsson Atlisson Fastfulfsson Osvifsson Warysson Skardisson Tofisson Borksson Orksson Fangsson Ardisson Arksson Wasson
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Owlin
+```Ada
+Nimu Bronzeplume Silverplume Goldenplume Goldplume Bronzetalon Silvertalon Goldentalon Goldtalon Silumeronze Nimenzeronz
+```
+
+
+
+
+
+
+
+
+
+
+
+
+# Satyr
+[1](https://www.fantasynamegenerators.com/greek-names.php)
+[2](https://es.fantasynamegenerators.com/narnia-nombres-de-faunos.php)
+[3](https://www.fantasynamegenerators.com/ancient-greek-names.php)
+[4](https://www.fantasynamegenerators.com/hellenic-names.php)
+```Ada
+Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus
+
+```
+
+
+
+
+
+
+
+
+
+
+
+# Tiefling
+[1](https://www.fantasynamegenerators.com/hellhound-names.php)
+[2](https://www.fantasynamegenerators.com/puritan-names.php)
+[3](https://www.fantasynamegenerators.com/egyptian-names.php)
+[4](https://www.fantasynamegenerators.com/ifrit-names.php)
+[5](https://www.fantasynamegenerators.com/imp-names.php)
+[6](https://www.fantasynamegenerators.com/demon-names.php)
+```Ada
+Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kurzaam rhul zorlarg madtooth steamsable onyxmaw moltenfang kral moltenhorn crimsonhorn gloomhorn madhorn Liberty Killsin Grace Piety Purific Nye Assurance Watson Faith Harris Ashes Shepard Tenacious Coleman Desire Llwyd Vanity Temple Submit French Fear Reynolds Fortune Wheelwright Called Burroughs Confidence Udal Remember Bond Recuerdo Miedo Obedience Young Faint Gilby Abuse Cawdrey Constant Calamy Calamidad Vanity Twisse Discretion Boston Buried Sampson Hate-ill Burton Forsaken Williams Virtue Shepard Amynus Smen Apronadius Abdamelek Umayma Xonsu Aziza Ramla Neema Cleopatra Jendayi At Sahura Hor Zesiro Nub Bubastis Tauret Sarapous Ma Sapt Ritho Nenet Sanura Sethenes Sept Uetu Kashto Clémence firefur gloomtail nuuch Zenglac Ablo Gadreel Uzza Musique Haine Gloire Pyra Désespoir Doute Chagrin Terreur Ambition Vice Ouverture Amour Témérité Credo Charogne Chagrin Hasard Astaro Kali
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Trolls
+[1](https://www.fantasynamegenerators.com/giant-names.php)
+```Ada
+Tigsar Rotder Flunfum
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Werewolf
+[1](https://blog.reedsy.com/character-name-generator/language/welsh/)
+[2](https://www.fantasynamegenerators.com/celtic-gaul-names.php)
+[3](https://www.fantasynamegenerators.com/modern-welsh-names.php)
+[4](https://www.fantasynamegenerators.com/celtic-welsh-names.php)
+```Ada
+Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu Glyn Boliver Licnos Adiatumarus  Lleulu Wren Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Yuan-Ti
+[1](https://www.fantasynamegenerators.com/dnd-yuan-ti-names.php)
+[2](https://www.fantasynamegenerators.com/gorgon-names.php)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Monsters
+[1](https://www.fantasynamegenerators.com/hydra-names.php)
+[2](https://www.fantasynamegenerators.com/ghoul-names.php)
+```Ada
+Zombie Skelleton Wolf Direwolf Dragon Drake Vampire Koron Kod Vik Ghoul 
+```

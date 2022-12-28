@@ -1,4 +1,4 @@
-# 🐗 BOAR
+# 🐗 [Boar](https://www.aidedd.org/dnd/monstres.php?vo=boar)
 
 🐗 BOAR	| Medium beast, unaligned 
 --------|-------------------------

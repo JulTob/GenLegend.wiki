@@ -133,8 +133,10 @@ Nemo Ada Pascal Byron Arthurius Neo
 [1](https://www.fantasynamegenerators.com/tibetan-names.php)
 [2](https://www.fantasynamegenerators.com/hellenic-names.php)
 [3](https://www.fantasynamegenerators.com/sanskrit-names.php)
+[4](https://www.fantasynamegenerators.com/roman-names.php)
 ```Ada
-Eir Brunhildr Kara Herja Rota Sanngriðr Sigrun Reginleif Séraphine Eif Saraphil Serafin Heru Trinity Morpheo 
+Eir Brunhildr Kara Herja Rota Sanngrizr Sigrun Reginleif Séraphine Eif Saraphil Serafin Heru Trinity Morpheo Postumus Cispius Maximinus Caius Cain Abel Septimus Sextus Secundus Armenia Atria Suria Emerita Camelia Luperca Verina Veritas Decimus Aurelianus Labenius Lartius Appius Helvetius Vespillo Flavius Civilis Galerius Sentius Vocula Acilia Vassenia Carvilia Livia Victricia Sertorius Tacitus Oranius Ulixes Manius Flavius Arpagia Assania Orientalis Vergilia 
+
 ```
 
 
@@ -371,6 +373,7 @@ Numia Nustia Talria Dalia Naussia Jussia
 # Orc
 [1](https://www.fantasynamegenerators.com/viking-names.php)
 [2](https://www.fantasynamegenerators.com/orc-names.php)
+[3](https://www.fantasynamegenerators.com/irish-names.php)
 ```Ada
 Hosvir Skegg Thorald Bjorn Thorkell Torrad Olof Asfrid Greiland Aldis Herdis Ingrid Gudlang Tyrfing Skuf Svafar Engli Vifil Steinolf Iuli Svein Thorlak Jor Balli Carguk Sarod Bulak Farkang York Gell Henk Holg Lagazi Trag Yurk Gorga Trag Gnarsh Grigi
 ```
@@ -488,6 +491,7 @@ Dracula VonRichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabet
 [5](https://www.fantasynamegenerators.com/roma-gypsy-names.php)
 [6](https://www.fantasynamegenerators.com/manx-names.php)
 [7](https://www.fantasynamegenerators.com/old-high-german-names.php)
+[8](https://www.fantasynamegenerators.com/german-names.php)
 ```Ada
 Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu Glyn Boliver Licnos Adiatumarus  Lleulu Wren Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin
 ```

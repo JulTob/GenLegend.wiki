@@ -95,13 +95,13 @@ Teleport (Recharge 4-6)| The dog magically teleports, along with any equipment i
 |-------|-------|------------|
 🐺WOLVES|	Medium beast, unaligned| 	Large beast, unaligned 
 🛡️ Armor Class| 	13 (nalural armar)| 	14 (natural armor) 
-💚 Hit Points| 	11 (2d8 + 2)|	37 (5dl0 + 10) 
+💚 Hit Points| 	11 (2d8 + 2)|	37 (5d10 + 10) 
 👞 Speed|	40 fI.| 	50 fI. 
 🟥 STR	|12 (+1)	|17 (+3)
 🟧 DEX	|15 (+2) 	|15 (+2) 
 🟨 CON	|12 (+1) 	|15 (+2)
 🟩 INT	|3 (-4) 	|3 (-4) 
-🟦 WIS	|12 (+1) 	 |12 (+1) 
+🟦 WIS	|12 (+1) 	|12 (+1) 
 🟪 CHA	|6 (-2) 	|7 (-2) 
 👁️ Senses|	Passive Perception 13	|passive Perception 13 
 🇪🇺 Languages|	-	|-

@@ -89,6 +89,26 @@ Bite | Melee Weapon Attaek: +4 to hit, reach 5 ft., one creature. Hit: 5 (ld6 + 
 Constrict | Melee Weapon Attaek: +4 to hit, reach 5 ft., one creature. Hit: 6 (ld8 + 2) bludgeoning damage, and the target is grappled. Until this grapple ends, the creature is restrained, and the snake can't constrict another target.
 
 
+# 🐍 GIANT CONSTRICTOR SNAKE
+🐍 SNAKEs | 🐍 GIANT CONSTRICTOR SNAKE
+-- | --
+  | Huge beast, unaligned
+🛡️ Armor Class: | 12
+💚 Hit Points: | 60 (8d12 + 8)
+👞 Speed: | 30 ft., swim 30 ft.
+🟥 STR | 19 (+4)
+🟧 DEX | 14 (+2)
+🟨 CON | 12 (+1)
+🟩 INT |  1 (-5)
+🟦 WIS | 10 (+0)
+🟪 CHA |  3 (-4)
+👁️ Senses: | blindsight 10 ft., passive Perception 12
+🇪🇺 Languages: | -
+💀 Challenge: | 2 (450 XP)
+♠️ Skills |  Perception +2
+⚔️ Actions |  
+Bite | Melee Weapon Attack: +6 to hit, reach 10 ft., one creature. Hit: 11 (2d6 + 4) piercing damage.
+Constrict | Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16). Until this grapple ends, the creature is restrained, and the snake can't constrict another target.
 
 
 

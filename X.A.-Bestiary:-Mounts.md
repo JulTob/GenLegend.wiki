@@ -78,3 +78,24 @@ _**Charge**_ | 	If the goat moves at least 20 feet straight toward a target and 
 _**Sure-Footed**_ | 	 The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.
 ⚔️ Actions| 		
 _**Ram**_| 		Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage.
+
+
+
+🎠 Warhorse | 	Large beast, unaligned 
+--------------|--------------------------------
+🛡️ Armor Class|  	11 (Natural Armor)
+💚 Hit Points| 	 	19 (3d10 + 3) 
+👞 Speed| 	60 ft. 
+🟥 STR	| 	18 (+4)
+🟧 DEX	| 	12 (+1) 
+🟨 CON	| 	13 (+1) 
+🟩 INT	| 	2 (-4) 
+🟦 WIS	| 	12 (+1) 
+🟪 CHA	| 	7 (-2) 
+💀 Challenge| 	 	1:2 (100 XP)
+👁️ Senses| 		passive Perception 11 
+🇪🇺 Languages| 		—
+♠️ Skills| 		
+_**Trampling Charge**_| If the horse moves at least 20 feet straight toward a creature and then hits it with a hooves attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the horse can make another attack with its hooves against it as a bonus action.
+⚔️ Actions| 		
+_**Hooves**_| 		Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 11(2d6+4) bludgeoning damage. 

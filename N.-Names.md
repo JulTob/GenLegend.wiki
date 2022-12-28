@@ -47,9 +47,11 @@ The Jewelcraft -
 The Life -
 The Lightning -
 The Master -
+The Mad -
 The Mirror -
 The Mist -
 The Moon -
+The Night -
 The Orange -
 The Powder -
 The Purifying -
@@ -58,7 +60,8 @@ The Red -
 The Storm -
 The Spark -
 The Spell -
-The Rainstorm -
+The Tender -
+The Undead -
 The Warping -
 The White -
 The Wind -
@@ -68,6 +71,7 @@ The Wind -
 - Blade
 - Bard 
 - Diamond
+- Death
 - Flutist
 - Grandmaster
 - Hand
@@ -76,6 +80,7 @@ The Wind -
 - Inquisitor
 - Knight
 - Killer
+- Leader
 - Licht
 - Lotus
 - Machine
@@ -89,6 +94,7 @@ The Wind -
 - Ruby
 - Sorcerer
 - Shadow
+- Skull
 - Terror
 - Wizard
 - Witchhunter

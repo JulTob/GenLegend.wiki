@@ -27,6 +27,7 @@ The Climate -
 The Chain -
 The Deadly -
 The Dawning -
+The Dark -
 The Equinox -
 The Equivalence -
 The Emphasising -

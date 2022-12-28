@@ -118,7 +118,7 @@ The Wind -
 
 # Generally Cool Names
 ```Ada
-Nemo Ada Pascal Byron Arthurius
+Nemo Ada Pascal Byron Arthurius Neo
 ```
 
 
@@ -134,7 +134,7 @@ Nemo Ada Pascal Byron Arthurius
 [2](https://www.fantasynamegenerators.com/hellenic-names.php)
 [3](https://www.fantasynamegenerators.com/sanskrit-names.php)
 ```Ada
-Eir Brunhildr Kara Herja Rota Sanngriðr Sigrun Reginleif Séraphine Eif Saraphil Serafin Heru
+Eir Brunhildr Kara Herja Rota Sanngriðr Sigrun Reginleif Séraphine Eif Saraphil Serafin Heru Trinity Morpheo 
 ```
 
 

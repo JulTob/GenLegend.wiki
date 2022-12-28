@@ -259,7 +259,7 @@ Cristofano Bernardo Lando Fideli Jacopo Acerbi Orsini Domenico Montefeltro Zane 
 [1](https://www.fantasynamegenerators.com/goblin-names.php)
 [2](https://www.fantasynamegenerators.com/gothic-names.php)
 ```Ada
-Dobby Burk Chal Alsi Ax Pilb Eg Udag Pilsi Pil Amal Valaravans Atharid Walahmar Roduulf Aidoingus Athanagild Agila Gainas Selenas Melisanda Radegond Seda Gaatha Amalafrida Duda Wamba Arius Atharid Gunteric Tanais Jordanes Badua Braja Narin Giso Elisaweta Rasha Amalgard Sunnia Wella Aoric Aligern Unigild
+Dobby Burk Chal Alsi Ax Pilb Eg Udag Pilsi Pil Amal Valaravanx Azarid Walajmar Roduulf Aidoingux Azanagild Agila Gainax Selenax Melisanda Radegond Seda Gaxa Amalafrida Duda Wamba Ariux Azarid Gunteric Tanaix Jordanex Badua Braja Narin Giso Elisaweta Raxa Amalgard Sunnia Wella Aoric Aligern Unigild Razaladar Alsiu Amanal Dund Megi Pinag Budan Agala Selx Gudus Dona Bunging Udaler Arnensi Ravava Wagic Ambanda Sellalby Azadusar Azaz Walsi Nardu Ralaga Rajar Arida Doril Rand Azari Amand Azawe Azal Axar Xavan Rada Selala Galar
 ```
 
 

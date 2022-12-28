@@ -1,5 +1,5 @@
 
-
+# 🐪 Camel
 🐪 Camel | 	Large beast, unaligned 
 ---------|-----------------------------
 🛡️ Armor Class|  	9
@@ -20,7 +20,7 @@ Bite| 		Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 2(1d4) blu
 
 
 
-
+# 🐎 Draft Horse
 🐎 Draft Horse | 	Large beast, unaligned 
 ---------|-----------------------------
 🛡️ Armor Class|  	10
@@ -40,7 +40,7 @@ Bite| 		Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 2(1d4) blu
 Hooves| 		Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9(2d4+4) bludgeoning damage. 
 
 
-
+# 🐎 Riding Horse
 🐎 Riding Horse | 	Large beast, unaligned 
 ---------|-----------------------------
 🛡️ Armor Class|  	10
@@ -59,6 +59,8 @@ Hooves| 		Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9(2d4+4)
 ⚔️ Actions| 		
 Hooves| 		Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 8(2d4+3) bludgeoning damage. 
 
+
+# 🐐 Giant Goat
 🐐 Giant Goat | 	Large beast, unaligned 
 --------------|--------------------------------
 🛡️ Armor Class|  	11 (Natural Armor)
@@ -80,9 +82,9 @@ _**Sure-Footed**_ | 	 The goat has advantage on Strength and Dexterity saving th
 _**Ram**_| 		Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage.
 
 
-
+# 🎠 Warhorse
 🎠 Warhorse | 	Large beast, unaligned 
---------------|--------------------------------
+------------|--------------------------------
 🛡️ Armor Class|  	11 (Natural Armor)
 💚 Hit Points| 	 	19 (3d10 + 3) 
 👞 Speed| 	60 ft. 
@@ -99,3 +101,41 @@ _**Ram**_| 		Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d
 _**Trampling Charge**_| If the horse moves at least 20 feet straight toward a creature and then hits it with a hooves attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the horse can make another attack with its hooves against it as a bonus action.
 ⚔️ Actions| 		
 _**Hooves**_| 		Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 11(2d6+4) bludgeoning damage. 
+
+## Warhorse Armor
+An armoured warhorse has an AC based on the type of barding worn (see the Player's Handbook for more information on barding). The horse's AC includes its Dexterity modifier, where applicable. Barding doesn't alter the horse's challenge rating.
+
+AC | Barding
+---|----
+12 | Leather
+13 | Studded leather
+14 | Ring mail
+15 | Scale mail
+16 | Chain mail
+17 | Splint
+18 | Plate
+
+
+
+# 🐺 Worg
+A worg is an evil predator that delights in hunting and devouring creatures weaker than itself. Cunning and malevolent, worgs roam across the remote wilderness or are raised by goblins and hobgoblins. Those creatures use worgs as mounts, but a worg will turn on its rider if it feels mistreated or malnourished. Worgs speak in their own language and Goblin, and a few learn to speak Common as well.
+
+🐺 Worg | 	Large monstrosity, neutral evil 
+-------|----------------------------------------
+🛡️ Armor Class|  	13 (Natural Armor)
+💚 Hit Points| 	 	26 (4d10 + 4) 
+👞 Speed| 	50 ft. 
+🟥 STR	| 	16 (+3)
+🟧 DEX	| 	13 (+1) 
+🟨 CON	| 	13 (+1) 
+🟩 INT	| 	 7 (-2) 
+🟦 WIS	| 	11 (+0) 
+🟪 CHA	| 	 8 (-1) 
+💀 Challenge| 	 	1:2 (100 XP)
+👁️ Senses| 		darkvision 60 ft., passive Perception 14
+🇪🇺 Languages| 		—
+♠️ Skills| 		
+_**Hearing and Smell**_| 	 The worg has advantage on
+⚔️ Actions| 		
+_**Bite**_| 	  Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
+

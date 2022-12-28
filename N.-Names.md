@@ -257,8 +257,9 @@ Cristofano Bernardo Lando Fideli Jacopo Acerbi Orsini Domenico Montefeltro Zane 
 
 # Goblins
 [1](https://www.fantasynamegenerators.com/goblin-names.php)
+[2](https://www.fantasynamegenerators.com/gothic-names.php)
 ```Ada
-Dobby Burk Chal Alsi Ax Pilb Eg Udag Pilsi Pil
+Dobby Burk Chal Alsi Ax Pilb Eg Udag Pilsi Pil Amal Valaravans Atharid Walahmar Roduulf Aidoingus Athanagild Agila Gainas Selenas Melisanda Radegond Seda Gaatha Amalafrida Duda Wamba Arius Atharid Gunteric Tanais Jordanes Badua Braja Narin Giso Elisaweta Rasha Amalgard Sunnia Wella Aoric Aligern Unigild
 ```
 
 

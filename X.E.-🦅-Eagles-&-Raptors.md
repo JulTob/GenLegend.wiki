@@ -117,6 +117,7 @@ Trained Mounts. A griffon raised from an egg can be trained to serve as a mount.
 Once trained, a griffon is a fierce and loyal steed. It bonds with one master for life, fighting to the death to protect that rider. A griffon mount retains its ravenous appetite for horseflesh, and a wise master ensures that a griffon remains satiated with other prey when passing through civilized lands.
 
 GRIFFON | Large monstrosity, unaligned
+--|--
 Armor Class |  12
 Hit Points |  59 (7d10 + 21)
 Speed |  30 ft., fly 80 ft.

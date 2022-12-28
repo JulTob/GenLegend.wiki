@@ -81,6 +81,7 @@ The Wind -
 - Inquisitor
 - Knight
 - Killer
+- Knife
 - Leader
 - Licht
 - Lotus
@@ -92,6 +93,7 @@ The Wind -
 - Moon
 - Nomad
 - Prophet
+- Paw
 - Ruby
 - Sorcerer
 - Shadow

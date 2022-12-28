@@ -37,7 +37,7 @@ Arch: An object is in possession of an enemy. You have to retrieve it when he ge
 Place:
 A sports place that hides a cultists base.
 
-## Inception:
+## Inception.
 A wizard knows something you want. If his defences trigger you jump in spacetime and have to try in the past. Also, his memory gets messed. If he forgets the info you are fucked.
 
 ## The Matrix

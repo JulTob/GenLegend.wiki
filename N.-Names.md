@@ -7,7 +7,15 @@
 
 
 
+
+
+
+
+
+
+
 # Titles
+[1](https://www.fantasynamegenerators.com/title-names.php)
 ```Ada
 The Air -
 The Alcoholic -
@@ -26,6 +34,7 @@ The Energy -
 The Fleshwork -
 The Gas -
 The Green -
+The Great -
 The High -
 The Impulse -
 The Inkwork -
@@ -36,6 +45,7 @@ The Ink -
 The Jewelcraft -
 The Life -
 The Lightning -
+The Master -
 The Mirror -
 The Mist -
 The Moon -
@@ -58,6 +68,7 @@ The Wind -
 - Bard 
 - Diamond
 - Flutist
+- Grandmaster
 - Hand
 - Horror
 - Hunter
@@ -68,6 +79,7 @@ The Wind -
 - Lotus
 - Machine
 - Mage
+- Master
 - Monk
 - Monster
 - Moon
@@ -109,6 +121,7 @@ Nemo Ada Pascal Byron
 # Aasimar (HALF ANGEL)
 [1](https://www.fantasynamegenerators.com/tibetan-names.php)
 [2](https://www.fantasynamegenerators.com/hellenic-names.php)
+[3](https://www.fantasynamegenerators.com/sanskrit-names.php)
 ```Ada
 Eir Brunhildr Kara Herja Rota Sanngriðr Sigrun Reginleif Séraphine
 ```
@@ -445,6 +458,7 @@ Tigsar Rotder Flunfum
 [2](https://www.fantasynamegenerators.com/celtic-gaul-names.php)
 [3](https://www.fantasynamegenerators.com/modern-welsh-names.php)
 [4](https://www.fantasynamegenerators.com/celtic-welsh-names.php)
+[5](https://www.fantasynamegenerators.com/roma-gypsy-names.php)
 ```Ada
 Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu Glyn Boliver Licnos Adiatumarus  Lleulu Wren Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin
 ```

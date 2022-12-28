@@ -38,3 +38,43 @@ Bite| 		Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 2(1d4) blu
 ♠️ Skills| 		
 ⚔️ Actions| 		
 Hooves| 		Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9(2d4+4) bludgeoning damage. 
+
+
+
+🐎 Riding Horse | 	Large beast, unaligned 
+---------|-----------------------------
+🛡️ Armor Class|  	10
+💚 Hit Points| 	 	13 (2d10 + 2) 
+👞 Speed| 	60 ft. 
+🟥 STR	| 	16 (+3)
+🟧 DEX	| 	10 (+0) 
+🟨 CON	| 	12 (+1) 
+🟩 INT	| 	2 (-4) 
+🟦 WIS	| 	11 (+0) 
+🟪 CHA	 | 	7 (-2) 
+💀 Challenge| 	 	1:4 (50 XP)
+👁️ Senses| 		passive Perception 10 
+🇪🇺 Languages| 		—
+♠️ Skills| 		
+⚔️ Actions| 		
+Hooves| 		Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 8(2d4+3) bludgeoning damage. 
+
+🐐 Giant Goat | 	Large beast, unaligned 
+--------------|--------------------------------
+🛡️ Armor Class|  	11 (Natural Armor)
+💚 Hit Points| 	 	19 (3d10 + 3) 
+👞 Speed| 	40 ft. 
+🟥 STR	| 	17 (+3)
+🟧 DEX	| 	11 (+0) 
+🟨 CON	| 	12 (+1) 
+🟩 INT	| 	3 (-4) 
+🟦 WIS	| 	12 (+1) 
+🟪 CHA	| 	6 (-2) 
+💀 Challenge| 	 	1:2 (100 XP)
+👁️ Senses| 		passive Perception 11 
+🇪🇺 Languages| 		—
+♠️ Skills| 		
+_**Charge**_ | 	If the goat moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 5 (2d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
+_**Sure-Footed**_ | 	 The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.
+⚔️ Actions| 		
+_**Ram**_| 		Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage.

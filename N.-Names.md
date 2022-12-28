@@ -182,10 +182,11 @@ Destroyer of Life, the Fierce, the Clever, the White One, the Stubborn, the Stub
 [1](https://www.fantasynamegenerators.com/spanish-renaissance-names.php)
 [2](https://www.fantasynamegenerators.com/spanish-names.php)
 ```Ada
-Alatriste 
+ Rodrigo Iñigo
 ```
 ### Surnames
 ```Ada
+Alatriste Montoya
 ```
 
 

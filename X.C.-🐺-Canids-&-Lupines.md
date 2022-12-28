@@ -139,11 +139,11 @@ Bite| Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) 
 
 
 
-# 🐺 Winter Wolf
+# 🐺❄️ Winter Wolf
 The arctic-dwelling winter wolf is as large as a dire wolf but has snow-white fur and pale blue eyes. Frost giants use these evil creatures as guards and hunting companions, putting the wolves' deadly breath weapon to use against their foes. Winter wolves communicate with one another using growls and barks, but they speak Common and Giant well enough to follow simple conversations.
 
-|	|🐺 Winter WOLF	|
-|-------|--------------------|
+|	|🐺❄️ Winter WOLF	|
+|-------|-----------------------|
 🐺WOLVES|	Large monstrosity, neutral evil
 🛡️ Armor Class| 	13 (natural armor) 
 💚 Hit Points| 	75 (10d10 + 20) 

@@ -136,3 +136,32 @@ Two-Headed| The dog has advantage on Wisdom (Perception) checks and on saving th
 ⚔️ Actions	||	
 Multiattack| The dog makes two bite attacks.
 Bite| Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage. If the target is a creature, it must succeed on a DC 12 Constitution saving throw against disease or become poisoned until the disease is cured. Every 24 hours that elapse, the creature must repeat the saving throw, reducing its hit point maximum by 5 (1d10) on a failure. This reduction lasts until the disease is cured. The creature dies if the disease reduces its hit point maximum to 0.
+
+
+
+# 🐺 Winter Wolf
+The arctic-dwelling winter wolf is as large as a dire wolf but has snow-white fur and pale blue eyes. Frost giants use these evil creatures as guards and hunting companions, putting the wolves' deadly breath weapon to use against their foes. Winter wolves communicate with one another using growls and barks, but they speak Common and Giant well enough to follow simple conversations.
+
+|	|🐺 Winter WOLF	|
+|-------|--------------------|
+🐺WOLVES|	Large monstrosity, neutral evil
+🛡️ Armor Class| 	13 (natural armor) 
+💚 Hit Points| 	75 (10d10 + 20) 
+🪖 Damage Immunities| cold
+👞 Speed|	50 ft 
+🟥 STR	|18 (+4)
+🟧 DEX	|13 (+1) 	 
+🟨 CON	|14 (+2) 	
+🟩 INT	|7 (-2) 	
+🟦 WIS	|12 (+1) 	 
+🟪 CHA	|8 (-1) 	
+👁️ Senses|	Passive Perception 15	
+🇪🇺 Languages|	Common, Giant, Winter Wolf
+💀 Challenge| 	 3 (700 XP)
+♠️ Skills|	Perception +5, Stealth +3 	
+Keen Hearing and Smell|	The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell
+Pack Tactics	|The wolf has advantage on attack rolls against a creature if at least one of the wolf's allies is within 5 feet of the creature and isn’t incapacitated. 	
+Snow Camouflage. | The wolf has advantage on Dexterity (Stealth) checks made to hide in snowy terrain.
+⚔️ Actions	|	
+Bite	|Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) piercing damage.  If the target is a creature, it must succeed on a DC 14 Strength saving throw or be knocked prone. 	
+Cold Breath (Recharge 5-6)| The wolf exhales a blast of freezing wind in a 15-foot cone. Each creature in that area must make a DC 12 Dexterity saving throw, taking 18 (4d8) cold damage on a failed save, or half as much damage on a successful one.

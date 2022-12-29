@@ -1,16 +1,76 @@
 # 🔏📜 Warlock Class
 
+> $Through$ $pacts$ $made$ $with$ $mysterious$ $beings$ $of$ $supernatural$ $power,$ $warlocks$ $unlock$ $magical$ $effects$ $both$ $subtle$ $and$ $spectacular.$
+
+
+The Warlock |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | --
+Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | Spell Slots | Slot Level | Invocations Known
+1st | +2 | Otherworldly Patron, Pact Magic | 2 | 2 | 1 | 1st | -
+2nd | +2 | Eldritch Invocations | 2 | 3 | 2 | 1st | 2
+3rd | +2 | Pact Boon | 2 | 4 | 2 | 2nd | 2
+4th | +2 | Ability Score Improvement, Eldritch Versatility (Optional) | 3 | 5 | 2 | 2nd | 2
+5th | +3 |   | 3 | 6 | 2 | 3rd | 3
+6th | +3 | Otherworldly Patron feature | 3 | 7 | 2 | 3rd | 3
+7th | +3 |   | 3 | 8 | 2 | 4th | 4
+8th | +3 | Ability Score Improvement, Eldritch Versatility (Optional) | 3 | 9 | 2 | 4th | 4
+9th | +4 |   | 3 | 10 | 2 | 5th | 5
+10th | +4 | Otherworldly Patron feature | 4 | 10 | 2 | 5th | 5
+11th | +4 | Mystic Arcanum (6th level) | 4 | 11 | 3 | 5th | 5
+12th | +4 | Ability Score Improvement, Eldritch Versatility (Optional) | 4 | 11 | 3 | 5th | 6
+13th | +5 | Mystic Arcanum (7th level) | 4 | 12 | 3 | 5th | 6
+14th | +5 | Otherworldly Patron feature | 4 | 12 | 3 | 5th | 6
+15th | +5 | Mystic Arcanum (8th level) | 4 | 13 | 3 | 5th | 7
+16th | +5 | Ability Score Improvement, Eldritch Versatility (Optional) | 4 | 13 | 3 | 5th | 7
+17th | +6 | Mystic Arcanum (9th level) | 4 | 14 | 4 | 5th | 7
+18th | +6 |   | 4 | 14 | 4 | 5th | 8
+19th | +6 | Ability Score Improvement, Eldritch Versatility (Optional) | 4 | 15 | 4 | 5th | 8
+20th | +6 | Eldritch Master | 4 | 15 | 4 | 5th | 8
+
+_You must have a Charisma score of 13 or higher in order to multiclass in or out of this class._
+
+# Class Features
+As a warlock, you gain the following class features.
+## Hit Points
+### Hit Dice: 
+1d8 per warlock level
+###  Hit Points at 1st Level: 
+8 + your Constitution modifier 
+### Hit Points at Higher Levels: 
+1d8 (or 5) + your Constitution modifier per warlock level after 1st
+## Proficiencies
+### Armor: 
+Light armor
+###  Weapons: 
+Simple weapons 
+### Tools: 
+None 
+### Saving Throws: 
+Wisdom, Charisma
+###  Skills: 
+Choose two from Arcana, Deception, History, Intimidation, Investigation, Nature, and Religion
+## Equipment
+You start with the following equipment, in addition to the equipment granted by your background:
+* (a) a light crossbow and 20 bolts or (b) any simple weapon
+* (a) a component pouch or (b) an arcane focus
+* (a) a scholar's pack or (b) a dungeoneer's pack
+* Leather armor, any simple weapon, and two daggers
+
+***
+
+
 > With a pseudodragon curled on his shoulder, a young elf in golden robes smiles warmly, weaving a magical charm into his honeyed words and bending the palace sentinel to his will.
 
 > As flames spring to life in her hands, a wizened human whispers the secret name of her demonic patron, infusing her spell with fiendish magic.
 
 > Shifting his gaze between a battered tome and the odd alignment of the stars overhead, a wild-eyed tiefling chants the mystic ritual that will open a doorway to a distant world.
 
-Warlocks are seekers of the knowledge that lies hidden in the fabric of the multiverse. Through pacts made with mysterious beings of supernatural power, warlocks unlock magical effects both subtle and spectacular.
+***
 
-Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and
-alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
-Sworn and Beholden
+
+Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
+
+# Sworn and Beholden
 
 A warlock is defined by a pact with an otherworldly being. Sometimes the relationship between warlock and patron is like that of a cleric and a deity, though the beings that serve as patrons for warlocks are not gods.
 
@@ -21,8 +81,9 @@ More often, though, the arrangement is similar to that between a master and an a
 The magic bestowed on a warlock ranges from minor but lasting alterations to the warlock’s being (such as the ability to see in darkness or to read any language) to access to powerful spells.
 
 Unlike bookish wizards, warlocks supplement their magic with some facility at hand-to-hand combat.
-They are com fortable in light
-arm or and know how to use simple weapons.
+They are comfortable in light
+armor and know how to use simple weapons.
+
 Delverin to Secrets
 
 Warlocks are driven by an insatiable need for knowledge and power, which compels them into their pacts and shapes their lives.
@@ -39,7 +100,8 @@ Warlock
 Once a pact is made, a warlock’s thirst for knowledge and power can’t be slaked with mere study and research. No one makes a pact with such a mighty patron if he or she doesn’t intend to use the power thus gained.
 
 Rather, the vast majority of warlocks spend their days in active pursuit of their goals, which typically means some kind of adventuring. Furthermore, the demands of their patrons drive warlocks toward adventure.
-Creating a Warlocko
+
+Creating a Warlock
 
 As you make your warlock character, spend some time thinking about your patron and the obligations that your pact imposes upon you.
 

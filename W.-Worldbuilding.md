@@ -231,7 +231,7 @@ Zoologic -
 - Zoology
 
 
-+ , A Compendium
+
 + Arts
 + Applications
 Advanced +
@@ -347,6 +347,7 @@ Wonders on -
 Effective +
 Grand +
 Simple +
++ , A Compendium
 + Apocalyptic -
 + Arcane -
 + Aquatic -
@@ -430,21 +431,97 @@ Simple +
 - Trolls
 - Unseen Locations
 - Vampiric Creatures
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
+```
+```Ada
+-- Some books
+Enchanting Runes for Demons
+Dynamic Magical Mind-Stealers
+Fabulous Chi
+Mystic Ancient Fauns’ Nutrition
+History of Aquatic Healing Rituals
+Interesting & Weird Devils
+Philosophy on Astral Projection Strategy
+Fundamental lessons on Dragonkin Arts
+Fundamentals of Defensive Arts
+Strange Magic Rituals
+Enhanced Dynamic Performances
+Details of Life Blood Magic
+Risks of Curse Conjuration
+Beginners Guide to Body Snatchers Therapy
+Details of Magic Performances
+Beginners Guide to Monstrous Plants
+Details of Unseen Locations Geography
+Harmless Necromancy For Amateurs
+Arcane Lunar Angels
+Common Illusions Studies
+Common Chi Mathematics
+Fierce Dragonkin Tactics and Strategy
+Innovations on Dreams
+Magnificent Potions Botany
+Psychologic Dance
+Alchemist Basic First Aid
+Astral Mathematical Computing
+Magical & Divine Law and Politics
+Fiendish Magic Weaponry Crafting
+Astrological Duelist Riding
+Shadow Organic Chemistry
+Berserker Heritage Projection
+Roguish Illusion Logistics
+Druidic War Zoology
+Ward Pyromantic Magic
+Paladin Military Strategy Modeling 
+Bardic Social Skills
+Arithmantic Medicine Theory
+Barbaric Teleportation Applications
+Extraplanar Casting Finances
+Totemic Wilderness Forestry Sciences
+Fey Sorcery Transformation Physiology
+Alchemic Stealth and Camouflage Crafting
+Angelical’s Criminal Justice System
+Plane Anthropology & Government Studies
+Artificial Culinary Arts
+Business Leadership for Thief & Scavenging
+Samurai Drama For Monsters
+Planar P.E. in Endurance Training
+Artificiery Calligraphy Training
+Raid Politics & Economics
+Ninja Diplomacy
+Earthly Disaster Management
+Zealotic Music
+Clerical Critical Studies
+Counter Physics
+Celestial Chemistry
+Warmonger Law Philosophy
+Speechless Mental Psychology
+Assassin Services History
+Draconic Social Studies Statistics
+Arcanic  Survival Instruments
+Extinct Civilization’s Mathematics
+God’s Biochemistry & Genetics
+Lycan Astronomy Culture
+Phantom Elven Handcrafts
+Dwarven Healthcare Studies
+Advanced Archery For Professionals
+Combat Self Defence For Heroes
+Literature on Eldritch Dialectics
+Draconic Handwriting
+Undead Gardening
+Hextic Pathology Transmutation
+Neuroscience Mentalism Manipulation
+Ranger Alchemical Resource Management
+Zoologic Speech
+Evolution of Religion For Beginners
+Human Bioengineering
+Hex Spellcasting Duels
+Traveling Ecology Sciences
+Cultic Applied Mathematics
+Army Meteorology
+Biology & Herbalism Enviroments
+Dimensional Contracts Linguistics
+Orkish Martial Arts Anatomy
+Genietic Fashion Legacy
+Ethereal Mathamancy Forensics
+Charm Dialects
+Elemental Government Ethics
+Wand Symbology
 ```

@@ -5,8 +5,11 @@
 
 [Fantasy Names](https://www.fantasynamegenerators.com/#fantasyNames)
 
+[English Names, with Variants.](https://en.wiktionary.org/wiki/Appendix:English_given_names#Diminutives)
 
+[Nicknames](http://www.oocities.org/edgarbook/names/other/nicknames.html)
 
+[Lists Of Name](http://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/util/areas/nlp/corpora/names/)
 
 
 

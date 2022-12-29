@@ -271,6 +271,7 @@ Extinct +
 
 # [Books](https://www.fantasynamegenerators.com/magic-school-book-names.php)
 [Mixer](https://www.random.org/lists/)
+[Chooser](https://www.textfixer.com/tools/random-choice.php)
 ```Ada
 Accidents with -
 Arcane -

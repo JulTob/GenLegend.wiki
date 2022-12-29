@@ -51,6 +51,7 @@ Army -
 Arithmantic -
 Astrological -
 Artificiery -
+Artificial -
 Astral -
 Assassin -
 Basic-
@@ -233,26 +234,28 @@ Zoologic -
 + Arts
 + Applications
 Advanced +
-+ Mathematics
-+ Theory
-Enhanced +
-+ For Monsters
-+ Modeling 
 + Crafting
-+ Magic
-+ Literature
-+ Physics
-+ Philosophy
-+ Investigation
++ Culture
+Enhanced +
+Extinct +
++ For Monsters
++ For Heroes
++ For Amateurs
++ For Professionals 
++ For Beginners
 + Finances
 + History
++ Literature
++ Legacy
++ Mathematics
++ Magic
++ Modeling 
++ Physics
++ Philosophy
 + Studies
 + Sciences
-+ For Beginners
-Extinct +
-+ Culture
-+ Legacy
 + Strategy
++ Theory
 
 ```
 

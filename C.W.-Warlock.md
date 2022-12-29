@@ -66,7 +66,9 @@ You start with the following equipment, in addition to the equipment granted by 
 > Shifting his gaze between a battered tome and the odd alignment of the stars overhead, a wild-eyed tiefling chants the mystic ritual that will open a doorway to a distant world.
 
 ***
-
+# Quick Build
+You can make a warlock quickly by following these suggestions. First, Charisma should be your highest ability score, followed by Constitution. Second, choose the charlatan background. Third, choose the eldritch blast and chill touch cantrips, along with the 1st-level spells ray of sickness and witch bolt.
+***
 
 Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
 
@@ -81,27 +83,26 @@ More often, though, the arrangement is similar to that between a master and an a
 The magic bestowed on a warlock ranges from minor but lasting alterations to the warlock’s being (such as the ability to see in darkness or to read any language) to access to powerful spells.
 
 Unlike bookish wizards, warlocks supplement their magic with some facility at hand-to-hand combat.
-They are comfortable in light
-armor and know how to use simple weapons.
+They are comfortable in light armor and know how to use simple weapons.
 
-Delverin to Secrets
+# Delverin to Secrets
 
 Warlocks are driven by an insatiable need for knowledge and power, which compels them into their pacts and shapes their lives.
 
 This thirst drives warlocks into their pacts and shapes their later careers as well. Stories of warlocks binding themselves to fiends are widely known. But many warlocks serve patrons that are not fiendish.
 
-Sometimes a traveler in the wilds
+Sometimes a traveller in the wild
 comes to a strangely beautiful tower, meets its fey lord or lady, and stumbles into a pact without being fully aware of it.
 
 And sometimes, while poring over tomes of forbidden lore, a brilliant but crazed student’s mind is opened to realities beyond the material world and to the alien beings that dwell in the outer void.
 
-Warlock
+# Warlock
 
 Once a pact is made, a warlock’s thirst for knowledge and power can’t be slaked with mere study and research. No one makes a pact with such a mighty patron if he or she doesn’t intend to use the power thus gained.
 
 Rather, the vast majority of warlocks spend their days in active pursuit of their goals, which typically means some kind of adventuring. Furthermore, the demands of their patrons drive warlocks toward adventure.
 
-Creating a Warlock
+# Creating a Warlock
 
 As you make your warlock character, spend some time thinking about your patron and the obligations that your pact imposes upon you.
 
@@ -116,78 +117,75 @@ What kind of relationship do you have with your patron? Is it friendly, antagoni
 How important does your patron consider you to be? What part do you play in your patron’s plans? Do you know other servants of your patron? How does your patron communicate with you? If you have a familiar, it might occasionally speak with your patron’s voice.
 
 Some warlocks find messages from their patrons etched on trees, mingled among tea leaves, or adrift in the clouds—messages that only the warlock can see. Other warlocks converse with their patrons in dreams or waking visions, or deal only with intermediaries.
-Quick Build
 
-You can make a warlock quickly by following these suggestions. First, Charisma should be your highest ability score, followed by Constitution. Second, choose the charlatan background. Third, choose the eldritch blast and chill touch cantrips, along with the 1st-level spells ray of sickness and witch bolt.
-Class Features
 
-As a warlock, you gain the following class features.
-Hit Points
+***
 
-Hit Dice: 1d8 per w arlock level
-
-Hit Points at 1st Level: 8 + your Constitution modifier
-
-Hit Points at Higher Levels: 1d8 (or 5) + your Constitution modifier per warlock level after 1st
-Proficiencies
-
-Armor: Light armor
-
-Weapons: Simple weapons
-
-Tools: None
-
-Saving Throws: Wisdom, Charisma
-
-Skills: Choose two skills from Arcana, Deception, History, Intimidation, Investigation, Nature, and Religion
-Equipment
-
-You start with the following equipment, in addition to the equipment granted by your background:
-
-    (a) a light crossbow and 20 bolts or (b) any simple weapon
-    (a) a component pouch or (b) an arcane focus
-    (a) a scholar’s pack or (b) a dungeoneer’s pack
-    Leather armor, any simple weapon, and two daggers
-
-Other worldly Patron
+# Otherworldly Patron
 
 At 1st level, you have struck a bargain with an otherworldly being of your choice: the Archfey, the Fiend, or the Great Old One, each of which is detailed at the end of the class description. Your choice grants you features at 1st level and again at 6th, 10th, and 14th level.
-Pact Magic
 
-Your arcane research and the magic bestowed on you by your patron have given you facility with spells. See chapter 10 for the general rules of spellcasting and chapter 11 for the warlock spell list.
-Cantrips
+
+
+Patron
+--|
+[Archfey](http://dnd5e.wikidot.com/warlock:archfey)
+[Celestial](http://dnd5e.wikidot.com/warlock:celestial)
+[Fathomless](http://dnd5e.wikidot.com/warlock:fathomless)
+[Fiend](http://dnd5e.wikidot.com/warlock:fiend)
+[Genie](http://dnd5e.wikidot.com/warlock:the-genie)
+[Great Old One](http://dnd5e.wikidot.com/warlock:great-old-one)
+[Hexblade](http://dnd5e.wikidot.com/warlock:hexblade)
+[Undead](http://dnd5e.wikidot.com/warlock:undead)
+[Undying](http://dnd5e.wikidot.com/warlock:undying)
+
+
+# Pact Magic
+
+Your arcane research and the magic bestowed on you by your patron have given you facility with spells. 
+
+## Cantrips
 
 You know two cantrips of your choice from the warlock spell list. You learn additional warlock cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Warlock table.
-Spell Slots
 
-The Warlock table shows how many spell slots you have. The table also shows what the level of those slots is; all of your spell slots are the same level. To cast one of your [warlock spells](https://spells5e.dndwikii.com/category/warlock/) of 1st level or higher, you must expend a spell slot.
+## Spell Slots
 
-You regain all expended spell slots when you finish a short or long rest. For example, when you are 5th level, you have two 3rd-level spell slots.
+The Warlock table shows how many spell slots you have. 
 
-To cast the 1st-level spell thunderwave, you must spend one of those slots, and
-you cast it as a 3rd-level spell.
-Spells Known of 1st Level and Higher
+The table also shows what the level of those slots is, and all of your spell slots are the same level. 
 
-At 1st level, you know two 1st-level spells of your choice from the warlock spell list.
+To cast one of your [warlock spells](https://spells5e.dndwikii.com/category/warlock/) of 1st level or higher, you must expend a spell slot.
 
-The Spells Known column of the Warlock table shows when you learn more warlock spells of your choice of 1st level and higher. A spell you choose must be of a level no higher than what’s shown in the table’s Slot Level
+You regain all expended spell slots when you finish a short or long rest. 
 
-column for your level. When you reach 6th level, for example, you learn a new warlock spell, which can be 1st, 2nd, or 3rd level.
 
-Additionally, when you gain a level in this class, you can choose one of the warlock spells you know and replace it with another spell from the warlock spell list, which also must be of a level for wich you have spell slots.
-Spell casting Ability
+> For example, when you are 5th level, you have two 3rd-level spell slots. To cast the 1st-level spell witch bolt, you must spend one of those slots, and you cast it as a 3rd-level spell.
+
+
+## Spells Known of 1st Level and Higher
+
+At 1st level, you know two 1st-level spells of your choice from the [warlock spell list](http://dnd5e.wikidot.com/spells:warlock).
+
+The Spells Known column of the Warlock table shows when you learn more warlock spells of your choice of 1st level and higher. A spell you choose must be of a level no higher than what’s shown in the table’s Slot Level column for your level. When you reach 6th level, for example, you learn a new warlock spell, which can be 1st, 2nd, or 3rd level.
+
+Additionally, when you gain a level in this class, you can choose one of the warlocks spells you know and replace it with another spell from the warlock spell list, which also must be of a level for wich you have spell slots.
+
+
+# Spell casting Ability
 
 Charisma is your spellcasting ability for your warlock spells, so you use your Charisma whenever a spell refers to your spellcasting ability.
 
 In addition, you use your Charisma modifier when setting the saving throw DC for a warlock spell you cast and when making an attack roll with one.
 
-Spell save DC = 8 + your proficiency bonus + your Charisma modifier
+Spell save DC `= 8 + your proficiency bonus + your Charisma modifier`
 
-Spell attack modifier = your proficiency bonus + your Charisma modifier
-Spell casting Focus
+Spell attack modifier `= your proficiency bonus + your Charisma modifier`
 
-You can use an arcane focus (found in chapter 5) as a spellcasting focus for your warlock spells.
-Eldritch Invocations
+###  Spell casting Focus
+
+You can use an arcane focus (found in chapter 5) as a spellcasting focus for your warlock spells, substituting any free materials from your spell requirements.
+
+# [Eldritch Invocations](http://dnd5e.wikidot.com/warlock:eldritch-invocations)
 
 In your study of occult lore, you have unearthed eldritch invocations, fragments of forbidden knowledge that imbue you with an abiding magical ability. At 2nd level, you gain two eldritch invocations of your choice.
 

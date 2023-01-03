@@ -10,6 +10,7 @@ Some expelled ex-students came back to steal our precious books. Traitors, punks
 Please, take care of those punks. You don't have to kill them all, just make sure they'll never return. If you capture them alive I'll make it worth your time even more.
 
 ————————————————————————
+#
 [Student NPC]
 Forgive me, Student. I'm relieved to see you.
 

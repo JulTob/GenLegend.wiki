@@ -22,6 +22,7 @@
 ```Ada
 The Air -
 The Alcoholic -
+The Aberrant -
 The Brass -
 The Bursting -
 The Blending -
@@ -36,6 +37,7 @@ The Equivalence -
 The Emphasising -
 The Engine -
 The Energy -
+The Errant -
 The Fleshwork -
 The Gas -
 The Green -
@@ -121,7 +123,7 @@ The Wind -
 
 # Generally Cool Names
 ```Ada
-Nemo Ada Pascal Byron Arthurius Neo
+Nemo Ada Pascal Byron Arthurius Neo Ab-Errant
 ```
 
 

@@ -528,20 +528,18 @@ Wand Symbology
 ```
 
 
-# DnD Notes
+# Plotpoints
 
 
 ## The Shawsank - Fortress
-Arch: The gang is accussed of a crime and jailed. They have to scape OR take over the prison and get away.
+Arch: The gang is accused of a crime and jailed. They have to escape OR take over the prison and get away.
 
-## Godfather
-NPC: A dangerous mob guy you don’t wanna cross. If you do his son gets revenge on you.
 
-## The Dark Knight
-NPC: A paladin that takes a vigilante roll over the corruption of the guards. He uses rogue techniques, but inspires a huge following and hope in the common folk.
+
+
 
 ## Schlinder’s list.
-Arch: A racial group (orks/goblins) is targeted and taken to work-camps. You have to help a liberate as many as you can.
+Arch: A racial group (orcs/goblins) is targeted and taken to work-camps. You have to help liberate as many as you can.
 
 
 ## Return Of the King
@@ -563,16 +561,33 @@ Arch: A Girl you have to take care of is poisoned and you have to rush for the a
 
 Arch: An object is in possession of an enemy. You have to retrieve it when he gets attacked. You have to choose to save him or leave him to torture.
 
+
+
+## Inception.
+Arch: A wizard knows something you want. If his defences trigger you jump in spacetime and have to try in the past. Also, his memory gets messed. If he forgets the info you are fucked.
+
+## The Matrix
+Arch: Your mentor gets kidnapped. You have to save him against a huge force of enemies. 
+
+## Se7en
+Arch: A set of murders have taken place. You are contracted by one of the victim’s spouses to find the killer. You find more murders, and halfway through the guy faces you and the spouse is killed. Do you bring him to justice or accept a massive bribe from him? 
+
+
+
+
+
+
+
+# Locations
+
 ## Fight Club
 Place:
 A sports place that hides a cultists base.
 
-## Inception.
-A wizard knows something you want. If his defences trigger you jump in spacetime and have to try in the past. Also, his memory gets messed. If he forgets the info you are fucked.
 
-## The Matrix
-Your mentor gets kidnapped. You have to save him against a huge force of enemies. 
 
-## Se7en
-A set of murders have taken place. You are contracted by one of the victim’s spouse to find the killer. You find more murders, and halfway through the guy faces you and the spouse is killed. DO you bring him to justice or accept a huge bribe from him? 
+# McGuffins
 
+- Magufo
+- Ring of Power
+- Horrocruxes

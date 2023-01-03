@@ -32,3 +32,47 @@ The minion can't be compelled to act in a way contrary to its master's instructi
 
 ## _Alien Mind_
 If a creature tries to read the minion's thoughts, that creature must succeed on an Intelligence saving throw with a DC equal to 10 + the minion's Intelligence modifier or be stunned for 1 minute. The stunned creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. 
+
+
+
+# Personalizing Monsters
+
+## Angelify
+Make an Angelic form of a monster by Adding from:
+* Type: Celestial 
+* Immortal Nature: An angel doesn’t require food, drink, or sleep.
+* Language: Celestial
+* Resistance: Radiant, Necrotic
+* Fly: 60ft
+* Divine Awareness. An angel knows if it hears a lie.
+* Magic Weapons. The angel's weapon attacks are magical.
+* Magic Resistance. The angel has advantage on saving throws against spells and other magical effects.
+* Flyby. The angel doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.
+
+- Angel Dogs
+- Angel Lions / Lionheads
+
+
+## Clockwork
+Make Mechanic monsters by adding:
+* Construct Nature. The monster doesn’t require air, food, drink, or sleep
+* Type: Construct
+* Damage Immunities poison, psychic
+* Condition Immunities: charmed, exhaustion, frightened, paralyzed, petrified, poisoned
+
+## Elemental
+Make an Elemental Monster by choosing from:
+* Type: Elemental
+* Resistant: Poison
+* Immunities: Fire, Petrified, Cold, 
+* Languages: Aquan, Ignan, Terran
+
+
+## Undead
+Make an Undead Monster by choosing from:
+* Undead Nature. An undead doesn’t require air, food, drink, or sleep
+* Type: Undead
+* Sunlight Sensitivity. While in sunlight, the undead has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.
+* Damage Immunities: poison
+* Condition Immunities: exhaustion, poisoned
+* Senses: Darkvision 60ft

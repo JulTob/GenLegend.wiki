@@ -1,3 +1,5 @@
+# [Quests](https://www.fantasynamegenerators.com/quest-descriptions.php)
+
 ### Universals 
 1. Liberation From Slavery
 2. Learning

@@ -74,3 +74,27 @@ damage is radiant or from a critical hit. On a success, the zombie drops
  to 1 hit point instead.</p>
 <h3>Actions</h3>
 <p><strong>Morningstar</strong>: <em>Melee Weapon Attack</em>: +6 to hit, reach 5 ft., one target. <em>Hit</em>: 13 (2d8 + 4) bludgeoning damage.</p></div>
+
+***
+
+
+<h1>Wight, Legendary Zombie, Warrior Skelleton</h1>
+<div class="description" bis_skin_checked="1"><p><em>Medium undead, neutral evil</em></p><p><strong>Armor Class</strong> 14 (studded leather)</p><p><strong>Hit Points</strong> 45 (6d8 + 18)</p><p><strong>Speed</strong> 30 ft.</p>
+
+STR | DEX | CON | INT | WIS | CHA
+-- | -- | -- | -- | -- | --
+15 (+2) | 14 (+2) | 16 (+3) | 10 (+0) | 13 (+1) | 15 (+2)
+
+<p><strong>Skills</strong> Perception +3, Stealth +4</p><p><strong>Damage Resistances</strong> necrotic; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered</p><p><strong>Damage Immunities</strong> poison</p><p><strong>Condition Immunities</strong> <em>exhaustion</em>, <em>poisoned</em></p><p><strong>Senses</strong> darkvision 60 ft., passive Perception 13</p><p><strong>Languages</strong> the languages it knew in life</p><p><strong>Challenge</strong> 3 (700 XP)</p><p><strong>Sunlight Sensitivity</strong>: While in sunlight, the wight has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</p>
+<h3>Actions</h3>
+<p><strong>Multiattack</strong>: The wight makes two longsword attacks or two longbow attacks. It can use its Life Drain in place of one longsword attack.</p>
+<p><strong>Life Drain</strong>: <em>Melee Weapon Attack</em>: +4 to hit, reach 5 ft., one creature. <em>Hit</em>:
+ 5 (1d6 + 2) necrotic damage. The target must succeed on a DC 13 
+Constitution saving throw or its hit point maximum is reduced by an 
+amount equal to the damage taken. This reduction lasts until the target 
+finishes a long rest. The target dies if this effect reduces its hit 
+point maximum to 0. A humanoid slain by this attack rises 24 hours later
+ as a zombie under the wight's control, unless the humanoid is restored 
+to life or its body is destroyed. The wight can have no more than twelve
+ zombies under its control at one time.</p>
+<p><strong>Longsword</strong>: <em>Melee Weapon Attack</em>: +4 to hit, reach 5 ft., one target. <em>Hit</em>: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands.</p><p><strong>Longbow</strong>: <em>Ranged Weapon Attack</em>: +4 to hit, range 150/600 ft., one target. <em>Hit</em>: 6 (1d8 + 2) piercing damage.</p></div>

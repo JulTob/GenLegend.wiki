@@ -1,4 +1,7 @@
-# 🐸 FROG	
+# 🐸 Frog, Toad	
+
+A frog has no effective attacks. It feeds on small insects and typically dwells near water, in trees, or underground. The frog's statistics can also be used to represent a toad.
+
 
 🐸 FROG	| Tiny beast, unaligned 
 --|--

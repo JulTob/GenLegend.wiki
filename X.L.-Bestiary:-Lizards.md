@@ -19,3 +19,18 @@ Bite [7=1D10+2]|	Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7
 
 
 
+
+***
+
+
+
+<h2>🦖 Tyrannosaurus Rex</h2>
+<div class="description" bis_skin_checked="1"><p><em>Huge beast, unaligned</em></p><p><strong>Armor Class</strong> 13 (natural armor)</p><p><strong>Hit Points</strong> 136 (13d12 + 52)</p><p><strong>Speed</strong> 50 ft.</p>
+
+STR | DEX | CON | INT | WIS | CHA
+-- | -- | -- | -- | -- | --
+25 (+7) | 10 (+0) | 19 (+4) | 2 (-4) | 12 (+1) | 9 (-1)
+
+<p><strong>Skills</strong> Perception +4</p><p><strong>Senses</strong> passive Perception 14</p><p><strong>Languages</strong> ---</p><p><strong>Challenge</strong> 8 (3,900 XP)</p><h1>Actions</h1><p><strong>Multiattack</strong>:
+ The tyrannosaurus makes two attacks: one with its bite and one with its
+ tail. It can't make both attacks against the same target.</p><p><strong>Bite</strong>: <em>Melee Weapon Attack</em>: +10 to hit, reach 10 ft., one target. <em>Hit</em>: 33 (4d12 + 7) piercing damage. If the target is a Medium or smaller creature, it is <em>grappled</em> (escape DC 17). Until this grapple ends, the target is <em>restrained</em>, and the tyrannosaurus can't bite another target.</p><p><strong>Tail</strong>: <em>Melee Weapon Attack</em>: +10 to hit, reach 10 ft., one target. <em>Hit</em>: 20 (3d8 + 7) bludgeoning damage.</p></div>

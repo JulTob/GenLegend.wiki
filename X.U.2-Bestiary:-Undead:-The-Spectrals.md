@@ -38,3 +38,38 @@ creature finishes a long rest. The target dies if this effect reduces
 its hit point maximum to 0.</p></div>
 
 ***
+<h1>Ghost</h1>
+<div class="description" bis_skin_checked="1"><p><em>Medium undead, any alignment</em></p><p><strong>Armor Class</strong> 11</p><p><strong>Hit Points</strong> 45 (10d8)</p><p><strong>Speed</strong> 0 ft., fly 40 ft. (hover)</p>
+
+STR | DEX | CON | INT | WIS | CHA
+-- | -- | -- | -- | -- | --
+7 (-2) | 13 (+1) | 10 (+0) | 10 (+0) | 12 (+1) | 17 (+3)
+
+<p><strong>Damage Resistances</strong> acid, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks</p><p><strong>Damage Immunities</strong> cold, necrotic, poison</p><p><strong>Condition Immunities</strong> <em>charmed</em>, <em>exhaustion</em>, <em>frightened</em>, <em>grappled</em>, <em>paralyzed</em>, <em>petrified</em>, <em>poisoned</em>, <em>prone</em>, <em>restrained</em></p><p><strong>Senses</strong> darkvision 60 ft., passive Perception 11;</p><p><strong>Languages</strong> any languages it knew in life;</p><p><strong>Challenge</strong> 4 (1,100 XP)</p><p><strong>Ethereal Sight</strong>: The ghost can see 60 feet into the Ethereal Plane when it is on the Material Plane, and vice versa.</p><p><strong>Incorporeal Movement</strong>:
+ The ghost can move through other creatures and objects as if they were 
+difficult terrain. It takes 5 (1d10) force damage if it ends its turn 
+inside an object.</p>
+<h3>Actions</h3><p><strong>Withering Touch</strong>: <em>Melee Weapon Attack</em>: +5 to hit, reach 5 ft., one target. <em>Hit</em>: 17 (4d6 + 3) necrotic damage.</p><p><strong>Etherealness</strong>:
+ The ghost enters the Ethereal Plane from the Material Plane, or vice 
+versa. It is visible on the Material Plane while it is in the Border 
+Ethereal, and vice versa, yet it can't affect or be affected by anything
+ on the other plane.</p><p><strong>Horrifying Visage</strong>: Each non-undead creature within 60 feet of the ghost that can see it must succeed on a DC 13 Wisdom saving throw or be <em>frightened</em> for 1 minute. If the save fails by 5 or more, the target also ages 1d4 Ã 10 years. A <em>frightened</em> target can repeat the saving throw at the end of each of its turns, ending the <em>frightened</em>
+ condition on itself on a success. If a target's saving throw is 
+successful or the effect ends for it, the target is immune to this 
+ghost's Horrifying Visage for the next 24 hours. The aging effect can be
+ reversed with a <em>greater restoration</em> spell, but only within 24 hours of it occurring.</p><p><strong>Possession (Recharge 6)</strong>:
+ One humanoid that the ghost can see within 5 feet of it must succeed on
+ a DC 13 Charisma saving throw or be possessed by the ghost; the ghost 
+then disappears, and the target is <em>incapacitated</em> and loses 
+control of its body. The ghost now controls the body but doesn't deprive
+ the target of awareness. The ghost can't be targeted by any attack, 
+spell, or other effect, except ones that turn undead, and it retains its
+ alignment, Intelligence, Wisdom, Charisma, and immunity to being <em>charmed</em> and <em>frightened</em>.
+ It otherwise uses the possessed target's statistics, but doesn't gain 
+access to the target's knowledge, class features, or proficiencies.</p><p>The
+ possession lasts until the body drops to 0 hit points, the ghost ends 
+it as a bonus action, or the ghost is turned or forced out by an effect 
+like the <em>dispel evil and good</em> spell. When the possession ends, 
+the ghost reappears in an unoccupied space within 5 feet of the body. 
+The target is immune to this ghost's Possession for 24 hours after 
+succeeding on the saving throw or after the possession ends.</p></div>

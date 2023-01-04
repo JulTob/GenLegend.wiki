@@ -73,3 +73,33 @@ like the <em>dispel evil and good</em> spell. When the possession ends,
 the ghost reappears in an unoccupied space within 5 feet of the body. 
 The target is immune to this ghost's Possession for 24 hours after 
 succeeding on the saving throw or after the possession ends.</p></div>
+
+
+***
+
+<img src="https://i.pinimg.com/564x/82/cd/bc/82cdbcc917b7f1da4792e93c62dd25d4.jpg" align="right" width="200" height="350" style="float:right">
+
+<h2>Wraith</h2>
+<div class="description" bis_skin_checked="1"><p><em>Medium undead, neutral evil</em></p><p><strong>Armor Class</strong> 13</p><p><strong>Hit Points</strong> 67 (9d8 + 27)</p><p><strong>Speed</strong> 0 ft., fly 60 ft. (hover)</p>
+
+STR | DEX | CON | INT | WIS | CHA
+-- | -- | -- | -- | -- | --
+6 (-2) | 16 (+3) | 16 (+3) | 12 (+1) | 14 (+2) | 15 (+2)
+
+<p><strong>Damage Resistances</strong> acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered</p><p><strong>Damage Immunities</strong> necrotic, poison</p><p><strong>Condition Immunities</strong> <em>charmed</em>, <em>exhaustion</em>, <em>grappled</em>, <em>paralyzed</em>, <em>petrified</em>, <em>poisoned</em>, <em>prone</em>, <em>restrained</em></p><p><strong>Senses</strong> darkvision 60 ft., passive Perception 12;</p><p><strong>Languages</strong> the languages it knew in life;</p><p><strong>Challenge</strong> 5 (1,800 XP)</p><p><strong>Incorporeal Movement</strong>:
+ The wraith can move through other creatures and objects as if they were
+ difficult terrain. It takes 5 (1d10) force damage if it ends its turn 
+inside an object.</p><p><strong>Sunlight Sensitivity</strong>: While in sunlight, the wraith has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</p>
+<h3>Actions</h3>
+<p><strong>Life Drain</strong>: <em>Melee Weapon Attack</em>: +6 to hit, reach 5 ft., one creature. <em>Hit</em>:
+ 21 (4d8 + 3) necrotic damage. The target must succeed on a DC 14 
+Constitution saving throw or its hit point maximum is reduced by an 
+amount equal to the damage taken. This reduction lasts until the target 
+finishes a long rest. The target dies if this effect reduces its hit 
+point maximum to 0.</p>
+<p><strong>Create Specter</strong>: The wraith 
+targets a humanoid within 10 feet of it that has been dead for no longer
+ than 1 minute and died violently. The target's spirit rises as a 
+specter in the space of its corpse or in the nearest unoccupied space. 
+The specter is under the wraith's control. The wraith can have no more 
+than seven specters under its control at one time.</p></div>

@@ -1,3 +1,5 @@
+
+# 🐊 Crocodile
 | 🐊CROCODILE 	| Large beast, unaligned |
 |---------------|------------------------|
 |🛡️ Armor Class|	12|

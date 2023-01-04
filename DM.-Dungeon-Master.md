@@ -1,0 +1,49 @@
+# The Dungeon Master
+
+## The DM is a **referee**.
+When it's not clear what ought to happen next, the DM decides how to apply the rules and keep the story going.
+
+## The DM is a **storyteller**. 
+The DM sets the pace of the story and presents the various challenges and encounters that the players must overcome. The DM is the players' interface to the D&D world, as well as the one who reads (and sometimes also writes) the adventure and describes what happens in response to the characters' actions.
+
+## The DM is a roleplayer. 
+The DM plays the monsters and villains in the adventure, choosing their actions and rolling dice for their attacks. The DM also plays the parts of all the other characters who the adventurers meet, including helpful ones.
+
+The most important thing to remember about being a good DM is that the rules are a tool to help you and the players have fun. The rules aren't in charge. You're the DM-you're in charge of the game.
+
+# DM Tips
+
+## _When in doubt, make it up._
+It's better to keep the game
+moving than to get bogged down in the rules.
+
+## _Embrace the shared story_. 
+D&D is about telling a story
+as a group, so let the players contribute to the outcome through the words and deeds of their characters. If some players are reluctant to speak up, remember to ask them what their characters are doing.
+
+## _It's not a competition._ 
+The DM isn't competing against the player characters. Your job is to referee the rules, run monsters, and keep the story moving.
+
+## _Be consistent and fair._
+If you decide that a rule works a certain way, make sure it works that way the next time it comes into play. Treat the rules and your players in a fair, impartial manner.
+
+## _Modify the adventure to suit your tastes_. 
+The adventure has no prescribed outcome. You can alter any encounter to make it more interesting and fun for your particular group of players.
+
+## _Keep a notepad and some graph paper handy._
+ Use the notepad to keep track of details such as the characters' marching order. Graph paper will be helpful if you need to draw a quick map for your players.
+
+***
+
+# Improvising Ability Checks
+
+Ability checks only come into play if there's a genuine chance of succeeding or failing at the task. 
+
+## How Hard Is It? 
+### DC 10 (Easy). 
+An easy task requires a minimal level of competence or a modicum of luck to accomplish.
+### DC 15 (Moderate). 
+A moderate task requires a higher level of competence to accomplish. A character with natural aptitude and specialized training can accomplish a moderate task more often than not.
+### DC 20 (Hard). 
+Hard tasks include things beyond the capabilities of most people without aid or exceptional ability. Even with aptitude and training, a character needs some amount of luck or a lot of specialized training to pull off a hard task.
+

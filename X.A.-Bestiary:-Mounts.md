@@ -139,3 +139,17 @@ _**Hearing and Smell**_| 	 The worg has advantage on
 ⚔️ Actions| 		
 _**Bite**_| 	  Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
 
+
+
+*** 
+
+<h1>Warhorse Skeleton</h1>
+<div class="description" bis_skin_checked="1"><p><em>Large undead, lawful evil</em></p><p><strong>Armor Class</strong> 13 (barding scraps)</p><p><strong>Hit Points</strong> 22 (3d10 + 6)</p><p><strong>Speed</strong> 60 ft.</p>
+
+STR | DEX | CON | INT | WIS | CHA
+-- | -- | -- | -- | -- | --
+18 (+4) | 12 (+1) | 15 (+2) | 2 (-4) | 8 (-1) | 5 (-3)
+
+<p><strong>Damage Vulnerabilities</strong> bludgeoning</p><p><strong>Damage Immunities</strong> poison</p><p><strong>Condition Immunities</strong> <em>exhaustion</em>, <em>poisoned</em>;</p><p><strong>Senses</strong> darkvision 60 ft., passive Perception 9;</p><p><strong>Languages</strong> ---</p><p><strong>Challenge</strong> 1/2 (100 XP)</p>
+<h3>Actions</h3>
+<p><strong>Hooves</strong>: <em>Melee Weapon Attack</em>: +6 to hit, reach 5 ft., one target. <em>Hit</em>: 11 (2d6 + 4) bludgeoning damage.</p></div>

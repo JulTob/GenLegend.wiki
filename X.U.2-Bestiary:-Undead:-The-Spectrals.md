@@ -36,3 +36,5 @@ Constitution saving throw or its hit point maximum is reduced by an
 amount equal to the damage taken. This reduction lasts until the 
 creature finishes a long rest. The target dies if this effect reduces 
 its hit point maximum to 0.</p></div>
+
+***

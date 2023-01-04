@@ -38,3 +38,18 @@ Shortbow. Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 
   | Redirect Attack. When a creature the goblin can see targets it with an attack, the goblin chooses another goblin within 5 feet of it. The two goblins swap places, and the chosen goblin becomes the target instead.
 
 
+
+***
+
+<h1>Goblin</h1>
+<div class="description" bis_skin_checked="1"><p><em>Small humanoid (goblinoid), neutral evil</em></p><p><strong>Armor Class</strong> 15 (leather armor, shield)</p><p><strong>Hit Points</strong> 7 (2d6)</p><p><strong>Speed</strong> 30 ft.</p>
+
+STR | DEX | CON | INT | WIS | CHA
+-- | -- | -- | -- | -- | --
+8 (-1) | 14 (+2) | 10 (+0) | 10 (+0) | 8 (-1) | 8 (-1)
+
+<p><strong>Skills</strong> Stealth +6</p><p><strong>Senses</strong> darkvision 60 ft., passive Perception 9</p><p><strong>Languages</strong> Common, Goblin</p><p><strong>Challenge</strong> 1/4 (50 XP)</p>
+<p><strong>Nimble Escape</strong>: The goblin can take the Disengage or Hide action as a bonus action on each of its turns.</p>
+<h3>Actions</h3>
+<p><strong>Scimitar</strong>: <em>Melee Weapon Attack</em>: +4 to hit, reach 5 ft., one target. <em>Hit</em>: 5 (1d6 + 2) slashing damage.</p>
+<p><strong>Shortbow</strong>: <em>Ranged Weapon Attack</em>: +4 to hit, range 80/320 ft., one target. <em>Hit</em>: 5 (1d6 + 2) piercing damage.</p></div>

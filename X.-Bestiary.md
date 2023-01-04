@@ -4,6 +4,18 @@
 
 [Library Of Monsters](https://www.aidedd.org/dnd-filters/monsters.php )
 
+# SENSES
+The Senses entry notes a creature's passive Wisdom (Perception) score, as well as any special senses the creature might have, such as the following senses.
+### Blindsight. 
+A creature with blindsight can perceive its surroundings without having to rely on sight, within a specific radius.
+
+### Darkvision. 
+A creature with darkvision can see in the dark within a specific radius. The creature can see in dim light within the radius as if it were bright light, and in darkness as if it were dim light. The creature can't discern color in darkness, only shades of gray.
+
+### Tremorsense. 
+A creature with tremorsense can detect and pinpoint the origin of vibrations within a specific
+radius, provided that the creature and the source of the vibrations are in contact with the same ground or substance. Tremorsense can't be used to detect flyin g or incorporeal creatures. Many burrowing creatures have this special sense.
+
 
 # Selective Traits
 Some monsters can have these properties completely independent of their race or class.   

@@ -7,5 +7,110 @@ NPC: A dangerous mob guy you don’t wanna cross. If you do his son gets revenge
 ## The Dark Knight
 NPC: A paladin that takes a vigilante role over the corruption of the guards. He uses rogue techniques but inspires a huge following and hope in the common folk.
 
+## Monster Inc
+Sully & Mike
+
+## 300 
+Leonidas 
+
+# Twilight
+Edward Cullen
+
+# Gran Torino
+Walt: : Grouchy old racist haunted by his Korean War history but whose heart is gradually melted by the plight of his put-upon Hmong neighbors.
+> “Ever notice how you come across somebody once in a while you shouldn’t have f–ked with? That’s me.”
+
+# Hellboy
+Cigar-chomping demon-boy who grows up to work for the government in fighting paranormal weirdness. Fond of cats.
+
+
+# Cinderella
+
+# Sleeping Beauty
+
+# Bella
+
+# Rorschach 
+> “I’m not locked in here with you — you’re locked in here with me!”
+
+
+# Remy (Ratatouille)
+Start chef ratman.
+
+# Jason Bourne
+Super-dooper secret agent who was betrayed and blown away, only to live another day, albeit with a memory that only returns over the course of three films.
+
+# Howl (Howl’s Moving Castle, 2004)
+Shape-shifting, vanity-prone wizard who rescues a cursed girl in his moving castle.
+
+# Maximus (Gladiator)
+Former Roman general determined to end Emperor Commodus for the latter’s murder of his family.
+> “At my signal, unleash hell!” 
+
+
+# Tony Stark (Ironman)
+Billionaire wise-ass playboy kidnapped by terrorists and forced to gain power to escape
+
+# Shrek & Donkey
+Everyone’s favorite green giant with the gruff manner and the good heart, that beats strongest for pug-nosed Princess Fiona.   
+Donkey is a talking and annoying donkey with a passion for friendship, and is extremely brave.
+
+# James Bond
+Best Rogue Ever.
+
+# Jake Sully (Avatar)
+
+# Sweeney Todd
+ London barber unjustly imprisoned and out for revenge — via song and slitting the throats of humanity. 
+
+# Eli (Let the Right One In)
+
+
+# Harry Potter
+The Boy Wizard who Lived.
+
+# Colonel Hans Landa (Inglourious Basterds, 2009)
+The Jew Hunter who takes glee in his Nazi business, but who isn’t above cutting a side deal that’ll see him win WWII — for himself.
+
+# Gandalf
+Friendly Middle Earth wizard who guides Frodo and Co. in all matters ring-worthy
+
+
+# Wolverine
+Hirsute bezerker rescued by the X-Men to become one of their finest.
+
+# Pan
+Minion of the underworld who guides young princess Ofelia through her magical challenges on Earth.
+
+# Anton Chigurh (No Country for Old Men, 2007)
+He may look like a Beatles-haired hitman with a cattlegun but he’s really the inhuman embodiment of inescapable, implacable fate.
+
+# Miranda Priestly (The Devil Wears Prada, 2006)
+High fashion priestess
+
+# Donnie Darko (Donnie Darko, 2001)
+ Schizophrenic teen who has visions of a giant rabbit telling him the end of the world.
+
+# Captain Jack Sparrow
+Part camp Disney villain, part Keith Richards, the mincing, drunken buccaneer in swarthy command of the pirate ship The Black Pearl.
+
+
+# Amélie Poulain
+> “I like to look for things no one else catches.” 
+
+# WALL-E
+
+# The Joker
+
+
+# Arthur and the Monty Pythons (Monty Python and the Holy Grail) (1975)
+
+
+# BRIAN COHEN (LIFE OF BRIAN)
+
+
+# The Little Prince
+
+
 
 

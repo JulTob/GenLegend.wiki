@@ -67,6 +67,7 @@ The Storm -
 The Spark -
 The Spell -
 The Tender -
+The True -
 The Undead -
 The Warping -
 The White -

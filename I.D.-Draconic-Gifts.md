@@ -117,10 +117,10 @@ You gain some of the majestic presence of a dragon.
 
 If your campaign uses the optional feat rules from the Player's Handbook, your Dungeon Master might give you a feat as a variant draconic gift. You gain one feat of your or the DM's choice, which is related in some way to the draconic power you have acquired. Consider these examples:
 
-    Your heightened senses give you a dragon's awareness of your surroundings ([Alert](http://dnd5e.wikidot.com/feat:alert) or [Observant](http://dnd5e.wikidot.com/feat:observant)).
-    Dragon's blood has made you hardy and resilient ([Durable](http://dnd5e.wikidot.com/feat:durable), [Resilient](http://dnd5e.wikidot.com/feat:resilient), or [Tough](http://dnd5e.wikidot.com/feat:tough)).
-    Exposure to the primal energy of a dragon's body has given you a magical affinity for one damage type ([Elemental Adept](http://dnd5e.wikidot.com/feat:elemental-adept)).
-    You are infused with a dragon's charismatic gift for inspiration ([Inspiring Leader](http://dnd5e.wikidot.com/feat:inspiring-leader)).
-    You are imbued with a dragon's intellect ([Keen Mind](http://dnd5e.wikidot.com/feat:keen-mind)).
-    The dragon's gift lingers in the form of good luck ([Lucky](http://dnd5e.wikidot.com/feat:lucky)).
-    The dragon's inherent magic has transferred to your own blood ([Magic Initiate](http://dnd5e.wikidot.com/feat:magic-initiate)).
+* Your heightened senses give you a dragon's awareness of your surroundings ([Alert](http://dnd5e.wikidot.com/feat:alert) or [Observant](http://dnd5e.wikidot.com/feat:observant)).
+* Dragon's blood has made you hardy and resilient ([Durable](http://dnd5e.wikidot.com/feat:durable), [Resilient](http://dnd5e.wikidot.com/feat:resilient), or [Tough](http://dnd5e.wikidot.com/feat:tough)).
+* Exposure to the primal energy of a dragon's body has given you a magical affinity for one damage type ([Elemental Adept](http://dnd5e.wikidot.com/feat:elemental-adept)).
+* You are infused with a dragon's charismatic gift for inspiration ([Inspiring Leader](http://dnd5e.wikidot.com/feat:inspiring-leader)).
+* You are imbued with a dragon's intellect ([Keen Mind](http://dnd5e.wikidot.com/feat:keen-mind)).
+* The dragon's gift lingers in the form of good luck ([Lucky](http://dnd5e.wikidot.com/feat:lucky)).
+* The dragon's inherent magic has transferred to your own blood ([Magic Initiate](http://dnd5e.wikidot.com/feat:magic-initiate)).

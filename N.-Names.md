@@ -63,6 +63,7 @@ The Powder -
 The Purifying -
 The Rainstorm -
 The Red -
+The Ruby -
 The Storm -
 The Spark -
 The Spell -
@@ -99,6 +100,7 @@ The Wind -
 - Monster
 - Moon
 - Nomad
+- Of The Sea
 - Prophet
 - Paw
 - Ruby

@@ -98,6 +98,7 @@ The Wind -
 - Machine
 - Mage
 - Master
+- Martyr
 - Monk
 - Monster
 - Moon

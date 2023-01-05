@@ -251,3 +251,171 @@ While wearing this armor, you gain a +1 bonus to AC, and you can understand and 
 
 $Curse$. Once you don this cursed armor, you can't doff it unless you are targeted by the [Remove Curse](http://dnd5e.wikidot.com/spell:remove-curse) spell or similar magic. While wearing the armor, you have disadvantage on attack rolls against demons and on saving throws against their spells and special abilities.
 
+---
+
+## Dragon Scale Mail
+
+> _Armor (scale mail), very rare (requires attunement)_
+
+Dragon scale mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them to humanoids. Other times, hunters carefully skin and preserve the hide of a dead dragon. In either case, dragon scale mail is highly valued.
+
+While wearing this armor, you gain a +1 bonus to AC, you have advantage on saving throws against the Frightful Presence and breath weapons of dragons, and you have resistance to one damage type that is determined by the kind of dragon that provided the scales (see the table).
+
+Additionally, you can focus your senses as an action to magically discern the distance and direction to the closest dragon within 30 miles of you that is of the same type as the armor. This special action can't be used again until the next dawn.
+
+
+
+Dragon | Resistance
+-- | --
+Black | Acid
+Blue | Lightning
+Brass | Fire
+Bronze | Lightning
+Copper | Acid
+Gold | Fire
+Green | Poison
+Red | Fire
+Silver | Cold
+White | Cold
+
+
+
+---
+
+## Dwarven Plate
+
+> _Armor (plate), very rare_
+
+While wearing this armor, you gain a +2 bonus to AC. In addition, if an effect moves you against your will along the ground, you can use your reaction to reduce the distance you are moved by up to 10 feet.
+
+
+---
+
+## Heward's Hireling Armor
+
+> _Armor (leather), very rare (requires attunement)_
+
+A number of Kwalish’s experiments were attempts to research the works of the legendary mage Heward, who first crafted what he named Hireling Armor. While wearing this armor, you gain a +1 bonus to AC. In addition, the armor’s animated straps can assist with the drawing and sheathing of weapons, such that you can draw or stow two one-handed weapons when you would normally be able to draw or stow only one.
+
+This armor also has six pockets, each of which is an extradimensional space. Each pocket can hold up to 20 pounds of material, not exceeding a volume of 2 cubic feet. The armor always weighs 10 pounds, regardless of its pockets’ contents. Placing an object into one of the armor’s pockets follows the normal rules for interacting with objects. Retrieving an item from a pocket of the armor requires you to use an action. When you reach into a pocket for a specific item, the item is always magically on top.
+
+Placing the armor inside an extradimensional space created by a [Bag of Holding](http://dnd5e.wikidot.com/wondrous-items:bag-of-holding), a [Heward’s Handy Haversack](http://dnd5e.wikidot.com/wondrous-items:hewards-handy-haversack), or a similar item instantly destroys both items and opens a gate to the Astral Plane. The gate originates where the one item was placed inside the other. Any creature within 10 feet of the gate is sucked through it and deposited in a random location on the Astral Plane. The gate then closes. The gate is one-way only and can’t be reopened.
+
+---
+
+## Hunter's Coat
+
+> _Armor (leather), very rare (requires attunement)_
+
+You gain a +1 bonus to AC while wearing this armor.
+
+The coat has 3 charges. When you hit a creature with an attack and that creature doesn't have all its hit points, you can expend 1 charge to deal an extra 1d10 necrotic damage to the target. The coat regains 1d3 expended charges daily at dawn.
+
+---
+
+## Last Stand Armor
+
+Armor (any), very rare
+
+You have a +1 bonus to AC while wearing this armor, which shimmers softly.
+
+If you die while wearing the armor, it is destroyed, and each celestial, fey, and fiend with 30 feet of you must succeed on a DC 15 Charisma saving throw or be banished to its home plane of existence, unless it is already there.
+
+---
+
+##  Living Armor
+
+> _Armor (any), very rare (requires attunement)_
+
+This hideous armor is formed from black chitin, beneath which veins pulse and red sinews glisten. To attune to this item, you must wear it for the entire attunement period, during which tendrils on the inside burrow into you.
+
+While wearing this armor, you have a +1 bonus to Armor Class, and you have resistance to the following damage types: necrotic, poison, and psychic.
+
+_**Symbiotic Nature**_. The armor can't be removed from you while you're attuned to it, and you can't voluntarily end your attunement to it. If you're targeted by a spell that ends a curse, your attunement to the armor ends, and it detaches from you.
+
+The armor requires fresh blood be fed to it. Immediately after you finish any long rest, you must either feed half of your remaining Hit Dice to the armor (round up) or take 1 level of exhaustion.
+
+---
+
+## Sapphire Buckler
+> _Armor (Shield), Very Rare (Requires Attunement)_
+
+This crystalline blue shield is fashioned from a sapphire dragon’s scale and is created to aid in rooting out the influence of Aberrations. While wielding the shield, you have resistance to psychic and thunder damage. Also, when you take damage from a creature that is within 5 feet of you, you can use your reaction to deal 2d6 thunder damage to that creature.
+
+As an action, you can use the shield to help you locate Aberrations until the end of your next turn. If any Aberrations are within 1 mile of you, the shield emits a low humming tone for a moment, and you know the direction of all Aberrations within that range. Once this property is used, it can’t be used again until the next dawn.
+
+---
+
+## Spellguard Shield
+
+> _Armor (shield), very rare (requires attunement)_
+
+While holding this shield, you have advantage on saving throws against spells and other magical effects, and spell attacks have disadvantage against you.
+
+---
+
+# $Legendary$
+
+---
+
+## Armor of Invulnerability
+> _Armor (plate), legendary (requires attunement)_
+
+You have resistance to nonmagical damage while you wear this armor. 
+
+Additionally, you can use an action to make yourself immune to nonmagical damage for 10 minute or until you are no longer wearing the armor. Once this special action is used, it can't be used again until the next dawn.
+
+---
+
+## Efreeti Chain
+> _Armor (chain mail), legendary (requires attunement)_
+
+While wearing this armor, you gain a +3 bonus to AC, you are immune to fire damage, and you can understand and speak Primordial. In addition, you can stand on and walk across molten rock as if it were solid ground.
+
+---
+
+## Hide of the Feral Guardian
+> _Armor (studded leather), legendary (requires attunement)_
+
+It is believed that this polished and beautifully detailed leather armor was a gift from Melara, bestowed on a long-forgotten archdruid and champion of the natural world before the terrors of the Calamity.
+
+####  Dormant. 
+While wearing the armor in its dormant state, you gain the following benefits:
+- The armor grants you a + 1 bonus to AC.
+- While you are transformed by an effect that replaces any of your game statistics with those of another creature, you have a + 1 bonus to melee attack and damage rolls, and you retain the benefits of this armor.
+- As an action, you can use the armor to cast [Polymorph](http://dnd5e.wikidot.com/spell:polymorph) on yourself, transforming into a giant owl while retaining your Intelligence, Wisdom, and Charisma scores. This property can't be used again until the next dawn.
+
+#### Awakened. 
+When the armor reaches an awakened state, it gains the following properties:
+- The AC bonus of the armor increases to +2.
+- While you are transformed by an effect that replaces any of your game statistics with those of another creature, your bonus to melee attack and damage rolls increases by 1 (to +2).
+- When you cast the [Polymorph](http://dnd5e.wikidot.com/spell:polymorph) spell using this armor, you can transform into a cave bear (use the polar bear statistics).
+
+####  Exalted. 
+When the armor reaches an exalted state, it gains the following properties:
+
+- The AC bonus of the armor increases to +3.
+- While you are transformed by an effect that replaces any of your game statistics with those of another creature, your bonus to melee attack and damage rolls increases by 1 (to +3).
+- When you cast the [Polymorph](http://dnd5e.wikidot.com/spell:polymorph) spell using this armor, you can transform into a guardian wolf.
+
+
+---
+
+## Obsidian Flint Dragon Plate
+> _Armor (plate), legendary
+
+You gain a +2 bonus to AC and resistance to poison damage while you wear this armor. In addition, you gain advantage on ability checks and saving throws made to avoid or end the grappled condition on yourself.
+
+---
+
+## Plate Armor of Etherealness
+> _Armor (plate), legendary (requires attunement)_
+
+While you're wearing this armor, you can speak its command word as an action to gain the effect of the [Etherealness](http://dnd5e.wikidot.com/spell:etherealness) spell, which last for 10 minutes or until you remove the armor or use an action to speak the command word again. This property of the armor can't be used again until the next dawn.
+
+---
+
+## [Powered Armor](http://dnd5e.wikidot.com/wondrous-items:powered-armor)
+
+> _Armor (plate), legendary (requires attunement)_
+

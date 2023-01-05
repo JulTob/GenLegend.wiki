@@ -419,3 +419,8 @@ While you're wearing this armor, you can speak its command word as an action to 
 
 > _Armor (plate), legendary (requires attunement)_
 
+---
+
+## [Shield of the Hidden Lord](http://dnd5e.wikidot.com/wondrous-items:shield-of-the-hidden-lord)
+
+---

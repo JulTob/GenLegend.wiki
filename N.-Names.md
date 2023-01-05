@@ -72,7 +72,8 @@ The Undead -
 The Warping -
 The White -
 The Wind -
-
+```
+```Ada
 - Alchemist
 - Arrow
 - Blade
@@ -283,6 +284,7 @@ Dobby Burk Chal Alsi Ax Pilb Eg Udag Pilsi Pil Amal Valaravanx Azarid Walajmar R
 [1](https://www.fantasynamegenerators.com/jewish-names.php)
 [2](https://www.fantasynamegenerators.com/hebrew-names.php)
 ```Ada
+Adam Eve Lilit
 ```
 
 
@@ -427,7 +429,7 @@ Nimu Bronzeplume Silverplume Goldenplume Goldplume Bronzetalon Silvertalon Golde
 [3](https://www.fantasynamegenerators.com/ancient-greek-names.php)
 [4](https://www.fantasynamegenerators.com/hellenic-names.php)
 ```Ada
-Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus
+Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Fauno 
 
 ```
 

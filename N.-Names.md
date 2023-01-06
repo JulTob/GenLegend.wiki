@@ -31,6 +31,7 @@ The Blending -
 The Black -
 The Climate -
 The Chain -
+The Chief -
 The Deadly -
 The Dawning -
 The Dark -
@@ -56,6 +57,7 @@ The Ink -
 The Jewelcraft -
 The Life -
 The Lightning -
+The Lord Of the -
 The Master -
 The Mad -
 The Mirror -
@@ -108,6 +110,7 @@ The Wind -
 - Monster
 - Moon
 - Nomad
+- Of The North
 - Of The Sea
 - Prophet
 - Paw

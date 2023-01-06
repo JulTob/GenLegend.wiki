@@ -14,7 +14,32 @@ understand a language.</p>
 
 
 ***
+# Faerie Dragon
+_Tiny dragon, chaotic good_
 
+**Armor Class** 15    
+**Hit Points** 14 (4d4 + 4)    
+**Speed** 10 ft., fly 60 ft.    
+
+STR    | DEX     | CON     | INT     | WIS     | CHA
+------ | ------- | ------- | ------- | ------- | -------
+3 (-4) | 20 (+5) | 13 (+1) | 14 (+2) | 12 (+1) | 16 (+3)
+
+**Skills** Arcana +4, Perception +3, Stealth +7     
+**Senses** darkvision 60 ft., passive Perception 13      
+**Languages** Draconic, Sylvan     
+**Challenge** 1 (200 XP)
+
+Innate Spellcasting.    
+Limited Telepathy.    
+Magic Resistance.   
+Superior Invisibility.   
+
+Actions
+- Bite.
+- Euphoria Breath (Recharge 5–6).
+
+***
 
 <h1>Brass Dragon Wyrmling</h1>
 <div class="description" bis_skin_checked="1"><p><em>Medium dragon, chaotic good</em></p><p><strong>Armor Class</strong> 16 (natural armor)</p><p><strong>Hit Points</strong> 16 (3d8 + 3)</p><p><strong>Speed</strong> 30 ft., burrow 15 ft., fly 60 ft.</p>

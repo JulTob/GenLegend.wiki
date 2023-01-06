@@ -1,5 +1,7 @@
 > _Whether sworn before a god's altar and the witness of a priest, in a sacred glade before nature spirits and fey beings, or in a moment of desperation and grief with the dead as the only witness, a paladin's oath is a powerful bond._
 
+
+
 _You must have a Charisma score and a Strength score of 13 or higher in order to multiclass in or out of this class._
 
 # The Paladin

@@ -102,6 +102,7 @@ The Wind -
 - Leader
 - Licht
 - Lotus
+- Lord
 - Machine
 - Mage
 - Master

@@ -132,6 +132,7 @@ The Wind -
 - Scientist
 - Terror
 - Wizard
+- Witch
 - Witchhunter
 - Warlock
 - Wolf

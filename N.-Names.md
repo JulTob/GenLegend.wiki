@@ -62,7 +62,9 @@ The Mirror -
 The Mist -
 The Moon -
 The Night -
+The New -
 The Orange -
+The Old -
 The Powder -
 The Purifying -
 The Rainstorm -

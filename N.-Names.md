@@ -40,7 +40,9 @@ The Emphasising -
 The Engine -
 The Energy -
 The Errant -
+The Earth -
 The Fleshwork -
+The Fire -
 The Gas -
 The Green -
 The Great -
@@ -73,6 +75,7 @@ The Tender -
 The True -
 The Undead -
 The Warping -
+The Water -
 The White -
 The Wind -
 ```

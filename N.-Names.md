@@ -20,7 +20,7 @@
 # Titles
 [1](https://www.fantasynamegenerators.com/title-names.php)
 
-[Picker](https://www.randomlists.com)
+[Picker](https://www.randomlists.com/list-randomizer)
 ```Ada
 The Air -
 The Alcoholic -

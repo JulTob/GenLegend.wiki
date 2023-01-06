@@ -50,3 +50,6 @@ Hard tasks include things beyond the capabilities of most people without aid or 
 
 [![Multiclass Video](https://img.youtube.com/vi/sig8X_kojco/maxresdefault.jpg)](https://youtu.be/sig8X_kojco)
 
+
+# 🧭 Theme ✵
+Find a Theme. When you are lost, "the theme" is your compass 

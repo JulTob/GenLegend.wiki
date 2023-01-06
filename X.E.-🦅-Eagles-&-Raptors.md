@@ -1,8 +1,8 @@
 # 🦅 Raptors
+![Eagle](https://www.aidedd.org/dnd/images/eagle.jpg)
 
-
-  | 𓅃 HAWK, FALCON | 🦅 Eagle
--- | -- | -- 
+   | 𓅃 HAWK, FALCON | 🦅 Eagle
+-- | --------------- | -------- 
 🦅 Raptors | Tiny beast, unaligned | Small beast, unaligned 
 🛡️ Armor Class: | 13 | 12 
 💚 Hit Points: | 1 (1d4 - 1) | 3(1d6)

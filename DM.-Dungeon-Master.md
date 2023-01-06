@@ -47,3 +47,5 @@ A moderate task requires a higher level of competence to accomplish. A character
 ### DC 20 (Hard). 
 Hard tasks include things beyond the capabilities of most people without aid or exceptional ability. Even with aptitude and training, a character needs some amount of luck or a lot of specialized training to pull off a hard task.
 
+
+[![Multiclass Video](https://img.youtube.com/vi/sig8X_kojco/maxresdefault.jpg)](https://youtu.be/sig8X_kojco)

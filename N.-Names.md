@@ -113,6 +113,7 @@ The Wind -
 - Monster
 - Moon
 - Nomad
+- Of Justice
 - Of The North
 - Of The South
 - Of The East
@@ -128,6 +129,7 @@ The Wind -
 - Sorcerer
 - Shadow
 - Skull
+- Scientist
 - Terror
 - Wizard
 - Witchhunter

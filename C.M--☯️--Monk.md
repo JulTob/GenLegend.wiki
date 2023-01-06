@@ -2,6 +2,8 @@
 
 > _Monks are united in their ability to magically harness the energy that flows in their bodies. Whether channeled as a striking display of combat prowess or a subtler focus of defensive ability and speed, this energy infuses all that a monk does._
 
+[![Multiclass Video](https://img.youtube.com/vi/4ATXsErMpHQ/maxresdefault.jpg)](https://youtu.be/4ATXsErMpHQ)
+
 _You must have a Dexterity score and a Wisdom score of_ 
 $13$ 
 _or higher in order to multiclass in or out of this class._

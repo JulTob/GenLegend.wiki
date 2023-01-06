@@ -44,6 +44,7 @@ The Errant -
 The Earth -
 The Fleshwork -
 The Fire -
+The Fool -
 The Gas -
 The Green -
 The Great -
@@ -73,6 +74,7 @@ The Rainstorm -
 The Red -
 The Ruby -
 The Storm -
+The Start -
 The Spark -
 The Spell -
 The Tender -
@@ -112,7 +114,14 @@ The Wind -
 - Moon
 - Nomad
 - Of The North
+- Of The South
+- Of The East
+- Of The West
 - Of The Sea
+- Of The Mountain
+- Of The Forest
+- Of The Sands
+- Of The Hills
 - Prophet
 - Paw
 - Ruby

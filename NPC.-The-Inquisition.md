@@ -37,6 +37,25 @@ Divine Domain
 
 ---
 
+# Monk
+
+STR     | DEX     | CON     | INT    | WIS     | CHA
+------- | ------- | ------- | ------ | ------- | ------
+12 (+1) | 12 (+1) | 12 (+1) | 8 (-1) | 12 (+1) | 6 (-2)
+
+HP | AC | Martial Arts
+-- | -- | ------------
+9  | 14 | [1d4]        
+
+Equipment
+ - Simple Weapon
+
+Martial arts
+- Bonus: unarmed Strike [1d4]
+- Dex substitutes Str
+
+---
+
 # Serin, The Chain Witchhunter (Aasimar)
 _Level 1, Death Cleric_
 
@@ -51,7 +70,7 @@ HP | AC
 
 **Equipment**
  - Breastplate
- - Spear [1d6]
+ - Spear [1d6] Piercing
    - Versatile: [1d8]
    - Thrown (20ft/60ft)
 
@@ -99,9 +118,8 @@ HP | AC
 
 **Equipment**
  - Breastplate
- - Spear [1d6]
-   - Versatile: [1d8]
-   - Thrown (20ft/60ft)
+ - Mace: [1d6] bludgeoning
+
 
 Spellcasting
 
@@ -109,9 +127,7 @@ Divine Domain: Forge
 
 3 Cantrips
 - Mending 
-
 - Resistance
-
 - Guidance
 
 2 Spell Slots
@@ -126,11 +142,47 @@ Divine Domain: Forge
 
 # Arthur, The Deadly Monk (Human)
 _Level 1, Monk_
+
+
+STR     | DEX     | CON     | INT    | WIS     | CHA
+------- | ------- | ------- | ------ | ------- | ------
+10 (+0) | 14 (+2) | 12 (+1) | 8 (-1) | 12 (+1) | 6 (-2)
+
+HP | AC | Martial Arts
+-- | -- | ------------
+9  | 14 | [1d4]        
+
+Equipment
+ - Shortsword [1d6] piercing
+
+
+Martial arts
+- Bonus: unarmed Strike [1d4]
+- Dex substitutes Str
+
 ---
 
 Eir, The Great Hunter (Aasimar)
 _Level 1, Monk_
+ _Level 1, Monk_
 
+
+STR     | DEX     | CON     | INT    | WIS     | CHA
+------- | ------- | ------- | ------ | ------- | ------
+10 (+0) | 14 (+2) | 12 (+1) | 8 (-1) | 12 (+1) | 6 (-2)
+
+HP | AC | Martial Arts
+-- | -- | ------------
+9  | 14 | [1d4]        
+
+Equipment
+ - Quarterstaff [1d6] bludgeoning
+   - Versatile [1d8]
+
+
+Martial arts
+- Bonus: unarmed Strike [1d4]
+- Dex substitutes Str
 
 ---
 # Wielia, The Wizard's Terror (Human)

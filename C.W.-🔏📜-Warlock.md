@@ -2,6 +2,7 @@
 
 > $Through$ $pacts$ $made$ $with$ $mysterious$ $beings$ $of$ $supernatural$ $power,$ $warlocks$ $unlock$ $magical$ $effects$ $both$ $subtle$ $and$ $spectacular.$
 
+[![Multiclass Video](https://img.youtube.com/vi/fPIkwvAiwQ8/maxresdefault.jpg)](https://youtu.be/fPIkwvAiwQ8)
 
 The Warlock |   |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | --

@@ -2,6 +2,9 @@
 
 > _Clerics are intermediaries between the mortal world and the distant planes of the gods. As varied as the gods they serve, clerics strive to embody the handiwork of their deities. No ordinary priest, a cleric is imbued with divine magic._
 
+[![Multiclass Video](https://img.youtube.com/vi/kTg1GxaFTt4/maxresdefault.jpg)](https://youtu.be/kTg1GxaFTt4)
+
+
 _You must have a Wisdom score of 13 or higher in order to multiclass in or out of this class._
 
 

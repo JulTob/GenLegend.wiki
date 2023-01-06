@@ -140,7 +140,7 @@ Divine Domain: Forge
 
 
 
-# Arthur, The Deadly Monk (Human)
+# Arthur, The Mad Monk (Human)
 _Level 1, Monk_
 
 
@@ -186,6 +186,6 @@ Martial arts
 
 ---
 # Wielia, The Wizard's Terror (Human)
-_Level 2, Cleric_
+_Level 3, Cleric_
 
 ---

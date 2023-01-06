@@ -214,7 +214,7 @@ Martial arts
 
 ---
 
-Eir, The Great Hunter (Aasimar)
+# Eir, The Dawn Hunter (Aasimar)
 _Level 1, Monk_
  _Level 1, Monk_
 
@@ -230,6 +230,7 @@ HP | AC | Speed | Martial Arts | Darkvision |
 Languages
  - Common
  - Celestial
+
 Resistencias
  - Radiante
  - Necrotico
@@ -281,6 +282,58 @@ Lay Of Hands
 ---
 
 # Wielia, The Wizard's Terror (Human)
-_Level 3, Cleric_
+_Level 3, Grave Cleric_
 
+
+STR     | DEX    | CON     | INT     | WIS     | CHA
+------- | ------ | ------- | ------- | ------- | ------
+10 (+0) | 8 (-1) | 12 (+1) | 10 (+0) | 12 (+1) | 8 (-1)
+
+HP | AC 
+-- | --
+21 | 16
+
+Equipment
+ - Breastplate
+ - Shield
+ - Mace [1d6] bludgeoning
+
+- Feat: Mage Slayer
+  - Adv. on ST against spells by creatures at 5ft
+  - Disadv. on creatures you hit for concentration
+  - If creature in 5ft casts a Spell, as a reaction: You may make a melee weapon attack against them. 
+
+[Spellcasting](http://dnd5e.wikidot.com/spells:cleric)
+ - Wisdom
+
+Divine Domain: Grave 
+ - Turn Undead
+ - Path to the Grave
+   - Curse: The next hit is with vulnerability
+   - Action
+
+3 Cantrips
+- Guidance
+- Resistance
+- Toll the Dead
+
++ Spare the Dying
+
+4 Spells {1}
+ - Bane
+ - False Life
+ - Cure Wounds
+ - Guiding Bolt
+ - Healing Words
+ - Inflict Wounds
+
+2 Spells {2}
+ - Gentle Repose 
+ - Ray of Enfeeblement
+ - Blindness/Deafness
+ - Silence
+
+
+
+Harness Divine Power
 ---

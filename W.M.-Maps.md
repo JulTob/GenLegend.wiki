@@ -15,5 +15,11 @@
 
 ![Temple](https://rpgcharacters.files.wordpress.com/2020/12/theros-reflecting-temple-color-1.jpg)
 
+
+
+
+# Lairs
+
+![Lair](https://rpgcharacters.files.wordpress.com/2021/05/masuransuruntsuruumikh.png)
 ![Temple](https://rpgcharacters.files.wordpress.com/2020/07/gladiators-temple.png)
 

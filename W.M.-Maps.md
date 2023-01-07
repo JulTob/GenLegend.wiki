@@ -4,6 +4,9 @@
 
 [DysonLogos](https://dysonlogos.blog/tag/maps/)
 
+### Tavern
+![Tavern](https://rpgcharacters.files.wordpress.com/2017/07/forgotten-crypts-and-catacombs-patreon.jpg)
+
 #### [Sewers Maps](https://dysonlogos.blog/2019/12/08/sewer-connectors/)
 
 ![Sewer Maps](https://rpgcharacters.files.wordpress.com/2021/12/sewer-complex.png)

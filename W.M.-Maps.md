@@ -23,8 +23,12 @@
 ### Docks
 ![Dock](https://rpgcharacters.files.wordpress.com/2018/02/heart-of-darkling-the-lakeshore-patreon.png)
 
+### Rivers
+![River](https://rpgcharacters.files.wordpress.com/2021/06/darkling-galleries.jpg)
 
-### Temples Maps
+
+
+### Temples
 
 ![Temple](https://rpgcharacters.files.wordpress.com/2021/07/hextemple-dungeon.jpg)
 
@@ -32,6 +36,9 @@
 
 ![Temple](https://rpgcharacters.files.wordpress.com/2020/07/gladiators-temple.png)
 
+
+### Shrines
+![Shrine](https://rpgcharacters.files.wordpress.com/2018/04/heart-of-darkling-silver-shrines-patreon.png)
 
 # Lairs
 

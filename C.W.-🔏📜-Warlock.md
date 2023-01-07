@@ -201,17 +201,21 @@ In your study of occult lore, you have unearthed eldritch invocations, fragments
 Your invocation options are detailed at the end of the class description. When you gain certain warlock levels, you gain additional invocations of your choice, as shown in the Invocations Known column of the Warlock table.
 
 Additionally, when you gain a level in this class, you can choose one of the invocations you know and replace it with another invocation that you could learn at that level.
-Pact Boon
+
+
+# Pact Boon
 
 At 3rd level, your otherworldly patron bestows a gift upon you for your loyal service. You gain one of the following features of your choice.
-Pact of the Chain
+
+##  Pact of the Chain
 
 You learn the find familiar spell and can cast it as a ritual. The spell doesn’t count against your number of spells known.
 
 When you cast the spell, you can choose one of the normal forms for your familiar or one of the following special forms: imp, pseudodragon, quasit, or sprite.
 
 Additionally, when you take the Attack action, you can for go one of your own attacks to allow your familiar to make one attack of its own.
-Pact of the Blade
+
+## Pact of the Blade
 
 You can use your action to create a pact weapon in your empty hand. You can choose the form that this melee weapon takes each time you create it. This weapon counts as magical for the purpose of overcoming resistance and immunity to non-magical attacks and damage.
 
@@ -224,18 +228,22 @@ You can then dismiss the weapon, shunting it into an extra-dimensional space, an
 The weapon ceases being your pact weapon if you die, if you perform the 1-hour ritual on a different weapon, or if you use a 1-hour ritual to break your bond to it.
 
 The weapon appears at your feet if it is in the extradimensional space when the bond breaks.
-Pact of the Tome
+
+## Pact of the Tome
 
 Your patron gives you a grimoire called a Book of Shadows. When you gain this feature, choose three cantrips from any class’s spell list. While the book is on your person, you can cast those cantrips at will.
 
 They don’t count against your number of cantrips known. If you lose your Book of Shadows, you can perform a 1-hour ceremony to receive a replacement from your patron.
 
 This ceremony can be performed during a short or long rest, and it destroys the previous book. The book turns to ash when you die.
-Ability Score Improvement
+
+# Ability Score Improvement
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability
 score above 20 using this feature.
-Mystic Arcanum
+
+
+# Mystic Arcanum
 
 At 11th level, your patron bestows upon you a magical secret called an arcanum.
 
@@ -243,52 +251,64 @@ Choose one 6th-level spell from the warlock spell list as this arcanum.
 You can cast your arcanum spell once without expending a spell slot. You must finish a long rest before you can do so again.
 
 At higher levels, you gain more warlock spells of your choice that can be cast in this way: one 7th-level spell at 13th level, one 8th-level spell at 15th level, and one 9th-level spell at 17th level. You regain all uses of your Mystic Arcanum when you finish a long rest.
-Eldritch Master
+
+
+# Eldritch Master
 
 At 20th level, you can draw on your inner reserve of mystical power while entreating your patron to regain expended spell slots. You can spend 1 minute entreating your patron for aid to regain all your expended spell slots from your Pact Magic feature. Once you regain spell slots with this feature, you must finish a long rest before you can do so again.
-Your Pact Boon
+
+
+# Your Pact Boon
 
 Each Pact Boon option produces a special creature or an object that reflects your patron’s nature.
 
-Pact of the Chain: Your familiar is more cunning than a typical familiar. Its default form can be a reflection of your patron, with sprites and pseudodragons tied to the Archfey and imps and quasits tied to the Fiend. Because the Great Old One’s nature is inscrutable, any familiar form is suitable for it.
+# Pact of the Chain
+ Your familiar is more cunning than a typical familiar. Its default form can be a reflection of your patron, with sprites and pseudodragons tied to the Archfey and imps and quasits tied to the Fiend. Because the Great Old One’s nature is inscrutable, any familiar form is suitable for it.
 
-Pact of the Blade: If your patron is the Archfey, your weapon might be a slender blade wrapped in leafy vines. If you serve the Fiend, your weapon could be an axe made of black metal and adorned with decorative flames.
+# Pact of the Blade
+ If your patron is the Archfey, your weapon might be a slender blade wrapped in leafy vines. If you serve the Fiend, your weapon could be an axe made of black metal and adorned with decorative flames.
 
 If your patron is the Great Old One, your weapon might be an ancient-looking spear, with a gemstone embedded in its head, carved to look like a terrible unblinking eye.
 
-Pact of the Tome. Your Book of Shadows might be a fine, gilt-edged tome with spells of enchantment and illusion, gifted to you by the lordly Archfey.
+# Pact of the Tome. 
+Your Book of Shadows might be a fine, gilt-edged tome with spells of enchantment and illusion, gifted to you by the lordly Archfey.
 
 It could be a weighty tome bound in demon hide studded with iron, holding spells of conjuration and a wealth of forbidden lore about the sinister regions of the cosmos, a gift of the Fiend.
 
 Or it could be the tattered diary of a lunatic driven mad by contact with the Great Old One, holding scraps of spells that only your own burgeoning insanity allows you to understand and cast.
-Otherworldly Patrons
+
+
+# Otherworldly Patrons
 
 The beings that serve as patrons for warlocks are mighty inhabitants of other planes of existence—not gods, but almost god like in their power. Various patrons give their warlocks access to different powers and invocations, and expect significant favors in return.
 
 Some patrons collect warlocks, doling out mystic knowledge relatively freely or boasting of their ability to bind mortals to their will.
 
 Other patrons bestow their power only grudgingly, and might make a pact with only one warlock. Warlocks who serve the same patron might view each other as allies, siblings, or rivals.
-The Archfey
+
+# The Archfey
 
 Your patron is a lord or lady of the fey, a creature of legend who holds secrets that were forgotten before the mortal races were born.
 
 This being’s motivations are often inscrutable, and sometimes whimsical, and might involve a striving for greater magical power or the settling of age-old grudges.
 
 Beings of this sort include the Prince of Frost; the Queen of Air and Darkness, ruler of the Gloaming Court; Titania of the Summer Court; her consort Oberon, the Green Lord; Hyrsam, the Prince of Fools; and ancient hags.
-Expanded Spell List
+
+# Expanded Spell List
 
 The Archfey lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.
 
-Archfey Expanded Spells
+# Archfey Expanded Spells
 
 Spell Level Spells
-
-1st faerie fire, sleep
+----|
+1st faerie fire, sleep 
 2nd calm emotions, phantasm al force
 3rd blink, plant growth
 4th dominate beast, greater invisibility
-5th dominate person, seeming
-Fey Presence
+5th dominate person, seeming 
+
+# Fey Presence
 
 Starting at 1st level, your patron bestows upon you the ability to project the beguiling and fearsome presence of the fey. As an action, you can cause each creature in a 10-foot cube originating from you to make a Wisdom
 saving throw against your warlock spell save DC.
@@ -296,19 +316,25 @@ saving throw against your warlock spell save DC.
 The creatures that fail their saving throws are all charmed or frightened by you (your choice) until the end of your next turn.
 
 Once you use this feature, you can’t use it again until you finish a short or long rest.
-Misty Escape
+
+
+# Misty Escape
 
 Starting at 6th level, you can vanish in a puff of mistin response to harm. When you take damage, you can use your reaction to turn invisible and teleport up to 60 feet to an unoccupied space you can see.
 
 You remain invisible until the start of your next turn or until you attack or cast a spell. Once you use this feature, you can’t use it again until you finish a short or long rest.
-Beguiling Defenses
+
+
+# Beguiling Defenses
 
 Beginning at 10th level, your patron teaches you how to turn the mind-affecting magic of your enemies against them.
 
 You are immune to being charmed, and when another creature attempts to charm you, you can use your reaction to attempt to turn the charm back on that creature.
 
 The creature must succeed on a Wisdom saving throw against your warlock spell save DC or be charmed by you for 1 minute or until the creature takes any damage.
-Dark Delirium
+
+
+# Dark Delirium
 
 Starting at 14th level, you can plunge a creature into an illusory realm. As an action, choose a creature that you can see within 60 feet of you. It must make a Wisdom saving throw against your warlock spell save DC.
 
@@ -317,43 +343,54 @@ On a failed save, it is charmed or frightened by you (your choice) for 1 minute 
 Until this illusion ends, the creature thinks it is lost in a misty realm, the appearance of which you choose.
 
 The creature can see and hear only itself, you, and the illusion. You must finish a short or long rest before you can use this feature again.
-The Fiend
+
+
+# The Fiend
 
 You have made a pact with a fiend from the lower planes of existence, a being whose aims are evil, even if you strive against those aims. Such beings desire the corruption or destruction of all things, ultimately including you.
 
 Fiends powerful enough to forge a pact include demon lords such as Demogorgon, Orcus, Fraz’Urb-luu, and Baphomet; archdevils such as Asmodeus, Dispater, Mephistopheles, and Belial; pit fiends and balors that are especially mighty; and ultroloths and other lords of the yugoloths.
-Expanded Spell List
+
+# Expanded Spell List
 
 The Fiend lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.
 
-Fiend Expanded Spells
+# Fiend Expanded Spells
 
 Spell Level Spells
-
+------|
 1st burning hands, command
 2nd blindness/deafness, scorching ray
 3rd fireball, stinking cloud
 4th fire shield, wall o f fire
 5th flam e strike, hallow
-Dark One’s Blessing
+
+## Dark One’s Blessing
 
 Starting at 1st level, when you reduce a hostile creature to 0 hit points, you gain temporary hit points equal to your Charisma modifier + your warlock level (minimum of 1).
-Dark One’s Own Luck
+
+
+## Dark One’s Own Luck
 
 Starting at 6th level, you can call on your patron to alter fate in your favor. When you make an ability check or a saving throw, you can use this feature to add a d 10 to your roll. You can do so after seeing the initial roll but before any of the roll’s effects occur.
 
 Once you use this feature, you can’t use it again until you finish a short or long rest.
-Fiendish Resilience
+
+## Fiendish Resilience
 
 Starting at 10th level, you can choose one damage type when you finish a short or long rest. You gain resistance to that damage type until you choose a different one with this feature. Damage from magical weapons or silver weapons ignores this resistance.
-Hurl Through Hell
+
+
+## Hurl Through Hell
 
 Starting at 14th level, when you hit a creature with an attack, you can use this feature to instantly transport the target through the lower planes. The creature disappears and hurtles through a nightmare landscape.
 
 At the end of your next turn, the target returns to the space it previously occupied, or the nearest unoccupied space. If the target is not a fiend, it takes 10d 10 psychic damage as it reels from its horrific experience.
 
 Once you use this feature, you can’t use it again until you finish a long rest.
-The Great Old One
+
+
+## The Great Old One
 
 Your patron is a mysterious entity whose nature is utterly foreign to the fabric of reality. It might come from the Far Realm, the space beyond reality, or it could be one of the elder gods known only in legends.
 
@@ -362,39 +399,49 @@ Its motives are incomprehensible to mortals, and its knowledge so immense and an
 The Great Old One might be unaware of your existence or entirely indifferent to you, but the secrets you have learned allow you to draw your magic from it.
 
 Entities of this type include Ghaunadar, called That Which Lurks; Tharizdun, the Chained God; Dendar, the Night Serpent; Zargon, the Returner; Great Cthulhu; and other unfathomable beings.
-Expanded Spell List
+
+
+## Expanded Spell List
 
 The Great Old One lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.
 
-Great Old One Expanded Spell
+# Great Old One Expanded Spell
 
 Spell Level Spells
+-------|
 1st dissonant whispers, Tasha’s hideous laughter
 2nd detect thoughts, phantasm al force
 3rd clairvoyance, sending
 4th dominate beast, Evard’s black tentacles
 5th dominate person, telekinesis
-Awakened Mind
+
+## Awakened Mind
 
 Starting at 1st level, your alien knowledge gives you the ability to touch the minds of other creatures. You can communicate telepathically with any creature you can see within 30 feet of you.
 
 You don’t need to share a language with the creature for it to understand your telepathic utterances, but the creature must be able to understand at least one language.
-Entropic Ward
+
+## Entropic Ward
 
 At 6th level, you learn to magically ward yourself against attack and to turn an enemy’s failed strike into good luck for yourself. When a creature makes an attack roll against you, you can use your reaction to impose disadvantage on that roll.
 
 If the attack misses you, your next attack roll against the creature has advantage if you make it before the end of your next turn.
 Once you use this feature, you can’t use it again until you finish a short or long rest.
-Thought Shield
+
+
+## Thought Shield
 
 Starting at 10th level, your thoughts can’t be read by telepathy or other means unless you allow it. You also have resistance to psychic damage, and whenever a creature deals psychic damage to you, that creature takes the same amount of damage that you do.
-Create Thrall
+
+
+## Create Thrall
 
 At 14th level, you gain the ability to infect a humanoid’s mind with the alien magic of your patron. You can use your action to touch an incapacitated humanoid.
 
 That creature is then charmed by you until a remove curse spell is cast on it, the charmed condition is removed from it, or you use this feature again. You can communicate telepathically with the charmed
 creature as long as the two of you are on the same plane of existence.
-Eldritch Invocations
+
+## Eldritch Invocations
 
 If an eldritch invocation has prerequisites, you must meet them to learn it. You can learn the invocation at the same time that you meet its prerequisites.
 Agonizing Blast

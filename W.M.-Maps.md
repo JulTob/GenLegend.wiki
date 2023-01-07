@@ -28,6 +28,7 @@
 
 ![Lair](https://rpgcharacters.files.wordpress.com/2022/12/september-dungeon-the-tower.jpg)
 
+![Lair](https://rpgcharacters.files.wordpress.com/2017/04/my-private-jakalla-map-1i-grid-patreon.jpg)
 
 # Ruins
 ![Ruins](https://rpgcharacters.files.wordpress.com/2022/12/september-dungeon-understructures.png)

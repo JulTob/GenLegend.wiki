@@ -324,8 +324,9 @@ Adam Eve Lilit
 
 # Halflings
 [1](https://www.fantasynamegenerators.com/hobbit-names.php)
+> Halflings love a simple life, and enjoy the little passions in life. Sometimes they name their offspring by the name of what they love the most. Sometimes this is just food.
 ```Ada
-Samwise Gamwich Herleva Fairfoot Bertha Underfoot Pamphila Greenhand Adaldrida Leafwalker Regina Bracegirdle Jasmine Trym Sam Pippim
+Samwise Gamwich Herleva Fairfoot Bertha Underfoot Pamphila Greenhand Adaldrida Leafwalker Regina Bracegirdle Jasmine Trym Sam Pippim Crim Pint Caramel Mint Chocolaty Love Afairy Cuki Chunk Dairy Peanut Butter Cake Milk Cone Cannoli Caramel Canela Chis Cherry Chip Browni Chubby Toffy Coffy Dublin Bake Joint Weedy Milky Minty Cooky Pistacho Pumpin Almond Fresy Berry Cake Vanilla Sutra Tiramisu Whisky Bacon Banana Beer Bluemoon Bubble Gum Coffee Apple Cream Candy Cotton Dulce Garlic Grape Punch Ponche Uva Grape Tea Lucuma Mango Maple Chip Napolito Napolita Pistacho Mora Rum Ron Ginebra Gin Martin Martini Martina Licor Melon Almond Almendra Manela Manzana Apple Apricot Balsamic Basil Berry Pepper Bourbon Bread Sugar Palomita Palomito Cacao Corn Caramel Carrot Cardamom Cheddar Chili Chocolate Canela Cinnamon Coconut Nut Coffee Cranberry Apricot Durian Espresso Ferrero Fig Garlic Ginger Guinness Hazelnut Honey Jam Bean Jelly Kaffir Lime Kiwi Fruit Lemon Macadamia Mango Maple Mocha Nutella Nocciola Nuts Olive Pear Peppermint Pickle Pineaple Pistachio Plum Praline Vino Pumpkin Raisin Rose Rum Tangerine Violet Walnut 
 ```
 ```Ada
 Fleurdepomme

@@ -180,7 +180,7 @@ The Spells Known column of the Warlock table shows when you learn more warlock s
 Additionally, when you gain a level in this class, you can choose one of the warlocks spells you know and replace it with another spell from the warlock spell list, which also must be of a level for wich you have spell slots.
 
 
-# Spell casting Ability
+#  Spell casting Ability
 
 Charisma is your spellcasting ability for your warlock spells, so you use your Charisma whenever a spell refers to your spellcasting ability.
 

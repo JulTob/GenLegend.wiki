@@ -8,6 +8,7 @@
 
 ![Sewer Maps](https://rpgcharacters.files.wordpress.com/2021/12/sewer-complex.png)
 
+![Sewer](https://rpgcharacters.files.wordpress.com/2019/08/rosewood-street-sewers.png)
 
 ### Temples Maps
 
@@ -30,4 +31,6 @@
 
 
 
+# Catacombs
 
+![Catacombs](https://rpgcharacters.files.wordpress.com/2017/07/forgotten-crypts-and-catacombs-patreon.jpg)

@@ -11,9 +11,9 @@
 🟦 WIS	| 	12 (+1) | 		13 (+1) 
 🟪 CHA	| 	7 (-2) 	| 	 	7 (-2) 
 💀 Challenge| 	 1/2 (100 XP)| 	 	Challenge 1 (200 XP) 
-👁️ Senses| 	Perception +3 Senses passive Perception 13 | 		Perception +3 Senses passive Perception 13
+👁️ Senses| 	 passive Perception 13 | 		  Senses passive Perception 13
 🇪🇺 Languages:	| 	-	| 	-
-♠️ Skills	| 	| 		
+♠️ Skills	| 	Perception +3 | 	Perception +3	
 Keen Smell	| 	The bear has advantage on Wisdom (Perception) checks that rely on smell. 	| 	The bear has advantage on Wisdom (Perception) checks that rely on smell. 
 ⚔️ Actions	| 	| 		
 Multiattack	| 	The bear makes two attacks, one with its bite and one with its claws. 	| 	The bear makes two attacks, one with its bite and one with its claws. 

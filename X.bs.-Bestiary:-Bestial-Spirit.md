@@ -1,3 +1,5 @@
+See the summon beast spell.
+
 # Bestial Spirit
 
 

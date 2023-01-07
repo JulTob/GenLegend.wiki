@@ -87,15 +87,30 @@ each of its turns, ending the effect on itself with a successful save.</p></div>
 ***
 
 <h1>Black Dragon Wyrmling</h1>
-<div class="description" bis_skin_checked="1"><p><em>Medium dragon, chaotic evil</em></p><p><strong>Armor Class</strong> 17 (natural armor)</p><p><strong>Hit Points</strong> 33 (6d8 + 6)</p><p><strong>Speed</strong> 30 ft., fly 60 ft., swim 30 ft.</p>
 
-STR | DEX | CON | INT | WIS | CHA
--- | -- | -- | -- | -- | --
+<div class="description" bis_skin_checked="1">
+
+<p><em>Medium dragon (chromatic), chaotic evil</em></p>
+<p><strong>Armor Class</strong> 17 (natural armor)</p>
+<p><strong>Hit Points</strong> 33 (6d8 + 6)</p>
+<p><strong>Speed</strong> 30 ft., fly 60 ft., swim 30 ft.</p>
+
+STR     | DEX     | CON     | INT     | WIS     | CHA
+------- | ------- | ------- | ------- | ------- | -------
 15 (+2) | 14 (+2) | 13 (+1) | 10 (+0) | 11 (+0) | 13 (+1)
 
-<p><strong>Saving Throws</strong> Dex +4, Con +3, Wis +2, Cha +3</p><p><strong>Skills</strong> Perception +4, Stealth +4</p><p><strong>Damage Immunities</strong> acid</p><p><strong>Senses</strong> blindsight 10 ft., darkvision 60 ft., passive Perception 14</p><p><strong>Languages</strong> Draconic</p><p><strong>Challenge</strong> 2 (450 XP)</p><p><strong>Amphibious</strong>: The dragon can breathe air and water.</p>
+<p><strong>Saving Throws</strong> Dex +4, Con +3, Wis +2, Cha +3</p>
+<p><strong>Skills</strong> Perception +4, Stealth +4</p>
+<p><strong>Damage Immunities</strong> acid</p>
+<p><strong>Senses</strong> blindsight 10 ft., darkvision 60 ft., passive Perception 14</p>
+<p><strong>Languages</strong> Draconic</p>
+<p><strong>Challenge</strong> 2 (450 XP)</p>
+<p><strong>Amphibious</strong>: The dragon can breathe air and water.</p>
+
 <h3>Actions</h3>
-<p><strong>Bite</strong>: <em>Melee Weapon Attack</em>: +4 to hit, reach 5 ft., one target. <em>Hit</em>: 7 (1d10 + 2) piercing damage plus 2 (1d4) acid damage.</p><p><strong>Acid Breath (Recharge 5-6)</strong>:
+<p><strong>Bite</strong>: <em>Melee Weapon Attack</em>: +4 to hit, reach 5 ft., one target. <em>Hit</em>: 7 (1d10 + 2) piercing damage plus 2 (1d4) acid damage.</p>
+
+<p><strong>Acid Breath (Recharge 5-6)</strong>:
  The dragon exhales acid in a 15-foot line that is 5 feet wide.  Each 
 creature in that line must make a DC 11 Dexterity saving throw, taking 
 22 (5d8) acid damage on a failed save, or half as much damage on a 

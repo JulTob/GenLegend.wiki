@@ -5,6 +5,10 @@ $⠀magical⠀effects⠀both⠀subtle⠀and⠀spectacular.$
 
 [![Multiclass Video](https://img.youtube.com/vi/fPIkwvAiwQ8/maxresdefault.jpg)](https://youtu.be/fPIkwvAiwQ8)
 
+A warlock is defined by a pact with an otherworldly being. Sometimes the relationship between warlock and patron is like that of a cleric and a deity, though the beings that serve as patrons for warlocks are not gods.
+
+More often, though, the arrangement is similar to that between a master and an apprentice. The warlock learns and grows in power, at the cost of occasional services performed on the patron’s behalf.
+
 The Warlock |   |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | --
 Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | Spell Slots | Slot Level | Invocations Known

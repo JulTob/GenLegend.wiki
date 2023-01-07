@@ -59,6 +59,6 @@ Find a Theme. When you are lost, "the theme" is your compass
 
 [![Multiclass Video](https://img.youtube.com/vi/rlLzr53_wv4/maxresdefault.jpg)](https://youtu.be/rlLzr53_wv4)
 
-[![Worldbuilding Mistakes Video](https://img.youtube.com/vi/R_QoK-Yp4Lw/maxresdefault.jpg)](https://youtu.be/R_QoK-Yp4Lw)
+
 
 

@@ -1,3 +1,8 @@
+# $The⠀Inquisition$
+> _Nobody Expected this._
+
+> Themes: Hate, prejudice, redemption, forgiveness, tradition, control, fear, comfort, faith.
+
 List Of Bad Guys Inquisitors NPCs
 
 > **_The Inquisition_** is an Order of Zealots that hunt down Witches, Hags, Warlocks, and Wizards. They see all Magic powers that don't descent from Gods as a heresy they try to cleanse by fire and fury.
@@ -78,6 +83,9 @@ Lay Of Hands
 ---
 
 # Serin, The Chain Witchhunter (Aasimar)
+
+> Theme: Righteous, Narcissism
+
 _Level 1, Death Cleric_
 
 
@@ -138,6 +146,9 @@ Divine Domain: Death
 ---
 
 # Igon Caratriste, The Black Prophet (Dwarf)
+
+> Theme: Making, Mending, Reparation, Creativity
+
 _Level 1, Forge Cleric_
 
 STR     | DEX    | CON     | INT     | WIS     | CHA
@@ -182,6 +193,9 @@ Divine Domain: Forge
 
 
 # Arthur, The Mad Monk (Human)
+
+> Themes: Distrust, Isolation, Paranoia
+
 _Level 1, Monk_
 
 
@@ -215,8 +229,10 @@ Martial arts
 ---
 
 # Eir, The Dawn Hunter (Aasimar)
+
+> Themes: Attention, Fury, Silence
+
 _Level 1, Monk_
- _Level 1, Monk_
 
 
 STR     | DEX     | CON     | INT    | WIS     | CHA
@@ -252,6 +268,9 @@ Cantrip
 
 ---
 # Inés Montoya, The Storm Of The Mountain (Dwarf)
+
+> Themes: Pride, Prejudice, Self-Loath
+
 _Level 1, Paladin_
 
 
@@ -282,6 +301,9 @@ Lay Of Hands
 ---
 
 # Wielia, The Wizard's Terror (Human)
+
+> Themes: Hate, Fear, Doubt
+
 _Level 3, Grave Cleric_
 
 

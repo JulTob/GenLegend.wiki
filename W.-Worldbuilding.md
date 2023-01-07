@@ -8,10 +8,7 @@
 
 ##  [Dungeon Generator](https://donjon.bin.sh/adnd/dungeon/#room_6)
 
-# Maps 
-## [Map Creator](https://rollforfantasy.com/tools/map-creator.php)
 
-#### [Sewers Maps](https://dysonlogos.blog/2019/12/08/sewer-connectors/)
 
 # [Magic Shops](https://www.fantasynamegenerators.com/magic-shop-names.php)
 ```Ada

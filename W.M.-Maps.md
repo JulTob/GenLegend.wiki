@@ -12,3 +12,5 @@
 ### Temples Maps
 
 ![Temple](https://rpgcharacters.files.wordpress.com/2021/07/hextemple-dungeon.jpg)
+
+![Temple](https://rpgcharacters.files.wordpress.com/2020/12/theros-reflecting-temple-color-1.jpg)

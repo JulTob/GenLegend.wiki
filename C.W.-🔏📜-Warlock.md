@@ -9,6 +9,9 @@ A warlock is defined by a pact with an otherworldly being. Sometimes the relatio
 
 More often, though, the arrangement is similar to that between a master and an apprentice. The warlock learns and grows in power, at the cost of occasional services performed on the patron’s behalf.
 
+Some warlocks find messages from their patrons etched on trees, mingled among tea leaves, or adrift in the clouds—messages that only the warlock can see. Other warlocks converse with their patrons in dreams or waking visions, or deal only with intermediaries.
+
+
 The Warlock |   |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | --
 Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | Spell Slots | Slot Level | Invocations Known

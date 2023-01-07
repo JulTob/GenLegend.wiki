@@ -1,1 +1,2 @@
-Welcome to the D-D wiki!
+Welcome to the D&D wiki!
+

@@ -14,6 +14,8 @@
 
 ![Path](https://2minutetabletop.com/wp-content/uploads/2015/09/Rocky-Highlands-4.jpg)
 
+[Mountain](https://i.imgur.com/STXaeA3.jpeg)
+
 # Desert
 
 ![Desert](https://i.imgur.com/ckgZ91M.jpeg)

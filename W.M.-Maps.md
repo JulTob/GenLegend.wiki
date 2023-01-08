@@ -16,27 +16,6 @@ These Maps are good inspirations for making them for encounters.
 
 
 
-# Lairs
-
-
-![Lair](https://images-geeknative-com.exactdn.com/wp-content/uploads/2019/11/30231458/Ventatus-Maps-dragon-island.jpg?strip=all&lossy=1&sharp=1&ssl=1)
-
-
-![Lair](https://rpgcharacters.files.wordpress.com/2021/05/masuransuruntsuruumikh.png)
-
-![Lair](https://rpgcharacters.files.wordpress.com/2022/12/september-dungeon-the-tower.jpg)
-
-![Lair](https://rpgcharacters.files.wordpress.com/2017/04/my-private-jakalla-map-1i-grid-patreon.jpg)
-
-![Tower](https://rpgcharacters.files.wordpress.com/2022/01/darklingtown-frogtower.jpg)
-
-![Castle](https://rpgcharacters.files.wordpress.com/2014/06/dungeon-combined-production.jpg)
-
-
-![Lair](https://i.imgur.com/jlGaDcx.jpeg)
-
-
-
 
 
 

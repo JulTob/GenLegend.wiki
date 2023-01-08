@@ -50,15 +50,6 @@ These Maps are good inspirations for making them for encounters.
 
 
 
-# Graveyard
-
-![Graveyard](https://2minutetabletop.com/wp-content/uploads/2015/09/Cemetary-4.jpg)
-
-# Catacombs
-
-![Catacombs](https://rpgcharacters.files.wordpress.com/2017/07/forgotten-crypts-and-catacombs-patreon.jpg)
-
-
 
 # Caves
 

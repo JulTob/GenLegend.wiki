@@ -13,6 +13,11 @@
 
 ![Tomb](https://2minutetabletop.com/wp-content/uploads/2016/10/Forgotten-Tomb-3.jpg)
 
+# Pyramid
+
+![Tomb](https://i.imgur.com/fDOIbMF.jpeg)
+
+
 # Crypt
 
 ![Crypt](https://2minutetabletop.com/wp-content/uploads/2016/10/Forgotten-Crypt-1.jpg)

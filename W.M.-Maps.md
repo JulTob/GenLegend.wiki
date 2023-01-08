@@ -18,6 +18,10 @@ These Maps are good inspirations for making them for encounters.
 
 # Lairs
 
+
+![Lair](https://images-geeknative-com.exactdn.com/wp-content/uploads/2019/11/30231458/Ventatus-Maps-dragon-island.jpg?strip=all&lossy=1&sharp=1&ssl=1)
+
+
 ![Lair](https://rpgcharacters.files.wordpress.com/2021/05/masuransuruntsuruumikh.png)
 
 ![Lair](https://rpgcharacters.files.wordpress.com/2022/12/september-dungeon-the-tower.jpg)

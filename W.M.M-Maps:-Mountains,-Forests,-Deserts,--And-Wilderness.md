@@ -20,5 +20,6 @@
 
 ![Oasis](https://2minutetabletop.com/wp-content/uploads/2020/12/Desert-Oasis-Town-Clear-Night-22x16-1.jpg)
 
+![Oasis](https://2minutetabletop.com/wp-content/uploads/2018/01/Desert-Oasis-Battle-Map-Color-1.jpg)
 
 

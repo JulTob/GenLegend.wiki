@@ -6,6 +6,9 @@
 
 ![Gate](https://i.pinimg.com/564x/9c/56/af/9c56afd63ee1a614532c9d2fcf4167ad.jpg)
 
+
+![Gate](https://i.pinimg.com/564x/85/fd/ba/85fdbab448bfac93d4fc99a1aff1000a.jpg)
+
 ![Lair](https://rpgcharacters.files.wordpress.com/2021/05/masuransuruntsuruumikh.png)
 
 ![Lair](https://rpgcharacters.files.wordpress.com/2022/12/september-dungeon-the-tower.jpg)

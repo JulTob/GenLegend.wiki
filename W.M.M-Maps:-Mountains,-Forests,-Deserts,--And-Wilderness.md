@@ -1,5 +1,7 @@
 # Mountain
 
+![Camp](https://i.imgur.com/NpXNAQl.jpeg)
+
 ![Cross](https://2minutetabletop.com/wp-content/uploads/2015/09/Mountain-Ravine-4.jpg)
 
 ![Cross](https://2minutetabletop.com/wp-content/uploads/2015/09/Snowy-Road-4.jpg)

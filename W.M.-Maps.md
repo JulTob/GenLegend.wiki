@@ -33,6 +33,7 @@
 
 ![Sewer](https://rpgcharacters.files.wordpress.com/2019/08/rosewood-street-sewers.png)
 
+![Snake Sewer Lair](https://i.redd.it/psuabn7ujqp81.jpg)
 
 
 

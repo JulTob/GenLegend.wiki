@@ -27,3 +27,5 @@
 ![Temple](https://2minutetabletop.com/wp-content/uploads/2022/08/Dwarven-Throne-Room-Scholars-Tomb-Day-32x64-1.jpg)
 
 ![Temple](https://2minutetabletop.com/wp-content/uploads/2022/08/Dwarven-Throne-Room-Scholars-Tomb-Night-32x64-1.jpg)
+
+![Temple](https://i.imgur.com/u9BFqCI.jpeg)

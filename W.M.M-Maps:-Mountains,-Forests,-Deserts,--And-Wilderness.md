@@ -10,6 +10,8 @@
 
 # Desert
 
+![Desert](https://i.imgur.com/ckgZ91M.jpeg)
+
 ![Desert](https://2minutetabletop.com/wp-content/uploads/2022/12/Rocky-Desert-Base-Map-Day-32x22-1.jpg)
 
 ![Desert](https://2minutetabletop.com/wp-content/uploads/2022/12/Rocky-Desert-Base-Map-Night-32x22-1.jpg)

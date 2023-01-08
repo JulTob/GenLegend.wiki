@@ -14,3 +14,6 @@
 ![Dungeon](https://2minutetabletop.com/wp-content/uploads/2015/09/Glowing-Cavern-4.jpg)
 
 ![Dungeon](https://2minutetabletop.com/wp-content/uploads/2016/10/Forgotten-Crypt-2.jpg)
+
+
+![Lair](https://2minutetabletop.com/wp-content/uploads/2016/07/Cavern-Alchemy-Lab-1.jpg)

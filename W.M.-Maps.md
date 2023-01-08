@@ -33,6 +33,10 @@ These Maps are good inspirations for making them for encounters.
 ![Castle](https://rpgcharacters.files.wordpress.com/2014/06/dungeon-combined-production.jpg)
 
 
+![Lair](https://i.imgur.com/jlGaDcx.jpeg)
+
+
+
 
 
 
@@ -68,6 +72,7 @@ These Maps are good inspirations for making them for encounters.
 
 
 
-
+# Otros
+[Basket](https://i.imgur.com/tSCkHXW.jpeg)
 
 

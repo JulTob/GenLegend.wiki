@@ -52,7 +52,10 @@ These Maps are good inspirations for making them for encounters.
 
 
 # Otros
-[Basket](https://i.imgur.com/tSCkHXW.jpeg)
+![Basket](https://i.imgur.com/tSCkHXW.jpeg)
 
 
-[Magic Space](https://i.imgur.com/6sHYzMB.jpeg)
+![Magic Space](https://i.imgur.com/6sHYzMB.jpeg)
+
+![Valhalla](https://i.pinimg.com/564x/5f/90/20/5f9020bb7aa0271aaa5b83e4258be4d1.jpg)
+

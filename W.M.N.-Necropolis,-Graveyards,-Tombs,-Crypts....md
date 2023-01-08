@@ -13,6 +13,8 @@
 
 ![Tomb](https://2minutetabletop.com/wp-content/uploads/2016/10/Forgotten-Tomb-3.jpg)
 
+![Tomb](https://i.pinimg.com/564x/ad/46/6b/ad466bb74c9b0925ea627fecbf28c261.jpg)
+
 # Pyramid
 
 ![Tomb](https://i.imgur.com/fDOIbMF.jpeg)

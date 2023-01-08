@@ -20,4 +20,6 @@
 
 ![LairCrossroad](https://2minutetabletop.com/wp-content/uploads/2016/05/Cavern-Crossroad-3.jpg)
 
+![LairDespensa](https://2minutetabletop.com/wp-content/uploads/2016/04/Cavern-Mouth-3.jpg)
+
 ![Lair](https://2minutetabletop.com/wp-content/uploads/2016/07/Cavern-Alchemy-Lab-6.jpg)

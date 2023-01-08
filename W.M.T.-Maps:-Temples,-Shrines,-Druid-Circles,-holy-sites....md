@@ -1,13 +1,15 @@
 
 
 # Shrines
+
 ![Shrine](https://rpgcharacters.files.wordpress.com/2018/04/heart-of-darkling-silver-shrines-patreon.png)
 
 
-
-
-
 # Temples
+
+![Temple](https://preview.redd.it/p2bujcbgyv871.jpg?width=960&crop=smart&auto=webp&s=5e946160f0f5499657b94b32c20c5f9a334e9453)
+
+
 
 ![Temple](https://rpgcharacters.files.wordpress.com/2021/07/hextemple-dungeon.jpg)
 

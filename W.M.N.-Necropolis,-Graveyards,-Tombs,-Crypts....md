@@ -11,7 +11,7 @@
 # Tomb
 ![Tomb](https://2minutetabletop.com/wp-content/uploads/2017/07/Dungeon-Icy-Tomb.jpg)
 
-![Tomb](https://2minutetabletop.com/wp-content/uploads/2016/10/Forgotten-Tomb-1.jpg)
+![Tomb](https://2minutetabletop.com/wp-content/uploads/2016/10/Forgotten-Tomb-3.jpg)
 
 # Crypt
 

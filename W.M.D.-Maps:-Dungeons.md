@@ -23,3 +23,6 @@
 ![LairDespensa](https://2minutetabletop.com/wp-content/uploads/2016/04/Cavern-Mouth-3.jpg)
 
 ![Lair](https://2minutetabletop.com/wp-content/uploads/2016/07/Cavern-Alchemy-Lab-6.jpg)
+
+
+![Lava Bridge](https://2minutetabletop.com/wp-content/uploads/2015/10/Dragons-Lair-Bridge-1.jpg)

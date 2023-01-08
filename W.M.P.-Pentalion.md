@@ -2,6 +2,8 @@
 
 ![other hall](https://64.media.tumblr.com/b484549c01af9c7155fefab8952f31ad/27257f4fca7f047d-04/s1280x1920/48c7dd4036562ae5008104e5da6af42722db7577.jpg)
 
+![Class](https://i.pinimg.com/564x/cf/e1/1b/cfe11b1b51d17a266923534cdf760d82.jpg)
+
 ![Observatory](https://i.imgur.com/sWjB3kN.jpeg)
 
 ![Libr](https://i.pinimg.com/564x/33/83/58/33835823e1bd82c867840625bb69e48e.jpg)

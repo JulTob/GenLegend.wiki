@@ -4,6 +4,7 @@
 
 ![Lair](https://images-geeknative-com.exactdn.com/wp-content/uploads/2019/11/30231458/Ventatus-Maps-dragon-island.jpg?strip=all&lossy=1&sharp=1&ssl=1)
 
+![Gate](https://i.pinimg.com/564x/9c/56/af/9c56afd63ee1a614532c9d2fcf4167ad.jpg)
 
 ![Lair](https://rpgcharacters.files.wordpress.com/2021/05/masuransuruntsuruumikh.png)
 

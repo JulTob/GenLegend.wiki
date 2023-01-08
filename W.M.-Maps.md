@@ -7,8 +7,14 @@
 
 
 
+
+
+
 ### Tavern
 ![Tavern](https://rpgcharacters.files.wordpress.com/2016/05/tavern-and-understructures.jpg)
+
+
+
 
 
 
@@ -20,14 +26,23 @@
 ![Sewer](https://rpgcharacters.files.wordpress.com/2019/08/rosewood-street-sewers.png)
 
 
+
+
+
+
 ### Docks
 ![Dock](https://rpgcharacters.files.wordpress.com/2018/02/heart-of-darkling-the-lakeshore-patreon.png)
+
+
+
+
 
 ### Rivers
 ![River](https://rpgcharacters.files.wordpress.com/2021/06/darkling-galleries.jpg)
 
 ![River](https://rpgcharacters.files.wordpress.com/2021/06/darkling-galleries-2.jpg)
 
+![River](https://rpgcharacters.files.wordpress.com/2021/07/heart-of-darkling-the-drop.jpg)
 
 ### Temples
 

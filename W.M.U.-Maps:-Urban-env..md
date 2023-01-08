@@ -9,6 +9,18 @@
 
 ![River Town 4](https://rpgcharacters.files.wordpress.com/2021/12/darklingtown-east-frogsport.jpg)
 
+![SnowTown](https://2minutetabletop.com/wp-content/uploads/2020/12/Desert-Oasis-Town-Snow-Day-22x16-1.jpg)
+
+![SnowTown](https://2minutetabletop.com/wp-content/uploads/2020/12/Desert-Oasis-Town-Snow-Night-22x16-1.jpg)
+
+![DessertTown](https://2minutetabletop.com/wp-content/uploads/2020/12/Desert-Oasis-Town-Sandstorm-Day-22x16-1.jpg)
+
+![DessertTown](https://2minutetabletop.com/wp-content/uploads/2020/12/Desert-Oasis-Town-Sandstorm-Night-22x16-1.jpg)
+
+![DessertTown](https://2minutetabletop.com/wp-content/uploads/2020/12/Desert-Oasis-Town-Clear-Day-22x16-1.jpg)
+
+![ForestTown](https://2minutetabletop.com/wp-content/uploads/2020/12/Desert-Oasis-Town-Lush-Day-22x16-1.jpg)
+
 
 
 # Tavern
@@ -34,3 +46,5 @@
 # Buildings
 
 ![Outpost](https://2minutetabletop.com/wp-content/uploads/2016/06/Dwarven-Outpost-1.jpg)
+
+

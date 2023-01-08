@@ -124,11 +124,3 @@
 ![Goblin Complex](https://rpgcharacters.files.wordpress.com/2022/02/darklingtown-upper-tunnels.jpg)
 
 
-# Dungeons
-![Dungeon](https://rpgcharacters.files.wordpress.com/2015/05/sparrows-fort-grid.jpg)
-
-![Dungeon](https://rpgcharacters.files.wordpress.com/2013/09/dungeon-9.jpg)
-
-![Dungeon](https://rpgcharacters.files.wordpress.com/2015/04/dungeon-14.jpg)
-
-![Dungeon](https://rpgcharacters.files.wordpress.com/2013/09/dungeon-7.jpg)

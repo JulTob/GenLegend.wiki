@@ -17,3 +17,11 @@
 
 
 ![Temple](https://2minutetabletop.com/wp-content/uploads/2022/08/Dwarven-Throne-Room-Obsidian-King-Day-32x64-1.jpg)
+
+![Temple](https://2minutetabletop.com/wp-content/uploads/2022/08/Dwarven-Throne-Room-Volcano-Tyrant-Day-32x64-1.jpg)
+
+![Temple](https://2minutetabletop.com/wp-content/uploads/2022/08/Dwarven-Throne-Room-Volcano-Tyrant-Night-32x64-1.jpg)
+
+![Temple](https://2minutetabletop.com/wp-content/uploads/2022/08/Dwarven-Throne-Room-Granite-Feast-Day-32x64-1.jpg)
+
+![Temple](https://2minutetabletop.com/wp-content/uploads/2022/08/Dwarven-Throne-Room-Scholars-Tomb-Day-32x64-1.jpg)

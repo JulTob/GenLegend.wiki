@@ -9,3 +9,13 @@
 ![Desert](https://2minutetabletop.com/wp-content/uploads/2022/12/Rocky-Desert-Base-Map-Day-32x22-1.jpg)
 
 ![Desert](https://2minutetabletop.com/wp-content/uploads/2022/12/Rocky-Desert-Base-Map-Night-32x22-1.jpg)
+
+![Desert](https://2minutetabletop.com/wp-content/uploads/2022/12/Rocky-Desert-Arid-Cliffs-Day-22x16-1.jpg)
+
+![Desert](https://2minutetabletop.com/wp-content/uploads/2022/12/Rocky-Desert-Desert-Hill-Day-32x22-1.jpg)
+
+![Desert](https://2minutetabletop.com/wp-content/uploads/2022/12/Rocky-Desert-Desert-Hill-Night-32x22-1.jpg)
+
+![Oasis](https://2minutetabletop.com/wp-content/uploads/2020/12/Desert-Oasis-Town-Clear-Day-22x16-1.jpg)
+
+![Oasis](https://2minutetabletop.com/wp-content/uploads/2020/12/Desert-Oasis-Town-Clear-Night-22x16-1.jpg)

@@ -13,22 +13,6 @@ These Maps are good inspirations for making them for encounters.
 
 
 
-# Shrines
-![Shrine](https://rpgcharacters.files.wordpress.com/2018/04/heart-of-darkling-silver-shrines-patreon.png)
-
-
-
-
-
-# Temples
-
-![Temple](https://rpgcharacters.files.wordpress.com/2021/07/hextemple-dungeon.jpg)
-
-![Temple](https://rpgcharacters.files.wordpress.com/2020/12/theros-reflecting-temple-color-1.jpg)
-
-![Temple](https://rpgcharacters.files.wordpress.com/2020/07/gladiators-temple.png)
-
-
 
 
 

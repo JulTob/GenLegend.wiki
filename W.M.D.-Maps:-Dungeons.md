@@ -26,3 +26,6 @@
 
 
 ![Lava Bridge](https://2minutetabletop.com/wp-content/uploads/2015/10/Dragons-Lair-Bridge-1.jpg)
+
+
+![Lava Throne](https://i.imgur.com/WKKFSQ3.jpeg)

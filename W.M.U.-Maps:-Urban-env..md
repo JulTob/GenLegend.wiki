@@ -1,5 +1,8 @@
 # Towns
 
+![Plaza](https://i.imgur.com/SEy5tEf.jpeg)
+
+
 ![River Town 1](https://rpgcharacters.files.wordpress.com/2021/11/darklingtown-north.jpg)
 
 

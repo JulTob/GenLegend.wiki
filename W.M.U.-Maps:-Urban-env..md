@@ -31,3 +31,6 @@
 ![Dock](https://2minutetabletop.com/wp-content/uploads/2015/09/Trade-Port-3-1.jpg)
 
 
+# Buildings
+
+![Outpost](https://2minutetabletop.com/wp-content/uploads/2016/06/Dwarven-Outpost-1.jpg)

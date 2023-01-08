@@ -27,3 +27,6 @@
 
 
 ![DragonLierGold](https://i.pinimg.com/564x/a4/f8/c9/a4f8c900b4deb3a3802b1497598e5d62.jpg)
+
+
+![Ice Throne](https://i.pinimg.com/564x/30/ac/48/30ac48478d0f08ba60e659590aeb430c.jpg)

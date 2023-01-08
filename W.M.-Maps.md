@@ -82,12 +82,6 @@ These Maps are good inspirations for making them for encounters.
 
 
 
-# Ruins
-![Ruins](https://rpgcharacters.files.wordpress.com/2022/12/september-dungeon-understructures.png)
-
-![Ruins](https://rpgcharacters.files.wordpress.com/2015/09/temple-complex-ruins-grid.jpg)
-
-![Castle](https://rpgcharacters.files.wordpress.com/2014/06/main-floor-production.jpg)
 
 
 

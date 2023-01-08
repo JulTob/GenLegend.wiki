@@ -76,3 +76,4 @@ These Maps are good inspirations for making them for encounters.
 [Basket](https://i.imgur.com/tSCkHXW.jpeg)
 
 
+[Magic Space](https://i.imgur.com/6sHYzMB.jpeg)

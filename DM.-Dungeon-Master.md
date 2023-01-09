@@ -1,7 +1,7 @@
 # The Dungeon Master
 
 ## DM Tools
-[https://tabletopy.com/](Audio Effects)					
+[Audio Effects](https://tabletopy.com/)				
 
 ## The DM is a **referee**.
 When it's not clear what ought to happen next, the DM decides how to apply the rules and keep the story going.

@@ -7,9 +7,20 @@
 
 ![Tomb](https://i.pinimg.com/564x/05/3c/88/053c88126e53e86685289b35bcd3c58d.jpg)
 
+![Tomb](https://i.pinimg.com/564x/1b/5c/3b/1b5c3b4881325db59abee770e3c07e5d.jpg)
+
+
+
+
+
+
 # Graveyard
 
 ![Graveyard](https://2minutetabletop.com/wp-content/uploads/2015/09/Cemetary-4.jpg)
+
+
+
+
 
 # Catacombs
 
@@ -19,7 +30,7 @@
 
 # Pyramid
 
-![Tomb](https://i.imgur.com/fDOIbMF.jpeg)
+![Pyramid](https://i.imgur.com/fDOIbMF.jpeg)
 
 
 # Crypt

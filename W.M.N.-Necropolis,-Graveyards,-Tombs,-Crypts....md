@@ -1,4 +1,11 @@
+# Tomb
+![Tomb](https://2minutetabletop.com/wp-content/uploads/2017/07/Dungeon-Icy-Tomb.jpg)
 
+![Tomb](https://2minutetabletop.com/wp-content/uploads/2016/10/Forgotten-Tomb-3.jpg)
+
+![Tomb](https://i.pinimg.com/564x/ad/46/6b/ad466bb74c9b0925ea627fecbf28c261.jpg)
+
+![Tomb](https://i.pinimg.com/564x/05/3c/88/053c88126e53e86685289b35bcd3c58d.jpg)
 
 # Graveyard
 
@@ -8,12 +15,7 @@
 
 ![Catacombs](https://rpgcharacters.files.wordpress.com/2017/07/forgotten-crypts-and-catacombs-patreon.jpg)
 
-# Tomb
-![Tomb](https://2minutetabletop.com/wp-content/uploads/2017/07/Dungeon-Icy-Tomb.jpg)
 
-![Tomb](https://2minutetabletop.com/wp-content/uploads/2016/10/Forgotten-Tomb-3.jpg)
-
-![Tomb](https://i.pinimg.com/564x/ad/46/6b/ad466bb74c9b0925ea627fecbf28c261.jpg)
 
 # Pyramid
 

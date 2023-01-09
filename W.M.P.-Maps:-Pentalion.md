@@ -26,3 +26,5 @@
 
 
 ![](https://i.pinimg.com/564x/5f/d2/e2/5fd2e2563ad3f7ffd89ce94823a2777c.jpg)
+
+![Study](https://i.redd.it/ot4ayco67ks31.jpg)

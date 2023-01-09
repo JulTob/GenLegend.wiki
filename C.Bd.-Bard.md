@@ -1,0 +1,1 @@
+> _A disharmonious cacophony of sound fills the night air as two colorfully dressed figures stand opposite each other, each vying for the attention of the crowd that is listening with awe. Flashes of arcane energy twirl around each bard, evidence of how their music manipulates the essence of creation itself as they play._

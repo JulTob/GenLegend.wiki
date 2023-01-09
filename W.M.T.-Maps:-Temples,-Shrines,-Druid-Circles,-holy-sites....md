@@ -7,6 +7,8 @@
 
 ![Shrine](https://i.redd.it/oh5fb5t1umaa1.jpg)
 
+# Druidic Circle
+![Shrine](https://i.pinimg.com/564x/51/75/4f/51754ff437203fbdede809e667d62f39.jpg)
 
 # Temples
 

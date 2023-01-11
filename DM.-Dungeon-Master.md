@@ -92,12 +92,12 @@ Social Benefit | Neutral/Good     | Good            | Good
 Social Neutral | Any              | Any             | Any
 Social Negative| Evil             | Evil            | Evil 
 
-As consequence striving is related it may be more useful to consider this table (The Consequences can be two different effects or one effect that contains both good and bad consequences).
+As consequence striving is related it may be more useful to consider this table (The Consequences can be two different effects or one effect that contains both good and bad consequences). Read as "The Goal it wants is going to be X to them, but also Y to their Tribe", "It's going to be X for the tribe, and Y to everybody else". 
 
 Bad \ Good   | Good To Self | Good to Tribe | Good to All
 ------------ | ------------ | ------------- | ------------
 Bad To Self  | Chaotic Any  | Lawful Good   | Any Good 
-Bad To Tribe | Chaotic Any  | Chaotic Any   | Chaotic Good
-Bad To All   | Any Evil     | Lawful Any    | Any/Unaligned
+Bad To Tribe | Chaotic Evil | Lawful Any    | Chaotic Good
+Bad To All   | Any Evil     | Lawful Evil   | Neutral 
 
 

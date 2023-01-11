@@ -65,5 +65,30 @@ Find a Theme. When you are lost, "the theme" is your compass
 [![Multiclass Video](https://img.youtube.com/vi/rlLzr53_wv4/maxresdefault.jpg)](https://youtu.be/rlLzr53_wv4)
 
 
+# Alignment
+
+Alignment is a philosophical nightmare.
+
+This said, generally the two INDEPENDENT alignments are
+
+Lawful | Neutral | Chaotic 
+------ | ------- | -------
+They Follow a Code | They Consider Benefits | They Follow their Feelings
+
+Others \ Self  | Positive to self | Neutral To Self | Negative to self
+-------------- | ---------------- | --------------- | ----------------
+Social Benefit | Neutral/Good     | Good            | Good 
+Social Neutral | Any              | Any             | Any
+Social Negative| Evil             | Evil            | Evil 
+
+As consequence is related it may be more useful to consider this table (Tribe can be any ingroup the character belongs to, such as Family, City, Team, Party...) while All stands for the "general good".
+
+The Consequences can be two different effects or one effect that contains both good and bad consequences.
+
+Bad \ Good   | Good To Self | Good to Tribe | Good to All
+------------ | ------------ | ------------- | ------------
+Bad To Self  | Chaotic Any  | Lawful Good   | Any Good 
+Bad To Tribe | Chaotic Any  | Chaotic Any   | Chaotic Good
+Bad To All   | Any Evil     | Lawful Any    | Any/Unaligned
 
 

@@ -92,7 +92,7 @@ Social Benefit | Neutral/Good     | Good            | Good
 Social Neutral | Any              | Any             | Any
 Social Negative| Evil             | Evil            | Evil 
 
-As consequence is related it may be more useful to consider this table (The Consequences can be two different effects or one effect that contains both good and bad consequences).
+As consequence striving is related it may be more useful to consider this table (The Consequences can be two different effects or one effect that contains both good and bad consequences).
 
 Bad \ Good   | Good To Self | Good to Tribe | Good to All
 ------------ | ------------ | ------------- | ------------

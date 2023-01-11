@@ -75,15 +75,24 @@ Lawful | Neutral | Chaotic
 ------ | ------- | -------
 They Follow a Code | They Consider Benefits | They Follow their Feelings
 
+
+
+Prioritizes Self | Prioritizes Tribe | Prioritizes All
+---------------- | ----------------- | --------------- 
+Evil             | Neutral           | Good
+
+> Tribe can be any ingroup the character belongs to, such as Family, City, Team, Party..., while All stands for the "general good".
+
+
+Some Signs of Alignments are considered in these tables:
+
 Others \ Self  | Positive to self | Neutral To Self | Negative to self
 -------------- | ---------------- | --------------- | ----------------
 Social Benefit | Neutral/Good     | Good            | Good 
 Social Neutral | Any              | Any             | Any
 Social Negative| Evil             | Evil            | Evil 
 
-As consequence is related it may be more useful to consider this table (Tribe can be any ingroup the character belongs to, such as Family, City, Team, Party...) while All stands for the "general good".
-
-The Consequences can be two different effects or one effect that contains both good and bad consequences.
+As consequence is related it may be more useful to consider this table (The Consequences can be two different effects or one effect that contains both good and bad consequences).
 
 Bad \ Good   | Good To Self | Good to Tribe | Good to All
 ------------ | ------------ | ------------- | ------------

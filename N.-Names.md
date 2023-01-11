@@ -402,7 +402,7 @@ Fleurdepomme
 [3](https://www.fantasynamegenerators.com/french-renaissance-names.php)
 [4](https://www.fantasynamegenerators.com/english-renaissance-names.php)
 ```Ada
-Conan Vigo Gales Emelot Issabella Jeremias Jean Frank Albertus Isildur Aragorn Theoden Lancellot Ansellus Tomas Nicole Herbin Elizabez Kazerina Beaux Reginaldus Erart Aubert Niel Cazal Denis Menard Sabilina Eufemia Rapace Lucy Sabilina Oda Neri Osanna Lazard Lazaro Blanchet Caterina Regina Jaspar Louis Anastasia Mathilda Sole Ansellus Brion George Colart Jaubert Jenas William Nathaniel Edric Edward Christopher Martin Emma Avis Wilmot Audrey Cecilia Joy Joan Tobias Mark Solomon Eve Alice Berthol Hipatia Pitagoras Heracles Euler Pascal Einstein Marie Curie Bruce Clark Bertin Maras Arthur Wielia Certhel Niera Luris Aseir Bardeid Haseid Khemed Mehmen Sudeiman Zasheir Atala Ceidil Hama Jasmal Meilil Seipora Yasheira Zasheida Basha Dumein Jassan Khalid Mostana Pashar Rein Darvin Dorn Evendur Gorstag Grim Helm Malark Morn Randal Stedd Arveene Esvele Jhessail Kerri Lureene Miri Rowan Shandri Tessele Bor Fodel Glar Grigor Igan Ivor Kosef Mival Orel Pavel Sergor Alethra Kara Katernin Mara Natali Olma Tana Zora Ander Blath Bran Frath Geth Lander Luth Malcer Stor Taman Urth Amafrey Betha Cefrey Kethra Mara Olga Silifrey Westra Aoth Bareris Ehput Kethoth Mumed Ramas Kehur Thazar Urhur Arizima Chathi Nephis Nulara Murithi Sefris Thola Umara Zolis Borivik Faurgar Jandar Kanithar Madislak Ralmevik Shaumar Vladislak Fyevarra Hulmarra Immith Imzel Navarra Shevarra Tammith Yuldra An Chen Chi Fai Jiang Jun Lian Long Meng On Shan Shui Wen Bai Chao Jia Lei Mei Qiao Shui Tai Anton Diero Marcon Pieron Rimardo Romero Salazar Umbero Balama Dona Faila Jalana Luisa Marta Quara Selise Vonda Aramis Arne Arthur Astrid Athos Portos Baldric Banderliss Barathor Bark Bodil Clagnemart Dartagnan Dartañan Donael Griffin Tesla Douglas Merlin Lancelot Arthur Francesca Herman
+Conan Vigo Gales Emelot Issabella Jeremias Jean Frank Albertus Isildur Aragorn Theoden Lancellot Ansellus Tomas Nicole Herbin Elizabez Kazerina Beaux Reginaldus Erart Aubert Niel Cazal Denis Menard Sabilina Eufemia Rapace Lucy Sabilina Oda Neri Osanna Lazard Lazaro Blanchet Caterina Regina Jaspar Louis Anastasia Mathilda Sole Ansellus Brion George Colart Jaubert Jenas William Nathaniel Edric Edward Christopher Martin Emma Avis Wilmot Audrey Cecilia Joy Joan Tobias Mark Solomon Eve Alice Berthol Hipatia Pitagoras Heracles Euler Pascal Einstein Marie Curie Bruce Clark Bertin Maras Arthur Wielia Certhel Niera Luris Aseir Bardeid Haseid Khemed Mehmen Sudeiman Zasheir Atala Ceidil Hama Jasmal Meilil Seipora Yasheira Zasheida Basha Dumein Jassan Khalid Mostana Pashar Rein Darvin Dorn Evendur Gorstag Grim Helm Malark Morn Randal Stedd Arveene Esvele Jhessail Kerri Lureene Miri Rowan Shandri Tessele Bor Fodel Glar Grigor Igan Ivor Kosef Mival Orel Pavel Sergor Alethra Kara Katernin Mara Natali Olma Tana Zora Ander Blath Bran Frath Geth Lander Luth Malcer Stor Taman Urth Amafrey Betha Cefrey Kethra Mara Olga Silifrey Westra Aoth Bareris Ehput Kethoth Mumed Ramas Kehur Thazar Urhur Arizima Chathi Nephis Nulara Murithi Sefris Thola Umara Zolis Borivik Faurgar Jandar Kanithar Madislak Ralmevik Shaumar Vladislak Fyevarra Hulmarra Immith Imzel Navarra Shevarra Tammith Yuldra An Chen Chi Fai Jiang Jun Lian Long Meng On Shan Shui Wen Bai Chao Jia Lei Mei Qiao Shui Tai Anton Diero Marcon Pieron Rimardo Romero Salazar Umbero Balama Dona Faila Jalana Luisa Marta Quara Selise Vonda Aramis Arne Arthur Astrid Athos Portos Baldric Banderliss Barathor Bark Bodil Clagnemart Dartagnan Dartañan Donael Griffin Tesla Douglas Merlin Lancelot Arthur Francesca Herman Byrius Dont Ara Adal Neor 
 ```
 Surnames
 ```Ada
@@ -524,6 +524,45 @@ Nimu Bronzeplume Silverplume Goldenplume Goldplume Bronzetalon Silvertalon Golde
 ```Ada
 Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Fauno Erxidor Herald Hector Augustus Agosto Callipe 
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Shifter
+```Ada
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+# Tabaxi (Leonin)
+```Ada
+Panthura 
+```
+
+
+
+
 
 
 

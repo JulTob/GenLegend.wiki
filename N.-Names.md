@@ -390,7 +390,7 @@ Adam Eve Lilit Edun Adan Adamah Unit Necron Shrike Terminator Chain Tinman One A
 Samwise Gamwick Herleva Fairfut Berta Underfut Pamfila Grinhand Adaldrida Lifwalker Regina Jasmine Trim Sam Pipim Crim Pint Caramel Mint Chocolaty Love Afiry Cuki Chunk Dairy Peanut Buter Cake Milk Cone Canoli Caramel Canela Chis Chery Chip Browny Chuby Tofy Cofy Dublin Bake Joint Widy Milky Minty Cuky Pistacho Pumpin Almond Fresy Berry Cake Vanilla Sutra Tiramisu Whisky Bacon Banana Beer Bluemoon Bubble Gum Coffee Apple Cream Candy Cotton Dulce Garlic Grape Punch Ponche Uva Grape Tea Lucuma Mango Maple Chip Napolito Napolita Pistacho Mora Rum Ron Ginebra Gin Martin Martini Martina Licor Melon Almond Almendra Manela Manzana Apple Apricot Balsamic Basil Berry Pepper Bourbon Bread Sugar Palomita Palomito Cacao Corn Caramel Carrot Cardamom Cheddar Chili Chocolate Canela Cinnamon Coconut Nut Coffee Cranberry Apricot Durian Espresso Ferrero Fig Garlic Ginger Guinness Hazelnut Honey Jam Bean Jelly Kaffir Lime Kiwi Fruit Lemon Macadamia Mango Maple Mocha Nutella Nocciola Nuts Olive Pear Peppermint Pickle Pineaple Pistachio Plum Praline Vino Pumpkin Raisin Rose Rum Tangerine Violet Walnut Oreo Avocado Amaretto Almendra Aguacate Amarula Aqua Burbon Cognac Chai Creme Coconut Pie Tarta Choc Custard Dorian Elderflower Evermint Fresa Fraise Fejoa Fragola Fruitella Granada Granadilla Macedonia Grosella Guava Hazelnut Honeycomb Habanero Puro Cigarro Hunny Honey Miel Crema Limon Cafe Kinder Kitkat Leche Piruleta Nougat Neapolitana Neopolitan Nectarina Nuggets Orange Naranja Onion Cebolla Oresos Orchid Orangina Cacahuete Mani Peach Pomme Pera Rubarb Raisin Toblerone Truffle Walnuss Waffle Yogurt Yema Yuzu Carlota Carrot Zanahoria Zitron Picho Beler Sune Numea Orelle Trafa Marb Sanue Nenara Nanut Egumugoni Maximus Maximo Meridio 
 ```
 ```Ada
-Fleurdepomme Pomme Avocat Banane Mure Cerise Chataigne Clementine Coco Datte Figue Goyave Raisin Pamplemousse Noisette Kiwi Citron Lime Mandarine Mangue Melon Olive Orange Papaye Peche Poire Anananas Prune Pomelo Framboise Fraise Noix Melon Groseille Boire Jouer Jus Tomate Raisin Limonade Lait Fromage Glace Champagne Vin Bonbon Oeuf Pain Fromage Fruit Salade  
+Fleurdepomme Pomme Avocat Banane Mure Cerise Chataigne Clementine Coco Datte Figue Goyave Raisin Pamplemousse Noisette Kiwi Citron Lime Mandarine Mangue Melon Olive Orange Papaye Peche Poire Anananas Prune Pomelo Framboise Fraise Noix Melon Groseille Boire Jouer Jus Tomate Raisin Limonade Lait Fromage Glace Champagne Vin Bonbon Oeuf Pain Fromage Fruit Salade Mere 
 ```
 
 
@@ -402,11 +402,11 @@ Fleurdepomme Pomme Avocat Banane Mure Cerise Chataigne Clementine Coco Datte Fig
 [3](https://www.fantasynamegenerators.com/french-renaissance-names.php)
 [4](https://www.fantasynamegenerators.com/english-renaissance-names.php)
 ```Ada
-Conan Vigo Gales Emelot Issabella Jeremias Jean Frank Albertus Isildur Aragorn Theoden Lancellot Ansellus Tomas Nicole Herbin Elizabez Kazerina Beaux Reginaldus Erart Aubert Niel Cazal Denis Menard Sabilina Eufemia Rapace Lucy Sabilina Oda Neri Osanna Lazard Lazaro Blanchet Caterina Regina Jaspar Louis Anastasia Mathilda Sole Ansellus Brion George Colart Jaubert Jenas William Nathaniel Edric Edward Christopher Martin Emma Avis Wilmot Audrey Cecilia Joy Joan Tobias Mark Solomon Eve Alice Berthol Hipatia Pitagoras Heracles Euler Pascal Einstein Marie Curie Bruce Clark Bertin Maras Arthur Wielia Certhel Niera Luris Aseir Bardeid Haseid Khemed Mehmen Sudeiman Zasheir Atala Ceidil Hama Jasmal Meilil Seipora Yasheira Zasheida Basha Dumein Jassan Khalid Mostana Pashar Rein Darvin Dorn Evendur Gorstag Grim Helm Malark Morn Randal Stedd Arveene Esvele Jhessail Kerri Lureene Miri Rowan Shandri Tessele Bor Fodel Glar Grigor Igan Ivor Kosef Mival Orel Pavel Sergor Alethra Kara Katernin Mara Natali Olma Tana Zora Ander Blath Bran Frath Geth Lander Luth Malcer Stor Taman Urth Amafrey Betha Cefrey Kethra Mara Olga Silifrey Westra Aoth Bareris Ehput Kethoth Mumed Ramas Kehur Thazar Urhur Arizima Chathi Nephis Nulara Murithi Sefris Thola Umara Zolis Borivik Faurgar Jandar Kanithar Madislak Ralmevik Shaumar Vladislak Fyevarra Hulmarra Immith Imzel Navarra Shevarra Tammith Yuldra An Chen Chi Fai Jiang Jun Lian Long Meng On Shan Shui Wen Bai Chao Jia Lei Mei Qiao Shui Tai Anton Diero Marcon Pieron Rimardo Romero Salazar Umbero Balama Dona Faila Jalana Luisa Marta Quara Selise Vonda Aramis Arne Arthur Astrid Athos Portos Baldric Banderliss Barathor Bark Bodil Clagnemart Dartagnan Dartañan Donael Griffin Tesla Douglas Merlin Lancelot Arthur Francesca Herman Byrius Dont Ara Adal Neor 
+Vigo Gales Emelot Issabella Jeremias Jean Frank Albertus Isildur Aragorn Theoden Lancellot Ansellus Tomas Nicole Herbin Elizabez Kazerina Beaux Reginaldus Erart Aubert Niel Cazal Denis Menard Sabilina Eufemia Rapace Lucy Sabilina Oda Neri Osanna Lazard Lazaro Blanchet Caterina Regina Jaspar Louis Anastasia Mathilda Sole Ansellus Brion George Colart Jaubert Jenas William Nathaniel Edric Edward Christopher Martin Emma Avis Wilmot Audrey Cecilia Joy Joan Tobias Mark Solomon Eve Alice Berthol Hipatia Pitagoras Heracles Euler Pascal Einstein Marie Curie Bruce Clark Bertin Maras Arthur Wielia Certhel Niera Luris Aseir Bardeid Haseid Khemed Mehmen Sudeiman Zasheir Atala Ceidil Hama Jasmal Meilil Seipora Yasheira Zasheida Basha Dumein Jassan Khalid Mostana Pashar Rein Darvin Dorn Evendur Gorstag Grim Helm Malark Morn Randal Stedd Arveene Esvele Jhessail Kerri Lureene Miri Rowan Shandri Tessele Bor Fodel Glar Grigor Igan Ivor Kosef Mival Orel Pavel Sergor Alethra Kara Katernin Mara Natali Olma Tana Zora Ander Blath Bran Frath Geth Lander Luth Malcer Stor Taman Urth Amafrey Betha Cefrey Kethra Mara Olga Silifrey Westra Aoth Bareris Ehput Kethoth Mumed Ramas Kehur Thazar Urhur Arizima Chathi Nephis Nulara Murithi Sefris Thola Umara Zolis Borivik Faurgar Jandar Kanithar Madislak Ralmevik Shaumar Vladislak Fyevarra Hulmarra Immith Imzel Navarra Shevarra Tammith Yuldra An Chen Chi Fai Jiang Jun Lian Long Meng On Shan Shui Wen Bai Chao Jia Lei Mei Qiao Shui Tai Anton Diero Marcon Pieron Rimardo Romero Salazar Umbero Balama Dona Faila Jalana Luisa Marta Quara Selise Vonda Aramis Arne Arthur Astrid Athos Portos Baldric Banderliss Barathor Bark Bodil Clagnemart Dartagnan Dartañan Donael Griffin Tesla Douglas Merlin Lancelot Arthur Francesca Herman Byrius Dont Ara Adal Neor Conan Mia 
 ```
 Surnames
 ```Ada
-Amblecrown Buckman Dundragon Evenwood Greycastle Tallstag Bersk Chernin Dotsk Kulenov Marsk Nemetsk Shemov Starag Brightwood Helder Hornraven Lackman Stormwind Windrivver Ankhalab Anskuld Fezim Hahpet Nathandem Sepret Uuthrakt Chergoba Dyernina Iltazyara Murnyethara Stayanoga Ulmokina Chien Huang Kao Kung Lao Ling Mei Pin Shin Sum Tan Wan Agosto Astorio Calabra Domine Falone Marivaldi Pisacar Ramondo Picasso
+Amblecrown Buckman Dundragon Evenwood Greycastle Tallstag Bersk Chernin Dotsk Kulenov Marsk Nemetsk Shemov Starag Brightwood Helder Hornraven Lackman Stormwind Windrivver Ankhalab Anskuld Fezim Hahpet Nathandem Sepret Uuthrakt Chergoba Dyernina Iltazyara Murnyethara Stayanoga Ulmokina Chien Huang Kao Kung Lao Ling Mei Pin Shin Sum Tan Wan Agosto Astorio Calabra Domine Falone Marivaldi Pisacar Ramondo Picasso 
 ```
 
 
@@ -416,8 +416,7 @@ Amblecrown Buckman Dundragon Evenwood Greycastle Tallstag Bersk Chernin Dotsk Ku
 
 # Kenku
 ```Ada
-Kenku Murder Corvid Corvus Cuervo Raven Murderfoe Corvo Crow Kraai Taruja Sorre Krahe Alghurab Agrrav Qarga KaKasi Kaka Varona Kyaeekaann Vrana Kaek Kage Corb Uwak Khwangwala Wuya Kaputa Kamagwi Corbu Kok Krage Kaalhu Cuervo Korbo Vares Belea Akpavia Varis Corbeau Feannag Fran Corvo Kheree Choak Kavala Kaokao Cawla Caw Goaika Gagak Kakka Vrana Kraischen Nnamungoona Libata Varna Fung Zax Blak Bod Black Karga Igikona Qarga Manuk Gagak Karasu Corvo Kraka Preachan Crow Raven Rook Corax Burung Gagak Uwak Uko Varju Tsov Kaua Koo Hankaka Kagado Yryvu Koraki Qvavi Kaga Krake Qurruu Kam Wrona Corvo Cuervo Cioara Vorona Matuu Legokobu Vrana Lekgwaba Gunguwo Tuke Kunguru Gala Gagak Uwak Xika Kakam Kapra Zoq Kaki Vukuvuku Karga Garga Kwaakwaadabi Vorona Qarga Conqua Unomyayi Krou Kuroo Igwababa 
-Kror Kak Kakab Kargw Kri Karok Corak Kavue Kakur Karaga Kakor Kaerv Kagaka Comunko Corv Krueng Karak Kalaa Cabur Kara Kak Karvis Korvun Corvi Kukurv Haden Kanak Lera Krai Kabak
+Kenku Murder Corvid Corvus Cuervo Raven Murderfoe Corvo Crow Kraai Taruja Sorre Krahe Alghurab Agrrav Qarga KaKasi Kaka Varona Kyaeekaann Vrana Kaek Kage Corb Uwak Khwangwala Wuya Kaputa Kamagwi Corbu Kok Krage Kaalhu Cuervo Korbo Vares Belea Akpavia Varis Corbeau Feannag Fran Corvo Kheree Choak Kavala Kaokao Cawla Caw Goaika Gagak Kakka Vrana Kraischen Nnamungoona Libata Varna Fung Zax Blak Bod Black Karga Igikona Qarga Manuk Gagak Karasu Corvo Kraka Preachan Crow Raven Rook Corax Burung Gagak Uwak Uko Varju Tsov Kaua Koo Hankaka Kagado Yryvu Koraki Qvavi Kaga Krake Qurruu Kam Wrona Corvo Cuervo Cioara Vorona Matuu Legokobu Vrana Lekgwaba Gunguwo Tuke Kunguru Gala Gagak Uwak Xika Kakam Kapra Zoq Kaki Vukuvuku Karga Garga Kwaakwaadabi Vorona Qarga Conqua Unomyayi Krou Kuroo Igwababa Kror Kak Kakab Kargw Kri Karok Corak Kavue Kakur Karaga Kakor Kaerv Kagaka Comunko Corv Krueng Karak Kalaa Cabur Kara Kak Karvis Korvun Corvi Kukurv Haden Kanak Lera Krai Kabak Unkur Kagan Kakur Krara Koror Kakara Kar Kaa Corr Kavon Kanaka Kakut Kakak Kax Koke Kaeru Karva Covar Karu Kakar Kana Kav 
 ```
 
 
@@ -438,7 +437,7 @@ Kror Kak Kakab Kargw Kri Karok Corak Kavue Kakur Karaga Kakor Kaerv Kagaka Comun
 # Kitsune
 [1](https://www.fantasynamegenerators.com/kitsune-names.php)
 ```Ada
-Akira Kai Akemi Tsuneo Zenkichi Bemei Fumio Hisashi Hyosuki Masanori Masayoshi Michi Nimiaki Nonabu Toshiaki Tsuyoshi Asako Ayako Chane Kalinda Michiko Mizuchi Namba Nittaya Nitya Nozomi Yayoi Akela Adele Azula Haruhi Himani Kirin Kotori Lynx Megumi Mia Michelle Naoki Primrose Suki Usagi Ushi Victoria Dawn Chinatsu Hita Komodo Ikumi Dai Jun Katsumi Kaeya Chrom Kimiko Minoru Kin Natsume Kiyoshi Chuang Kou Mokei Kuno Arisu Makao Ashinsen Mikel Takumi Nadi Nariyama Ryuu Aisiri Yuki Haruhi Kichiro Masaru Sohito Mika Ayumi Juma Kosay Kichio Chiku Tosa Chiro Mimbumi Yumia
+Akira Kai Akemi Tsuneo Zenkichi Bemei Fumio Hisashi Hyosuki Masanori Masayoshi Michi Nimiaki Nonabu Toshiaki Tsuyoshi Asako Ayako Chane Kalinda Michiko Mizuchi Namba Nittaya Nitya Nozomi Yayoi Akela Adele Azula Haruhi Himani Kirin Kotori Lynx Megumi Mia Michelle Naoki Primrose Suki Usagi Ushi Victoria Dawn Chinatsu Hita Komodo Ikumi Dai Jun Katsumi Kaeya Chrom Kimiko Minoru Kin Natsume Kiyoshi Chuang Kou Mokei Kuno Arisu Makao Ashinsen Mikel Takumi Nadi Nariyama Ryuu Aisiri Yuki Haruhi Kichiro Masaru Sohito Mika Ayumi Juma Kosay Kichio Chiku Tosa Chiro Mimbumi Yumia Kangi Mik Mitosu Sosaki Kinal Mikita 
 ```
 
 
@@ -459,7 +458,7 @@ Akira Kai Akemi Tsuneo Zenkichi Bemei Fumio Hisashi Hyosuki Masanori Masayoshi M
 [2](https://www.fantasynamegenerators.com/hellenic-names.php)
 Add `-ia` at the end.
 ```Ada
-Numia Nustia Talria Dalia Naussia Jussia Ejamia Elyria Venusia Artemisia Aidenia Rihannia Calliopia 
+Numia Nustia Talria Dalia Naussia Jussia Ejamia Elyria Venusia Artemisia Aidenia Rihannia Calliopia Tallia Talia Artemia Nusia Nalia Vemia Alia Nusia Nalia Venia Artenia Elisia Venia 
 ```
 
 
@@ -479,11 +478,11 @@ Numia Nustia Talria Dalia Naussia Jussia Ejamia Elyria Venusia Artemisia Aidenia
 [2](https://www.fantasynamegenerators.com/orc-names.php)
 [3](https://www.fantasynamegenerators.com/irish-names.php)
 ```Ada
-Hosvir Skegg Thorald Bjorn Thorkell Torrad Olof Asfrid Greiland Aldis Herdis Ingrid Gudlang Tyrfing Skuf Svafar Engli Vifil Steinolf Iuli Svein Thorlak Jor Balli Carguk Sarod Bulak Farkang York Gell Henk Holg Lagazi Trag Yurk Gorga Trag Gnarsh Grigi Erek Erik Gro
+Hosvir Skegg Thorald Bjorn Thorkell Torrad Olof Asfrid Greiland Aldis Herdis Ingrid Gudlang Tyrfing Skuf Svafar Engli Vifil Steinolf Iuli Svein Thorlak Jor Balli Carguk Sarod Bulak Farkang York Gell Henk Holg Lagazi Trag Yurk Gorga Trag Gnarsh Grigi Erek Erik Gro Ñor Thorno Trarik Sagu Sveik Steg Arn Ovif Skard Tof 
 ```
 ### Surname
 ```Ada
-Arnsson Atlisson Fastfulfsson Osvifsson Warysson Skardisson Tofisson Borksson Orksson Fangsson Ardisson Arksson Wasson
+Arnsson Atlisson Fastfulfsson Osvifsson Warysson Skardisson Tofisson Borksson Orksson Fangsson Ardisson Arksson Wasson Hosvirsson Skegsson Thoralsson Olofsson Aldisson Herdisson Ingrisson Skusson Svasson Ensson Vifsson Iulisson Sveinsson Throlaksson Jorsson Ballisson Yorksson Yurksson Ereksson Eriksson 
 ```
 
 
@@ -516,13 +515,13 @@ Nimu Bronzeplume Silverplume Goldenplume Goldplume Bronzetalon Silvertalon Golde
 
 
 
-# Satyr
+# Satyr (Minotauri) 
 [1](https://www.fantasynamegenerators.com/greek-names.php)
 [2](https://es.fantasynamegenerators.com/narnia-nombres-de-faunos.php)
 [3](https://www.fantasynamegenerators.com/ancient-greek-names.php)
 [4](https://www.fantasynamegenerators.com/hellenic-names.php)
 ```Ada
-Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Fauno Erxidor Herald Hector Augustus Agosto Callipe 
+Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Fauno Erxidor Herald Hector Augustus Agosto Callipe Pantao Canadi Famtos Famtoros Toros Faustou Fladora Minos Pamtus Faeral 
 ```
 
 
@@ -541,7 +540,7 @@ Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Faun
 
 # Shifter
 ```Ada
-
+ 
 ```
 
 
@@ -557,7 +556,7 @@ Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Faun
 
 # Tabaxi (Leonin)
 ```Ada
-Panthura 
+Panthura Panthera Feline Felidae Felis Felix Catus Garfield Kitty Salem Boots Simba Nala Tigger Domesticus Catus Miau Silvestris Kat Katze Gato Gat Mao Kato Katua Chatte Muur Neko Pusi Gata Pisica Maew Kedi Ikati Kiniun Lev Aslan Kedi Singto Lejon Libaax Paka Shumba Lav Leona Lev Leu Leo Lew Sera Love Sinha Arslan Sinha Raiona Iljun Singa Sang Aristan Raion Leone Leonessa Oroszlan Sher Liontari Lion Lionne Leono Saja Shizi Tao Sinha Birala Lowin Lowe Leu Felina Caracal Puma Catopuma Cato Silvestris Leopardus Braccatus Pardalis Tigrinus Lynx Rufus Pantherina Leo Nubica Persica Pardus Tigris Uncia Atilax Mordax Galerella Helogale Herpestes Fuscus Javanicus Urva Mungos Suricata Crocuta Pantherina Neofelis Smilodon Lynx Tiger Tigre Tereon Smilodon Lurus Leopard Jaguar Pardofelis Caracal Serval Kodkod Ocelot Margay Leopardus Iberian Bob Cougar Cheetah Jubatus Felidae Felinae Bengalensis Chaus Nigripes Margarita Bieti Lybica Silvestris Caracal Serval Margay Ocelot Oncilla Pampas Jaguarundi Sunda Sibala Sice Chelac Singa Santu Helisa Sisto Catin 
 ```
 
 
@@ -582,7 +581,7 @@ Panthura
 [5](https://www.fantasynamegenerators.com/imp-names.php)
 [6](https://www.fantasynamegenerators.com/demon-names.php)
 ```Ada
-Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kurzaam rhul zorlarg madtooth steamsable onyxmaw moltenfang kral moltenhorn crimsonhorn gloomhorn madhorn Liberty Killsin Grace Piety Purific Nye Assurance Watson Faith Harris Ashes Shepard Tenacious Coleman Desire Llwyd Vanity Temple Submit French Fear Reynolds Fortune Wheelwright Called Burroughs Confidence Udal Remember Bond Recuerdo Miedo Obedience Young Faint Gilby Abuse Cawdrey Constant Calamy Calamidad Vanity Twisse Discretion Boston Buried Sampson Hate-ill Burton Forsaken Williams Virtue Shepard Amynus Smen Apronadius Abdamelek Umayma Xonsu Aziza Ramla Neema Cleopatra Jendayi At Sahura Hor Zesiro Nub Bubastis Tauret Sarapous Ma Sapt Ritho Nenet Sanura Sethenes Sept Uetu Kashto Clémence firefur gloomtail nuuch Zenglac Ablo Gadreel Uzza Musique Haine Gloire Pyra Désespoir Doute Chagrin Terreur Ambition Vice Ouverture Amour Témérité Credo Charogne Chagrin Hasard Astaro Kali Brave Crash Delver Helm Hungry Violence Providence Surprise Conqueror Defender Invader Juvileo Nephelin Nefelin Serafina Luz Carolin Dilan Kurt Freddie Pride 
+Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kurzaam rhul zorlarg madtooth steamsable onyxmaw moltenfang kral moltenhorn crimsonhorn gloomhorn madhorn Liberty Killsin Grace Piety Purific Nye Assurance Watson Faith Harris Ashes Shepard Tenacious Coleman Desire Llwyd Vanity Temple Submit French Fear Reynolds Fortune Wheelwright Called Burroughs Confidence Udal Remember Bond Recuerdo Miedo Obedience Young Faint Gilby Abuse Cawdrey Constant Calamy Calamidad Vanity Twisse Discretion Boston Buried Sampson Hate-ill Burton Forsaken Williams Virtue Shepard Amynus Smen Apronadius Abdamelek Umayma Xonsu Aziza Ramla Neema Cleopatra Jendayi At Sahura Hor Zesiro Nub Bubastis Tauret Sarapous Ma Sapt Ritho Nenet Sanura Sethenes Sept Uetu Kashto Clémence firefur gloomtail nuuch Zenglac Ablo Gadreel Uzza Musique Haine Gloire Pyra Désespoir Doute Chagrin Terreur Ambition Vice Ouverture Amour Témérité Credo Charogne Chagrin Hasard Astaro Kali Brave Crash Delver Helm Hungry Violence Providence Surprise Conqueror Defender Invader Juvileo Nephelin Nefelin Serafina Luz Carolin Dilan Kurt Freddie Pride Bulur Abyx 
 ```
 
 
@@ -610,7 +609,7 @@ Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kur
 [2](https://www.fantasynamegenerators.com/zoroastrian-names.php)
 [3](https://www.fantasynamegenerators.com/elizabethan-names.php)
 ```Ada
-Dracula VonRichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia Eslavor
+Dracula VonRichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia Eslavor Ansiare Lestrat Estesia Nosferatu Barnabas Count Lestat Louis Claudia Blade Lux Xado Selene Eli Stefan Salvatore Damon Morbius Katherine Marceline Akasha Alexander Baltazar Caius Caelan Cain Casanova Claudia Demian Darius Dorian Alucard Tepes Vladracul Vlad Tepes Eudoxia Gabrielle Laurent Lilith Magnus Maladict Neferata Neferet Nicodemus Pandora Sauron Socrates Xander Zafrina Alexander Lucard Tesla Caleb Daedalus Eramus Incongitus Judas Iscariot Kraven Marcus Seras Victoria Siddharth Vladimir Valentine Hellsing Dumas Kain Lazarus Orpheus Drarian Lesaricus Orinus Kasandre Lorian 
 ```
 
 
@@ -630,7 +629,7 @@ Dracula VonRichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabet
 [7](https://www.fantasynamegenerators.com/old-high-german-names.php)
 [8](https://www.fantasynamegenerators.com/german-names.php)
 ```Ada
-Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu Glyn Boliver Licnos Adiatumarus  Lleulu Wren Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin Estrid
+Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu Glyn Boliver Licnos Adiatumarus  Lleulu Wren Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin Estrid Wolfau Brol Lopu Zolveu Janume Reus Lone Erus Estiat Jane 
 ```
 
 
@@ -651,7 +650,7 @@ Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu G
 [1](https://www.fantasynamegenerators.com/dnd-yuan-ti-names.php)
 [2](https://www.fantasynamegenerators.com/gorgon-names.php)
 ```Ada
-
+Python Cobra Snape 
 ```
 
 

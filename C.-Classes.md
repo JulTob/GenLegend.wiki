@@ -82,14 +82,14 @@ Level | The Barbarian | Ancestral Guardian | Battlerager | Beast | Berserker | S
 
 
 
-Level | The Bard | Creation | Eloquence | Glamour | Lore | Spirits | Swords | Valor 
------ | ---------|----------|-----------|---------|------|---------|--------|------
+Level | The Bard | Creation | Eloquence | Glamour | Lore | Spirits | Swords | Valor | Whispers
+----- | ---------|----------|-----------|---------|------|---------|--------|-------|---------
 1st | Spellcasting, Bardic Inspiration (d6) 
 2nd | Jack of All Trades, Song of Rest (d6), Magical Inspiration (Optional)
-3rd | Bard College, Expertise | Note of Potential, Performance of Creation | Silver Tongue, Unsettling Words | Mantle of Inspiration, Enthralling Performance | Bonus Proficiencies, Cutting Words | Guiding Whispers, Spiritual Focus, Tales from Beyond | Bonus Proficiencies, Fighting Style, Blade Flourish | Bonus Proficiencies, Combat Inspiration
+3rd | Bard College, Expertise | Note of Potential, Performance of Creation | Silver Tongue, Unsettling Words | Mantle of Inspiration, Enthralling Performance | Bonus Proficiencies, Cutting Words | Guiding Whispers, Spiritual Focus, Tales from Beyond | Bonus Proficiencies, Fighting Style, Blade Flourish | Bonus Proficiencies, Combat Inspiration | Psychic Blades, Words of Terror
 4th | Ability Score Improvement, Bardic Versatility (Optional) | 
 5th | Bardic Inspiration (d8), Font of Inspiration | 
-6th | Countercharm, Bard College feature | Animating Performance | Unfailing Inspiration, Universal Speech | Mantle of Majesty | Additional Magical Secrets | Spirit Session | Extra Attack | Extra Attack
+6th | Countercharm, Bard College feature | Animating Performance | Unfailing Inspiration, Universal Speech | Mantle of Majesty | Additional Magical Secrets | Spirit Session | Extra Attack | Extra Attack | Mantle of Whispers
 7th |   | 
 8th | Ability Score Improvement, Bardic Versatility (Optional) | 
 9th | Song of Rest (d8) | 
@@ -97,7 +97,7 @@ Level | The Bard | Creation | Eloquence | Glamour | Lore | Spirits | Swords | Va
 11th |   | 
 12th | Ability Score Improvement, Bardic Versatility (Optional) | 
 13th | Song of Rest (d10) | 
-14th | Magical Secrets, Bard College feature | Creative Crescendo | Infectious Inspiration | Unbreakable Majesty | Peerless Skill | Mystical Connection | Master's Flourish | Battle Magic
+14th | Magical Secrets, Bard College feature | Creative Crescendo | Infectious Inspiration | Unbreakable Majesty | Peerless Skill | Mystical Connection | Master's Flourish | Battle Magic | Shadow Lore
 15th | Bardic Inspiration (d12) | 
 16th | Ability Score Improvement, Bardic Versatility (Optional) | 
 17th | Song of Rest (d12) | 

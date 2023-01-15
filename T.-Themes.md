@@ -1,4 +1,4 @@
-#1 [Love](https://www.pandorapost.com/2021/07/romance-subgenres.html)
+Love
 
 #2 War 
 
@@ -10,9 +10,9 @@
 
 #6 Redemption
 
-#7 Friendship
+Friendship
 
-#8 Family
+Family
 
 #9 Death
 
@@ -24,7 +24,7 @@
 
 #13 Forgiveness
 
-#14 Race
+Race
 
 #15 Youth
 
@@ -38,9 +38,9 @@
 
 #20 Class and Community
 
-#21 Fate
+Fate
 
-#22 Courage
+Courage
 
 #23 Rebellion
 
@@ -126,9 +126,7 @@
 
 #64 Growing up
 
-#65 Nature 
 
-#66 Destiny
 
 #67 [Totalitarianism](https://www.pandorapost.com/2021/08/what-is-dystopian-fiction-examples-elements-themes-of-dystopian-literature.html)
 
@@ -199,3 +197,8 @@
 #100 Relationship
 
 #101 Hope
+
+
+Nature 
+
+Destiny

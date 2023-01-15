@@ -61,11 +61,11 @@ Speed 30 ft., fly 60 ft.
 STR	| DEX	| CON	 | INT	 | WIS	| CHA
 -------|---------|--------|---------|----------|-------
 8 (-1) | 17 (+3) | 13 (+1) | 15 (+2) | 12 (+1) | 20 (+5)
- 
 
 
 Skills Deception +9, Insight +5, Perception +5, Persuasion +9, Stealth +7
 Damage Resistances cold, fire, lightning, poison; bludgeoning, piercing, and slashing from nonmagical attacks
+Damage Immunities fire   
 Senses darkvision 60 ft., passive Perception 15
 Languages Abyssal, Common, Infernal, telepathy 60 ft.
 Challenge 			4 (1,100 XP)
@@ -128,6 +128,7 @@ Speed 30 ft., fly 60 ft.
  
 Skills Deception +9, Insight +5, Perception +5, Persuasion +9, Stealth +7
 Damage Resistances cold, fire, lightning, poison; bludgeoning, piercing, and slashing from nonmagical attacks
+Damage Immunities fire   
 Senses darkvision 60 ft., passive Perception 15
 Languages Abyssal, Common, Infernal, telepathy 60 ft.
 Challenge 			4 (1,100 XP)
@@ -174,6 +175,83 @@ The fiend magically enters the Ethereal Plane from the Material Plane, or vice v
 
 
 # Blitz'o
+
+
+Medium Fiend (Devil), Lawful Evil
+--
+ 
+Armor Class 20 (natural armor)   
+Hit Points 150 (20d8 + 60)   
+Speed 40 ft., fly 60 ft.   
+ 
+STR	| DEX	| CON	| INT	| WIS	| CHA
+--------|-------|-------|-------|-------|-----
+19 (+4) | 22 (+6) | 17 (+3) | 24 (+7) | 22 (+6) | 26 (+8)
+ 
+Saving Throws Dex +11, Con +8, Wis +11, Cha +13
+Skills Deception +13, Insight +11, Intimidation +13, Persuasion +13
+Damage Resistances cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered
+Damage Immunities fire, poison
+Condition Immunities charmed, exhaustion, frightened, poisoned
+Senses darkvision 120 ft., passive Perception 16
+Languages all, telepathy 120 ft.
+Challenge 			16 (15,000 XP)
+
+	Proficiency Bonus +5
+
+Legendary Resistance (3/Day).
+
+If Blitzo fails a saving throw, he can choose to succeed instead.
+Magic Resistance.
+
+Blitzo has advantage on saving throws against spells and other magical effects.
+
+Regeneration.
+
+Titivilus regains 10 hit points at the start of his turn. If he takes cold or radiant damage, this trait doesn't function at the start of his next turn. Titivilus dies only if he starts his turn with 0 hit points and doesn't regenerate.
+
+Ventriloquism.
+
+Whenever Titivilus speaks, he can choose a point within 60 feet of him; his voice emanates from that point.
+Actions
+
+Multiattack.
+
+Titivilus makes one Silver Sword attack, and he uses Frightful Word.
+
+Silver Sword.
+
+Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) force damage, or 9 (1d10 + 4) force damage if used with two hands, plus 16 (3d10) necrotic damage. If the target is a creature, its hit point maximum is reduced by an amount equal to half the necrotic damage taken.
+
+Frightful Word.
+
+Titivilus targets one creature he can see within 10 feet of him. The target must succeed on a DC 21 Wisdom saving throw or become [frightened](https://5e.tools/conditionsdiseases.html#frightened_phb) of him for 1 minute. While [frightened](https://5e.tools/conditionsdiseases.html#frightened_phb) in this way, the target must take the [Dash](https://5e.tools/actions.html#dash_phb) action and move away from Titivilus by the safest available route on each of its turns, unless there is nowhere to move, in which case it needn't take the [Dash](https://5e.tools/actions.html#dash_phb) action. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
+
+Spellcasting.
+
+Blitzo casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 21):
+
+    At will: [alter self](https://5e.tools/spells.html#alter%20self_phb), [major image](https://5e.tools/spells.html#major%20image_phb), [nondetection](https://5e.tools/spells.html#nondetection_phb), [sending](https://5e.tools/spells.html#sending_phb), [suggestion](https://5e.tools/spells.html#suggestion_phb)
+
+    3/day each: [mislead](https://5e.tools/spells.html#mislead_phb), [modify memory](https://5e.tools/spells.html#modify%20memory_phb)
+
+Teleport.
+
+Blitzo teleports, along with any equipment he is wearing or carrying, up to 120 feet to an unoccupied space he can see.
+Twisting Words.
+
+Titivilus targets one creature he can see within 60 feet of him. The target must succeed on a DC 21 Charisma saving throw or become [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) by Titivilus for 1 minute. The [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) target can repeat the saving throw if Titivilus deals any damage to it. A creature that succeeds on the saving throw is immune to Titivilus's Twisting Words for 24 hours.
+
+Legendary Actions
+Blitzo can take 3 legendary actions, choosing from the options below. Only one legendary action can be used at a time and only at the end of another creature's turn. Titivilus regains spent legendary actions at the start of its turn.
+
+    Corrupting Guidance. Blitzo uses Twisting Words. Alternatively, he targets one creature [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) by him that is within 60 feet of him; that [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) target must succeed on a DC 21 Charisma saving throw, or Titivilus decides how the target acts during its next turn.
+
+    Teleport. Blitzo uses Teleport.
+
+    Assault (Costs 2 Actions). Titivilus makes one Silver Sword attack, or he uses Frightful Word.
+
+
 
 
 ---

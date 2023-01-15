@@ -217,7 +217,7 @@ Destroyer of Life, the Fierce, the Clever, the White One, the Stubborn, the Stub
 [1](https://www.fantasynamegenerators.com/spanish-renaissance-names.php)
 [2](https://www.fantasynamegenerators.com/spanish-names.php)
 ```Ada
-Rodrigo Iñigo Beltrán Ramonet Graviel Juan Fernan Enrique Mariana Aularia Inés Blanca Ignacio Gonzalo Rafael Igon Juana Marian Aurelio Alfredo Ramon Ramona Eulario Paca Francisca Paco Francisco Antonio Leonor Juanes 
+Rodrigo Iñigo Beltrán Ramonet Graviel Juan Fernan Enrique Mariana Aularia Inés Blanca Ignacio Gonzalo Rafael Igon Juana Marian Aurelio Alfredo Ramon Ramona Eulario Paca Francisca Paco Francisco Antonio Leonor Juanes Juliana Ramono 
 ```
 ### Surnames
 ```Ada

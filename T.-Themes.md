@@ -1,4 +1,4 @@
-Love
+
 
 #2 War 
 
@@ -202,3 +202,5 @@ Courage
 Nature 
 
 Destiny
+
+Love

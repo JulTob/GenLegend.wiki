@@ -1,7 +1,7 @@
 
 
 
-# Kobold Commoner
+# [Kobold Commoner](https://5e.tools/bestiary.html#kobold%20commoner_tftyp)
 
 > Dragon Baby Carers:    
 > Dirgun [Friendship]    

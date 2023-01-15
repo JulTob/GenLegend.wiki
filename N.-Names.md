@@ -185,13 +185,17 @@ Brunhildr Kara Herja Rota Sanngrizr Sigrun Reginleif Séraphine Eif Saraphil Ser
 
 
 
+
+
+
+
 # Dragons / Dragonborns
 [1](https://www.fantasynamegenerators.com/dragon-names.php)
 [2](https://www.fantasynamegenerators.com/chinese-dragon-names.php)
 [3](https://www.fantasynamegenerators.com/japanese-dragon-names.php)
 [4](https://www.fantasynamegenerators.com/kobold-names.php)
 ```Ada
-Dirgun Celintess Xailan Diarrin Marvur cegu tureol zudonis vesa orress daldrat dikynth xorrad Dalong Tulong Yanglong Shanteng Heilong Zizui Goulong Laolong Gouteng Xinglong Anlong Laoshe Huanxiong Xuelian Heixin Shilong Mulong Pushe Senlong Boyan Duanlong Malong Dalong Huashen Yunshen Houshen Zhiya Niaolong Nailong Houlong Baishe Relong Heilong Yuanshen Jinlong Goulong Langlong Huanlong Duanlong Shugeng Heilian Feilian Laolong Heiteng Hongteng Yunlong Wufu Yinshe Chonglong Zhilong Yulong Julong Haiya Shubei Lulong Hanlong Xuanshe Haixin Qilong Dishe Yuteng Tianshe Xingteng Haolian Jinglong Panyan Wuxiong  Danglon Hudran Xurrr Fenglon Ange Heilong Hesh Heshuan Henia Dunlon Simotatu Totomitatu Kurasi Kiritatu Nuarozi Amoritatu Falkor Toothless Tiamat Lockheed Igneel Fin Fang Foom Ridley Goro Dirk Haku Glaurung Ancalagon Endriago Kozuki Daemon Kazul Draco Komodo Sisu Norbert Whedon Agumon Maleficent Smaug Ghidorah Fafnir Shenron Saphira Mushu Bowser Megatron Cthulhu Porunga Neceron Vermitrax Kaido Corlys Balerion Drogon Errol Faranth Firnen Icefyre Katla Meraxes Moon Thorn Eldrax Viserion Vhagar Festus Zog Dulcy Buraki Draco Bathesh Yuang Faongu Lanitua Kongotu Hung Dungan Gong Huarran Baxilia Sitece Longur Tido Fanlil Fangl Manlong Dangon Shenglon Tonloong Heronga Duan Merleng Amari Maxiong Bons Dithura Maheng Falorun Falond Tuang Frode Fury Drago Dracul Drake Wadjet Felong Fadron Xulong Among Tuange Honshu Xaten Feng Fatu Dangon Dulong Lao Falong Batan Bomon Drong Fanlong Rensen Banlon Shengan Iglo Yurran Bangol Durang Dranges Juma Fadirax Rengax Rente Drron Fenga Bangak Danshi Drodon Yurilo Cong Hung 
+Zudonis Orress Daldrat Dikynth xorrad Dalong Tulong Yanglong Shanteng Heilong Zizui Goulong Laolong Gouteng Xinglong Anlong Laoshe Huanxiong Xuelian Heixin Shilong Mulong Pushe Senlong Boyan Duanlong Malong Dalong Huashen Yunshen Houshen Zhiya Niaolong Nailong Houlong Baishe Relong Heilong Yuanshen Jinlong Goulong Langlong Huanlong Duanlong Shugeng Heilian Feilian Laolong Heiteng Hongteng Yunlong Wufu Yinshe Chonglong Zhilong Yulong Julong Haiya Shubei Lulong Hanlong Xuanshe Haixin Qilong Dishe Yuteng Tianshe Xingteng Haolian Jinglong Panyan Wuxiong  Danglon Hudran Xurrr Fenglon Ange Heilong Hesh Heshuan Henia Dunlon Simotatu Totomitatu Kurasi Kiritatu Nuarozi Amoritatu Falkor Toothless Tiamat Lockheed Igneel Fin Fang Foom Ridley Goro Dirk Haku Glaurung Ancalagon Endriago Kozuki Daemon Kazul Draco Komodo Sisu Norbert Whedon Agumon Maleficent Smaug Ghidorah Fafnir Shenron Saphira Mushu Bowser Megatron Cthulhu Porunga Neceron Vermitrax Kaido Corlys Balerion Drogon Errol Faranth Firnen Icefyre Katla Meraxes Moon Thorn Eldrax Viserion Vhagar Festus Zog Dulcy Buraki Draco Bathesh Yuang Faongu Lanitua Kongotu Hung Dungan Gong Huarran Baxilia Sitece Longur Tido Fanlil Fangl Manlong Dangon Shenglon Tonloong Heronga Duan Merleng Amari Maxiong Bons Dithura Maheng Falorun Falond Tuang Frode Fury Drago Dracul Drake Wadjet Felong Fadron Xulong Among Tuange Honshu Xaten Feng Fatu Dangon Dulong Lao Falong Batan Bomon Drong Fanlong Rensen Banlon Shengan Iglo Yurran Bangol Durang Dranges Juma Fadirax Rengax Rente Drron Fenga Bangak Danshi Drodon Yurilo Cong Hung Dirgun Celintess Xailan Diarrin Marvur Cegu Tureol Vesa
 ```
 ### Dragon Titles
 ```Ada

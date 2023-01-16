@@ -10,21 +10,15 @@
 
 #6 Redemption
 
-Friendship
-
-Family
-
 #9 Death
 
 #10 Prejudice
 
-#11 [Coming of age](https://www.pandorapost.com/2021/07/fantasy-subgenres.html)
+#11 Coming of age
 
 #12 Love and Marriage
 
 #13 Forgiveness
-
-Race
 
 #15 Youth
 
@@ -36,17 +30,11 @@ Race
 
 #19 Individual vs. society
 
-#20 Class and Community
-
-Fate
-
-Courage
+#20 Class and 
 
 #23 Rebellion
 
-#24 Humility
-
-#25 [Fear](https://www.pandorapost.com/2021/07/horror-subgenres.html)
+#25 Fear
 
 #26 Hate
 
@@ -66,10 +54,6 @@ Courage
 
 #34 Poverty
 
-#35 Sacrifice
-
-#36 Survival
-
 #37 Hypocrisy
 
 #38 Loss
@@ -84,7 +68,11 @@ Courage
 
 #43 Innocence
 
-#44 Woman and sex
+#44 Womanhood
+
+ sex
+
+Relationships
 
 #45 Madness
 
@@ -198,9 +186,28 @@ Courage
 
 #101 Hope
 
+Legacy
+
+Deaath
 
 Nature 
 
 Destiny
 
 Love
+
+Friendship
+
+Family
+
+Race
+
+Humility
+
+Fate
+
+Courage
+
+Sacrifice
+
+Community

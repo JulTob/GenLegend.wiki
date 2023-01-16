@@ -156,6 +156,39 @@ Ranged Weapon Attack: +5 to hit, range 30/120 ft., one target. Hit: 6 (1d6 + 3) 
 
 ***
 
+[Kovild Inventor](https://5e.tools/bestiary.html#kobold%20inventor_mpmm)
 
-			
+Toy Wardens
+> Zudonis [Humility]   
+> Orress [Sacrifice]   
+> Daldrat [Survival]   
+> Dikynth [Community]    
+
+[Tinkerer](https://5e.tools/bestiary.html#kobold%20tinkerer_dosi)
+
+Toy Makers/inventors
+> Xorrad
+> Houshen
+> Shanten 
+> Heilon
+
+[Flying Guardian](https://5e.tools/bestiary.html#winged%20kobold_mm)
+
+[Sield](https://5e.tools/bestiary.html#kobold%20dragonshield_mpmm)
+
+[Watcher](https://5e.tools/bestiary.html#kobold%20scale%20sorcerer_mpmm)
+
+The Baby Dragons
+> Dalong, Destroyer of Life    
+> Shugeng, the Fierce    
+> Xuelian, the Clever    
+> Zizui, the White Shadow    
+
+The Toddler Dragons
+> Xilong, the Stubborn    
+> Xulong, the Very Stubborn    
+> Tuling, the Bunny Killer
+> Yangling, the Dark 	
+
+		
 		

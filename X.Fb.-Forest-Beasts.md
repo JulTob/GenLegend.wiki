@@ -1,5 +1,33 @@
 # Habilities
 
+CR   | 🛡️ Armor Class |  💚 Hit Points | Exp  | P.B. 
+-----|----------------|----------------|------|------
+🦡0  | $10$           | $3(1D4+1)$     | 10Xp | +2
+🐰0  | $13$           | $15(2D10+4)$   | 10Xp | +2
+
+### Speed 
+- 🐰 50 ft
+- 🦡 20 ft, burrow 5ft 
+
+CR  | 🟥 STR | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA 
+----|--------|---------|---------|--------|---------|-------
+🦡0 | 4 (-3) | 11 (+0) | 12 (+1) | 2 (-4) | 12 (+1) | 5 (-3)
+🐰0 | 2 (-4) | 16 (+3) | 10 (+0) | 2 (-4) | 14 (+2) | 10 (+0)
+
+
+
+## Senses
+darkvision 30 ft.,
+
+### Skills
+- Perception +X 
+- Stealth +Y
+
+CR | X | Y
+----|---|---
+0   |+4 | +5
+1   |+4 | +6
+2   |+2 | +7
 
 
 
@@ -11,7 +39,8 @@ With the DM's permission, the [find familiar](https://5e.tools/spells.html#find%
 ### Keen Senses.
 Has advantage on Wisdom (Perception) checks that rely on hearing or sight.
 
-
+### Keen Smell.
+The badger has advantage on Wisdom (Perception) checks that rely on smell.
 
 ## ACTIONS
 
@@ -27,19 +56,12 @@ CR | X | Y
 4   |+7 | 35(12D4+5)
 5   |+8 | 42(15D4+5)
 
-
-
+# Bite.
+Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 1 piercing damage.
 
 # Skills
 
-Perception +X 
-Stealth +Y
 
-CR | X | Y
-----|---|---
-0   |+4 | +5
-1   |+4 | +6
-2   |+2 | +7
 
 # CREATURES
 
@@ -47,17 +69,9 @@ CR | Proficiency Bonus
 ---|-------------------
 0  | +2
 
-CR | 🛡️ Armor Class |  💚 Hit Points 
----|----------------|--------------------------
-0  | $13$          | $15(2D10+4)$
 
-CR  | 🟥 STR | 🟧 DEX | 🟨 CON  | 🟩 INT | 🟦 WIS  | 🟪 CHA 
-----|--------|--------|---------|-------|---------|-------
-🐰0 | 2 (-4) | 16 (+3)| 10 (+0) | 2 (-4)| 14 (+2) | 10 (+0)
 
-👞 Speed 
----------|
-🐰 50 ft |
+
 
 
 

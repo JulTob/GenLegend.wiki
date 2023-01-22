@@ -110,7 +110,7 @@ Make an Undead Monster by choosing from:
 
 💀  | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT | 🟦 WIS  | 🟪 CHA
 --- | ------- | ------- | ------- | ------ | ------- | ------
-1:4 | -1      | -1      | +0      | +8     | +2      | +4
+= | -1      | -1      | +0      | +8     | +2      | +4
 
 ♠️ Skills: Arcana +4
 

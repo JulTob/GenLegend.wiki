@@ -2,9 +2,9 @@
 # Elemental
 
 
-💀CR | 🛡️ Armor Class | 💚 Hit Points | 🏆XP | 👍🏼 ProBonus
----- | ---------------|---------------|-----|-------------
-0    | 15             | $5 (2d4)$     | 10  | $+2$
+💀CR | 🛡️ Armor Class | 💚 Hit Points           | 🏆XP | 👍🏼 ProBonus
+---- | ---------------|-------------------------|-----|-------------
+0    | 15             | $5 (2D4)$ - $7(3D4)     | 10  | $+2$
 
 
 # 👞 Speed: 
@@ -95,3 +95,8 @@ This section describes several new charms that chwingas living in Icewind Dale o
 - [Charm of the Ice Troll](https://5e.tools/rewards.html#charm%20of%20the%20ice%20troll_idrotf)
 - [Charm of the Snow Walker](https://5e.tools/rewards.html#charm%20of%20the%20snow%20walker_idrotf)
 - [Charm of the Traveler's Haven](https://5e.tools/rewards.html#charm%20of%20the%20traveler's%20haven_idrotf)
+
+Chwingas that live in Wildspace usually dwell on habitable moons and asteroids, though they occasionally stow away on spelljamming ships or ride around on space guppies. Using its Magical Gift ability, a chwinga astronaut can bestow one of the following charms in place of those described in the [chapter 7](https://5e.tools/book.html#DMG,7,other%20rewards,0).
+
+    [Charm of Air Bubbles](https://5e.tools/rewards.html#charm%20of%20air%20bubbles_bam)
+    [Charm of Instant Tools](https://5e.tools/rewards.html#charm%20of%20instant%20tools_bam)

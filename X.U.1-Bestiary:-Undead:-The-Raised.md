@@ -1,9 +1,59 @@
+___
+>## Crawling Claw / Stomping Foot
+>*Tiny undead, neutral evil*   
+> **Challenge** 0 (0 or 10 XP)    
+___
+> ## Skeleton
+>*Medium undead, lawful evil*     
+___
+
+💀CR | 🛡️ Armor Class     | 💚 Hit Points | 🏆XP | 👍🏼 ProBonus
+---- | -------------------|---------------|-----|-------------
+0    | 12                 | $2 (1d4)$     | 10  | $+2$
+
+###   👞 Speed: 
+> 0    
+> > 20 ft., climb 20 ft.
+
+💀 | 🟥 STR | 🟧 DEX | 🟨 CON | 🟩 INT | 🟦 WIS | 🟪 CHA 
+---|--------|--------|--------|-------|--------|--------
+0  |13 (+1) |14 (+2) |11 (+0) |5 (-3) |10 (+0) |4 (-3)
+
+### 🛡️ **Damage Immunities** 
+>0 
+> > poison
+
+### ⛑️ **Condition Immunities** 
+>0
+> > charmed, exhaustion, poisoned
+
+### 👁️ Senses: 
+>- blindsight 30 ft. (blind beyond this radius)
+
+>- passive Perception 10
+
+### 🇪🇺 Languages 
+> Understands Common, Can't Speak
+
+### ♠️ Skills 
+
+# ♦️ Habilities
+> ***Turn Immunity.*** The _**claw**_ and the ***foot*** is immune to effects that turn undead.  
+
+# ⚔️ Actions 
+
+> 💀 | 🗡️ Melee Weapon Attack | $+HIT$ | _Reach_ | $DMG$     | $Type$ | $Properties$
+> -- | ---------------------- | ------ | ------- | --------- | ------ | ------------
+> 0  | ***Claw***        | $+3$   | 5ft     | $3(1D4+1)$| bludgeoning or slashing | One target
+> 0  | ***Stomp***       | $+3$   | 5ft     | $3(1D4+1)$| bludgeoning | One target
+
+
 <h1>Skeleton</h1>
 <div class="description" bis_skin_checked="1"><p><em>Medium undead, lawful evil</em></p><p><strong>Armor Class</strong> 13 (armor scraps)</p><p><strong>Hit Points</strong> 13 (2d8 + 4)</p><p><strong>Speed</strong> 30 ft.</p>
 
-STR | DEX | CON | INT | WIS | CHA
--- | -- | -- | -- | -- | --
-10 (+0) | 14 (+2) | 15 (+2) | 6 (-2) | 8 (-1) | 5 (-3)
+💀 | 🟥 STR | 🟧 DEX | 🟨 CON | 🟩 INT | 🟦 WIS | 🟪 CHA 
+---|--------|--------|--------|-------|--------|--------
+0 | 10 (+0) | 14 (+2) | 15 (+2) | 6 (-2) | 8 (-1) | 5 (-3)
 
 <p><strong>Damage Vulnerabilities</strong> bludgeoning</p><p><strong>Damage Immunities</strong> poison</p><p><strong>Condition Immunities</strong> <em>exhaustion</em>, <em>poisoned</em></p><p><strong>Senses</strong> darkvision 60 ft., passive Perception 9</p><p><strong>Languages</strong> understands all languages it knew in life but can't speak</p><p><strong>Challenge</strong> 1/4 (50 XP)</p>
 <h3>Actions</h3>

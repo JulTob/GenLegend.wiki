@@ -1,17 +1,20 @@
 # Commoner
 
-CR | 🛡️ Armor Class | 💚 Hit Points
--- | -------------- | --------------
-0  | $10$           | $4 (1D8)$
+CR  | 🛡️ Armor Class  | 💚 Hit Points   | PB | Xp
+--- | --------------- | ----------------|----|-----
+0   | $10$            | $4 (1D8)$       |+2  | 10Xp
+1:8 | 12 (hide armor) | $11 (2d8 + 2)$  |    | 25Xp
+
 
 ### Speed
 30 ft    
 
 
 
-CR  | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA 
-----| ------- | ------- | ------- | ------- | ------ | --------
-👤0 | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0)
+CR    | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA 
+------| ------- | ------- | ------- | ------- | ------ | --------
+👤0   | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0)
+⚔️1:8 | 13 (+1) | 11 (+0) | 12 (+1) | 8 (-1)  | 11 (+0) | 8 (-1)
 
 ### Senses 
 passive Perception 10
@@ -20,37 +23,33 @@ passive Perception 10
 any one language (usually Common)
 
 
+### Habilities
 
-# Tribal Warrior
+#### Warrior
+> 1:8）  Pack Tactics. The warrior has advantage on an attack roll against a creature if at least one of the warrior's allies is within 5 feet of the creature and the ally isn't incapacitated.
+
+
+### Actions
+
+#### Commoners
+> 0） **Pitchfork.**  Melee Weapon Attack: $+X$ to hit, reach 5 ft., one target. Hit: $Y$ piercing damage.
+
+CR | $X$  | $Y$
+---|------|-----------
+0  | $+2$ | $3 (1D6)$
+
+### Warrior
+> **Spear**. Melee or Ranged Weapon Attack: $X$ to hit, reach 5 ft. or range 20/60 ft., one target. Hit: $Y$ piercing damage, or  piercing damage if used with two hands to make a melee attack.
+
+CR | $X$  | $Y$
+---|------|---------------
+0  | $+3$ | $4 (1d6 + 1)$
+
+[Commoner1](https://5e.tools/bestiary.html#barovian%20commoner_cos)
+
 
 Tribal Warrior
---|
-[ Guerrier tribal ]
-Medium humanoid (any race), any alignment
-Armor Class 12 (hide armor)
-Hit Points 11 (2d8 + 2)
-Speed 30 ft.
-STR
-13 (+1)
-DEX
-11 (+0)
-CON
-12 (+1)
-INT
-8 (-1)
-WIS
-11 (+0)
-CHA
-8 (-1)
-Senses passive Perception 10
-Languages any one language
-Challenge 1/8 (25 XP)
- 
-Pack Tactics. The warrior has advantage on an attack roll against a creature if at least one of the warrior's allies is within 5 feet of the creature and the ally isn't incapacitated.
-Actions
- 
-Spear. Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage, or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack.
-Tribal warriors live beyond civilization, most often subsisting on fishing and hunting. Each tribe acts in accordance with the wishes of its chief, who is the greatest or oldest warrior of the tribe or a tribe member blessed by the gods
+> Tribal warriors live beyond civilization, most often subsisting on fishing and hunting. Each tribe acts in accordance with the wishes of its chief, who is the greatest or oldest warrior of the tribe or a tribe member blessed by the gods
 
 
 

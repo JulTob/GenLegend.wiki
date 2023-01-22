@@ -19,6 +19,7 @@
 
 
 ### 👁️ Senses: 
+> Dark Vision 60ft      
 > 0 ) Passive Perception 13     
 > 1:4 ) Passive Perception 14    
 

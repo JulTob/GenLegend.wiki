@@ -4,13 +4,20 @@ ___
 > **Challenge** 0 (0 or 10 XP)    
 ___
 > ## [Skeleton](https://5e.tools/bestiary.html#skeleton_mm)
->*Medium undead, lawful evil*     
+>*Medium undead, lawful evil*      
+> 💀 | 1:4
 ___
 > ## [Zombie](https://5e.tools/bestiary.html#zombie_mm)
 >*Medium/Small undead, neutral evil*     
+> 💀 | 1:4   
 ___
 > ## [Gnoll Witherling](https://5e.tools/bestiary.html#gnoll%20witherling_mpmm)
->*Medium undead, Typicallychaotic evil*     
+>*Medium undead, Typicallychaotic evil*   
+> 💀 | 1:4  
+___
+> ## [Skelletal Alchemist](https://5e.tools/bestiary.html#skeletal%20alchemist_gos)
+>*Medium undead, Lawful Evil*     
+> 💀| 1:2
 ___
 
 
@@ -37,8 +44,8 @@ ___
 0   |13 (+1) |14 (+2) |11 (+0) |5 (-3) |10 (+0) |4 (-3)
 1:8 |8 (-1)  |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |3 (-4)
 1:4 |13 (+1) |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |5 (-3)
-1:4 |14 (+2) |8 (-1) |12 (+1) |5 (-3) |5 (-3) |5 (-3)|
-1:4 |10 (+0) |14 (+2) |15 (+2) |6 (-2) |8 (-1) |5 (-3)|
+1:4 |14 (+2) |8 (-1)  |12 (+1) |5 (-3) |5 (-3)  |5 (-3)|
+1:4 |10 (+0) |14 (+2) |15 (+2) |6 (-2) |8 (-1)  |5 (-3)|
 
 ### 🍀 **Saving Throws** 
 

@@ -86,6 +86,11 @@ Make an Elemental Monster by choosing from:
 * Languages: Aquan, Ignan, Terran
 
 
+## Experiments
+Make a monster a result of a Scientific Experiment by adding:
+* Type: Monstrosity 
+* Damage Type: Poison
+
 ## Undead
 Make an Undead Monster by choosing from:
 * Undead Nature. An undead doesn’t require air, food, drink, or sleep

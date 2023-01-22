@@ -27,6 +27,14 @@ CR    | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA
 0） any one language (usually Common)
 2） any two languages
 
+Saving Throws
+> Bard 2） Dex +4, Wis +3    
+
+Skills
+> Bard 2） Acrobatics +4, Perception +5, Performance +6    
+
+
+
 ### Habilities
 
 #### Warrior
@@ -51,7 +59,7 @@ CR | $X$  | $Y$
 
 
 ### Bard
-> 2） Multiattack. Shortsword. Shortbow. Cacophony (Recharge 4–6). Spellcasting. Bonus actions Taunt (2/Day).
+> 2） Multiattack. Shortsword. Shortbow. Cacophony (Recharge 4–6). Spellcasting. Bonus actions. Taunt (2/Day).
 
 
 
@@ -68,13 +76,7 @@ Tribal Warrior
 
 
 
-# Bard
-> 2）Saving Throws Dex +4, Wis +3    
-> 2）Skills Acrobatics +4, Perception +5, Performance +6    
 
-
-Challenge 2 (450 XP)     Proficiency Bonus +2
-Actions
 
 
 

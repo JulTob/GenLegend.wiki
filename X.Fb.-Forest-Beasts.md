@@ -1,23 +1,31 @@
 # Habilities
 
-CR   | 🛡️ Armor Class |  💚 Hit Points | Exp  | P.B. 
------|----------------|----------------|------|------
-🦡0  | $10$           | $3(1D4+1)$     | 10Xp | +2
-🐰0  | $13$           | $15(2D10+4)$   | 10Xp | +2
+💀CR | 🛡️ Armor Class |  💚 Hit Points | 🏆 Exp  | 👍🏼 P.B. 
+-----|----------------|----------------|--------|----------
+🦡0  | $10$           | $3(1D4+1)$     | 10Xp   | +2
+🐰0  | $13$           | $1(1D4-1)$     | 10Xp   | +2
+🐰🦄0 | $13$          | $15(2D10+4)$   | 10Xp   | +2
 
 ### Speed 
-- 🐰 50 ft
+- 🐰 20 ft, burrow 5ft
 - 🦡 20 ft, burrow 5ft 
+- 🐰🦄 50 ft
 
-CR  | 🟥 STR | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA 
-----|--------|---------|---------|--------|---------|-------
-🦡0 | 4 (-3) | 11 (+0) | 12 (+1) | 2 (-4) | 12 (+1) | 5 (-3)
-🐰0 | 2 (-4) | 16 (+3) | 10 (+0) | 2 (-4) | 14 (+2) | 10 (+0)
+CR   | 🟥 STR | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA 
+-----|--------|---------|---------|--------|---------|-------
+🦡0  | 4 (-3) | 11 (+0) | 12 (+1) | 2 (-4) | 12 (+1) | 5 (-3)
+🐰0  | 1 (-5) | 17 (+3) |  9 (-1) | 2 (-4) | 11 (+0) | 4 (-3)
+🐿️0  | 3 (-4) | 16 (+3) | 8 (-1)  | 2 (-4) | 12 (+1) | 3 (-4)
+🐰🦄0| 2 (-4) | 16 (+3) | 10 (+0) | 2 (-4) | 14 (+2) | 10 (+0)
 
 
 
 ## Senses
-darkvision 30 ft.,
+
+darkvision 30 ft.
+
+passive Perception 12
+
 
 ### Skills
 - Perception +X 
@@ -25,6 +33,7 @@ darkvision 30 ft.,
 
 CR | X | Y
 ----|---|---
+0   |+2 | +5
 0   |+4 | +5
 1   |+4 | +6
 2   |+2 | +7
@@ -41,6 +50,14 @@ Has advantage on Wisdom (Perception) checks that rely on hearing or sight.
 
 ### Keen Smell.
 The badger has advantage on Wisdom (Perception) checks that rely on smell.
+
+###  Keen Hearing.
+The weasel has advantage on Wisdom (Perception) checks that rely on hearing.
+
+
+###  Escape.
+The hare can take the Dash, Disengage, or Hide action as a bonus action on each of its turns.
+
 
 ## ACTIONS
 
@@ -79,3 +96,4 @@ CR | Proficiency Bonus
 # CR 0 
 [Badger](https://5e.tools/bestiary.html#badger_mm)
 [Almiraj](https://5e.tools/bestiary.html#almiraj_toa,scaled:27)
+[Weasel]

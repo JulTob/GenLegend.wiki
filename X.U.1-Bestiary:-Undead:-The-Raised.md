@@ -11,10 +11,6 @@ ___
 >*Medium/Small undead, neutral evil*     
 > 💀 | 1:4   
 ___
-> ## [Gnoll Witherling](https://5e.tools/bestiary.html#gnoll%20witherling_mpmm)
->*Medium undead, Typicallychaotic evil*   
-> 💀 | 1:4  
-___
 > ## [Skelletal Alchemist](https://5e.tools/bestiary.html#skeletal%20alchemist_gos)
 >*Medium undead, Lawful Evil*     
 > 💀| 1:2
@@ -28,7 +24,6 @@ ___
 0    | 12                | $2 (1D4)$     | 10  | $+2$
 1:8  | 9(armor scraps)  | $19(3D6+9)$   | 25  | $+2$
 1:4  | 8                | $22(3D8+9)$   | 50  | $+2$
-1:4  | 12               | $11(2D8+2)$   | 50  | $+2$
 1:4  | 13(armor scraps) | $13(2D8+4)$   | 50  | $+2$
 
 
@@ -44,7 +39,6 @@ ___
 0   |13 (+1) |14 (+2) |11 (+0) |5 (-3) |10 (+0) |4 (-3)
 1:8 |8 (-1)  |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |3 (-4)
 1:4 |13 (+1) |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |5 (-3)
-1:4 |14 (+2) |8 (-1)  |12 (+1) |5 (-3) |5 (-3)  |5 (-3)|
 1:4 |10 (+0) |14 (+2) |15 (+2) |6 (-2) |8 (-1)  |5 (-3)|
 
 ### 🍀 **Saving Throws** 
@@ -87,7 +81,6 @@ ___
 >***Undead Fortitude.*** If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead.  
 
 # ⚔️ Actions 
-> 1:4 | ***Multiattack.*** The witherling makes two Bite or Spiked Club attacks.  
 
 > 💀 | ⚔️ Melee Weapon Attack | $+HIT$ | _Reach_ | $DMG$ | $Type$ | $Properties$
 > -- | ---------------------- | ------ | ------- | ----- | ------ | ------------
@@ -96,7 +89,6 @@ ___
 > 1:4 | ***Javelin***     | $+1$ | 5ft | $2 (1D6 - 1)$ | Piercing |
 > 1:4 | ***Slam***        | $+3$ | 5ft | $4 (1D6 + 1)$ | bludgeoning |
 > 1:4 | ***Bite***        | $+4$ | 5ft | $4 (1D4 + 2)$ | necrotic | One target
-> 1:4 | ***Spiked Club*** | $+4$ | 5ft | $4 (1D4 + 2)$ | piercing | One target
 > 1:4 | ***Shortsword***  | $+4$ | 5ft | $5 (1D6 + 2)$ | piercing | One target
 
 > 💀  | 🏹 Ranged Weapon Attack | $+HIT$ | _Range_ | $DMG$ | $Type$ | $Properties$
@@ -108,8 +100,7 @@ ___
 > After the undead reduces a creature to 0 hit points with a melee attack on its turn, the undead moves up to half its speed and makes one Bite attack.  
 
 ### 🪓 Reactions
-***Vengeful Strike.*** 
-> In response to an ally being reduced to 0 hit points within 30 feet of the witherling, the witherling makes one Bite or Spiked Club attack.
+
 
 
 

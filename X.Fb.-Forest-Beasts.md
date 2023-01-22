@@ -49,7 +49,7 @@ CR | Proficiency Bonus
 
 CR | 🛡️ Armor Class |  💚 Hit Points 
 ---|----------------|--------------------------
-0  | $10-13$          | $1(1D4-1) - 15(2D10+4)$
+0  | $13$          | $15(2D10+4)$
 
 CR  | 🟥 STR | 🟧 DEX | 🟨 CON  | 🟩 INT | 🟦 WIS  | 🟪 CHA 
 ----|--------|--------|---------|-------|---------|-------
@@ -58,11 +58,10 @@ CR  | 🟥 STR | 🟧 DEX | 🟨 CON  | 🟩 INT | 🟦 WIS  | 🟪 CHA
 👞 Speed 
 ---------|
 🐰 50 ft |
-🐀 20 ft |
+
 
 
 
 # CR 0 
 
 [Almiraj](https://5e.tools/bestiary.html#almiraj_toa,scaled:27)
-[Awakened Rat](https://5e.tools/bestiary.html#awakened%20rat_wdh)

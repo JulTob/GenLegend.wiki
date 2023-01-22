@@ -1,10 +1,10 @@
 # Commoner
 
-CR  | 🛡️ Armor Class  | 💚 Hit Points   | PB | Xp
---- | --------------- | ----------------|----|-----
-0   | $10$            | $4 (1D8)$       |+2  | 10Xp
-1:8 | 12 (hide armor) | $11 (2d8 + 2)$  |    | 25Xp
-
+CR  | 🛡️ Armor Class   | 💚 Hit Points   | PB | Xp
+--- | ---------------- | ----------------|----|-----
+0   | $10$             | $4 (1D8)$       |+2  | 10Xp
+1:8 | 12 (hide armor)  | $11 (2d8 + 2)$  |    | 25Xp
+2🎸 | 15 (chain shirt) | $44 (8d8 + 8)$  |    |
 
 ### Speed
 30 ft    
@@ -14,14 +14,18 @@ CR  | 🛡️ Armor Class  | 💚 Hit Points   | PB | Xp
 CR    | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA 
 ------| ------- | ------- | ------- | ------- | ------ | --------
 👤0   | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0)
-⚔️1:8 | 13 (+1) | 11 (+0) | 12 (+1) | 8 (-1)  | 11 (+0) | 8 (-1)
+⚔️1:8 | 13 (+1) | 11 (+0) | 12 (+1) |  8 (-1) | 11 (+0) |  8 (-1)
+2🎸   | 11 (+0) | 14 (+2) | 12 (+1) | 10 (+0) | 13 (+1) | 14 (+2)
+
 
 ### Senses 
-passive Perception 10
+0） passive Perception 10    
+1）   
+2） Senses passive Perception 15
 
 ### Languages 
-any one language (usually Common)
-
+0） any one language (usually Common)
+2） any two languages
 
 ### Habilities
 
@@ -45,6 +49,16 @@ CR | $X$  | $Y$
 ---|------|---------------
 0  | $+3$ | $4 (1d6 + 1)$
 
+
+### Bard
+> 2） Multiattack. Shortsword. Shortbow. Cacophony (Recharge 4–6). Spellcasting. Bonus actions Taunt (2/Day).
+
+
+
+
+
+
+
 [Commoner1](https://5e.tools/bestiary.html#barovian%20commoner_cos)
 
 
@@ -55,38 +69,12 @@ Tribal Warrior
 
 
 # Bard
+> 2）Saving Throws Dex +4, Wis +3    
+> 2）Skills Acrobatics +4, Perception +5, Performance +6    
 
-Bard
---|
-[ Barde ]
-Medium Humanoid, Any Alignment
-Armor Class 15 (chain shirt)
-Hit Points 44 (8d8 + 8)
-Speed 30 ft.
-STR
-11 (+0)
-DEX
-14 (+2)
-CON
-12 (+1)
-INT
-10 (+0)
-WIS
-13 (+1)
-CHA
-14 (+2)
-Saving Throws Dex +4, Wis +3
-Skills Acrobatics +4, Perception +5, Performance +6
-Senses passive Perception 15
-Languages any two languages
+
 Challenge 2 (450 XP)     Proficiency Bonus +2
 Actions
-Multiattack.
-Shortsword.
-Shortbow.
-Cacophony (Recharge 4–6).
-Spellcasting.
-Bonus actions
-Taunt (2/Day).
+
 
 

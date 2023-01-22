@@ -9,12 +9,15 @@ CR | 🛡️ Armor Class | 💚 Hit Points
 
 
 
-STR | DEX | CON | INT | WIS | CHA
--- | -- | -- | -- | -- | --
-10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0)
+CR  | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA 
+----| ------- | ------- | ------- | ------- | ------ | --------
+👤0 | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0)
 
+### Senses 
+passive Perception 10
 
-
+### Languages 
+any one language (usually Common)
 
 
 

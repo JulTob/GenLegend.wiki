@@ -46,6 +46,12 @@ The minion can't be compelled to act in a way contrary to its master's instructi
 If a creature tries to read the minion's thoughts, that creature must succeed on an Intelligence saving throw with a DC equal to 10 + the minion's Intelligence modifier or be stunned for 1 minute. The stunned creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. 
 
 
+## _Chimeric Creation._
+
+The mutant creature has gills, iridescent scales, and the ability to breathe air and water.
+
+
+
 
 # Personalizing Monsters
 

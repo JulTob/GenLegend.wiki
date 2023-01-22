@@ -1,4 +1,4 @@
-# 🦇  Bats
+# 🍄  Fungi
 
 💀 Challenge | 🛡️ Armor Class     | 💚 Hit Points | 🏆 XP | 👍🏼 ProBonus
 -------------|--------------------|---------------|------|------------

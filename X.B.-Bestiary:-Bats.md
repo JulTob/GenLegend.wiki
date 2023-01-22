@@ -1,23 +1,40 @@
+# 🦇  Bats
 
-🦇  Bat| 	Tiny beast, unaligned 
--------|------------------------------
-🛡️ Armor Class|  	12
-💚 Hit Points| 	 	1 (1d4 - 1) 
-👞 Speed| 		5 ft., fly 30 ft. 
-🟥 STR| 		2 (-4)
-🟧 DEX| 		15 (+2) 
-🟨 CON| 		8 (-1) 
-🟩 INT| 		2 (-4) 
-🟦 WIS| 		12 (+1) 
-🟪 CHA| 		 4 (-3) 
-💀 Challenge| 	 	0 (10 XP)
-👁️ Senses| 		blindsight 60 ft., passive Perception 11 
-🇪🇺 Languages| 		—
-♠️ Skills| 		
-_**Echolocation**_| 		While it can't hear, the bat has no blindsight.
-_**Keen Hearing**_| 		The bat has advantage on Wisdom (Perception) checks that rely on hearing. 
-⚔️ Actions	| 	
-Bite| 		Melee Weapon Attaek: +0 to hit, reach 5 ft., one creature. Hit: 1 piercing damage. 
+💀 Challenge | 🛡️ Armor Class | 💚 Hit Points 
+-------------|----------------|---------------
+0            | 12             | $1 (1d4 - 1)$ 
+
+## 👞 Speed
+ - 5 ft., fly 30 ft. 
+
+CR | 🟥 STR | 🟧 DEX  | 🟨 CON | 🟩 INT | 🟦 WIS   | 🟪 CHA 
+---|--------|---------|--------|--------|---------|-------
+0  | 2 (-4) | 15 (+2) | 8 (-1) | 2 (-4) | 12 (+1) | 4 (-3) 
+
+
+
+# 👁️ Senses
+- blindsight 60 ft., passive Perception 11 
+
+# 🇪🇺 Languages
+—
+# ♠️ Skills
+
+# ♦️ Habilities 	
+_**Echolocation**_ 
+> While it can't hear, the bat has no blindsight.
+
+
+_**Keen Hearing**_ 
+> The bat has advantage on Wisdom (Perception) checks that rely on hearing. 
+
+# ⚔️ Actions
+_**Bite**_
+> Melee Weapon Attack: $+X$ to hit, reach 5 ft., one creature. Hit: $Y$ piercing damage. 
+
+CR | $X$ | $Y$
+---|-----|-----
+0  | +0  | 1
 
 
 

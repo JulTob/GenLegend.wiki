@@ -6,46 +6,93 @@ ___
 > ## Skeleton
 >*Medium undead, lawful evil*     
 ___
+> ## Zombie
+>*Medium/Small undead, neutral evil*     
+___
+> ## [Gnoll Witherling](https://5e.tools/bestiary.html#gnoll%20witherling_mpmm)
+>*Medium undead, Typicallychaotic evil*     
+___
 
-💀CR | 🛡️ Armor Class     | 💚 Hit Points | 🏆XP | 👍🏼 ProBonus
----- | -------------------|---------------|-----|-------------
-0    | 12                 | $2 (1d4)$     | 10  | $+2$
+
+
+
+💀CR | 🛡️ Armor Class    | 💚 Hit Points | 🏆XP | 👍🏼 ProBonus
+---- | ------------------|---------------|-----|-------------
+0    | 12                | $2 (1D4)$     | 10  | $+2$
+1:8  | 9(armor scraps)   | $19(3D6+9)$   | 25  | $+2$
+1:4  | 8                | $22(3D8+9)$   | 50  | $+2$
+1:4  | 12              | $11(2D8+2)$   | 50  | $+2$
+
 
 ###   👞 Speed: 
-> 0    
-> > 20 ft., climb 20 ft.
 
-💀 | 🟥 STR | 🟧 DEX | 🟨 CON | 🟩 INT | 🟦 WIS | 🟪 CHA 
----|--------|--------|--------|-------|--------|--------
-0  |13 (+1) |14 (+2) |11 (+0) |5 (-3) |10 (+0) |4 (-3)
+> 0 | 20 ft.
+> > climb 20 ft.    
+> 	
+> 1:8 | 30 ft.    
+
+💀  | 🟥 STR | 🟧 DEX | 🟨 CON | 🟩 INT | 🟦 WIS | 🟪 CHA 
+----|--------|--------|--------|-------|--------|--------
+0   |13 (+1) |14 (+2) |11 (+0) |5 (-3) |10 (+0) |4 (-3)
+1:8 |8 (-1)  |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |3 (-4)
+1:4 |13 (+1) |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |5 (-3)
+1:4 |14 (+2)|8 (-1)|12 (+1)|5 (-3)|5 (-3)|5 (-3)|
+
+### 🍀 **Saving Throws** 
 
 ### 🛡️ **Damage Immunities** 
 >0 
-> > poison
+> - poison
 
 ### ⛑️ **Condition Immunities** 
 >0
-> > charmed, exhaustion, poisoned
+>- charmed
+>- exhaustion
+>- poisoned
 
 ### 👁️ Senses: 
+> 0
 >- blindsight 30 ft. (blind beyond this radius)
-
+>- darkvision 60 ft
+>- passive Perception 7
+>- passive Perception 8
 >- passive Perception 10
 
+
 ### 🇪🇺 Languages 
-> Understands Common, Can't Speak
+> Understands Common, Can't Speak   
+> Understands all languages it spoke in life but can't speak    
 
 ### ♠️ Skills 
 
 # ♦️ Habilities
 > ***Turn Immunity.*** The _**claw**_ and the ***foot*** are immune to effects that turn undead.  
 
-# ⚔️ Actions 
+>***Unusual Nature.*** The undead doesn't require air, food, drink, or sleep.  
 
-> 💀 | 🗡️ Melee Weapon Attack | $+HIT$ | _Reach_ | $DMG$     | $Type$ | $Properties$
+>***Undead Fortitude.*** If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead.  
+
+# ⚔️ Actions 
+> 1:4 | ***Multiattack.*** The witherling makes two Bite or Spiked Club attacks.  
+
+> 💀 | ⚔️ Melee Weapon Attack | $+HIT$ | _Reach_ | $DMG$     | $Type$ | $Properties$
 > -- | ---------------------- | ------ | ------- | --------- | ------ | ------------
 > 0  | ***Claw***        | $+3$   | 5ft     | $3(1D4+1)$| bludgeoning or slashing | One target
-> 0  | ***Stomp***       | $+3$   | 5ft     | $3(1D4+1)$| bludgeoning | One target
+> 0  | ***Stomp***      | $+3$   | 5ft     | $3(1D4+1)$| bludgeoning | One target
+> 1:4 | ***Javelin***  | $+1$ | 5ft  | $2 (1D6 - 1)$ | Piercing |
+> 1:4 | ***Slam***    | $+3$ | 5ft  | $4 (1D6 + 1)$ | bludgeoning |
+> 1:4 | ***Bite***       | $+4$ | 5ft  | $4 (1D4 + 2)$ | necrotic | One target
+> 1:4 | ***Spiked Club***    | $+4$ | 5ft  | $4 (1D4 + 2)$ | piercing | One target
+
+### 🗡️ Bonus Actions
+***Rampage.*** After the undead reduces a creature to 0 hit points with a melee attack on its turn, the undead moves up to half its speed and makes one Bite attack.  
+
+>### 🪓 Reactions
+>***Vengeful Strike.*** In response to an ally being reduced to 0 hit points within 30 feet of the witherling, the witherling makes one Bite or Spiked Club attack.
+
+
+
+
 
 
 <h1>Skeleton</h1>

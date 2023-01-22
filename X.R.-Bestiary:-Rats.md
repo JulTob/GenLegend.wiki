@@ -1,3 +1,52 @@
+
+# Habilities
+
+### Keen Smell.
+Rats have advantage on Wisdom (Perception) checks that rely on smell.
+
+
+
+## ACTIONS
+
+### Bite.
+Melee Weapon Attack: +X to hit, reach 5 ft., one target. Hit: Y piercing damage.
+
+CR | X | Y 
+----|---|---
+0   |+0 | 1
+
+# Skills
+
+# CREATURES
+
+CR | Proficiency Bonus 
+---|-------------------
+0  | +2
+
+CR | 🛡️ Armor Class |  💚 Hit Points 
+---|----------------|--------------------------
+0  | $10$            | $1(1D4-1)$
+
+CR  | 🟥 STR | 🟧 DEX | 🟨 CON  | 🟩 INT   | 🟦 WIS  | 🟪 CHA 
+----|--------|--------|---------|---------|---------|-------
+0   | 2 (-4) | 11 (+0) | 9 (-1) | 10 (+0) | 10 (+0) | 4 (-3)
+
+ 
+CR | XP
+---|----
+0  | 10
+
+👞 Speed 
+---------|
+🐀 20 ft |
+
+
+
+# CR 0 
+
+[Awakened Rat](https://5e.tools/bestiary.html#awakened%20rat_wdh)
+
+
 RAT
 --|
 Tiny beast, unaligned

@@ -46,9 +46,7 @@ The minion can't be compelled to act in a way contrary to its master's instructi
 If a creature tries to read the minion's thoughts, that creature must succeed on an Intelligence saving throw with a DC equal to 10 + the minion's Intelligence modifier or be stunned for 1 minute. The stunned creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. 
 
 
-## _Chimeric Creation._
 
-The mutant creature has gills, iridescent scales, and the ability to breathe air and water.
 
 
 
@@ -71,12 +69,14 @@ Make an Angelic form of a monster by Adding from:
 - Angel Lions / Lionheads
 
 
-## Clockwork
+## Construct
 Make Mechanic monsters by adding:
-* Construct Nature. The monster doesn’t require air, food, drink, or sleep
+* ***Construct Nature:*** The construct doesn’t require air, food, drink, or sleep
 * Type: Construct
 * Damage Immunities poison, psychic
 * Condition Immunities: charmed, exhaustion, frightened, paralyzed, petrified, poisoned
+
+
 
 ## Elemental
 Make an Elemental Monster by choosing from:
@@ -90,6 +90,8 @@ Make an Elemental Monster by choosing from:
 Make a monster a result of a Scientific Experiment by adding:
 * Type: Monstrosity 
 * Damage Type: Poison
+* _Chimeric Creation:_ The mutant creature has gills, iridescent scales, and the ability to breathe air and water.
+
 
 ## Undead
 Make an Undead Monster by choosing from:

@@ -43,19 +43,25 @@ Skills
 
 ### Actions
 
-#### Commoners
-> 0） **Pitchfork.**  Melee Weapon Attack: $+X$ to hit, reach 5 ft., one target. Hit: $Y$ piercing damage.
+> 0） **Pitchfork.**  Melee Weapon Attack: $+X$ to hit, reach 5 ft., one target. Hit: $Y$ piercing damage.     
+
 
 CR | $X$  | $Y$
 ---|------|-----------
 0  | $+2$ | $3 (1D6)$
 
-### Warrior
-> **Spear**. Melee or Ranged Weapon Attack: $X$ to hit, reach 5 ft. or range 20/60 ft., one target. Hit: $Y$ piercing damage, or  piercing damage if used with two hands to make a melee attack.
+
+> 0) ***Club.*** Melee Weapon Attack: $X$ to hit, reach 5 ft., one target. Hit: $Y$ bludgeoning damage.
 
 CR | $X$  | $Y$
----|------|---------------
-0  | $+3$ | $4 (1d6 + 1)$
+---|------|-----------
+0  | $+2$ | $2 (1D4)$
+
+> **Spear**. Melee or Ranged Weapon Attack: $X$ to hit, reach 5 ft. or range 20/60 ft., one target. Hit: $Y$ piercing damage, or  piercing damage if used with two hands to make a melee attack.
+
+CR   | $X$   | $Y$
+---- | ----- | --------------
+1:4  | $+3$  | $4 (1d6 + 1)$
 
 
 ### Bard

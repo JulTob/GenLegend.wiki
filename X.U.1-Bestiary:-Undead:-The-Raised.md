@@ -38,7 +38,7 @@ ___
 ### ♠️ Skills 
 
 # ♦️ Habilities
-> ***Turn Immunity.*** The _**claw**_ and the ***foot*** is immune to effects that turn undead.  
+> ***Turn Immunity.*** The _**claw**_ and the ***foot*** are immune to effects that turn undead.  
 
 # ⚔️ Actions 
 

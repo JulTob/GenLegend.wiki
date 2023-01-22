@@ -1,13 +1,13 @@
-# Commoner
 
-CR  | 🛡️ Armor Class   | 💚 Hit Points   | PB | Xp
---- | ---------------- | ----------------|----|-----
-0   | $10$             | $4 (1D8)$       |+2  | 10Xp
-1:8 | 12 (hide armor)  | $11 (2d8 + 2)$  |    | 25Xp
-2🎸 | 15 (chain shirt) | $44 (8d8 + 8)$  |    |
 
-### Speed
-30 ft    
+💀CR  | 🛡️ Armor Class   | 💚 Hit Points   | PB | Xp
+----- | ---------------- | ----------------|----|-----
+0     | $10$             | $4 (1D8)$       |+2  | 10Xp
+1:8   | 12 (hide armor)  | $11 (2d8 + 2)$  |    | 25Xp
+2🎸   | 15 (chain shirt) | $44 (8d8 + 8)$  |    |
+
+### 👞 Speed
+> 30 ft    
 
 
 
@@ -19,13 +19,13 @@ CR    | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA
 
 
 ### Senses 
-0） passive Perception 10    
-1）   
-2） Senses passive Perception 15
+> 0） passive Perception 10    
+> 1）   
+> 2） Senses passive Perception 15
 
 ### Languages 
-0） any one language (usually Common)
-2） any two languages
+> 0） any one language (usually Common)
+> 2） any two languages
 
 Saving Throws
 > Bard 2） Dex +4, Wis +3    
@@ -67,6 +67,8 @@ CR | $X$  | $Y$
 
 
 
+# Commoner
+> _Medium Humanoid (Any Race), Any Alignment_
 [Commoner1](https://5e.tools/bestiary.html#barovian%20commoner_cos)
 
 

@@ -9,6 +9,7 @@
 ### Speed 
 - 🐰 20 ft, burrow 5ft
 - 🦡 20 ft, burrow 5ft 
+- 🐿️ 30ft
 - 🐰🦄 50 ft
 
 CR   | 🟥 STR | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA 
@@ -24,7 +25,8 @@ CR   | 🟥 STR | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA
 
 darkvision 30 ft.
 
-passive Perception 12
+0 ) passive Perception 12
+0 ) passive Perception 13
 
 
 ### Skills
@@ -34,6 +36,7 @@ passive Perception 12
 CR | X | Y
 ----|---|---
 0   |+2 | +5
+0   |+3 | +5
 0   |+4 | +5
 1   |+4 | +6
 2   |+2 | +7

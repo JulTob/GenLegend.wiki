@@ -3,10 +3,10 @@ ___
 >*Tiny undead, neutral evil*   
 > **Challenge** 0 (0 or 10 XP)    
 ___
-> ## Skeleton
+> ## [Skeleton](https://5e.tools/bestiary.html#skeleton_mm)
 >*Medium undead, lawful evil*     
 ___
-> ## Zombie
+> ## [Zombie](https://5e.tools/bestiary.html#zombie_mm)
 >*Medium/Small undead, neutral evil*     
 ___
 > ## [Gnoll Witherling](https://5e.tools/bestiary.html#gnoll%20witherling_mpmm)
@@ -19,9 +19,10 @@ ___
 💀CR | 🛡️ Armor Class    | 💚 Hit Points | 🏆XP | 👍🏼 ProBonus
 ---- | ------------------|---------------|-----|-------------
 0    | 12                | $2 (1D4)$     | 10  | $+2$
-1:8  | 9(armor scraps)   | $19(3D6+9)$   | 25  | $+2$
+1:8  | 9(armor scraps)  | $19(3D6+9)$   | 25  | $+2$
 1:4  | 8                | $22(3D8+9)$   | 50  | $+2$
-1:4  | 12              | $11(2D8+2)$   | 50  | $+2$
+1:4  | 12               | $11(2D8+2)$   | 50  | $+2$
+1:4  | 13(armor scraps) | $13(2D8+4)$   | 50  | $+2$
 
 
 ###   👞 Speed: 
@@ -36,9 +37,14 @@ ___
 0   |13 (+1) |14 (+2) |11 (+0) |5 (-3) |10 (+0) |4 (-3)
 1:8 |8 (-1)  |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |3 (-4)
 1:4 |13 (+1) |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |5 (-3)
-1:4 |14 (+2)|8 (-1)|12 (+1)|5 (-3)|5 (-3)|5 (-3)|
+1:4 |14 (+2) |8 (-1) |12 (+1) |5 (-3) |5 (-3) |5 (-3)|
+1:4 |10 (+0) |14 (+2) |15 (+2) |6 (-2) |8 (-1) |5 (-3)|
 
 ### 🍀 **Saving Throws** 
+
+### 🛟 **Damage Vulnerabilities** 
+> 1:4     
+> - bludgeoning
 
 ### 🛡️ **Damage Immunities** 
 >0 
@@ -56,6 +62,7 @@ ___
 >- darkvision 60 ft
 >- passive Perception 7
 >- passive Perception 8
+>- passive Perception 9
 >- passive Perception 10
 
 
@@ -75,14 +82,19 @@ ___
 # ⚔️ Actions 
 > 1:4 | ***Multiattack.*** The witherling makes two Bite or Spiked Club attacks.  
 
-> 💀 | ⚔️ Melee Weapon Attack | $+HIT$ | _Reach_ | $DMG$     | $Type$ | $Properties$
-> -- | ---------------------- | ------ | ------- | --------- | ------ | ------------
-> 0  | ***Claw***        | $+3$   | 5ft     | $3(1D4+1)$| bludgeoning or slashing | One target
-> 0  | ***Stomp***      | $+3$   | 5ft     | $3(1D4+1)$| bludgeoning | One target
-> 1:4 | ***Javelin***  | $+1$ | 5ft  | $2 (1D6 - 1)$ | Piercing |
-> 1:4 | ***Slam***    | $+3$ | 5ft  | $4 (1D6 + 1)$ | bludgeoning |
-> 1:4 | ***Bite***       | $+4$ | 5ft  | $4 (1D4 + 2)$ | necrotic | One target
-> 1:4 | ***Spiked Club***    | $+4$ | 5ft  | $4 (1D4 + 2)$ | piercing | One target
+> 💀 | ⚔️ Melee Weapon Attack | $+HIT$ | _Reach_ | $DMG$ | $Type$ | $Properties$
+> -- | ---------------------- | ------ | ------- | ----- | ------ | ------------
+> 0  | ***Claw***         | $+3$ | 5ft | $3(1D4+1)$| bludgeoning or slashing | One target
+> 0  | ***Stomp***        | $+3$ | 5ft | $3(1D4+1)$| bludgeoning | One target
+> 1:4 | ***Javelin***     | $+1$ | 5ft | $2 (1D6 - 1)$ | Piercing |
+> 1:4 | ***Slam***        | $+3$ | 5ft | $4 (1D6 + 1)$ | bludgeoning |
+> 1:4 | ***Bite***        | $+4$ | 5ft | $4 (1D4 + 2)$ | necrotic | One target
+> 1:4 | ***Spiked Club*** | $+4$ | 5ft | $4 (1D4 + 2)$ | piercing | One target
+> 1:4 | ***Shortsword***  | $+4$ | 5ft | $5 (1D6 + 2)$ | piercing | One target
+
+> 💀  | 🏹 Ranged Weapon Attack | $+HIT$ | _Range_ | $DMG$ | $Type$ | $Properties$
+> --- | ----------------------- | ------ | ------- | ----- | ------ | ------------
+> 1:4 | ***Shortbow*** | $+4$ | 80/320ft | $5(1D6+2)$| bludgeoning or slashing | One target
 
 ### 🗡️ Bonus Actions
 ***Rampage.*** 

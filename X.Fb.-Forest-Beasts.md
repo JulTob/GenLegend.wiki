@@ -77,5 +77,5 @@ CR | Proficiency Bonus
 
 
 # CR 0 
-
+[Badger](https://5e.tools/bestiary.html#badger_mm)
 [Almiraj](https://5e.tools/bestiary.html#almiraj_toa,scaled:27)

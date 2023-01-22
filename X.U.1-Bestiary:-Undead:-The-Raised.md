@@ -85,10 +85,12 @@ ___
 > 1:4 | ***Spiked Club***    | $+4$ | 5ft  | $4 (1D4 + 2)$ | piercing | One target
 
 ### 🗡️ Bonus Actions
-***Rampage.*** After the undead reduces a creature to 0 hit points with a melee attack on its turn, the undead moves up to half its speed and makes one Bite attack.  
+***Rampage.*** 
+> After the undead reduces a creature to 0 hit points with a melee attack on its turn, the undead moves up to half its speed and makes one Bite attack.  
 
->### 🪓 Reactions
->***Vengeful Strike.*** In response to an ally being reduced to 0 hit points within 30 feet of the witherling, the witherling makes one Bite or Spiked Club attack.
+### 🪓 Reactions
+***Vengeful Strike.*** 
+> In response to an ally being reduced to 0 hit points within 30 feet of the witherling, the witherling makes one Bite or Spiked Club attack.
 
 
 

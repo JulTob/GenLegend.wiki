@@ -24,7 +24,7 @@ CR    | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA
 > 2） Senses passive Perception 15
 
 ### Languages 
-> 0） any one language (usually Common)
+> 0） any one language (usually Common)    
 > 2） any two languages
 
 Saving Throws

@@ -65,8 +65,8 @@ CR   | $X$   | $Y$
 1:4  | $+3$  | $4 (1d6 + 1)$
 
 
-### Bard
-> 2） Multiattack. Shortsword. Shortbow. Cacophony (Recharge 4–6). Spellcasting. Bonus actions. Taunt (2/Day).
+
+> 2） Multiattack. Shortsword. Shortbow. Cacophony (Recharge 4–6). Spellcasting. Bonus actions. Taunt (2/Day). (Bard)
 
 
 

@@ -101,3 +101,22 @@ Make an Undead Monster by choosing from:
 * Damage Immunities: poison
 * Condition Immunities: exhaustion, poisoned
 * Senses: Darkvision 60ft
+
+
+
+# Monster Classes
+
+## Alchemist
+
+💀  | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT | 🟦 WIS  | 🟪 CHA
+--- | ------- | ------- | ------- | ------ | ------- | ------
+1:4 | -1      | -1      | +0      | +8     | +2      | +4
+
+♠️ Skills: Arcana +4
+
+⚔️ Actions:
+> ***Multiattack.*** The skeletal alchemist makes two Lob Acid attacks.     
+> ***Lob Acid.*** Ranged Weapon Attack: +3 to hit, range 30/120 ft., one target. Hit: 10 (2d8 + 1) acid damage.     
+
+
+

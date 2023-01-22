@@ -9,11 +9,16 @@ ___
 ___
 > ## [Zombie](https://5e.tools/bestiary.html#zombie_mm)
 >*Medium/Small undead, neutral evil*     
-> 💀 | 1:4   
+> 💀 | 1:4, 
+[1](https://5e.tools/bestiary.html#strahd%20zombie_cos) 
 ___
 > ## [Skelletal Alchemist](https://5e.tools/bestiary.html#skeletal%20alchemist_gos)
 >*Medium undead, Lawful Evil*     
 > 💀| 1:2
+___
+>## [Ghoul](https://5e.tools/bestiary.html#ghoul_mm)
+>*Medium undead, chaotic evil*
+> 💀| 1
 ___
 
 
@@ -25,6 +30,7 @@ ___
 1:8  | 9(armor scraps)  | $19(3D6+9)$   | 25  | $+2$
 1:4  | 8                | $22(3D8+9)$   | 50  | $+2$
 1:4  | 13(armor scraps) | $13(2D8+4)$   | 50  | $+2$
+1    | 12               | $22 (5d8)$    | 200 | $+2$
 
 
 ###   👞 Speed: 
@@ -40,6 +46,7 @@ ___
 1:8 |8 (-1)  |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |3 (-4)
 1:4 |13 (+1) |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |5 (-3)
 1:4 |10 (+0) |14 (+2) |15 (+2) |6 (-2) |8 (-1)  |5 (-3)|
+1 |13 (+1)|15 (+2)|10 (+0)|7 (-2)|10 (+0)|6 (-2)|
 
 ### 🍀 **Saving Throws** 
 
@@ -70,6 +77,7 @@ ___
 ### 🇪🇺 Languages 
 > Understands Common, Can't Speak   
 > Understands all languages it spoke in life but can't speak    
+> 1 - Common 
 
 ### ♠️ Skills 
 
@@ -90,6 +98,12 @@ ___
 > 1:4 | ***Slam***        | $+3$ | 5ft | $4 (1D6 + 1)$ | bludgeoning |
 > 1:4 | ***Bite***        | $+4$ | 5ft | $4 (1D4 + 2)$ | necrotic | One target
 > 1:4 | ***Shortsword***  | $+4$ | 5ft | $5 (1D6 + 2)$ | piercing | One target
+> 1 | ***Bite***        | $+2$ | 5ft | $9 (2D6 + 2)$ | piercing | One creature
+> 1 | ***Claws***       | $+4$ | 5ft | $7 (2D4 + 2)$| slashing | One target. Paralyzing.
+
+
+***Paralyzing*** If the target is a creature other than an elf or undead, it must succeed on a DC 10 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
+
 
 > 💀  | 🏹 Ranged Weapon Attack | $+HIT$ | _Range_ | $DMG$ | $Type$ | $Properties$
 > --- | ----------------------- | ------ | ------- | ----- | ------ | ------------

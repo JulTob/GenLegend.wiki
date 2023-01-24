@@ -6,17 +6,17 @@ ___
 > ## [Skeleton](https://5e.tools/bestiary.html#skeleton_mm)
 >*Medium undead, lawful evil*      
 > 💀 | 1:4
-[2](https://5e.tools/bestiary.html#minotaur%20skeleton_mm)
-[2](https://5e.tools/bestiary.html#ogre%20skeleton_tftyp)
+> - [Minotaur](https://5e.tools/bestiary.html#minotaur%20skeleton_mm)
+> - [Ogre](https://5e.tools/bestiary.html#ogre%20skeleton_tftyp)
+> - [Dinosaur](https://5e.tools/bestiary.html#dinosaur%20skeleton_jttrc)
+>*Medium undead, Unaligned*     
+> 💀| 2
 ___
 > ## [Zombie](https://5e.tools/bestiary.html#zombie_mm)
 >*Medium/Small undead, neutral evil*     
 > 💀 | 1:4, 
 [1](https://5e.tools/bestiary.html#strahd%20zombie_cos) 
-___
-> ## [Skelletal Alchemist](https://5e.tools/bestiary.html#skeletal%20alchemist_gos)
->*Medium undead, Lawful Evil*     
-> 💀| 1:2
+[Ogre](https://5e.tools/bestiary.html#ogre%20zombie_mm)
 ___
 >## [Ghoul](https://5e.tools/bestiary.html#ghoul_mm)
 >*Medium undead, chaotic evil*
@@ -29,6 +29,9 @@ ___
 
 
 
+
+
+
 💀CR | 🛡️ Armor Class    | 💚 Hit Points | 🏆XP | 👍🏼 ProBonus
 ---- | ------------------|---------------|-----|-------------
 0    | 12                | $2 (1D4)$     | 10  | $+2$
@@ -37,9 +40,10 @@ ___
 1:4  | 13(armor scraps) | $13(2D8+4)$   | 50  | $+2$
 1    | 12               | $22 (5d8)$    | 200 | $+2$
 2    | 13              | $36 (8D8)     | 450  | $+2$
+2  | 13(Natural Armor) | $51(6d10+18)$ | 450  | $+2$
 2  | 12 (Natural Armor)| $67(9d10+18)$ | 450  | $+2$
 2  | 11 (hide armor) | $59 (7d10 + 21)$ | 450 | $+2$
-
+2  | 8              | $85(9D10+36)$    | 450 | $+2$
 
 
 ###   👞 Speed: 
@@ -53,17 +57,18 @@ ___
 
 
 
-💀  | 🟥 STR | 🟧 DEX | 🟨 CON | 🟩 INT | 🟦 WIS | 🟪 CHA 
-----|--------|--------|--------|-------|--------|--------
-0   |13 (+1) |14 (+2) |11 (+0) |5 (-3) |10 (+0) |4 (-3)
-1:8 |8 (-1)  |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |3 (-4)
-1:4 |13 (+1) |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |5 (-3)
-1:4 |10 (+0) |14 (+2) |15 (+2) |6 (-2) |8 (-1)  |5 (-3)
-1   |13 (+1) |15 (+2) |10 (+0) |7 (-2) |10 (+0) |6 (-2)
-2   |16 (+3) |17 (+3) |10 (+0) |11 (+0)|10 (+0) |8 (-1)
-2   |18 (+4) |11 (+0) |15 (+2) |6 (-2) |8 (-1)  |5 (-3)|
-2   |19 (+4) |8 (-1)  |16 (+3) |5 (-3) |7 (-2)  |7 (-2)|
-
+💀  | 🟥 STR | 🟧 DEX | 🟨 CON | 🟩 INT | 🟦 WIS | 🟪 CHA | Monster
+----|--------|--------|--------|-------|--------|---------|--------
+0   |13 (+1) |14 (+2) |11 (+0) |5 (-3) |10 (+0) |4 (-3) | Hand
+1:8 |8 (-1)  |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |3 (-4) | Small Zombie
+1:4 |13 (+1) |6 (-2)  |16 (+3) |3 (-4) |6 (-2)  |5 (-3) | Zombie
+1:4 |10 (+0) |14 (+2) |15 (+2) |6 (-2) |8 (-1)  |5 (-3) | Skelleton
+1   |13 (+1) |15 (+2) |10 (+0) |7 (-2) |10 (+0) |6 (-2) | Ghoul
+2   |19 (+4) |13 (+1)|17 (+3)|2 (-4)|12 (+1)|5 (-3)| Animal/Dino Skelleton
+2   |16 (+3) |17 (+3) |10 (+0) |11 (+0)|10 (+0) |8 (-1) |
+2   |18 (+4) |11 (+0) |15 (+2) |6 (-2) |8 (-1)  |5 (-3) |
+2   |19 (+4) |8 (-1)  |16 (+3) |5 (-3) |7 (-2)  |7 (-2) |
+2   |19 (+4) |6 (-2) |18 (+4) |3 (-4) |6 (-2) |5 (-3)| Ogre Zombie
 
 ### 🍀 **Saving Throws** 
 
@@ -104,15 +109,20 @@ ___
 ### ♠️ Skills 
 
 # ♦️ Habilities
-> ***Turn Immunity.*** The _**claw**_ and the ***foot*** are immune to effects that turn undead.  
+### Turn Immunity.
+> The _**claw**_ and the ***foot*** are immune to effects that turn undead.  
 
->***Unusual Nature.*** The undead doesn't require air, food, drink, or sleep.  
+### Unusual Nature
+> The undead doesn't require air, food, drink, or sleep.  
 
->***Undead Fortitude.*** If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead.  
+### Undead Fortitude
+> If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead.  
 
-***Stench.*** Any creature that starts its turn within 5 feet of the ghast must succeed on a DC 10 Constitution saving throw or be [poisoned](https://5e.tools/conditionsdiseases.html#poisoned_phb) until the start of its next turn. On a successful saving throw, the creature is immune to the ghast's Stench for 24 hours.
+### Stench
+> Any creature that starts its turn within 5 feet of the ghast must succeed on a DC 10 Constitution saving throw or be [poisoned](https://5e.tools/conditionsdiseases.html#poisoned_phb) until the start of its next turn. On a successful saving throw, the creature is immune to the ghast's Stench for 24 hours.
 
-***Turn Defiance.*** The ghast and any ghouls within 30 feet of it have advantage on saving throws against effects that turn undead.
+### Turn Defiance
+> The ghast and any ghouls within 30 feet of it have advantage on saving throws against effects that turn undead.
 
 
 # ⚔️ Actions 
@@ -132,13 +142,17 @@ ___
 > 2 | ***Greataxe***   | $+6$ | 5ft | $17 (2d12 + 4)$| slashing 
 > 2 | ***Gore***      | $+6$ | 5ft | $13 (2d8 + 4)$ | piercing | One Target 
 > 2 | ***Greatclub*** | $+6$ | 5ft | $13 (2d8 + 4)$ | bludgeoning |
-> 2 | ***Javelin***  | $+6$ | 5ft | $11(2D6 + 4)$ | bludgeoning | One Target
+> 2 | ***Javelin***  | $+6$ | 5ft | $11(2D6+4)$   | bludgeoning | One Target
+> 2 | ***Bite***      | $+6$ | 5ft | $15(2D10+4)$ | piercing  | One Target
+> 2 | ***Claw***      | $+6$ | 5ft | $8(2D8+4)$  | slashing | One Target
+> 2 |  Morningstar   | $+6$ | 5ft | $3(2d8+4)$ | bludgeoning | One target
 
 
+### Multiattack
+> The zombie makes three attacks: one with its bite and two with its claws.
 
-***Multiattack.*** The zombie makes three attacks: one with its bite and two with its claws.
-
-***Paralyzing*** If the target is a creature other than an elf or undead, it must succeed on a DC 10 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
+### Paralyzing
+> If the target is a creature other than an elf or undead, it must succeed on a DC 10 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
 
 
 > 💀  | 🏹 Ranged Weapon Attack | $+HIT$ | _Range_ | $DMG$ | $Type$ | $Properties$
@@ -149,11 +163,11 @@ ___
 
 
 
-### 🗡️ Bonus Actions
-***Rampage.*** 
+# 🗡️ Bonus Actions
+### Rampage
 > After the undead reduces a creature to 0 hit points with a melee attack on its turn, the undead moves up to half its speed and makes one Bite attack.  
 
-### 🪓 Reactions
+# 🪓 Reactions
 
 
 

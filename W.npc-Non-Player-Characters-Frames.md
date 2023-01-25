@@ -43,9 +43,18 @@ Blue Brown Green Red Yellow Pink Gray
 ```Ada
  Friendly, manners, tranquillity, nervous, masculine, feminine, benevolent
 ```
+- ### Quircks
+```Ada
+- Collects Momento Mori
+```
+- ### Flaws
+> - Cannot Tolerate rough living conditions
+
 
 # Plot Hooks
 > - He is being constantly psychologically tortured by a crazed leprechaun.
+> - She is the host of a terrible and deadly sickness.
+
 
 # Speech
 > - Strong R

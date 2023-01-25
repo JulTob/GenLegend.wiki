@@ -22,7 +22,18 @@ Diplomat Comerciant
 Blue Brown Green Red Yellow Pink Gray 
 ```
 - ### Hairstyle and colour
-- ### Physique (Build, Height, vibe)  
+- ### Physique 
+> Build, Height, vibe, remarkable characteristics
+```Ada
+Fat Muscular Round-Face Fit Slim Athletic Thin Angular 
+```
+
+
+
+
+
+***
+
 
 ## Personality Traits
 - ### Theme
@@ -41,7 +52,7 @@ Blue Brown Green Red Yellow Pink Gray
 > 
 - ### Rapport
 ```Ada
- Friendly, manners, tranquillity, nervous, masculine, feminine, benevolent
+ Friendly manners tranquillity nervous masculine feminine benevolent Diplomatic Brash Tense Introverted Comunicative Listener
 ```
 - ### Quircks
 ```Ada
@@ -54,7 +65,7 @@ Blue Brown Green Red Yellow Pink Gray
 # Plot Hooks
 > - He is being constantly psychologically tortured by a crazed leprechaun.
 > - She is the host of a terrible and deadly sickness.
-
+> - She is actually a green dragon.
 
 # Speech
 > - Strong R
@@ -63,6 +74,15 @@ Blue Brown Green Red Yellow Pink Gray
 > - Silent S
 > - French R
 
+
+
+
+
+
+
+
+
+***
 
 
 # NPCs Frames

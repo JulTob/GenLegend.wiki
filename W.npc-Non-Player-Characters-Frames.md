@@ -3,10 +3,24 @@
 ## Description
 - ### Name
 - ### Age
+- ### Gender
+```Ada
+ Male Female None Fluid Selective Kid Pre-gender Social-specific
+```
 - ### Species
+```Ada
+Human Elf Ork Halfling Tiefling, 
+```
 - ### Class/Work
-- ### Skin colour
+```Ada
+Diplomat Comerciant 
+```
+- ### Skin 
+> Colour, Texture, Scars, Freckles
 - ### Eye Colour
+```Ada
+Blue Brown Green Red Yellow Pink Gray 
+```
 - ### Hairstyle and colour
 - ### Physique (Build, Height, vibe)  
 
@@ -14,14 +28,32 @@
 - ### Theme
 - ### Faith
 - ### Priorities
-- ### Attention 
-> Obsessive, Perfectionist, Relaxed, Passive, Lazy, Procrastinator
+
+- ### Task Management 
+```Ada
+ Obsessive, Perfectionist, Relaxed, Passive, Lazy, Procrastinator, risker, 
+```
 - ### Relationships
-> Family, Lovelife, Workmates, Leadership, Fraternity, Parentship,  
+```Ada
+ Family, Lovelife, Workmates, Leadership, Fraternity, Parentship, Ingroup, Outgroup
+```
 - ### Philosophy
 > 
 - ### Rapport
-> Friendly, manners, tranquillity, nervous, masculine, feminine, 
+```Ada
+ Friendly, manners, tranquillity, nervous, masculine, feminine, benevolent
+```
+
+# Plot Hooks
+> - He is being constantly psychologically tortured by a crazed leprechaun.
+
+# Speech
+> - Strong R
+> - Long S
+> - Nasal
+> - Silent S
+> - French R
+
 
 
 # NPCs Frames

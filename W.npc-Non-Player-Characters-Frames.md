@@ -1,7 +1,7 @@
 # NPC Design
 
 ## Description
-- ### Name
+- ### [Name](https://github.com/JulTob/D-D/wiki/N.-Names#names)
 - ### Age
 - ### Gender
 ```Ada

@@ -1,3 +1,29 @@
+# NPC Design
+
+## Description
+- ### Name
+- ### Age
+- ### Species
+- ### Class/Work
+- ### Skin colour
+- ### Eye Colour
+- ### Hairstyle and colour
+- ### Physique (Build, Height, vibe)  
+
+## Personality Traits
+- ### Theme
+- ### Faith
+- ### Priorities
+- ### Attention 
+> Obsessive, Perfectionist, Relaxed, Passive, Lazy, Procrastinator
+- ### Relationships
+> Family, Lovelife, Workmates, Leadership, Fraternity, Parentship,  
+- ### Philosophy
+> 
+- ### Rapport
+> Friendly, manners, tranquillity, nervous, masculine, feminine, 
+
+
 # NPCs Frames
 [Generator](https://www.aidedd.org/dnd-builder/index.php?l=1)
 
@@ -5,7 +31,7 @@
 NPC: A dangerous mob guy you don’t wanna cross. If you do his son gets revenge on you.
 
 ## The Dark Knight
-NPC: A paladin that takes a vigilante role over the corruption of the guards. He uses rogue techniques but inspires a huge following and hope in the common folk.
+NPC: A paladin that takes a vigilante role over the corruption of the guards. He uses rogue techniques but inspires a vast following and hope in the common folk.
 
 ## Monster Inc
 Sully & Mike
@@ -17,7 +43,7 @@ Leonidas
 Edward Cullen
 
 # Gran Torino
-Walt: : Grouchy old racist haunted by his Korean War history but whose heart is gradually melted by the plight of his put-upon Hmong neighbors.
+Walt : Grouchy old racist haunted by his Korean War history but whose heart is gradually melted by the plight of his put-upon Hmong neighbors.
 > “Ever notice how you come across somebody once in a while you shouldn’t have f–ked with? That’s me.”
 
 # Hellboy
@@ -109,7 +135,7 @@ Part camp Disney villain, part Keith Richards, the mincing, drunken buccaneer in
 # BRIAN COHEN (LIFE OF BRIAN)
 
 
-# The Little Prince
+##  The Little Prince
 
 
 

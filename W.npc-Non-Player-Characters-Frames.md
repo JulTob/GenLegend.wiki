@@ -3,6 +3,79 @@
 ## Description
 - ### [Name](https://github.com/JulTob/D-D/wiki/N.-Names#names)
 - ### Age
+> Warforged (Robots): ``0-∞``
+
+> Grungs: ``1-50``
+
+> Aarakocra: `3-30`
+
+> Kobolds: ``6-120``
+
+> Goblins: ``8-60``
+
+> Fishfolk: `10-80`
+
+> Orc: ``12-50``
+
+> Kenku: `12-60`
+
+> Lizardfolk: ``14-60``
+
+> Dragonborn: `15-80`
+
+> Tortles: `15-50`
+
+> Shifters: ``15-70``
+
+> Bugbears: ``16-80``
+
+> Minotaur: ``18-40``
+
+> Aven: ``18-80``
+
+> Humans: `18-100` 
+
+> Changeling `18-100`
+
+> Fae (Fairy, Satyrs, Centaurs) `18-100`
+
+> Goliath `18-100`
+
+> Gith `18-100`
+
+> Harengon `18-100`
+
+> Hobgoblins `18-100`
+
+> YuanTi ``18-100``
+
+> Genashi `18-120`
+
+> Tiefling `18-160`
+
+> Aasimar `18-160`
+
+> Tritons `18-200`
+
+
+> Halfling `20-250`
+
+> Firbolg `30-500`
+
+> Gnomes `40-500`
+
+> Dwarves `50-350`
+
+> Elves `100-750`
+
+> Undead (Dhampirs Hexbloods Reborns): ``X-∞``
+
+
+
+
+
+
+
 - ### Gender
 ```Ada
  Male Female None Fluid Selective Kid Pre-gender Social-specific

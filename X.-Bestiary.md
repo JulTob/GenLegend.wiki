@@ -4,6 +4,17 @@
 
 [Library Of Monsters](https://www.aidedd.org/dnd-filters/monsters.php )
 
+# Monster design
+> - ### Ability Score
+> - ### Size
+> - ### Speed
+> - ### Languages
+> - ### Racial Habilities
+> - ### Class Proficiencies
+> - ### Weapon Attacks
+
+
+
 # SENSES
 The Senses entry notes a creature's passive Wisdom (Perception) score, as well as any special senses the creature might have, such as the following senses.
 ### Blindsight. 

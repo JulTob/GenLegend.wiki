@@ -78,7 +78,7 @@ The most important thing to remember about being a good DM is that the rules are
 
 
 
-
+***
 
 # DM Tips
 
@@ -147,6 +147,21 @@ The adventure has no prescribed outcome. You can alter any encounter to make it 
 ## _Keep a notepad and some graph paper handy._
  Use the notepad to keep track of details such as the characters' marching order. Graph paper will be helpful if you need to draw a quick map for your players.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ***
 
 # Improvising Ability Checks
@@ -154,16 +169,30 @@ The adventure has no prescribed outcome. You can alter any encounter to make it 
 Ability checks only come into play if there's a genuine chance of succeeding or failing at the task. 
 
 ## How Hard Is It? 
+
 ### DC 10 (Easy). 
 An easy task requires a minimal level of competence or a modicum of luck to accomplish.
+
 ### DC 15 (Moderate). 
 A moderate task requires a higher level of competence to accomplish. A character with natural aptitude and specialized training can accomplish a moderate task more often than not.
+
 ### DC 20 (Hard). 
 Hard tasks include things beyond the capabilities of most people without aid or exceptional ability. Even with aptitude and training, a character needs some amount of luck or a lot of specialized training to pull off a hard task.
 
 
 [![Multiclass Video](https://img.youtube.com/vi/sig8X_kojco/maxresdefault.jpg)](https://youtu.be/sig8X_kojco)
 
+
+
+
+
+
+
+
+
+
+
+*** 
 
 # 🧭 Theme ✵
 Find a Theme. When you are lost, "the theme" is your compass 
@@ -175,6 +204,12 @@ Find a Theme. When you are lost, "the theme" is your compass
 
 [![Multiclass Video](https://img.youtube.com/vi/rlLzr53_wv4/maxresdefault.jpg)](https://youtu.be/rlLzr53_wv4)
 
+
+
+
+
+
+***
 
 # Alignment
 

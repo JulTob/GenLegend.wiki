@@ -4,7 +4,7 @@ src="https://phantom-marca.unidadeditorial.es/77297141080be2ac9a805c01eeb2a9a8/r
 alt="Warlock" 
 width= 300
 align="char">](https://youtu.be/VIA7VNIer-o)
-> *Undying Warlock Of The Tome*
+> *An Undying Warlock with Pact Of The Tome*
 
 
 ***

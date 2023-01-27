@@ -86,12 +86,14 @@ Once the stone has canceled 50 levels of spells, it burns out and turns dull gra
 ***
 # Mastery 
 > Legendary
+
 Your proficiency bonus increases by 1 while this pale green prism orbits your head.
 
 ***
 
 # Regeneration
 > Legendary
+
 You regain 15 hit points at the end of each hour this pearly white spindle orbits your head, provided that you have at least 1 hit point.
 
 

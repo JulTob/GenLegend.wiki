@@ -25,6 +25,9 @@ align="right">
 
 # Barbarian
 
+[![Multiclass Video](https://img.youtube.com/vi/TRUuhZxWxEk/maxresdefault.jpg)](https://youtu.be/TRUuhZxWxEk)
+
+
 > For some, their rage springs from a communion with fierce animal spirits. Others draw from a roiling reservoir of anger at a world full of pain. For every barbarian, rage is a power that fuels not just a battle frenzy but also uncanny reflexes, resilience, and feats of strength.
 
 <p><em>You must have a Strength score of 13 or higher in order to multiclass in or out of this class.</em></p>

@@ -1,3 +1,8 @@
+
+[![Multiclass Video](https://img.youtube.com/vi/TRUuhZxWxEk/maxresdefault.jpg)](https://youtu.be/TRUuhZxWxEk)
+
+***
+
 > <img 
 src="https://cdn.britannica.com/64/182864-004-4C7205C2/Scene-The-Incredible-Hulk-Louis-Leterrier.jpg?s=1500x700&q=85"
 alt="Barbarian" 
@@ -25,7 +30,6 @@ align="right">
 
 # Barbarian
 
-[![Multiclass Video](https://img.youtube.com/vi/TRUuhZxWxEk/maxresdefault.jpg)](https://youtu.be/TRUuhZxWxEk)
 
 
 > For some, their rage springs from a communion with fierce animal spirits. Others draw from a roiling reservoir of anger at a world full of pain. For every barbarian, rage is a power that fuels not just a battle frenzy but also uncanny reflexes, resilience, and feats of strength.

@@ -79,7 +79,7 @@ You start with the following equipment, in addition to the equipment granted by 
 ***
 <img 
 src="https://media2.giphy.com/media/ZcoysPZckDpcPIAGzd/giphy.gif?cid=ecf05e47a6mqaetx6uy9o6f6r9lip838rnkgg8x3jvd4e41v&rid=giphy.gif&ct=g"
-alt="Druid" 
+alt="Warlock" 
 width= 200
 align="right">
 
@@ -97,6 +97,12 @@ You can make a warlock quickly by following these suggestions. First, Charisma s
 Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
 
 # Sworn and Beholden
+
+<img 
+src="https://media4.giphy.com/media/yxp0rJWBvd3WdhQScr/giphy.gif?cid=790b76111cf45e1284aa2af237964f73b4589c1fe72e02aa&rid=giphy.gif&ct=g"
+alt="Warlock" 
+width= 200
+align="right">
 
 A warlock is defined by a pact with an otherworldly being. Sometimes the relationship between warlock and patron is like that of a cleric and a deity, though the beings that serve as patrons for warlocks are not gods.
 

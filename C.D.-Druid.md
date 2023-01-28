@@ -3,8 +3,9 @@
 <img 
 src="https://media4.giphy.com/media/7NkyOb0hraA6Y/giphy.gif?cid=790b7611e5b212e60d5ec61a45e0792d87e5aaf3a151ad7e&rid=giphy.gif&ct=g"
 alt="Druid" 
-width= 500
+width= 200
 align="right">
+
 
 <img 
 src="https://media2.giphy.com/media/vkKQEUa6gjrwasgeG9/giphy.gif?cid=790b7611fa7aa27eeb699d070359a94f6bcbccdd4121d289&rid=giphy.gif&ct=g"

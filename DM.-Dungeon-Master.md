@@ -289,7 +289,7 @@ Beurocracy, Sherlock Holmes,
 The Joker, Capitalism, Bellatrix
 
 ### Neutral Evil Archetypes
-Monarchy, Magneto
+Monarchy, Magneto, Voldemort,
 
 ### Lawful Evil Archetypes
 Darth Vader, The Emperor, Lex Luthor, Fascism, Dolores Umbridge

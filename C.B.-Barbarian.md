@@ -1,1 +1,0 @@
-[![Multiclass Video](https://img.youtube.com/vi/TRUuhZxWxEk/maxresdefault.jpg)](https://youtu.be/TRUuhZxWxEk)

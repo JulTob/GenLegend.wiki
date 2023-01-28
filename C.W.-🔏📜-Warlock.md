@@ -77,7 +77,11 @@ You start with the following equipment, in addition to the equipment granted by 
 * Leather armor, any simple weapon, and two daggers
 
 ***
-
+<img 
+src="https://media2.giphy.com/media/ZcoysPZckDpcPIAGzd/giphy.gif?cid=ecf05e47a6mqaetx6uy9o6f6r9lip838rnkgg8x3jvd4e41v&rid=giphy.gif&ct=g"
+alt="Druid" 
+width= 200
+align="right">
 
 > With a pseudodragon curled on his shoulder, a young elf in golden robes smiles warmly, weaving a magical charm into his honeyed words and bending the palace sentinel to his will.
 

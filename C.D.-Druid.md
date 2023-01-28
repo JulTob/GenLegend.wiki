@@ -3,7 +3,7 @@
 <img 
 src="https://media4.giphy.com/media/7NkyOb0hraA6Y/giphy.gif?cid=790b7611e5b212e60d5ec61a45e0792d87e5aaf3a151ad7e&rid=giphy.gif&ct=g"
 alt="Druid" 
-width= 200
+width= 500
 align="right">
 
 

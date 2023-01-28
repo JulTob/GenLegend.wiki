@@ -72,6 +72,14 @@ The DM sets the pace of the story and presents the various challenges and encoun
 
 
 ## 🧙🏻‍♂️ The DM is a roleplayer. 
+
+<img 
+src="https://media4.giphy.com/media/SBJAjueluj4yGcR2uv/giphy.gif?cid=790b761145e5f93424231a525df2d42063eeef92390c6fc5&rid=giphy.gif&ct=g"
+alt="Warlock" 
+width= 300
+align="right">
+
+
 The DM plays the monsters and villains in the adventure, choosing their actions and rolling dice for their attacks. The DM also plays the parts of all the other characters who the adventurers meet, including helpful ones.
 
 The most important thing to remember about being a good DM is that the rules are a tool to help you and the players have fun. The rules aren't in charge. You're the DM-you're in charge of the game.

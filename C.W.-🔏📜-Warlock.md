@@ -78,7 +78,7 @@ You start with the following equipment, in addition to the equipment granted by 
 
 ***
 <img 
-src="https://media2.giphy.com/media/ZcoysPZckDpcPIAGzd/giphy.gif?cid=ecf05e47a6mqaetx6uy9o6f6r9lip838rnkgg8x3jvd4e41v&rid=giphy.gif&ct=g"
+src="https://media2.giphy.com/media/ZcoysPZckDpcPIAGzd/giphy.gif?cid=790b7611572487b99268264d3298aa6f4abc8f92fa378d26&rid=giphy.gif&ct=g"
 alt="Warlock" 
 width= 200
 align="right">

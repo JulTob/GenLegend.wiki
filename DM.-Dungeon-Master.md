@@ -269,6 +269,7 @@ Keep in mind that it's for perceived consequences, some people will follow a ris
 
 ### Chaotic Good Archetypes
 Han Solo, Batman, Robin Hood, Jack Sparrow, Toph (Avatar), Anarchism, Captain America
+>-  Screw the Rules, I'm Doing What's Right!  
 
 ### Neutral Good Archetypes
 Socialism, Gandalf, Spiderman,  Iroh(Avatar), Thor, Lisa Simpson 
@@ -283,7 +284,7 @@ Republicanism, Libertarianism, Ryandism,
 Ecologism, Lara Croft, 
 
 ### Lawful Neutral
-Beurocracy, Sherlock Holmes, 
+Beurocracy, Sherlock Holmes, Javert, The Men in Black,
 
 ### Chaotic Evil Archetypes
 The Joker, Capitalism, Bellatrix

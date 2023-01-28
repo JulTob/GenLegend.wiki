@@ -1,3 +1,11 @@
+<img 
+src="https://media4.giphy.com/media/OtizUWJPdFICUeu8fG/giphy.gif?cid=ecf05e479av8th307ufn2b75rqbn8r4s6xoat42snsum367o&rid=giphy.gif&ct=g"
+alt="Warlock" 
+width= 600
+align="char">
+
+
+
 # 🎲 The Dungeon Master
 
 

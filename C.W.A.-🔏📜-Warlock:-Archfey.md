@@ -1,5 +1,12 @@
 # The Archfey
 
+<img 
+src="https://media0.giphy.com/media/aRub447VqVyuSygFBY/giphy.gif?cid=ecf05e47tc51kmv84ylkhr4lmqw83paff2glxoluv824ieyx&rid=giphy.gif&ct=g"
+alt="Warlock" 
+width= 300
+align="right">
+
+
 Your patron is a lord or lady of the fey, a creature of legend who holds secrets that were forgotten before the mortal races were born.
 
 This being’s motivations are often inscrutable, and sometimes whimsical, and might involve a striving for greater magical power or the settling of age-old grudges.

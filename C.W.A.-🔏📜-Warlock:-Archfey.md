@@ -15,6 +15,12 @@ Beings of this sort include the Prince of Frost; the Queen of Air and Darkness, 
 
 # Expanded Spell List
 
+<img 
+src="https://media2.giphy.com/media/84Tf198TNCrBu/200w.webp?cid=ecf05e475bs86f2rupovdt8bibp4qdj2x2102aeq2va3zmav&rid=200w.webp&ct=g"
+alt="Warlock" 
+width= 300
+align="right">
+
 The Archfey lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.
 
 # Archfey Expanded Spells
@@ -29,6 +35,12 @@ Spell Level Spells
 
 # Fey Presence
 
+<img 
+src="https://media3.giphy.com/media/10LNv0l69S9OtW/giphy.gif?cid=ecf05e475bs86f2rupovdt8bibp4qdj2x2102aeq2va3zmav&rid=giphy.gif&ct=g"
+alt="Warlock" 
+width= 300
+align="right">
+
 Starting at 1st level, your patron bestows upon you the ability to project the beguiling and fearsome presence of the fey. As an action, you can cause each creature in a 10-foot cube originating from you to make a Wisdom
 saving throw against your warlock spell save DC.
 
@@ -38,6 +50,12 @@ Once you use this feature, you can’t use it again until you finish a short or 
 
 
 # Misty Escape
+
+<img 
+src="https://media4.giphy.com/media/26gJAb32poF4VDJWE/giphy.gif?cid=ecf05e478fqqierscpaqw1usr2nrrurz3v7hso7tai8cees7&rid=giphy.gif&ct=g"
+alt="Warlock" 
+width= 300
+align="right">
 
 Starting at 6th level, you can vanish in a puff of mistin response to harm. When you take damage, you can use your reaction to turn invisible and teleport up to 60 feet to an unoccupied space you can see.
 
@@ -54,6 +72,12 @@ The creature must succeed on a Wisdom saving throw against your warlock spell sa
 
 
 # Dark Delirium
+
+<img 
+src="https://media4.giphy.com/media/l0HlMhQhszxFRhihO/giphy.gif?cid=ecf05e473n7su5zd6hurgzndk7hck0yiai81z6f443ed6ilf&rid=giphy.gif&ct=g"
+alt="Warlock" 
+width= 300
+align="right">
 
 Starting at 14th level, you can plunge a creature into an illusory realm. As an action, choose a creature that you can see within 60 feet of you. It must make a Wisdom saving throw against your warlock spell save DC.
 

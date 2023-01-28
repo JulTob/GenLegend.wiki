@@ -244,10 +244,11 @@ Lawful | Neutral | Chaotic
 They Follow a Code | They Consider Benefits | They Follow their Feelings
 
 
-
-Prioritizes Self | Prioritizes Tribe | Prioritizes All
----------------- | ----------------- | --------------- 
 Evil             | Neutral           | Good
+---------------- | ----------------- | --------------- 
+Prioritizes Self | Prioritizes Tribe | Prioritizes All
+
+
 
 > Tribe can be any ingroup the character belongs to, such as Family, City, Team, Party..., while All stands for the "general good".
 

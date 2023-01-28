@@ -250,18 +250,14 @@ Prioritizes Self | Prioritizes Tribe | Prioritizes All
 
 
 
-> Tribe can be any ingroup the character belongs to, such as Family, City, Team, Party..., while All stands for the "general good".
+> _Tribe_ can be any ingroup the character belongs to, such as Family, City, Team, Party, or Guild..., while All stands for the "general good".
 
 
-Some Signs of Alignments are considered in these tables:
 
-Others \ Self  | Positive to self | Neutral To Self | Negative to self
--------------- | ---------------- | --------------- | ----------------
-Social Benefit | Neutral/Good     | Good            | Good 
-Social Neutral | Any              | Any             | Any
-Social Negative| Evil             | Evil            | Evil 
+The main point of morality is the choices we make as we give priority to one consequence over another, as compared to our personal objectives. We can claim to be Evil but then get out of our way to feed a puppy in the rain, to no benefit to us. Or process to be Good, but maintain a structure of hierarchies that ultimately benefits us, but produces great pains to the disempowered. I have to mention that this example would include the archetypical Paladin, a noble knight that fights for a system (monarchy) that is ultimately unfair and damaging to the peasantry. ¡This is how you can have Lawful Good enemies!
 
-As consequence striving is related it may be more useful to consider this table (The Consequences can be two different effects or one effect that contains both good and bad consequences). Read as "The Goal it wants is going to be X to them, but also Y to their Tribe", "It's going to be X for the tribe, and Y to everybody else". 
+
+As consequence, the consequences and goals of the actions of the character are related to its alignment. It may also be beneficial to consider this next table. The Consequences can be two different effects or one effect that contains both good and bad consequences. Read as "The Goal it wants is going to be X to them, but also Y to their Tribe", "It's going to be X for the tribe, and Y to everybody else".  "It will bring this X benefit to the tribe, but also this Y different benefit."
 
 Bad \ Good   | Good To Self | Good to Tribe | Good to All
 ------------ | ------------ | ------------- | ------------
@@ -269,4 +265,7 @@ Bad To Self  | Chaotic Any  | Lawful Good   | Any Good
 Bad To Tribe | Chaotic Evil | Lawful Any    | Chaotic Good
 Bad To All   | Any Evil     | Lawful Evil   | Neutral 
 
+Keep in mind that it's for perceived consequences, some people will follow a risky situation for themselves because it can bring a great benefit. To live is to risk. But these consequences have to be predictable and foreseen for it to be morality. Unknown consequences don't weigh toward morality.
 
+### Chaotic Good Archetypes
+Han Solo, Batman, Robin Hood, Jack Sparrow, Toph (Avatar), 

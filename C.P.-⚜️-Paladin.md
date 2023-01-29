@@ -110,7 +110,7 @@ This feature has no effect on undead and constructs.
 # Fighting Style
 
 <img 
-src="https://media0.giphy.com/media/sF1n4KWdRlKz8arP6U/giphy.gif?cid=790b761166d810af736b4596dd3cb1cc64956bf501037da7&rid=giphy.gif&ct=g"
+src="https://media4.giphy.com/media/spQoq5rlbYCXFpxD3f/giphy.gif?cid=790b7611d5f1945ecfa336b8979d555669ee30416fdb045b&rid=giphy.gif&ct=g"
 alt="DD" 
 width= 300
 align="right">

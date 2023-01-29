@@ -1,6 +1,12 @@
 # Alignment
 
 
+<img 
+src="https://media1.giphy.com/media/cTkInt2o7fussUon0C/giphy.gif?cid=790b76116a16e8df670efb708d996f9dd9a9e6eeb138bcbf&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
 
 
 Alignment is a philosophical nightmare.

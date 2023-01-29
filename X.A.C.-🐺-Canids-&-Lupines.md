@@ -1,5 +1,10 @@
 # Commonalities
 
+<img 
+src="https://5e.tools/img/bestiary/MM/Wolf.webp"
+alt="DD" 
+width= 300
+align="right">
 
 ***
 ### _Keen Hearing and Smell_

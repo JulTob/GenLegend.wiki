@@ -231,10 +231,10 @@ Bite. Melee Weapon Attack: reach 5 ft., one target.
 1. Absorb Elements
 2. Chromatic Orb
 3. Chill Touch
-4. Control Flames 
+4. Control Flames / Create Bonfire
 5. Fire Bolt
 6. Thorn Whip
 7. Thunderclap
-8. Create Bonfire
+8. Gust
 9. Acid Splash
 10. Eldritch Blast

@@ -1,6 +1,6 @@
 <img 
 src="https://media4.giphy.com/media/OtizUWJPdFICUeu8fG/giphy.gif?cid=ecf05e479av8th307ufn2b75rqbn8r4s6xoat42snsum367o&rid=giphy.gif&ct=g"
-alt="Warlock" 
+alt="DD" 
 width= 600
 align="char">
 
@@ -11,7 +11,7 @@ align="char">
 
 <img 
 src="https://media0.giphy.com/media/bejokZvIRj1HjLv8dK/giphy.gif?cid=790b7611a47cfeb6cac657aed19d4eec8112107ee6a7c287&rid=giphy.gif&ct=g"
-alt="Warlock" 
+alt="DD" 
 width= 300
 align="right">
 

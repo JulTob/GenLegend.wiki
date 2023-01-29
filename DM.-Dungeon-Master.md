@@ -102,6 +102,12 @@ The most important thing to remember about being a good DM is that the rules are
 
 ***
 
+<img 
+src="https://media1.giphy.com/media/ELWEWWhuecFmHQw4Qs/giphy.gif?cid=ecf05e479cpxhx8gvybb4ahkh284w27i2m5l9zqv3ov9kzz9&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
 # DM Tips
 
 

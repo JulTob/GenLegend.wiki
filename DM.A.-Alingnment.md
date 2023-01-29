@@ -33,14 +33,14 @@ Bad To All   | Any Evil     | Lawful Evil   | Neutral
 Keep in mind that it's for perceived consequences, some people will follow a risky situation for themselves because it can bring a great benefit. To live is to risk. But these consequences have to be predictable and foreseen for it to be morality. Unknown consequences don't weigh toward morality.
 
 ### Chaotic Good Archetypes
-Han Solo, Batman, Robin Hood, Toph (Avatar), Anarchism, Captain America, V for Vendetta, 
+Han Solo, Batman, Robin Hood, Toph (Avatar), Anarchism, Captain America, V for Vendetta, Zorro
 >-  Screw the Rules, I'm Doing What's Right!  
 
 ### Neutral Good Archetypes
 Socialism, Captain Kirk, Captain Marvel, 
 
 ### Lawful Good Archetypes
-Superman, Communism, Robocop I, Hermione, Ned Stark, 
+Superman, Communism, Robocop I, Hermione, Ned Stark, Green Lantern, Aang
 
 ### Chaotic Neutral Archetypes
 Republicanism, Libertarianism, Ryandism, Jack Sparrow, Deadpool

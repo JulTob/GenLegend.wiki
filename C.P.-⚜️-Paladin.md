@@ -109,6 +109,12 @@ This feature has no effect on undead and constructs.
 
 # Fighting Style
 
+<img 
+src="https://media0.giphy.com/media/sF1n4KWdRlKz8arP6U/giphy.gif?cid=790b761166d810af736b4596dd3cb1cc64956bf501037da7&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
 Starting at 2nd level, you adopt a particular style of fighting as your specialty. Choose one of the following options. You can't take a Fighting Style option more than once, even if you later get to choose again.
 
 - **Blessed Warrior**. You learn two cantrips of your choice from the [cleric spell list](http://dnd5e.wikidot.com/spells:cleric). They count as paladin spells for you, and Charisma is your spellcasting ability for them. Whenever you gain a level in this class, you can replace one of these cantrips with another cantrip from the [cleric spell list](http://dnd5e.wikidot.com/spells:cleric).
@@ -131,6 +137,12 @@ Starting at 2nd level, you adopt a particular style of fighting as your specialt
 By 2nd level, you have learned to draw on divine magic through meditation and prayer to cast spells as a cleric does.
 
 ## Preparing and Casting Spells
+
+<img 
+src="https://media2.giphy.com/media/9tB8Uz2dLcHx1R3AA7/giphy.gif?cid=790b7611b669fce4c7bb773d41f75244637a1fe201a4d277&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
 
 The Paladin table shows how many spell slots you have to cast your paladin spells. To cast one of your paladin spells of 1st level or higher, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest.
 

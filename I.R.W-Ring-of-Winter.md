@@ -1,4 +1,11 @@
-Ring of Winter
+# Ring of Winter
+
+
+<img 
+src="https://media1.giphy.com/media/t7GDY7UBlW5ha6oF9c/giphy.gif?cid=790b7611dd1ae53292a0644230597fc9eaa19f21812283c7&rid=giphy.gif&ct=g"
+alt="Ring" 
+width= 300
+align="right">
 
 Source: Tomb of Annihilation
 

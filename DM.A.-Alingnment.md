@@ -1,4 +1,4 @@
-# Alignment
+
 
 
 <img 
@@ -7,7 +7,7 @@ alt="DD"
 width= 300
 align="right">
 
-
+# Alignment
 
 Alignment is a philosophical nightmare.
 

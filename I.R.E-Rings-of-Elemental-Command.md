@@ -8,7 +8,8 @@ While wearing this ring, you have advantage on attack rolls against elementals f
 
 The ring has 5 charges. It regains 1d4 + 1 expended charges daily at dawn. Spells cast from the ring have a save DC of 17.
 
-Ring of Air Elemental Command. You can expend 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on an air elemental. In addition, when you fall, you descend 60 feet per round and take no damage from falling. You can also speak and understand Auran.
+# Ring of Air Elemental Command. 
+You can expend 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on an air elemental. In addition, when you fall, you descend 60 feet per round and take no damage from falling. You can also speak and understand Auran.
 
 If you help slay an air elemental while attuned to the ring, you gain access to the following additional properties:
 
@@ -18,7 +19,8 @@ If you help slay an air elemental while attuned to the ring, you gain access to 
 
     You can cast the following spells from the ring, expending the necessary number of charges: [Chain Lightning](http://dnd5e.wikidot.com/spell:chain-lightning) (3 charges), [Gust of Wind](http://dnd5e.wikidot.com/spell:gust-of-wind) (2 charges), or [Wind Wall](http://dnd5e.wikidot.com/spell:wind-wall) (1 charge).
 
-Ring of Earth Elemental Command. You can expend a 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on an earth elemental. In addition, you can move in difficult terrain that is composed of rubble, rocks, or dirt as if it were normal terrain. You can also speak and understand Terran.
+# Ring of Earth Elemental Command. 
+You can expend a 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on an earth elemental. In addition, you can move in difficult terrain that is composed of rubble, rocks, or dirt as if it were normal terrain. You can also speak and understand Terran.
 
 If you help slay an earth elemental while attuned to the ring, you gain access to the following additional properties:
 
@@ -28,7 +30,8 @@ If you help slay an earth elemental while attuned to the ring, you gain access t
 
     You can cast the following spells from the ring, expending the necessary number of charges: [Stone Shape](http://dnd5e.wikidot.com/spell:stone-shape) (2 charges), [Stoneskin](http://dnd5e.wikidot.com/spell:stoneskin) (3 charges), or [Wall of Stone](http://dnd5e.wikidot.com/spell:wall-of-stone) (3 charges).
 
-Ring of Fire Elemental Command. You can expend 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on a fire elemental. In addition, you have resistance to fire damage. You can also speak and understand Ignan.
+# Ring of Fire Elemental Command. 
+You can expend 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on a fire elemental. In addition, you have resistance to fire damage. You can also speak and understand Ignan.
 
 If you help slay a fire elemental while attuned to the ring, you gain access to the following additional properties:
 
@@ -36,7 +39,8 @@ If you help slay a fire elemental while attuned to the ring, you gain access to 
 
     You can cast the following spells from the ring, expending the necessary number of charges: [Burning Hands](http://dnd5e.wikidot.com/spell:burning-hands) (1 charge), [Fireball](http://dnd5e.wikidot.com/spell:fireball) (2 charges), and [Wall of Fire](http://dnd5e.wikidot.com/spell:wall-of-fire) (3 charges).
 
-Ring of Water Elemental Command. You can expend 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on a water elemental. In addition, you can stand on and walk across liquid surfaces as if they were solid ground. You can also speak and understand Aquan.
+# Ring of Water Elemental Command. 
+You can expend 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on a water elemental. In addition, you can stand on and walk across liquid surfaces as if they were solid ground. You can also speak and understand Aquan.
 
 If you help slay a water elemental while attuned to the ring, you gain access to the following additional properties:
 

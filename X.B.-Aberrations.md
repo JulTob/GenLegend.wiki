@@ -209,6 +209,25 @@ Lvl |Cantrips | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th
 
 
 # Lvl 1: The Benderholder
+> +2 Con, +1 Int   Buy Point: 85
+> STR    | DEX     | CON     | INT     | WIS     | CHA
+> ------ | ------- | ------- | ------- | ------- | -------
+> 8 (-1) | 14 (+2) | 18 (+4) | 15 (+2) | 17 (+3) | 17 (+3)
+
+Languages Deep Speech, Undercommon, Elemental
+
+Condition Immunities [prone](https://5e.tools/conditionsdiseases.html#prone_phb)
+
+HP 18
+Hit Dice d10
+
+Speed 0 ft., fly 20 ft. (hover)
+
+Antimagic Cone
+
+Bite. Melee Weapon Attack: reach 5 ft., one target. 
+* Hit die: d6 piercing damage.
+
 1. Absorb Elements
 2. Chromatic Orb
 3. Chill Touch

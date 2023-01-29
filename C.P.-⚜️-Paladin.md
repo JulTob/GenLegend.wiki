@@ -32,7 +32,7 @@ Level | Proficiency Bonus | Features | 1st | 2nd | 3rd | 4th | 5th
 
 
 <img 
-src="https://media2.giphy.com/media/lFvFv0tHNRnOFWmcuk/giphy.gif?cid=790b7611c0b3c81765a5f1e4a4040c6f72dad367e34acc51&rid=giphy.gif&ct=g"
+src="https://media0.giphy.com/media/12R5vxt66fJbqwDZy0/giphy.gif?cid=ecf05e47lqtbqoz4pi5bawn4cqu5v7fr2hl9a8tga4ilz88i&rid=giphy.gif&ct=g"
 alt="DD" 
 width= 300
 align="right">
@@ -76,11 +76,28 @@ You start with the following equipment, in addition to the equipment granted by 
 
 # Divine Sense
 
+<img 
+src="https://media2.giphy.com/media/MXL1W2r3M6szKvOpXp/giphy.gif?cid=790b7611ba1c400a95a34ebccea3d9141f5b87bd54ec600e&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
+
 The presence of strong evil registers on your senses like a noxious odor, and powerful good rings like heavenly music in your ears. As an action, you can open your awareness to detect such forces. Until the end of your next turn, you know the location of any celestial, fiend, or undead within 60 feet of you that is not behind total cover. You know the type (celestial, fiend, or undead) of any being whose presence you sense, but not its identity (the vampire Count Strahd von Zarovich, for instance). Within the same radius, you also detect the presence of any place or object that has been consecrated or desecrated, as with the [Hallow](http://dnd5e.wikidot.com/spell:hallow) spell.
 
 You can use this feature a number of times equal to 1 + your Charisma modifier. When you finish a long rest, you regain all expended uses.
 
 # Lay on Hands
+
+<img 
+src="https://media2.giphy.com/media/W4R9oDKpXsMPyeDL3K/200w.webp?cid=ecf05e47jd5inx30v6swe8mghg6bf35ljjar59wnb3vz6hzq&rid=200w.webp&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
+
+
+
 
 Your blessed touch can heal wounds. You have a pool of healing power that replenishes when you take a long rest. With that pool, you can restore a total number of hit points equal to your paladin level x 5.
 

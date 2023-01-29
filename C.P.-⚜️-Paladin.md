@@ -32,7 +32,7 @@ Level | Proficiency Bonus | Features | 1st | 2nd | 3rd | 4th | 5th
 
 
 <img 
-src="https://media0.giphy.com/media/bejokZvIRj1HjLv8dK/giphy.gif?cid=790b7611a47cfeb6cac657aed19d4eec8112107ee6a7c287&rid=giphy.gif&ct=g"
+src="https://media3.giphy.com/media/c3KLZPq7iuLqChwsId/giphy.gif?cid=790b761114ec7213ec0d061b1a7313fe233b10b1e7365814&rid=giphy.gif&ct=g"
 alt="DD" 
 width= 300
 align="right">

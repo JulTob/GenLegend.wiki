@@ -1,5 +1,11 @@
 # D&D Bestiary & Creatures
 
+<img 
+src="https://media0.giphy.com/media/M5qk4eOz4fCXuXWJe4/giphy.gif?cid=790b76117042e80547f02b963121d5678b06ad421659d89c&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
 [Library Of Monsters](https://donjon.bin.sh/5e/monsters/)
 
 [Library Of Monsters](https://www.aidedd.org/dnd-filters/monsters.php )

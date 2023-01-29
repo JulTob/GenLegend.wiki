@@ -27,6 +27,12 @@ Prioritizes Self | Prioritizes Tribe | Prioritizes All
 > _Tribe_ can be any ingroup the character belongs to, such as Family, City, Team, Party, or Guild..., while All stands for the "general good".
 
 
+<img 
+src="https://media2.giphy.com/media/FUPFSP4e5tcM8/giphy.gif?cid=790b76113b3781faf520d9827f648842b4e39fc78f89f707&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
 
 The main point of morality is the choices we make as we give priority to one consequence over another, as compared to our personal objectives. We can claim to be Evil but then get out of our way to feed a puppy in the rain, to no benefit to us. Or process to be Good, but maintain a structure of hierarchies that ultimately benefits us, but produces great pains to the disempowered. I have to mention that this example would include the archetypical Paladin, a noble knight that fights for a system (monarchy) that is ultimately unfair and damaging to the peasantry. ¡This is how you can have Lawful Good enemies!
 

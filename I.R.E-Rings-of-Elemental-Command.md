@@ -13,37 +13,37 @@ You can expend 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.w
 
 If you help slay an air elemental while attuned to the ring, you gain access to the following additional properties:
 
-    You have resistance to lightning damage.
+- You have resistance to lightning damage.
 
-    You have a flying speed equal to your walking speed and can hover.
+- You have a flying speed equal to your walking speed and can hover.
 
-    You can cast the following spells from the ring, expending the necessary number of charges: [Chain Lightning](http://dnd5e.wikidot.com/spell:chain-lightning) (3 charges), [Gust of Wind](http://dnd5e.wikidot.com/spell:gust-of-wind) (2 charges), or [Wind Wall](http://dnd5e.wikidot.com/spell:wind-wall) (1 charge).
+- You can cast the following spells from the ring, expending the necessary number of charges: [Chain Lightning](http://dnd5e.wikidot.com/spell:chain-lightning) (3 charges), [Gust of Wind](http://dnd5e.wikidot.com/spell:gust-of-wind) (2 charges), or [Wind Wall](http://dnd5e.wikidot.com/spell:wind-wall) (1 charge).
 
 # Ring of Earth Elemental Command. 
 You can expend a 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on an earth elemental. In addition, you can move in difficult terrain that is composed of rubble, rocks, or dirt as if it were normal terrain. You can also speak and understand Terran.
 
 If you help slay an earth elemental while attuned to the ring, you gain access to the following additional properties:
 
-    You have resistance to acid damage.
+- You have resistance to acid damage.
 
-    You can move through solid earth or rock as if those areas were difficult terrain. If you end your turn there, you are shunted out to the nearest occupied space you last occupied.
+- You can move through solid earth or rock as if those areas were difficult terrain. If you end your turn there, you are shunted out to the nearest occupied space you last occupied.
 
-    You can cast the following spells from the ring, expending the necessary number of charges: [Stone Shape](http://dnd5e.wikidot.com/spell:stone-shape) (2 charges), [Stoneskin](http://dnd5e.wikidot.com/spell:stoneskin) (3 charges), or [Wall of Stone](http://dnd5e.wikidot.com/spell:wall-of-stone) (3 charges).
+- You can cast the following spells from the ring, expending the necessary number of charges: [Stone Shape](http://dnd5e.wikidot.com/spell:stone-shape) (2 charges), [Stoneskin](http://dnd5e.wikidot.com/spell:stoneskin) (3 charges), or [Wall of Stone](http://dnd5e.wikidot.com/spell:wall-of-stone) (3 charges).
 
 # Ring of Fire Elemental Command. 
 You can expend 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on a fire elemental. In addition, you have resistance to fire damage. You can also speak and understand Ignan.
 
 If you help slay a fire elemental while attuned to the ring, you gain access to the following additional properties:
 
-    You are immune to fire damage.
+- You are immune to fire damage.
 
-    You can cast the following spells from the ring, expending the necessary number of charges: [Burning Hands](http://dnd5e.wikidot.com/spell:burning-hands) (1 charge), [Fireball](http://dnd5e.wikidot.com/spell:fireball) (2 charges), and [Wall of Fire](http://dnd5e.wikidot.com/spell:wall-of-fire) (3 charges).
+- You can cast the following spells from the ring, expending the necessary number of charges: [Burning Hands](http://dnd5e.wikidot.com/spell:burning-hands) (1 charge), [Fireball](http://dnd5e.wikidot.com/spell:fireball) (2 charges), and [Wall of Fire](http://dnd5e.wikidot.com/spell:wall-of-fire) (3 charges).
 
 # Ring of Water Elemental Command. 
 You can expend 2 of the ring's charges to cast [Dominate Monster](http://dnd5e.wikidot.com/spell:dominate-monster) on a water elemental. In addition, you can stand on and walk across liquid surfaces as if they were solid ground. You can also speak and understand Aquan.
 
 If you help slay a water elemental while attuned to the ring, you gain access to the following additional properties:
 
-    You can breathe underwater and have a swimming speed equal to your walking speed.
+- You can breathe underwater and have a swimming speed equal to your walking speed.
 
-    You can cast the following spells from the ring, expending the necessary number of charges: [Create or Destroy Water](http://dnd5e.wikidot.com/spell:create-or-destroy-water) (1 charge), [Control Water](http://dnd5e.wikidot.com/spell:control-water) (3 charges), [Ice Storm](http://dnd5e.wikidot.com/spell:ice-storm) (2 charges), or [Wall of Ice](http://dnd5e.wikidot.com/spell:wall-of-ice) (3 charges).
+- You can cast the following spells from the ring, expending the necessary number of charges: [Create or Destroy Water](http://dnd5e.wikidot.com/spell:create-or-destroy-water) (1 charge), [Control Water](http://dnd5e.wikidot.com/spell:control-water) (3 charges), [Ice Storm](http://dnd5e.wikidot.com/spell:ice-storm) (2 charges), or [Wall of Ice](http://dnd5e.wikidot.com/spell:wall-of-ice) (3 charges).

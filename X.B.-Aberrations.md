@@ -1,9 +1,23 @@
+<img 
+src="https://media0.giphy.com/media/bejokZvIRj1HjLv8dK/giphy.gif?cid=790b7611a47cfeb6cac657aed19d4eec8112107ee6a7c287&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
 
 One glance at a beholder is enough to assess its foul and otherworldly nature. Aggressive, hateful, and greedy, these aberrations dismiss all other creatures as lesser beings, toying with them or destroying them as they choose.
 
+
 A beholder's spheroid body levitates at all times, and its great bulging eye sits above a wide, toothy maw, while the smaller eyestalks that crown its body twist and turn to keep its foes in sight. When a beholder sleeps, it closes its central eye but leaves its smaller eyes open and alert.
 
+
 ***Xenophobic Isolationists.*** Enemies abound, or so every beholder believes. Beholders are convinced that other creatures resent them for their brilliance and magical power, even as they dismiss those lesser creatures as crude and disgusting. Beholders always suspect others of plotting against them, even when no other creatures are around.
+
+<img 
+src="https://5e.tools/img/bestiary/MM/Beholder.jpg"
+alt="DD" 
+width= 300
+align="right">
+
 
 The disdain a beholder has for other creatures extends to other beholders. Each beholder believes its form to be an ideal, and that any deviation from that form is a flaw in the racial purity of its kind. Beholders vary greatly in their physical forms, making conflict between them inevitable. Some beholders are protected by overlapping chitinous plates. Some have smooth hides. Some have eyestalks that writhe like tentacles, while others' stalks bear crustacean-like joints. Even slight differences of coloration in hide can turn two beholders into lifelong enemies.
 
@@ -53,22 +67,27 @@ _Large Aberration, Lawful Evil_
 ***
 ### Saving Throws 
 Int +8, Wis +7, Cha +8
+> Int +6, Wis +5, Cha +6
 ### Skills 
 Perception +12
+> Perception +10
 ### Condition Immunities 
 [prone](https://5e.tools/conditionsdiseases.html#prone_phb)
 ### Senses 
 darkvision 120 ft., passive Perception 22
 ### Languages 
 Deep Speech, Undercommon
-### Challenge 13 (10,000 XP) or 14 (11,500 XP) when encountered in lair
-
+### Challenge 
+13 (10,000 XP) or 14 (11,500 XP) when encountered in lair
+> 
 ***
 
 # Antimagic Cone.
 
 The beholder's central eye creates an area of antimagic, as in the [antimagic field](https://5e.tools/spells.html#antimagic%20field_phb) spell, in a 150-foot cone. At the start of each of its turns, the beholder decides which way the cone faces and whether the cone is active. The area works against the beholder's own eye rays.
 
+>  ## Reduced Threat.
+>  A reduced-threat monster takes a −2 penalty on attack rolls (included in the stat block), ability checks (included in the stat block for skill proficiencies), saving throws (included in the stat block for saving throw proficiencies), and saving throw DCs (included in the stat block).
 ***
 
 
@@ -80,12 +99,15 @@ The beholder's central eye creates an area of antimagic, as in the [antimagic fi
 ### Bite.
 
 Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (4d6) piercing damage.
+>  Bite. Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 14 (4d6) piercing damage.
 
 ### Eye Rays.
 
 The beholder shoots three of the following magical eye rays at random (reroll duplicates), choosing one to three targets it can see within 120 feet of it:
 
-1. Charm Ray. The targeted creature must succeed on a DC 16 Wisdom saving throw or be [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) by the beholder for 1 hour, or until the beholder harms the creature.
+> Reduce threat: DC 14
+
+1. Charm Ray. The targeted creature must succeed on a DC 16  Wisdom saving throw or be [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) by the beholder for 1 hour, or until the beholder harms the creature.
 
 2. Paralyzing Ray. The targeted creature must succeed on a DC 16 Constitution saving throw or be [paralyzed](https://5e.tools/conditionsdiseases.html#paralyzed_phb) for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
 

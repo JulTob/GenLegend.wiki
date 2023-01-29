@@ -272,7 +272,7 @@ Han Solo, Batman, Robin Hood, Toph (Avatar), Anarchism, Captain America, V for V
 >-  Screw the Rules, I'm Doing What's Right!  
 
 ### Neutral Good Archetypes
-Socialism, Captain Kirk
+Socialism, Captain Kirk, Captain Marvel, 
 
 ### Lawful Good Archetypes
 Superman, Communism, Robocop I, Hermione, Ned Stark, 
@@ -293,4 +293,4 @@ The Joker, Capitalism, Bellatrix
 Monarchy, Magneto, Voldemort,
 
 ### Lawful Evil Archetypes
-Darth Vader, The Emperor, Lex Luthor, Fascism, Dolores Umbridge, Stalin, Big Brother
+Darth Vader, The Emperor, Lex Luthor, Fascism, Dolores Umbridge, Stalin, Big Brother, Thanos, 

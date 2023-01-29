@@ -1,6 +1,14 @@
-## Eldritch Invocations
+# Eldritch Invocations
 
-If an eldritch invocation has prerequisites, you must meet them to learn it. You can learn the invocation at the same time that you meet its prerequisites.
+
+
+<img 
+src="https://media2.giphy.com/media/P4bLhbzfxDaM0/giphy.gif?cid=790b76118c713327181b392b000475728fb89c5ed0f02dd2&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
+> If an eldritch invocation has prerequisites, you must meet them to learn it. You can learn the invocation at the same time that you meet its prerequisites.
 Agonizing Blast
 
 Prerequisite: eldritch blast cantrip

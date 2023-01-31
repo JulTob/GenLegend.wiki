@@ -77,7 +77,11 @@ CR | X | Y
 5   |+8 | 42(15D4+5)
 
 # Bite.
-Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 1 piercing damage.
+Melee Weapon Attack: $+X$ to hit, reach 5 ft., one target. Hit: $Y$ piercing damage.
+
+CR  |  $X$ | $Y$ 
+----|------|---
+0   | $+2$ | $1$
 
 # Skills
 

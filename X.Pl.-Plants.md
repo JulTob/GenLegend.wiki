@@ -47,4 +47,5 @@ CR | X    | Y
 
 
 # CR 0
-[Shrub](https://5e.tools/bestiary.html#awakened%20shrub_mm)
+Awakened [Shrub](https://5e.tools/bestiary.html#awakened%20shrub_mm)  _Small plant, Unaligned_
+

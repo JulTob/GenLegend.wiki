@@ -6,6 +6,7 @@
 ---- | ---------------|---------------|-----|-------------
 0    | 12             | $2 (1d4)$     | 10  | $+2$
 1:4  | 12             | $13 (3d8)$    | 50  |
+1    | 12             | $37 (5d10+10)$| 200 | $+2$
 
 ###   👞 Speed: 
 > 0 )  40 ft., climb 30 ft.    
@@ -15,13 +16,14 @@
 ---|--------|--------|--------|-------|--------|--------
 0  | 3 (-4) | 15 (+2)| 10 (+0)| 3 (-4)| 12 (+1)| 7 (-2)
 1:4| 14 (+2)| 15 (+2)| 10 (+0)| 3 (-4)| 14 (+2)| 7 (-2)
-
+1  | 17 (+3)| 15 (+2)| 14 (+2)| 3 (-4)| 12 (+1)| 8 (-1)
 
 
 ### 👁️ Senses: 
 > Dark Vision 60ft      
-> 0 ) Passive Perception 13     
-> 1:4 ) Passive Perception 14    
+
+- Passive Perception 13     
+- Passive Perception 14    
 
 
 ### 🇪🇺 Languages:
@@ -29,8 +31,8 @@
 
 
 ### ♠️ Skills 
-> 0 )   Perception +3, Stealth +4    
-> 1:4 ) Perception +4, Stealth +6
+> Perception +3, Stealth +4     
+> Perception +4, Stealth +6       
 
 # ♦️ Habilities
 ### Keen Smell. 
@@ -38,9 +40,12 @@
 
 
 ### Pounce. 
-> 1:4 ) If the panther moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the panther can make one bite attack against it as a bonus action.
+> If the feline moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC $X$ Strength saving throw or be knocked prone. If the target is prone, the panther can make one bite attack against it as a bonus action.
 
-
+💀 | $X$   
+---|-------
+1:4| $12$  
+1  | $13$
 
 # ⚔️ Actions 
 ### Claws 
@@ -63,21 +68,9 @@ Melee Weapon Attack: $X$ to hit, reach 5 ft., one target. Hit: $Y$ piercing dama
 # 🐅  Tiger
 🐅  Tiger | Large beast, unaligned
 -- | --
-🛡️ Armor Class: | 12
-💚 Hit Points: | 37 (5d10+10)
-👞 Speed: | 40 ft.
-🟥 STR | 17 (+3)
-🟧 DEX | 15 (+2)
-🟨 CON | 14 (+2)
-🟩 INT | 3 (-4)
-🟦 WIS | 12 (+1)
-🟪 CHA | 8 (-1)
-👁️ Senses: | darkvision 60 ft., passive Perception 13
-🇪🇺 Languages: | -
-💀 Challenge: | 1 (200 XP)
-♠️ Skills | Perception +4, Stealth +6
-Keen Smell. | The feline has advantage on Wisdom (Perception) checks that rely on smell.
-Pounce. | If the panther moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the panther can make one bite attack against it as a bonus action.
+
+
+
 ⚔️ Actions |  
 Bite.  |  Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage.
 Claws | Melee Weapon Attack: +5 to hit. reach 5 ft., one target. Hit: 7(1d8+3) slashing damage.

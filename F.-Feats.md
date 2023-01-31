@@ -4,6 +4,16 @@
 ****
 ****
 
+# Spell Sniper
+_Prerequisite: The ability to cast at least one spell_
+You have learned techniques to enhance your attacks with certain kinds of spells, gaining the following benefits:
+- When you cast a spell that requires you to make an attack roll, the spell's range is doubled.
+- Your ranged spell attacks ignore half cover and three-quarters cover.
+- You learn one cantrip that requires an attack roll. Choose the cantrip from the bard, cleric, druid, sorcerer, warlock, or wizard spell list. Your spellcasting ability for this cantrip depends on the spell list you chose from: Charisma for bard, sorcerer, and warlock; Wisdom for cleric or druid; or Intelligence for wizard.
+
+
+***
+
 # War Caster
 [ [Mage de guerre](https://www.aidedd.org/dnd/dons.php?vf=mage-de-guerre) ]   
 
@@ -343,11 +353,7 @@ Ranged weapon attack doesn't reveal your position and possibility to hide in a l
 +1 in Str. or Dex., reduce target's speed by 10 ft when you hit (slashing) and target has disadvantage on attacks rolls.
 
 ***
-# Spell Sniper
-_Prerequisite: The ability to cast at least one spell_
-Offensive spell's range doubled, these spells ignore some cover, and you learn one offensive cantrip.
 
-***
 # Squat Nimbleness
 _Prerequisite: Dwarf or a Small race_
 +1 in Str. or Dex., your speed increases by 5 ft, and proficiency and advantage to escape with Acrobatics or Athletics checks.

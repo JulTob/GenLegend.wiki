@@ -252,4 +252,139 @@ _Prerequisite: Proficiency with light armor_
 Advantage on melee attacks against unmounted creature and force an attack to target you instead of your mount.
 
 ***
+# Observant
 
+Quick to notice details of your environment, you gain the following benefits:
+- Increase your Intelligence or Wisdom score by 1, to a maximum of 20.
+- If you can see a creature's mouth while it is speaking a language you understand, you can interpret what it's saying by reading its lips.
+- You have a +5 bonus to your passive Wisdom (Perception) and passive Intelligence (Investigation) scores.
+
+***
+# Orcish Fury
+_Prerequisite: Half-orc_
+
++1 in Str. or Con., add one of the weapon's damage dice, and use a reaction to attack after using Relentless Endurance.
+
+***
+# Piercer
++1 in Str. or Dex., reroll one damage dice when you hit (piercing) and one additional damage dice in case of critical hit.
+
+***
+# Poisoner
+Proficiency with poisoner's kit, apply as a bonus action and your attacks ignore resistance to poison damage.
+
+***
+# Polearm Master
+You can make an extra attack with a polearm weapon, and make an opportunity attack if a creature enter your reach.
+
+***
+# Prodigy
+_Prerequisite: Half-elf, half-orc, or human_
+You gain proficiency with one skill, one tool or one language, and you gain expertise with one skill.
+
+***
+# Resilient
+Choose one ability score. You gain the following benefits:
+- Increase the chosen ability score by 1, to a maximum of 20.
+- You gain proficiency in saving throws using the chosen ability.
+
+***
+# Ritual Caster
+_Prerequisite: Intelligence or Wisdom 13 or higher_
+
+You have a ritual book with two 1-st level ritual spells from one class and you can later on add other ritual spells you found.
+
+***
+# Savage Attacker
+
+Once per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice and use either total. 
+
+***
+# Second Chance
+_Prerequisite: Halfling_
+
++1 in Dex., Con., or Cha., and you can force a creature to reroll its attack roll if it hits you.
+
+***
+# Sentinel
+A successful OA reduce creature's speed to 0 for this turn and possibility to make an OA even if the ennemy take Disengage.
+
+***
+# Shadow Touched
+Your exposure to the Shadowfell's magic has changed you, granting you the following benefits:
+- Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.
+- You learn the [invisibility](https://www.aidedd.org/dnd/sorts.php?vo=invisibility) spell and one 1st-level spell of your choice. The 1st-level spell must be from the illusion or necromancy school of magic. You can cast each of these spells without expending a spell slot. Once you cast either of these spells in this way, you can't cast that spell in this way again until you finish a long rest. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat.
+
+***
+# Sharpshooter
+Your ranged attacks ignore some cover, no disavantage at long range, and possibility to take -5 to hit for +10 on ranged damage.
+
+***
+# Shield Master
+Attack also allows to shove, shield bonus to Dex. saving throws againts spells, and no 1/2 damage on successful saving throw.
+
+***
+# Skill Expert
+You have honed your proficiency with particular skills, granting you the following benefits:
+- Increase one ability score of your choice by 1, to a maximum of 20.
+- You gain proficiency in one skill of your choice.
+- Choose one skill in which you have proficiency. You gain expertise with that skill, which means your proficiency bonus is doubled for any ability check you make with it. The skill you choose must be one that isn't already benefiting from a feature, such as Expertise, that doubles your proficiency bonus.
+
+***
+# Skilled
+You gain proficiency with three skills or tools.
+
+***
+# Skulker
+Ranged weapon attack doesn't reveal your position and possibility to hide in a lighlly obscured area.
+
+***
+# Slasher
++1 in Str. or Dex., reduce target's speed by 10 ft when you hit (slashing) and target has disadvantage on attacks rolls.
+
+***
+# Spell Sniper
+_Prerequisite: The ability to cast at least one spell_
+Offensive spell's range doubled, these spells ignore some cover, and you learn one offensive cantrip.
+
+***
+# Squat Nimbleness
+_Prerequisite: Dwarf or a Small race_
++1 in Str. or Dex., your speed increases by 5 ft, and proficiency and advantage to escape with Acrobatics or Athletics checks.
+
+***
+# Tavern Brawler
+Accustomed to rough-and-tumble fighting using whatever weapons happen to be at hand, you gain the following benefits:
+- Increase your Strength or Constitution score by 1, to a maximum of 20.
+- You are proficient with improvised weapons and unarmed strikes.
+- Your unarmed strike uses a d4 for damage.
+- When you hit a creature with an unarmed strike or an improvised weapon on your turn, you can use a bonus action to attempt to grapple the target.
+
+
+***
+# Telekinetic
++1 in Int., Wis., or Cha., you learn mage hand and you can try to telekinetically shove one creature (5 ft).
+
+***
+# Telepathic
++1 in Int., Wis., or Cha., you can cast detect thoughts and you can speak telepathically to any creature within 60 ft.
+
+***
+# Tough
+Your hit point maximum increases by an amount equal to twice your level when you gain this feat. Whenever you gain a level thereafter, your hit point maximum increases by an additional 2 hit points. 
+
+***
+# War Caster
+_Prerequisite: The ability to cast at least one spell_
+You have practiced casting spells in the midst of combat, learning techniques that grant you the following benefits:
+- You have advantage on Constitution saving throws that you make to maintain your concentration on a spell when you take damage.
+- You can perform the somatic components of spells even when you have weapons or a shield in one or both hands.
+- When a hostile creature's movement provokes an opportunity attack from you, you can use your reaction to cast a spell at the creature, rather than making an opportunity attack. The spell must have a casting time of 1 action and must target only that creature.
+
+***
+# Weapon Master
++1 in Str. or Dex. and you gain proficiency with four weapons.
+
+***
+# Wood Elf Magic
+You learn one druid cantrip and can cast the longstrider and pass without trace spells (1/long rest).

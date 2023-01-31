@@ -31,6 +31,7 @@ CR    | 🟥 STR  | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA
 🎖1:8 | 11 (+0) | 12 (+1) | 11 (+0) | 12 (+1) | 14 (+2) | 16 (+3)
 🧝🏿‍♂️1:8 | 10 (+0) | 14 (+2) | 10 (+0) | 11 (+0) | 11 (+0) | 12 (+1)
 1:4   |  8 (-1) | 14 (+2) | 10 (+0) | 10(+0)  |  8(-1)  |  8 (-1)
+1:2   | 16 (+3) | 12 (+1) | 16 (+3) |  7(-2)  | 11(+0)  | 10 (+0)
 🎸2   | 11 (+0) | 14 (+2) | 12 (+1) | 10 (+0) | 13 (+1) | 14 (+2)
 
 
@@ -43,6 +44,7 @@ Skills
 > Noble :8) Deception +5, Insight +4, Persuasion +5   
 > :4) Perception +2, Stealth +4     
 > :4) Stealth +6   
+> :2) Intimidation +2
 > Bard 2） Acrobatics +4, Perception +5, Performance +6    
 
 ### Senses 
@@ -62,6 +64,7 @@ Skills
 > :8） Any two languages   
 > :4) Common, Goblin 
 > :4)  Elvish, Undercommon
+> :2)  Common, Orc
 
 Saving Throws
 > Bard 2） Dex +4, Wis +3    
@@ -137,22 +140,48 @@ CR   | $X$   | $Y$
 ---- | ----- | --------------
 1:8  | $+3$  | $5 (1d8 + 1)$
 
+
+> **Longsword**. _Melee Weapon Attack_: $HIT$ to hit, reach $RNG$ ft. or range $RNG$., one target. Hit: $DMG$ piercing damage, or  piercing damage if used with two hands to make a melee attack.
+
+CR   | $HIT$   | $RNG$  | $DMG$
+---- | ----- | -------- | -----
+1:2  | $+3$  | 5 ft.    | $6(1d10 + 1)$
+1:2  | $+3$  | 5 ft.    | $5(1d8 + 1)$
+
+
+
+> ____Greataxe____. Melee Weapon Attack: $HIT$ to hit, reach $RNG$ ft., one target. Hit: $DMG$ slashing damage. 
+
+CR   | $HIT$ | $RNG$    | $DMG$
+---- | ----- | -------- | -----
+1:2  | $+5$  | 5 ft.    | $6(1d12 + 3)$
+
+> ___Javelin___. _Melee or Ranged Weapon Attack_: +$HIT$ to hit, reach $RNG$ ft., one target. Hit: $DMG$ piercing damage. 
+
+CR   | $HIT$   | $RNG$  | $DMG$
+---- | ----- | -------- | -----
+1:2  | $+5$  | 5 ft.    | $6(1d6 + 3)$
+1:2  | $+5$  | 30/120ft.    | $6(1d6 + 3)$
+
 > ___Light Crossbow___. Ranged Weapon Attack: $HIT$ to hit, reach 80/320 ft., one target. Hit: (1d8 + 1) piercing damage
 CR   | $HIT$   | $REACH$  | $DMG$
 ---- | ------- | ------- | -------
 1:8  | $+3$    | 80/320  | $5 (1d8 + 1)$
-
 
 > ___Hand Crossbow___. _Ranged Weapon Attack_: $HIT$ to hit, reach 80/320 ft., one target. Hit: (1d8 + 1) piercing damage
 CR   | $HIT$   | $REACH$  | $DMG$
 ---- | ------- | ------- | -------
 1:8  | $+4$    | 30/120  | $5 (1d6 + 2)$
 
-> ___Shortbow___. _Ranged Weapon Attack_: $HIT$ to hit, reach 80/320 ft., one target. Hit: (1d8 + 1) piercing damage
+> ___Shortbow___. _Ranged Weapon Attack_: $HIT$ to hit, reach $REACH$ ft., one target. Hit: $DMG$ piercing damage
 CR   | $HIT$   | $REACH$  | $DMG$
 ---- | ------- | ------- | -------
 1:4  | $+4$    | 80/320  | $5 (1d6 + 2)$
 
+> ___Longbow___. _Ranged Weapon Attack_: $HIT$ to hit, reach $REACH$ ft., one target. Hit: $DMG$ piercing damage
+CR   | $HIT$   | $REACH$  | $DMG$
+---- | ------- | ------- | -------
+1:4  | $+4$    | 80/320  | $5 (1d8 + 1)$
 
 > 2） Multiattack. Shortsword. Shortbow. Cacophony (Recharge 4–6). Spellcasting. Bonus actions. Taunt (2/Day). (Bard)
 

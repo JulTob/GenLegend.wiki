@@ -68,14 +68,4 @@ CR  |  $X$ | $Y$
 0   | $+2$ | $1$
 0   | $+2$ | $1D4$
 
-# Skills
-
-
-
-# CREATURES
-
-CR | Proficiency Bonus 
----|-------------------
-0  | +2
-
 

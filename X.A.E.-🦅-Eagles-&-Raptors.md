@@ -5,6 +5,71 @@
 
 ****
 
+# Habilities
+
+💀CR | 🛡️ Armor Class |  💚 Hit Points | 🏆 Exp  | 👍🏼 P.B. 
+-----|----------------|----------------|--------|----------
+0 🦅 | $12$           | $3(1D6)$     | 10Xp   | +2
+
+
+### Speed 
+- Speed 10 ft., fly 60 ft.
+
+CR   | 🟥 STR | 🟧 DEX  | 🟨 CON  | 🟩 INT | 🟦 WIS  | 🟪 CHA 
+-----|--------|---------|---------|--------|---------|-------
+0 🦅 | 6 (-2) | 15 (+2) | 10 (+0) | 2 (-4) | 14 (+2) | 7 (-2)
+
+
+
+
+
+
+
+
+### Skills
+> Perception +4
+
+
+### Senses 
+> passive Perception 14
+
+
+
+
+### Keen Sight.
+Keen Sight. The eagle has advantage on Wisdom (Perception) checks that rely on sight.
+
+
+
+# ACTIONS
+
+### Talons. 
+_Melee Weapon Attack_: +X to hit, reach 5 ft., one target. Hit: [Y] slashing damage.
+
+
+CR  | X | Y 
+----|---|-------------
+0   |+4 | $4(1D4+2)$
+
+
+# Bite.
+Melee Weapon Attack: $+X$ to hit, reach 5 ft., one target. Hit: $Y$ piercing damage.
+
+CR  |  $X$ | $Y$ 
+----|------|---
+0   | $+2$ | $1$
+0   | $+2$ | $1D4$
+
+# Skills
+
+
+
+# CREATURES
+
+CR | Proficiency Bonus 
+---|-------------------
+0  | +2
+
 
 
 

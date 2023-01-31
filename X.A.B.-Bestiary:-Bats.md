@@ -46,9 +46,9 @@ CR | $X$ | $Y$
 1:4| +4  | $5(1D6+2)$, $5 (2d4)$
 
 
-# CR: 0
-Bat
-
-# CR: 1:4 
-Giant Bat   
-Swarm Of Bats   
+# Bats:
+Cr0) 
+### Bat
+Cr1:4) 
+### Giant Bat   
+### Swarm Of Bats   

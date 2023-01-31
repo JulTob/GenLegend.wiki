@@ -4,20 +4,24 @@
 -----|----------------|----------------|--------|----------
 🦡0  | $10$           | $3(1D4+1)$     | 10Xp   | +2
 🐰0  | $13$           | $1(1D4-1)$     | 10Xp   | +2
+🦌0  | $13$           | $4(1D8)$       | 10Xp   | +2
 🐰🦄0 | $13$          | $15(2D10+4)$   | 10Xp   | +2
 
 ### Speed 
 - 🐰 20 ft, burrow 5ft
 - 🦡 20 ft, burrow 5ft 
 - 🐿️ 30ft
+- 🦌 50ft
 - 🐰🦄 50 ft
 
-CR   | 🟥 STR | 🟧 DEX  | 🟨 CON  | 🟩 INT  | 🟦 WIS  | 🟪 CHA 
+CR   | 🟥 STR | 🟧 DEX  | 🟨 CON  | 🟩 INT | 🟦 WIS  | 🟪 CHA 
 -----|--------|---------|---------|--------|---------|-------
 🦡0  | 4 (-3) | 11 (+0) | 12 (+1) | 2 (-4) | 12 (+1) | 5 (-3)
 🐰0  | 1 (-5) | 17 (+3) |  9 (-1) | 2 (-4) | 11 (+0) | 4 (-3)
 🐿️0  | 3 (-4) | 16 (+3) | 8 (-1)  | 2 (-4) | 12 (+1) | 3 (-4)
 🐰🦄0| 2 (-4) | 16 (+3) | 10 (+0) | 2 (-4) | 14 (+2) | 10 (+0)
+🦌 0 |11 (+0) | 16 (+3) | 11 (+0) | 2 (-4) | 14 (+2) | 5 (-3)
+
 
 
 
@@ -82,6 +86,7 @@ Melee Weapon Attack: $+X$ to hit, reach 5 ft., one target. Hit: $Y$ piercing dam
 CR  |  $X$ | $Y$ 
 ----|------|---
 0   | $+2$ | $1$
+0   | $+2$ | $1D4$
 
 # Skills
 
@@ -101,6 +106,7 @@ CR | Proficiency Bonus
 
 
 # CR 0 
-[Badger](https://5e.tools/bestiary.html#badger_mm)
-[Almiraj](https://5e.tools/bestiary.html#almiraj_toa,scaled:27)
-[Weasel]
+[Badger](https://5e.tools/bestiary.html#badger_mm)       
+[Almiraj](https://5e.tools/bestiary.html#almiraj_toa,scaled:27)        
+[Weasel]        
+Deer  _Medium beast, Unaligned_         

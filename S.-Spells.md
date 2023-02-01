@@ -1,5 +1,11 @@
 > _The spell has vanished like the logic of a dream._
 
+[<img 
+src="https://img.youtube.com/vi/mIrVdbLYcxk/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/mIrVdbLYcxk)
+
 
 ***
 > [Spells by Name](https://roll20.net/compendium/dnd5e/Spells%20List)    

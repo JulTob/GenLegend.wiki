@@ -6,6 +6,12 @@ alt="Maths"
 width = 300
 align="right">](https://youtu.be/mIrVdbLYcxk)
 
+[<img 
+src="https://img.youtube.com/vi/dXZEnkEzr2A/0.jpg"
+alt="Maths" 
+width = 300
+align="right">](https://youtu.be/dXZEnkEzr2A)
+
 
 ***
 > [Spells by Name](https://roll20.net/compendium/dnd5e/Spells%20List)    

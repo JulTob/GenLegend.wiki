@@ -151,10 +151,12 @@ The Wind -
 
 
 
+
 # Generally Cool Names
 ```Ada
 Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia
 ```
+
 
 
 
@@ -171,9 +173,11 @@ Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia
 [3](https://www.fantasynamegenerators.com/sanskrit-names.php)
 [4](https://www.fantasynamegenerators.com/roman-names.php)
 [5](https://www.fantasynamegenerators.com/latin-names.php)
+[6](https://www.seventhsanctum.com/generate.php?Genname=adname)
 ```Ada
-Brunhildr Kara Herja Rota Sanngrizr Sigrun Reginleif Séraphine Eif Saraphil Serafin Heru Trinity Morpheo Postumus Cispius Maximinus Caius Cain Abel Septimus Sextus Secundus Armenia Atria Suria Emerita Camelia Luperca Verina Veritas Decimus Aurelianus Labenius Lartius Appius Helvetius Vespillo Flavius Civilis Galerius Sentius Vocula Acilia Vassenia Carvilia Livia Victricia Sertorius Tacitus Oranius Ulixes Manius Flavius Arpagia Assania Orientalis Vergilia Alanus Scapha Castus Viridia Angela Angel Quietus Serin Sereri Orust Velitan Eir Brunhilde Hilda Celestine Celestino Sampson Samson Sera Seraphim Serafim Seraphin Serafin Sol Solaris Sulien Surya Abellona Akosua Apollonia Apollo Zeus Arpina Cyra Eilid Electra Elektra Electrum Elaine Eliane Elidi Helia Hestia Idalia Aphrodite Kalinda Mirri Nuria Oriane Salana Savita Seraphina Solana Selena Soleil Solveig Solvei Sunniva Tanwen Vesta Arpina Eilidh Hestia Idalia Kalinda Mehri Nomalanga Nuria Oriane Salana Savita Solana Sunniva Soleil Stella Estela Udia Vesta Aarush Anatole Apollo Barak Bhaskara Cymbeline Cyrus Conley Elio Finlo Ishaan Langa Loki Ra Sulien Vulcan Kiran Mirri Idalia Seraphina Apolo Soleil Adramelech Adramalej Agneya Amaterasu Anshul Anwar Aod Arpina Aprina Arinna Arinit Arpina Aster Astral Astro Baskara Brenna Cymbeline Damini Helio Helios Elios Emberleigh Endellion Esfir Estella Estela Estel Estell Ester Esther Hester Gabieta Gabika Halo Hestia Horus Iansa Idalia Ila Ishaan Joash Jowansin Kamar Kresnik Langa Mariel Mehri Mirri Nantosuelta Neyanki Nomalanga Nuri Nuria Oriane Oya Paratyl Roksana Rosana Sachmis Salana Sekhmet Serafina Solveig Sulien Tanwen Thor Theor Odin Freya Turgmam Tana Udia Uri Uto Vatroslav Vesta Xol Gabriel Yansa Zurong Damini Luz Sabrina Lucerne Aphrodite Afrodita Elita Atlas Elin Arana Suruel Raphael Raguel Michael Saraquel Gabriel Sususs Galileo Kepler Knighheart Lionheart Elohim Lord Ragnarok Dawn Eternity Arca Alianza Griffon Comet Urano Pluton Aries Pluto Leo Aries Leo Scorpius Taurus Andrómeda Aquarius Aquila Ara Aries Auriga Bootes Cáncer Canis Major Canis Minor Capricornus Casiopea Centaurus Cefeo Cetus Corona Australis Corona Borealis Corvus Cráter Cygnus Delphinus Draco Equuleus Eridanus Gemini Hércules Hydra Lepus Libra Lupus Lyra Ophiuchus Orion Pegaso Perseo Pisces Piscis Austrinus Sagitta Sagittarius Serpens Triangulum Osa Mayor Ursa Virgo Crux Triangulum Australe Coma Berenices Columba Apus Chamaeleon Dorado Grus Hydrus Indus Musca Pavo Phoenix Tucana Volans Camelopardalis Monoceros Canes Venatici Lacerta Leo Minor Lynx Scutum Sextans Vulpecula Antlia Caelum Carina Circinus Fornax Horologium Mensa Microscopium Norma Octans Pictor Puppis Pyxis Reticulum Sculptor Telescopium Vela Aerol 
+Brunhildr Kara Herja Rota Sanngrizr Sigrun Reginleif Séraphine Eif Saraphil Serafin Heru Trinity Morpheo Postumus Cispius Maximinus Caius Cain Abel Septimus Sextus Secundus Armenia Atria Suria Emerita Camelia Luperca Verina Veritas Decimus Aurelianus Labenius Lartius Appius Helvetius Vespillo Flavius Civilis Galerius Sentius Vocula Acilia Vassenia Carvilia Livia Victricia Sertorius Tacitus Oranius Ulixes Manius Flavius Arpagia Assania Orientalis Vergilia Alanus Scapha Castus Viridia Angela Angel Quietus Serin Sereri Orust Velitan Eir Brunhilde Hilda Celestine Celestino Sampson Samson Sera Seraphim Serafim Seraphin Serafin Sol Solaris Sulien Surya Abellona Akosua Apollonia Apollo Zeus Arpina Cyra Eilid Electra Elektra Electrum Elaine Eliane Elidi Helia Hestia Idalia Aphrodite Kalinda Mirri Nuria Oriane Salana Savita Seraphina Solana Selena Soleil Solveig Solvei Sunniva Tanwen Vesta Arpina Eilidh Hestia Idalia Kalinda Mehri Nomalanga Nuria Oriane Salana Savita Solana Sunniva Soleil Stella Estela Udia Vesta Aarush Anatole Apollo Barak Bhaskara Cymbeline Cyrus Conley Elio Finlo Ishaan Langa Loki Ra Sulien Vulcan Kiran Mirri Idalia Seraphina Apolo Soleil Adramelech Adramalej Agneya Amaterasu Anshul Anwar Aod Arpina Aprina Arinna Arinit Arpina Aster Astral Astro Baskara Brenna Cymbeline Damini Helio Helios Elios Emberleigh Endellion Esfir Estella Estela Estel Estell Ester Esther Hester Gabieta Gabika Halo Hestia Horus Iansa Idalia Ila Ishaan Joash Jowansin Kamar Kresnik Langa Mariel Mehri Mirri Nantosuelta Neyanki Nomalanga Nuri Nuria Oriane Oya Paratyl Roksana Rosana Sachmis Salana Sekhmet Serafina Solveig Sulien Tanwen Thor Theor Odin Freya Turgmam Tana Udia Uri Uto Vatroslav Vesta Xol Gabriel Yansa Zurong Damini Luz Sabrina Lucerne Aphrodite Afrodita Elita Atlas Elin Arana Suruel Raphael Raguel Michael Saraquel Gabriel Sususs Galileo Kepler Knighheart Lionheart Elohim Lord Ragnarok Dawn Eternity Arca Alianza Griffon Comet Urano Pluton Aries Pluto Leo Aries Leo Scorpius Taurus Andrómeda Aquarius Aquila Ara Aries Auriga Bootes Cáncer Canis Major Canis Minor Capricornus Casiopea Centaurus Cefeo Cetus Corona Australis Corona Borealis Corvus Cráter Cygnus Delphinus Draco Equuleus Eridanus Gemini Hércules Hydra Lepus Libra Lupus Lyra Ophiuchus Orion Pegaso Perseo Pisces Piscis Austrinus Sagitta Sagittarius Serpens Triangulum Osa Mayor Ursa Virgo Crux Triangulum Australe Coma Berenices Columba Apus Chamaeleon Dorado Grus Hydrus Indus Musca Pavo Phoenix Tucana Volans Camelopardalis Monoceros Canes Venatici Lacerta Leo Minor Lynx Scutum Sextans Vulpecula Antlia Caelum Carina Circinus Fornax Horologium Mensa Microscopium Norma Octans Pictor Puppis Pyxis Reticulum Sculptor Telescopium Vela Aerol Raptael Ahasael Omenar 
 ```
+
 
 
 
@@ -218,11 +222,12 @@ the Eternal, the Powerful, the Grumpy, the Mysterious, the Evil One, Firebreath,
 
 
 
+
 # Dwarfs
 [1](https://www.fantasynamegenerators.com/spanish-renaissance-names.php)
 [2](https://www.fantasynamegenerators.com/spanish-names.php)
 ```Ada
-Rodrigo Iñigo Beltrán Ramonet Graviel Juan Fernan Enrique Mariana Aularia Inés Blanca Ignacio Gonzalo Rafael Igon Juana Marian Aurelio Alfredo Ramon Ramona Eulario Paca Francisca Paco Francisco Antonio Leonor Juanes Juliana Ramono Angela Arturo Leandro Cornelio Feliz Jose Josejuan Joseramon Josealberto Josenrique Joseantonio Lucia Diego Armando Samuel Enrique Antonio Antonia Miguel
+Rodrigo Iñigo Beltrán Ramonet Graviel Juan Fernan Enrique Mariana Aularia Inés Blanca Ignacio Gonzalo Rafael Igon Juana Marian Aurelio Alfredo Ramon Ramona Eulario Paca Francisca Paco Francisco Antonio Leonor Juanes Juliana Ramono Angela Arturo Leandro Cornelio Feliz Jose Josejuan Joseramon Josealberto Josenrique Joseantonio Lucia Diego Armando Samuel Enrique Antonio Antonia Miguel Bernardo 
 ```
 ### Surnames
 ```Ada
@@ -268,8 +273,9 @@ Alagos Annon Melehtion Arzin Omurne Awaldiel Horneth Legolas Galadriel Celeborn 
 # Fae (Fairy, Pixies...)
 [1](https://www.fantasynamegenerators.com/hellenic-names.php)
 [2](https://www.fantasynamegenerators.com/magical-plant-names.php)
+[3](https://www.seventhsanctum.com/generate.php?Genname=mlpname)
 ```Ada
-Brox Alurxun Clarity Rainmist Lach Helwa Pink Spellspeller Scale Dragonwind Sonam Wrink Spark Featherfall Wing Dreamhunter Wish Sparrowrider Zinthana Ifa Hotaru Nixie Rihanna Calliope Spear Spank Ifam Pink Zint Comet Sparkle Pixie Moxie Dixie
+Brox Alurxun Clarity Rainmist Lach Helwa Pink Spellspeller Scale Dragonwind Sonam Wrink Spark Featherfall Wing Dreamhunter Wish Sparrowrider Zinthana Ifa Hotaru Nixie Rihanna Calliope Spear Spank Ifam Pink Zint Comet Sparkle Pixie Moxie Dixie Amber Sparkle Lotus Cedar Tinker Echo Mint Menta Jade Peach Pepper Zimt Canela Spice Rain Drop Bean Joy Rose Dash Silk Seda Tea Chai Cafe Tofe Muskas Nutz Petunia Zafiro Ruby Pimenta Angelica Pimpinella Anisum Anise Laurel Basil Basilico Bergamot Monarda Cumin Nigella Sativa Mustard Brassica Nigra Pepper Piper Borago Mustard Juncea Burnet Caraway Carum Carvi Cardamom Cassia Nip Nepeta Cayenne Celery Apium Chervil Chicory Chili Capsico Chives Allium Cicely Cilantro Coriandro Cinamomo Curry Dill Fennel File Ginger Lavender Lemon Lavandula Melissa Citrato Citrodora Glabra Mace Marjoram Origano Nutmeg Myristica Paprika Capsicum Menta Salvia Rosmarino Reosemary Rue Safron Crocus Azafran Salvia Spearmint Tarragon Artemisa Dracuncula Vanilla Wasabi Eutrema Sinapi Lakritze Sussholz Kardamom Kümmel Pfeffer Safran Senf Zimt Muskat Nuss Vanil Basilikum Kerbel Koriander Lorbeer Estragon Fenchel Rosmarin Salbei Thymian Petersilie Salz Kraut Dill Kresse Minze Nessel Nelke Sternanis Kurkuma Zucker 
 ```
 
 
@@ -447,6 +453,15 @@ Kenku Murder Corvid Corvus Cuervo Raven Murderfoe Corvo Crow Kraai Taruja Sorre 
 
 
 
+# Kingdoms (Realms, countries...)
+```Ada
+
+```
+
+
+
+
+
 
 
 
@@ -587,8 +602,9 @@ Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Faun
 
 
 # Tabaxi (Leonin)
+[1](https://www.seventhsanctum.com/generate.php?Genname=catbeingnamer)
 ```Ada
-Panthura Panthera Feline Felidae Felis Felix Catus Garfield Kitty Salem Boots Simba Nala Tigger Domesticus Catus Miau Silvestris Kat Katze Gato Gat Mao Kato Katua Chatte Muur Neko Pusi Gata Pisica Maew Kedi Ikati Kiniun Lev Aslan Kedi Singto Lejon Libaax Paka Shumba Lav Leona Lev Leu Leo Lew Sera Love Sinha Arslan Sinha Raiona Iljun Singa Sang Aristan Raion Leone Leonessa Oroszlan Sher Liontari Lion Lionne Leono Saja Shizi Tao Sinha Birala Lowin Lowe Leu Felina Caracal Puma Catopuma Cato Silvestris Leopardus Braccatus Pardalis Tigrinus Lynx Rufus Pantherina Leo Nubica Persica Pardus Tigris Uncia Atilax Mordax Galerella Helogale Herpestes Fuscus Javanicus Urva Mungos Suricata Crocuta Pantherina Neofelis Smilodon Lynx Tiger Tigre Tereon Smilodon Lurus Leopard Jaguar Pardofelis Caracal Serval Kodkod Ocelot Margay Leopardus Iberian Bob Cougar Cheetah Jubatus Felidae Felinae Bengalensis Chaus Nigripes Margarita Bieti Lybica Silvestris Caracal Serval Margay Ocelot Oncilla Pampas Jaguarundi Sunda Sibala Sice Chelac Singa Santu Helisa Sisto Catin 
+Panthura Panthera Feline Felidae Felis Felix Catus Garfield Kitty Salem Boots Simba Nala Tigger Domesticus Catus Miau Silvestris Kat Katze Gato Gat Mao Kato Katua Chatte Muur Neko Pusi Gata Pisica Maew Kedi Ikati Kiniun Lev Aslan Kedi Singto Lejon Libaax Paka Shumba Lav Leona Lev Leu Leo Lew Sera Love Sinha Arslan Sinha Raiona Iljun Singa Sang Aristan Raion Leone Leonessa Oroszlan Sher Liontari Lion Lionne Leono Saja Shizi Tao Sinha Birala Lowin Lowe Leu Felina Caracal Puma Catopuma Cato Silvestris Leopardus Braccatus Pardalis Tigrinus Lynx Rufus Pantherina Leo Nubica Persica Pardus Tigris Uncia Atilax Mordax Galerella Helogale Herpestes Fuscus Javanicus Urva Mungos Suricata Crocuta Pantherina Neofelis Smilodon Lynx Tiger Tigre Tereon Smilodon Lurus Leopard Jaguar Pardofelis Caracal Serval Kodkod Ocelot Margay Leopardus Iberian Bob Cougar Cheetah Jubatus Felidae Felinae Bengalensis Chaus Nigripes Margarita Bieti Lybica Silvestris Caracal Serval Margay Ocelot Oncilla Pampas Jaguarundi Sunda Sibala Sice Chelac Singa Santu Helisa Sisto Catin Miau Mew Niut 
 ```
 
 
@@ -597,7 +613,12 @@ Panthura Panthera Feline Felidae Felis Felix Catus Garfield Kitty Salem Boots Si
 
 
 
-
+# Taberns, Inns Bars, Pubs...
+`The ... ...`
+`The ... and the ...`
+```Ada
+Charming Gramola Scroll Green Wise Monkey Warrior Club Frog Fox Blue Red Pink New Unicorn Pink Roaming Stone Smart Rampant Griffon 
+```
 
 
 
@@ -614,7 +635,7 @@ Panthura Panthera Feline Felidae Felis Felix Catus Garfield Kitty Salem Boots Si
 [5](https://www.fantasynamegenerators.com/imp-names.php)
 [6](https://www.fantasynamegenerators.com/demon-names.php)
 ```Ada
-Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kurzaam rhul zorlarg madtooth steamsable onyxmaw moltenfang kral moltenhorn crimsonhorn gloomhorn madhorn Liberty Killsin Grace Piety Purific Nye Assurance Watson Faith Harris Ashes Shepard Tenacious Coleman Desire Llwyd Vanity Temple Submit French Fear Reynolds Fortune Wheelwright Called Burroughs Confidence Udal Remember Bond Recuerdo Miedo Obedience Young Faint Gilby Abuse Cawdrey Constant Calamy Calamidad Vanity Twisse Discretion Boston Buried Sampson Hate-ill Burton Forsaken Williams Virtue Shepard Amynus Smen Apronadius Abdamelek Umayma Xonsu Aziza Ramla Neema Cleopatra Jendayi At Sahura Hor Zesiro Nub Bubastis Tauret Sarapous Ma Sapt Ritho Nenet Sanura Sethenes Sept Uetu Kashto Clémence firefur gloomtail nuuch Zenglac Ablo Gadreel Uzza Musique Haine Gloire Pyra Désespoir Doute Chagrin Terreur Ambition Vice Ouverture Amour Témérité Credo Charogne Chagrin Hasard Astaro Kali Brave Crash Delver Helm Hungry Violence Providence Surprise Conqueror Defender Invader Juvileo Nephelin Nefelin Serafina Luz Carolin Dilan Kurt Freddie Pride Bulur Abyx Apolion Abezetibou Abigor Abraxas Abrasax Abraxis Solomon Aexma Acaos Caos Adramalek Agares Ariman Agraz Ainin Alloces Alp Amduscias Amenadiel Amon Amorth Gabriele Andra Indra Andras Andrealfus Mastemoth Andromalius Angra Antaura Antichrist Armadiel Aseliel Asmodeus Aeshma Ashmedai Asmodius Sydonay Astaroth Azael Azazel Baal Bael Balam Baphomet Bafomet Barbiel Barbuel Barmiel Baruchas Bathin Barbatos Beelxebub Belzebub Satan Ornias Nicodemus Behemoth Lucifer Madilon Solymo Saroy Zeu Ameclo Sagrael Praredun Venite Amen Leviatan Beherit Belet Bilet Belfegor Belial Beliar Bernael Bidiel Beriz Balberiz Beal Bofi Bolfri Elberiz Bidiel Bifrons Botis Otis Buer Buriel Busyasta Cabariel Calder Camuel Caim Camion  Carnesiel Caspiel Cassian Kerberos Cerberus Cesmak Coronzon Cimeries Constantine Crowley Daeva Deva Dev Daimon Agato Agatodaimon Kako Kakodaimon Dalkiel Dantanian Decarabia Carabia Demoriel Faustus Eligor Emoniel Erinyes Fury Furia Eurynomus Forneus Fortea Flauros Hauras Haurus Foras Furcas Furfur Gadreel Gadriel Garadriel Gediel Gemori Gamaliel Gamigin Solomon Gusion Hades Hagenti Harlequin Halahel Halpas Hecataea Hel Hemah Hutriel Iblis Icosiel Incubus Imp Ipos Isacaron Leviatan Cabala Sephirot Sefirot Kezer Kokmah Binah Kesed Geburah Tifarez Netzak Hod Yesod Malkut Kababiel Kesilim Kunda Kabiel Kokab Labartu Lahmu Lamastu Legion Lerajie Oary Leviatan Liliz Lucifer Luzer LutinMacariel Malgaras Malphas Malpas Marbas Maseriel Mazaquin Mazzikin Mazikin Mazakin Menadiel Mefistofeles Moloch Morax Murmur Naberius Nephilim Nefilim Nemesis Nisroc Onoskelis Orias Ornias Orobas Ose Padiel Pamersiel Paimon Pairikas Pazuzu Santeria Purson CUrson Rabisu Raum Ravana Raysiel Rimmon Ronove Roneve Sabbat Sabnak Salem Saleos Salt Samael Sammael Sariel Sarakiel Suriel Uriel Zerakiel Satanael Scepter Skepter Shamsiel Shax Chax Scox Shedim Sinistrari Lodovico Sitri Solas Soleviel Soraz Orleans Surin Symiel Taru TaseTeofilus Udug Ukobach Usiel Uziel Uzza Uriel Valac Valefor Vapula Vassago Veltis Vepar Separ Vine Warren Zaffis Zarika Zepar Zohk Zoroastra Zohak Disaster Strong Forte Glory Hawk Falcon Sinner Dawn Crepusculo Flama Flame Sunrise Alba Star Estrella Estela Legend Blood Aeon Veil Victor Victoria Honor Noble Ley Law Melody Purity Rune Ron Gin Sinfinder Sinner Song Cult Culto Prayer Pray Gunner Katana Jester King 
+Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kurzaam rhul zorlarg madtooth steamsable onyxmaw moltenfang kral moltenhorn crimsonhorn gloomhorn madhorn Liberty Killsin Grace Piety Purific Nye Assurance Watson Faith Harris Ashes Shepard Tenacious Coleman Desire Llwyd Vanity Temple Submit French Fear Reynolds Fortune Wheelwright Called Burroughs Confidence Udal Remember Bond Recuerdo Miedo Obedience Young Faint Gilby Abuse Cawdrey Constant Calamy Calamidad Vanity Twisse Discretion Boston Buried Sampson Hate-ill Burton Forsaken Williams Virtue Shepard Amynus Smen Apronadius Abdamelek Umayma Xonsu Aziza Ramla Neema Cleopatra Jendayi At Sahura Hor Zesiro Nub Bubastis Tauret Sarapous Ma Sapt Ritho Nenet Sanura Sethenes Sept Uetu Kashto Clémence firefur gloomtail nuuch Zenglac Ablo Gadreel Uzza Musique Haine Gloire Pyra Désespoir Doute Chagrin Terreur Ambition Vice Ouverture Amour Témérité Credo Charogne Chagrin Hasard Astaro Kali Brave Crash Delver Helm Hungry Violence Providence Surprise Conqueror Defender Invader Juvileo Nephelin Nefelin Serafina Luz Carolin Dilan Kurt Freddie Pride Bulur Abyx Apolion Abezetibou Abigor Abraxas Abrasax Abraxis Solomon Aexma Acaos Caos Adramalek Agares Ariman Agraz Ainin Alloces Alp Amduscias Amenadiel Amon Amorth Gabriele Andra Indra Andras Andrealfus Mastemoth Andromalius Angra Antaura Antichrist Armadiel Aseliel Asmodeus Aeshma Ashmedai Asmodius Sydonay Astaroth Azael Azazel Baal Bael Balam Baphomet Bafomet Barbiel Barbuel Barmiel Baruchas Bathin Barbatos Beelxebub Belzebub Satan Ornias Nicodemus Behemoth Lucifer Madilon Solymo Saroy Zeu Ameclo Sagrael Praredun Venite Amen Leviatan Beherit Belet Bilet Belfegor Belial Beliar Bernael Bidiel Beriz Balberiz Beal Bofi Bolfri Elberiz Bidiel Bifrons Botis Otis Buer Buriel Busyasta Cabariel Calder Camuel Caim Camion  Carnesiel Caspiel Cassian Kerberos Cerberus Cesmak Coronzon Cimeries Constantine Crowley Daeva Deva Dev Daimon Agato Agatodaimon Kako Kakodaimon Dalkiel Dantanian Decarabia Carabia Demoriel Faustus Eligor Emoniel Erinyes Fury Furia Eurynomus Forneus Fortea Flauros Hauras Haurus Foras Furcas Furfur Gadreel Gadriel Garadriel Gediel Gemori Gamaliel Gamigin Solomon Gusion Hades Hagenti Harlequin Halahel Halpas Hecataea Hel Hemah Hutriel Iblis Icosiel Incubus Imp Ipos Isacaron Leviatan Cabala Sephirot Sefirot Kezer Kokmah Binah Kesed Geburah Tifarez Netzak Hod Yesod Malkut Kababiel Kesilim Kunda Kabiel Kokab Labartu Lahmu Lamastu Legion Lerajie Oary Leviatan Liliz Lucifer Luzer LutinMacariel Malgaras Malphas Malpas Marbas Maseriel Mazaquin Mazzikin Mazikin Mazakin Menadiel Mefistofeles Moloch Morax Murmur Naberius Nephilim Nefilim Nemesis Nisroc Onoskelis Orias Ornias Orobas Ose Padiel Pamersiel Paimon Pairikas Pazuzu Santeria Purson CUrson Rabisu Raum Ravana Raysiel Rimmon Ronove Roneve Sabbat Sabnak Salem Saleos Salt Samael Sammael Sariel Sarakiel Suriel Uriel Zerakiel Satanael Scepter Skepter Shamsiel Shax Chax Scox Shedim Sinistrari Lodovico Sitri Solas Soleviel Soraz Orleans Surin Symiel Taru TaseTeofilus Udug Ukobach Usiel Uziel Uzza Uriel Valac Valefor Vapula Vassago Veltis Vepar Separ Vine Warren Zaffis Zarika Zepar Zohk Zoroastra Zohak Disaster Strong Forte Glory Hawk Falcon Sinner Dawn Crepusculo Flama Flame Sunrise Alba Star Estrella Estela Legend Blood Aeon Veil Victor Victoria Honor Noble Ley Law Melody Purity Rune Ron Gin Sinfinder Sinner Song Cult Culto Prayer Pray Gunner Katana Jester King Dante 
 ```
 
 
@@ -643,8 +664,10 @@ Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kur
 [3](https://www.fantasynamegenerators.com/elizabethan-names.php)
 [4](https://www.seventhsanctum.com/generate.php?Genname=vampnamer)
 ```Ada
-Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia Eslavor Ansiare Lestrat Estesia Nosferatu Barnabas Count Lestat Louis Claudia Blade Lux Xado Selene Eli Stefan Salvatore Damon Morbius Katherine Marceline Akasha Alexander Baltazar Caius Caelan Cain Casanova Claudia Demian Darius Dorian Alucard Tepes Vladracul Vlad Tepes Eudoxia Gabrielle Laurent Lilith Magnus Maladict Neferata Neferet Nicodemus Pandora Sauron Socrates Xander Zafrina Alexander Lucard Tesla Caleb Daedalus Eramus Incongitus Judas Iscariot Kraven Marcus Seras Victoria Siddharth Vladimir Valentine Hellsing Dumas Kain Lazarus Orpheus Drarian Lesaricus Orinus Kasandre Lorian Sidarta Selena Elektra Edipo Alazane Lefair Samael Benedict Barnard Solomon Rose Hanibal Beatrice Alice Bastavar Melkor Gaspar Baltasar Aerik Siamak Astaroz Roxana Helena Agripa Cornelius Magnus Belladona Jerico Albion Bane Claw Lance Valentine Valentina Krauss Casandra Pompadour Moriarty Delacroix Kurt Lucrecia Romulus Solomon Salizar Salazar Andromeda Xavier Xosefus Isabella Mortensen Vondrak Jezebell Barlow Crowley Josephine Kristopher Luther Vincent Ambrose Cornelius Diego Devon Lucius Luna Samuel Sirius Zane Demetrius Orlando Fausto Ofelia Ulises Nemo
+Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia Eslavor Ansiare Lestrat Estesia Nosferatu Barnabas Count Lestat Louis Claudia Blade Lux Xado Selene Eli Stefan Salvatore Damon Morbius Katherine Marceline Akasha Alexander Baltazar Caius Caelan Cain Casanova Claudia Demian Darius Dorian Alucard Tepes Vladracul Vlad Tepes Eudoxia Gabrielle Laurent Lilith Magnus Maladict Neferata Neferet Nicodemus Pandora Sauron Socrates Xander Zafrina Alexander Lucard Tesla Caleb Daedalus Eramus Incongitus Judas Iscariot Kraven Marcus Seras Victoria Siddharth Vladimir Valentine Hellsing Dumas Kain Lazarus Orpheus Drarian Lesaricus Orinus Kasandre Lorian Sidarta Selena Elektra Edipo Alazane Lefair Samael Benedict Barnard Solomon Rose Hanibal Beatrice Alice Bastavar Melkor Gaspar Baltasar Aerik Siamak Astaroz Roxana Helena Agripa Cornelius Magnus Belladona Jerico Albion Bane Claw Lance Valentine Valentina Krauss Casandra Pompadour Moriarty Delacroix Kurt Lucrecia Romulus Solomon Salizar Salazar Andromeda Xavier Xosefus Isabella Mortensen Vondrak Jezebell Barlow Crowley Josephine Kristopher Luther Vincent Ambrose Cornelius Diego Devon Lucius Luna Samuel Sirius Zane Demetrius Orlando Fausto Ofelia Ulises Nemo Dante Leonor Rouge Remus Victor Virgil Virginia Samaras 
 ```
+
+
 
 
 
@@ -705,6 +728,7 @@ Python Cobra Snape
 # Monsters
 [1](https://www.fantasynamegenerators.com/hydra-names.php)
 [2](https://www.fantasynamegenerators.com/ghoul-names.php)
+[3](https://www.seventhsanctum.com/generate.php?Genname=kaijuname)
 ```Ada
 Zombie Skelleton Wolf Direwolf Dragon Drake Vampire Koron Kod Vik Ghoul Grifo Hipogrifo Hipopotamo Lebiatan 
 ```

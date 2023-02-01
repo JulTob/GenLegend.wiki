@@ -12,7 +12,7 @@
 
 [Lists Of Name](http://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/util/areas/nlp/corpora/names/)
 
-(Random Name Gen)[https://dicelog.com/yafnagen]
+[Random Name Gen](https://dicelog.com/yafnagen)
 
 
 

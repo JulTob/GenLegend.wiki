@@ -2,13 +2,13 @@
 
 [<img 
 src="https://img.youtube.com/vi/mIrVdbLYcxk/0.jpg"
-alt="Maths" 
+alt="Videos" 
 width = 200
 align="right">](https://youtu.be/mIrVdbLYcxk)
 
 [<img 
 src="https://img.youtube.com/vi/dXZEnkEzr2A/0.jpg"
-alt="Maths" 
+alt="Videos" 
 width = 200
 align="right">](https://youtu.be/dXZEnkEzr2A)
 

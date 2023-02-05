@@ -6,3 +6,6 @@ src="https://media1.giphy.com/media/mRwvEhDH8IIq4/giphy.gif?cid=790b7611c4428ba5
 alt="DD" 
 width= 300
 align="right">
+
+<img src="https://cards.scryfall.io/art_crop/front/1/f/1f824caf-b32c-442a-8631-887831a57360.jpg?1624591811"
+width= 300 align="right">

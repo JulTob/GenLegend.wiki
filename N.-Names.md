@@ -469,8 +469,12 @@ Kenku Murder Corvid Corvus Cuervo Raven Murderfoe Corvo Crow Kraai Taruja Sorre 
 
 # Kingdoms (Realms, countries...)
 ```Ada
+Afghanistan Albania Algeria Andorra Angola Antigua Deps Argentina Armenia Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Barbados Belarus Belgium Belize Benin Bhutan Bolivia Bosnia Herzegovina Botswana Brazil Brunei Bulgaria Burkina Burundi Cambodia Cameroon Canada Cape Verde Central African Chad Chile China Colombia Comoros Congo Congo Democratic Costa Rica Croatia Cuba Cyprus Czech Republic Denmark Djibouti Dominica Dominican Republic East Timor Ecuador Egypt El Salvador Equatorial Guinea Eritrea Estonia Ethiopia Fiji Finland France Gabon Gambia Georgia Germany Ghana Greece Grenada Guatemala Guinea Guinea Bissau Guyana Haiti Honduras Hungary Iceland India Indonesia Iran Iraq Ireland Republic Israel Italia Ivory Coast Jamaica Japan Jordan Kazakhstan Kenya Kiribati Korea North Korea South Kosovo Kuwait Kyrgyzstan Laos Latvia Lebanon Lesotho Liberia Libya Liechtenstein Lithuania Luxembourg Macedonia Madagascar Malawi Malaysia Maldives Mali Malta Marshall Islands Mauritania Mauritius Mexico Micronesia Moldova Monaco Mongolia Montenegro Morocco Mozambique Myanmar Burma Namibia Nauru Nepal Netherlands New Zealand Nicaragua Niger Nigeria Norway Oman Pakistan Palau Panama Papua New Guinea Paraguay Peru Philippines Poland Portugal Qatar Romania Russian Federation Rwanda Saint Kitts Nevis Lucia Saint Vincent & the Grenadines Samoa San Marino Sao Tome & Principe Saudi Arabia Senegal Serbia Seychelles Sierra Leone Singapore Slovakia Slovenia Solomon Islands Somalia South Africa South Sudan Spain Sri Lanka Sudan Suriname Swaziland Sweden Switzerland Syria Taiwan Tajikistan Tanzania Thailand Togo Tonga Trinidad Tobago Tunisia Turkey Turkmenistan Tuvalu Uganda Ukraine United Arab Emirates United Kingdom United States Uruguay Uzbekistan Vanuatu Vatican Venezuela Vietnam Yemen Zambia Zimbabwe
 
+Wallachia Agraba Prauan Ganda Nisinde Gotham Narnia Sitania 
 ```
+
+
 
 
 
@@ -505,6 +509,8 @@ Akira Kai Akemi Tsuneo Zenkichi Bemei Fumio Hisashi Hyosuki Masanori Masayoshi M
 
 
 
+
+
 # Nymph 
 [1](https://www.fantasynamegenerators.com/ancient-greek-names.php)
 [2](https://www.fantasynamegenerators.com/hellenic-names.php)
@@ -512,6 +518,8 @@ Add `-ia` at the end.
 ```Ada
 Numia Nustia Talria Dalia Naussia Jussia Ejamia Elyria Venusia Artemisia Aidenia Rihannia Calliopia Tallia Talia Artemia Nusia Nalia Vemia Alia Nusia Nalia Venia Artenia Elisia Venia Sinia Rosia Celestia 
 ```
+
+
 
 
 
@@ -553,10 +561,15 @@ Arnsson Atlisson Fastfulfsson Osvifsson Warysson Skardisson Tofisson Borksson Or
 
 
 
+
+
 # Owlin
 ```Ada
 Nimu Bronzeplume Silverplume Goldenplume Goldplume Bronzetalon Silvertalon Goldentalon Goldtalon Silumeronze Nimenzeronz
 ```
+
+
+
 
 
 
@@ -571,6 +584,8 @@ Nimu Bronzeplume Silverplume Goldenplume Goldplume Bronzetalon Silvertalon Golde
 ```Ada
 Captain Davy Jones Barnacle Ocean Seagull Interceptor Lightning Shadow Cruel Seawolf Wolf Eastern Northern Star Estela Dulcinea Pride Seven Seas Serpent Liberator Vicious Jack Sparrow Boots Billie Calypso Damnation Poison Saber Southern Anger Coral Golden Insanity Madness Corsair Caribbean Black Pearl White Coral Storm Atlantis Treasure Dirty Calamar Hangman Trident Jewel Ruby Devil Morbid Pride Plunder Mermaid Siren Compass Curse Buccaneer Raider
 ```
+
+
 
 
 
@@ -608,10 +623,16 @@ Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Faun
 
 
 
+
+
+
+
+
 # Shifter
 ```Ada
- 
+ Ditto 
 ```
+
 
 
 
@@ -643,6 +664,8 @@ Panthura Panthera Feline Felidae Felis Felix Catus Garfield Kitty Salem Boots Si
 ```Ada
 Charming Gramola Scroll Green Wise Monkey Warrior Club Frog Fox Blue Red Pink New Unicorn Pink Roaming Stone Smart Rampant Griffon 
 ```
+
+
 
 
 
@@ -687,6 +710,8 @@ Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kur
 
 
 
+
+
 # Vampires 
 [1](https://www.fantasynamegenerators.com/german-renaissance-names.php)
 [2](https://www.fantasynamegenerators.com/zoroastrian-names.php)
@@ -695,6 +720,8 @@ Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kur
 ```Ada
 Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia Eslavor Ansiare Lestrat Estesia Nosferatu Barnabas Count Lestat Louis Claudia Blade Lux Xado Selene Eli Stefan Salvatore Damon Morbius Katherine Marceline Akasha Alexander Baltazar Caius Caelan Cain Casanova Claudia Demian Darius Dorian Alucard Tepes Vladracul Vlad Tepes Eudoxia Gabrielle Laurent Lilith Magnus Maladict Neferata Neferet Nicodemus Pandora Sauron Socrates Xander Zafrina Alexander Lucard Tesla Caleb Daedalus Eramus Incongitus Judas Iscariot Kraven Marcus Seras Victoria Siddharth Vladimir Valentine Hellsing Dumas Kain Lazarus Orpheus Drarian Lesaricus Orinus Kasandre Lorian Sidarta Selena Elektra Edipo Alazane Lefair Samael Benedict Barnard Solomon Rose Hanibal Beatrice Alice Bastavar Melkor Gaspar Baltasar Aerik Siamak Astaroz Roxana Helena Agripa Cornelius Magnus Belladona Jerico Albion Bane Claw Lance Valentine Valentina Krauss Casandra Pompadour Moriarty Delacroix Kurt Lucrecia Romulus Solomon Salizar Salazar Andromeda Xavier Xosefus Isabella Mortensen Vondrak Jezebell Barlow Crowley Josephine Kristopher Luther Vincent Ambrose Cornelius Diego Devon Lucius Luna Samuel Sirius Zane Demetrius Orlando Fausto Ofelia Ulises Nemo Dante Leonor Rouge Remus Victor Virgil Virginia Samaras Sorin Markov Felisa Fang Valentin Crovax Kazarov Florian Voldaren Henrika Odric Olivia Estrefan Elenda Vona Vito Maurer Kinzu Vraan Anhelo Cormela Evelyn Xander Zoltan Baron Sergin Sangre Sanguineo Drana Licia Monoxa Nocturno Astarion
 ``` 
+
+
 
 
 
@@ -730,10 +757,17 @@ Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabet
 
 
 
+
+
+
 # Witches, Warlocks, Hags
 ```Ada
 Babayaga Ada Petrovna Tasha Wednesday Morgana Budapest Roma Damascus Damasco Lefay Merlin Galileo Galilea Alexandra Faust Dante Nicolas Flamel Abramelin Hermes Simon Magus Abel Cain Bane King Reaper Morgana Lefay 
 ```
+
+
+
+
 
 
 
@@ -750,6 +784,10 @@ Babayaga Ada Petrovna Tasha Wednesday Morgana Budapest Roma Damascus Damasco Lef
 ```Ada
 Python Cobra Snape 
 ```
+
+
+
+
 
 
 

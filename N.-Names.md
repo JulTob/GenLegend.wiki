@@ -367,6 +367,8 @@ Cristofano Bernardo Lando Fideli Jacopo Acerbi Orsini Domenico Montefeltro Zane 
 
 
 
+
+
 # Goblins
 [1](https://www.fantasynamegenerators.com/goblin-names.php)
 [2](https://www.fantasynamegenerators.com/gothic-names.php)
@@ -383,12 +385,17 @@ Dobby Burk Chal Alsi Ax Pilb Eg Udag Pilsi Pil Amal Valaravanx Azarid Walajmar R
 
 
 
+
+
 # Golems, Robots, Warforged
 [1](https://www.fantasynamegenerators.com/jewish-names.php)
 [2](https://www.fantasynamegenerators.com/hebrew-names.php)
 ```Ada
 Adam Eve Lilit Edun Adan Adamah Unit Necron Shrike Terminator Chain Tinman One Atlas Domino Gaia Walle Oberon Zaratustra Pronostic Operation Auto Android Aneedroid Drone Guard Mechanic Cyborg Ciborg Analysis Decode Prototype Lab Explorer Bot Bit Pilot Curiosity Ada Pascal Python Anet Script Agora Alef Algol Alice R Analitik Apex PC Argus Assembly Lisp Ballerina Basic Beta Alpha Delta Gamma Epsilon Zeta Eta Theta Iota Kappa Lambda Mu Nu Xi Omicron Pi Rho Sigma Tau Upsilon Epsilon Phi Chi Psi Omega C C++ Shell Carbon Chip Click Cobol Control Curl Darwin Data Dynamo Dax Euclid Euler Execute Executor Factor Flex Flix Focus Formula Fortran Algebra Gnu Linux Go Hack Hacker Haskell Hermes Icon Jade Janus Java Julia Kodu Kaleidoscope Lab Lego Logo Machine Code Magik Matlab Oracle Microsoft Micro Macro Maxima Maximo Max Maya Mercury Microcode Mimic Model Modula Mystic Neko Net Data Newton Nim Nix Nu Neo Object Pascal Opal Oriel Orwell Lovecraft Oz Pearl Perl Plus Shell Prolog Reason Red Blue Green Redcode Ring Ruby Rust Scala Signal Simula Simulink Source Spark Stata Swift Tex Utility Turing Unity Visual Web Wolfram Hal Asimov Optimus Prime Micro Machina Ram Cyborg Automata Trek Curiosity Ufo Ovni Bruno Sputnik Android Antenna Antena Robocop Animagus Siri Astro Chappie Kronos Ultron Exon Pixel Intel Alexa Tech Tex Soul Alma Spark Pin Argent Platinum Arsenal Homunculus Steam Pawn Peon Tower Torre Knight Cabal Cheball Bishop Alfil Queen Reina Rey King Blink Reverie Dream Sueño Tick Tock Forge Forja Mason Gear Glitch Ghost Goliath Codex Code Shine Cube Custodian Guardian Servant Rovot Slave Bender Default Legion Plecury Ade Animu Chit Bic Plink Simu Anda 
 ```
+
+
+
 
 
 
@@ -419,17 +426,20 @@ Fleurdepomme Pomme Avocat Banane Mure Cerise Chataigne Clementine Coco Datte Fig
 
 
 
+
+
+
 # Human
 [1](https://www.fantasynamegenerators.com/british-english-names.php)
 [2](https://www.fantasynamegenerators.com/knight-names.php)
 [3](https://www.fantasynamegenerators.com/french-renaissance-names.php)
 [4](https://www.fantasynamegenerators.com/english-renaissance-names.php)
 ```Ada
-Vigo Gales Emelot Issabella Jeremias Jean Frank Albertus Isildur Aragorn Theoden Lancellot Ansellus Tomas Nicole Herbin Elizabez Kazerina Beaux Reginaldus Erart Aubert Niel Cazal Denis Menard Sabilina Eufemia Rapace Lucy Sabilina Oda Neri Osanna Lazard Lazaro Blanchet Caterina Regina Jaspar Louis Anastasia Mathilda Sole Ansellus Brion George Colart Jaubert Jenas William Nathaniel Edric Edward Christopher Martin Emma Avis Wilmot Audrey Cecilia Joy Joan Tobias Mark Solomon Eve Alice Berthol Hipatia Pitagoras Heracles Euler Pascal Einstein Marie Curie Bruce Clark Bertin Maras Arthur Wielia Certhel Niera Luris Aseir Bardeid Haseid Khemed Mehmen Sudeiman Zasheir Atala Ceidil Hama Jasmal Meilil Seipora Yasheira Zasheida Basha Dumein Jassan Khalid Mostana Pashar Rein Darvin Dorn Evendur Gorstag Grim Helm Malark Morn Randal Stedd Arveene Esvele Jhessail Kerri Lureene Miri Rowan Shandri Tessele Bor Fodel Glar Grigor Igan Ivor Kosef Mival Orel Pavel Sergor Alethra Kara Katernin Mara Natali Olma Tana Zora Ander Blath Bran Frath Geth Lander Luth Malcer Stor Taman Urth Amafrey Betha Cefrey Kethra Mara Olga Silifrey Westra Aoth Bareris Ehput Kethoth Mumed Ramas Kehur Thazar Urhur Arizima Chathi Nephis Nulara Murithi Sefris Thola Umara Zolis Borivik Faurgar Jandar Kanithar Madislak Ralmevik Shaumar Vladislak Fyevarra Hulmarra Immith Imzel Navarra Shevarra Tammith Yuldra An Chen Chi Fai Jiang Jun Lian Long Meng On Shan Shui Wen Bai Chao Jia Lei Mei Qiao Shui Tai Anton Diero Marcon Pieron Rimardo Romero Salazar Umbero Balama Dona Faila Jalana Luisa Marta Quara Selise Vonda Aramis Arne Arthur Astrid Athos Portos Baldric Banderliss Barathor Bark Bodil Clagnemart Dartagnan Dartañan Donael Griffin Tesla Douglas Merlin Lancelot Arthur Francesca Herman Byrius Dont Ara Adal Neor Conan Mia David Dilan Jack Belladona Lancelot Lancelotte Dartagnan Dartañan Slayer Violet Falchion Percy Percival
+Gales Emelot Issabella Jeremias Jean Frank Albertus Isildur Aragorn Theoden Lancellot Ansellus Tomas Nicole Herbin Elizabez Kazerina Beaux Reginaldus Erart Aubert Niel Cazal Denis Menard Sabilina Eufemia Rapace Lucy Sabilina Oda Neri Osanna Lazard Lazaro Blanchet Caterina Regina Jaspar Louis Anastasia Mathilda Sole Ansellus Brion George Colart Jaubert Jenas William Nathaniel Edric Edward Christopher Martin Emma Avis Wilmot Audrey Cecilia Joy Joan Tobias Mark Solomon Eve Alice Berthol Hipatia Pitagoras Heracles Euler Pascal Einstein Marie Curie Bruce Clark Bertin Maras Arthur Wielia Certhel Niera Luris Aseir Bardeid Haseid Khemed Mehmen Sudeiman Zasheir Atala Ceidil Hama Jasmal Meilil Seipora Yasheira Zasheida Basha Dumein Jassan Khalid Mostana Pashar Rein Darvin Dorn Evendur Gorstag Grim Helm Malark Morn Randal Stedd Arveene Esvele Jhessail Kerri Lureene Miri Rowan Shandri Tessele Bor Fodel Glar Grigor Igan Ivor Kosef Mival Orel Pavel Sergor Alethra Kara Katernin Mara Natali Olma Tana Zora Ander Blath Bran Frath Geth Lander Luth Malcer Stor Taman Urth Amafrey Betha Cefrey Kethra Mara Olga Silifrey Westra Aoth Bareris Ehput Kethoth Mumed Ramas Kehur Thazar Urhur Arizima Chathi Nephis Nulara Murithi Sefris Thola Umara Zolis Borivik Faurgar Jandar Kanithar Madislak Ralmevik Shaumar Vladislak Fyevarra Hulmarra Immith Imzel Navarra Shevarra Tammith Yuldra An Chen Chi Fai Jiang Jun Lian Long Meng On Shan Shui Wen Bai Chao Jia Lei Mei Qiao Shui Tai Anton Diero Marcon Pieron Rimardo Romero Salazar Umbero Balama Dona Faila Jalana Luisa Marta Quara Selise Vonda Aramis Arne Arthur Astrid Athos Portos Baldric Banderliss Barathor Bark Bodil Clagnemart Dartagnan Dartañan Donael Griffin Tesla Douglas Merlin Lancelot Arthur Francesca Herman Byrius Dont Ara Adal Neor Conan Mia David Dilan Jack Belladona Lancelot Lancelotte Dartagnan Dartañan Slayer Violet Falchion Percy Percival Vigo
 ```
 Surnames
 ```Ada
-Amblecrown Buckman Dundragon Evenwood Greycastle Tallstag Bersk Chernin Dotsk Kulenov Marsk Nemetsk Shemov Starag Brightwood Helder Hornraven Lackman Stormwind Windrivver Ankhalab Anskuld Fezim Hahpet Nathandem Sepret Uuthrakt Chergoba Dyernina Iltazyara Murnyethara Stayanoga Ulmokina Chien Huang Kao Kung Lao Ling Mei Pin Shin Sum Tan Wan Agosto Astorio Calabra Domine Falone Marivaldi Pisacar Ramondo Picasso Blackbeast Blackbeard Blackbear Violetdawn Rosedawn Wanderlust
+Amblecrown Buckman Dundragon Evenwood Greycastle Tallstag Bersk Chernin Dotsk Kulenov Marsk Nemetsk Shemov Starag Brightwood Helder Hornraven Lackman Stormwind Windriver Ankhalab Anskuld Fezim Hahpet Nathandem Sepret Uuthrakt Chergoba Dyernina Iltazyara Murnyethara Stayanoga Ulmokina Chien Huang Kao Kung Lao Ling Mei Pin Shin Sum Tan Wan Agosto Astorio Calabra Domine Falone Marivaldi Pisacar Ramondo Picasso Blackbeast Blackbeard Blackbear Violetdawn Rosedawn Wanderlust Dostoyevsky 
 ```
 
 

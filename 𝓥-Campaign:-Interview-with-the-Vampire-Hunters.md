@@ -1,9 +1,20 @@
 # Dining with a $vampire$
 
+> Location: `Innistrad`   
+> Plot Hooks:
+> - The VIP
+>   - He is a Frankenstein-type Doctor
+>   - He has a diary on himself. If looked at, nobody else understands the symbols, and not even close to understanding the language. One diagram seems to be of an electrical machine of some kind.
+>   - He is a Warlock, pack of the Tome with a _Great Old One_ patron.
+> - The Host:
+>   - He is a vampire, obviously. Sorin, the planeswalker from MTG.
+> - The Assassin
+>   - Shifter: Wolven 
+>   - He has a dagger made of ivory with a symbol on it. It is a dagger of warning only if the team has a rogue. 
 
 
 <img 
-src="https://media.giphy.com/media/BxaJQQVSBCOYg/giphy.gif"
+src="https://static.wikia.nocookie.net/mtgsalvation_gamepedia/images/6/64/Sorin%2C_Vampire_Lord.jpg/revision/latest?cb=20201210175119"
 alt="DD" 
 width= 300
 align="right">
@@ -21,7 +32,7 @@ A shadow crosses the room: the killer. You must follow and investigate into the 
 
 
 <img 
-src="https://media.giphy.com/media/R7mR1YmHaOwlW/giphy.gif"
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3KczB5bk_3HLgTCtkA_qRu65Tpc2ZmP7eTq2meA-Lg3F-FaROn82othTMLRj9Ie9uNgM&usqp=CAU"
 alt="DD" 
 width= 300
 align="right">
@@ -57,7 +68,7 @@ ___
 > Each Skelleton for player. Each with a _convenient_ artifact for player's Christmas.
 > - Paladin: Flame Tongue
 > - Monk: Moon touched sword
-> - Rogue: Dagger Of Warning
+> - Rogue: Dagger Of Warning (From the Assassin)
 > - Druid: Wand of Web
 > - Wizard: Enduring Spellbook
 > - Artificer: Clockwork Amulet
@@ -98,7 +109,17 @@ ___
 After coming back to the diner for investigation the body is gone. The host is lying on the floor, and when awakens tells you that the VIP has risen again as a lycanthrope and flown away to the forest. You MUST find him and bring him back safely.
 
 <img 
-src="https://media.giphy.com/media/g09VRa16L34re/giphy.gif"
+src="https://cdn.cardsrealm.com/images/cartas/crop/emn-eldritch-moon/howling-chorus-168-med.jpeg?2981"
 alt="DD" 
 width= 300
 align="right">
+
+***
+
+# Chapter 2: Werewolves from outer space
+
+The party goes to the forests around the castle, following the tracks of the Lycan VIP. 
+
+They hear the sounds of wolves under the full moon. They are agitated.
+
+

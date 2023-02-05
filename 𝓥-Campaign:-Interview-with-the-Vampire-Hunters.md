@@ -1,4 +1,4 @@
-# Dining with a $vampire$
+# Chapter 1: Dining with a $vampire$
 
 > Location: `Innistrad`   
 > Plot Hooks:
@@ -10,8 +10,9 @@
 >   - He is a vampire, obviously. Sorin, the planeswalker from MTG.
 > - The Assassin
 >   - Shifter: Wolven 
->   - He has a dagger made of ivory with a symbol on it. It is a dagger of warning only if the team has a rogue. 
-
+>   - He has a dagger made of ivory with a symbol on it. It is a _dagger of warning_ only if the team has a rogue. 
+> - The Crypt
+>   - The room keeps an altar to the Matren of Ravens, Goddess of Death
 
 <img 
 src="https://static.wikia.nocookie.net/mtgsalvation_gamepedia/images/6/64/Sorin%2C_Vampire_Lord.jpg/revision/latest?cb=20201210175119"
@@ -31,17 +32,17 @@ A shadow crosses the room: the killer. You must follow and investigate into the 
 
 
 
-<img 
-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3KczB5bk_3HLgTCtkA_qRu65Tpc2ZmP7eTq2meA-Lg3F-FaROn82othTMLRj9Ie9uNgM&usqp=CAU"
-alt="DD" 
-width= 300
-align="right">
 
 
 In the catacombs, the assassin is there talking with a hooded figure. The figure shouts “Fool! You’ve been followed!” The assassin turns to you, to fall with a dagger in the back, only to raise again as a zombie. A Family of skeletons follows for combat as the hooded figure scapes in a shadowy smoke.
 
 ___
 >## Skeleton
+> <img 
+> src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3KczB5bk_3HLgTCtkA_qRu65Tpc2ZmP7eTq2meA-Lg3F-FaROn82othTMLRj9Ie9uNgM&usqp=CAU"
+> alt="DD" 
+> width= 300
+> align="right">
 >*Medium undead, lawful evil*
 >___
 >- **Armor Class** 13 (armor scraps)
@@ -121,6 +122,62 @@ align="right">
 The party goes to the forests around the castle, following the tracks of the Lycan VIP. 
 
 They hear the sounds of wolves under the full moon. They are agitated. Some attack the party.
+
+> _Keep a balance by bringing three , then as the fight progresses more come out of the shadows were they lurked._
+___
+>## Wolf
+>*Medium beast, unaligned*
+>___
+>- **Armor Class** 13 (natural armor)
+>- **Hit Points** 11 (2d8 + 2)
+>- **Speed** 40 ft.
+>___
+>|STR|DEX|CON|INT|WIS|CHA|
+>|:---:|:---:|:---:|:---:|:---:|:---:|
+>|12 (+1)|15 (+2)|12 (+1)|3 (-4)|12 (+1)|6 (-2)|
+>___
+>- **Skills** Perception +3, Stealth +4
+>- **Senses** passive Perception 13
+>- **Languages** —
+>- **Challenge** 1/4 (50 XP)
+>- **Proficiency Bonus** +2
+>___
+>***Keen Hearing and Smell.*** The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.  
+>
+>***Pack Tactics.*** The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally isn't incapacitated.  
+>
+>### Actions
+>***Bite.*** *Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (2d4 + 2) piercing damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone.
+
+During or after the fight it is noticed that the wolves were infected, secreting a purple ooze from their wounds.
+
+A single beautiful Direwolf with a long mane and silvery fur stands now in your way. 
+___
+>## Dire Wolf
+>*Large beast, unaligned*
+>___
+>- **Armor Class** 14 (natural armor)
+>- **Hit Points** 37 (5d10 + 10)
+>- **Speed** 50 ft.
+>___
+>|STR|DEX|CON|INT|WIS|CHA|
+>|:---:|:---:|:---:|:---:|:---:|:---:|
+>|17 (+3)|15 (+2)|15 (+2)|3 (-4)|12 (+1)|7 (-2)|
+>___
+>- **Skills** Perception +3, Stealth +4
+>- **Senses** passive Perception 13
+>- **Languages** —
+>- **Challenge** 1 (200 XP)
+>- **Proficiency Bonus** +2
+>___
+>***Keen Hearing and Smell.*** The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.  
+>
+>***Pack Tactics.*** The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally isn't incapacitated.  
+>
+>### Actions
+>***Bite.*** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
+
+When defeated the Direwolf turns into a shamanic individual. She is in anger at the party for harming the wolves and asks what have they done to them. She is worried about the infection, that is highly resisten to magic, and seems to make the wolves crazy.
 
 
 

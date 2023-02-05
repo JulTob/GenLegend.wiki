@@ -1,3 +1,9 @@
+<img 
+src="https://cards.scryfall.io/art_crop/front/f/a/fa04d5fa-6ba2-4833-8ea0-1941a03bd3e9.jpg?1576381949"
+alt="DD" 
+width= 300
+align="right">
+
 # [Lizard](https://roll20.net/compendium/dnd5e/Lizard)
 Tiny beast, Unaligned
 

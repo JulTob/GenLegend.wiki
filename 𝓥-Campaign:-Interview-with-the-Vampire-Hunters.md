@@ -83,6 +83,11 @@ ___
 > - Sorcerer: Ring of Mind Shielding (Occupied) 
 ___
 >## Zombie
+> <img 
+> src="https://cards.scryfall.io/art_crop/front/b/f/bfbc0f7c-546f-4525-bb58-c99ab9b017d5.jpg?1592516795"
+> alt="DD" 
+> width= 300
+> align="right">
 >*Medium undead, neutral evil*
 >___
 >- **Armor Class** 8
@@ -129,6 +134,11 @@ They hear the sounds of wolves under the full moon. They are agitated. Some atta
 > _Keep a balance by bringing three , then as the fight progresses more come out of the shadows, were they lurked._
 ___
 >## Wolf
+> <img
+> src="https://cards.scryfall.io/art_crop/front/0/7/072f47ad-3055-4bd2-b7fd-cfbd22720d58.jpg"
+> alt="DD" 
+> width= 300
+> align="right">
 >*Medium beast, unaligned*
 >___
 >- **Armor Class** 13 (natural armor)
@@ -157,6 +167,10 @@ During or after the fight it is noticed that the wolves were infected, secreting
 A single beautiful Direwolf with a long mane and silvery fur stands now in your way. 
 ___
 >## Dire Wolf
+> <img src="https://cards.scryfall.io/art_crop/front/f/f/ff4661dd-2075-48c3-b19b-fc7f8aaba1b8.jpg?1562667998"
+> alt="DD" 
+> width= 300
+> align="right">
 >*Large beast, unaligned*
 >___
 >- **Armor Class** 14 (natural armor)

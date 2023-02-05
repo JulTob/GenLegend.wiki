@@ -123,6 +123,11 @@ After coming back to the diner for investigation the body is gone. The host is l
 
 
 ***
+<img 
+src="https://cards.scryfall.io/art_crop/front/8/c/8cbd3554-0096-470d-ba9d-011f5c8212c4.jpg?1645415423"
+alt="DD" 
+width= 150
+align="right">
 
 # Chapter 2: Werewolves from outer space
 > Plot Hooks:

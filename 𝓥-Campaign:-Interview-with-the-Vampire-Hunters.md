@@ -6,10 +6,10 @@
 >   - He is a Frankenstein-type Doctor
 >   - He has a diary on himself. If looked at, nobody else understands the symbols, and not even close to understanding the language. One diagram seems to be of an electrical machine of some kind. If ever understood, it is filled with eldritch knowledge from his patron.
 >   - He is a Warlock, pack of the Tome with a _Great Old One_ patron. Emrakul, the Eldrazi corrupter.
-> - The Host: `Sorin `
+> - The Host: `Sorin Markov`
 >   - He is a vampire, obviously. Sorin, the planeswalker from MTG.
-> - The Assassin
->   - Shifter: Wolven 
+> - The Assassin: `Aeron Wren`
+>   - Lycan: Wolven 
 >   - He has a dagger made of ivory with a symbol on it. It is a _dagger of warning_ only if the team has a rogue. 
 > - The Crypt
 >   - The room keeps an altar to the Matren of Ravens, Goddess of Death
@@ -109,21 +109,24 @@ ___
 
 After coming back to the diner for investigation the body is gone. The host is lying on the floor, and when awakens tells you that the VIP has risen again as a lycanthrope and flown away to the forest. You MUST find him and bring him back safely.
 
-<img 
-src="https://cdn.cardsrealm.com/images/cartas/crop/emn-eldritch-moon/howling-chorus-168-med.jpeg?2981"
-alt="DD" 
-width= 300
-align="right">
+
 
 ***
 
 # Chapter 2: Werewolves from outer space
+> Plot Hooks:
+> - Druid Werewolf: `Glyn Wren` (She)
+>   - Sister of the Assassin
+> - The Infection
+>   - Eldrazi infection, looks purple, grey, and white. Grows brushes with little tentacle-like growths.
+
+
 
 The party goes to the forests around the castle, following the tracks of the Lycan VIP. 
 
 They hear the sounds of wolves under the full moon. They are agitated. Some attack the party.
 
-> _Keep a balance by bringing three , then as the fight progresses more come out of the shadows were they lurked._
+> _Keep a balance by bringing three , then as the fight progresses more come out of the shadows, were they lurked._
 ___
 >## Wolf
 >*Medium beast, unaligned*
@@ -179,5 +182,54 @@ ___
 
 When defeated the Direwolf turns into a shamanic individual. She is in anger at the party for harming the wolves and asks what have they done to them. She is worried about the infection, that is highly resisten to magic, and seems to make the wolves crazy.
 
+After clarifying what is happening, she concludes you are not the origin of the infection, but probably your target, the VIP, is. She is right.
 
+After healing all of you, you proceed to search for the target. With her help, you soon find it.
+
+<img 
+src="https://cdn.cardsrealm.com/images/cartas/crop/emn-eldritch-moon/howling-chorus-168-med.jpeg?2981"
+alt="DD" 
+width= 300
+align="right">
+
+The doctor has transformed, but not just into a werewolf. It has become a werewolf with tentacles and purple skin, hairless, and full of white and grey veins on the skin. His eyes are bright violet, and his tongue is as long as an arm. The Lycan curse has spread, but it has reacted with another curse, ancient and foreign to this world.
+
+You are meant to capture it live, but the Druid wants to kill it to avoid the infection to spread onto other werewolves. 
+
+___
+>## Space Werewolf (CR 1)
+>*Medium humanoid (human, shapechanger), chaotic evil*
+>___
+>- **Armor Class** 12 (natural armor) in hybrid form
+>- **Hit Points** 44 (8d8 + 8)
+>- **Speed** 30 ft. 
+>___
+>|STR|DEX|CON|INT|WIS|CHA|
+>|:---:|:---:|:---:|:---:|:---:|:---:|
+>|13 (+1)|13 (+1)|12 (+1)|10 (+0)|11 (+0)|10 (+0)|
+>___
+>- **Skills** Perception +4
+>- **Damage Immunities** bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered
+>- **Senses** passive Perception 14
+>- **Languages** Common (can't speak in wolf form)
+>- **Challenge** 1 (200 XP)
+>- **Proficiency Bonus** +2
+>___
+>
+>***Keen Hearing and Smell.*** The werewolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.  
+> __Antimagic Curse__: Resistance on spells. Any spell on it has disadvantage, including healings.
+>
+>### Actions
+>***Multiattack.*** The werewolf makes two attacks: one with its bite and one with its claws.  
+>
+>***Bite.*** *Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 5 (1d8 + 1) piercing damage. If the target is a humanoid, it must succeed on a DC 12 Constitution saving throw or be cursed with werewolf lycanthropy.  
+>
+>***Claws (Hybrid Form Only).*** *Melee Weapon Attack:* +3 to hit, reach 5 ft., one creature. *Hit:* 6 (2d4 + 1) slashing damage.  
+>
+
+If a player gets infected with lycanthropy, it also spreads the _Antimagic Curse_ until healed at a temple or druid circle. The effect of the _Antimagic Curse_ is that any magic effect has resistance on them as if something is sucking away the magical energies around them.
+
+If you kill the creature the Druid will consider you a friend from then on. Else, they will be hostile towards you.
+
+If you kill the creature, The Host, Sorin, will get mad at you. The diary of the doctor will be in his corpse. You should get it and give it to him. If the doctor lives, you will be compensated. He will also be friendly in the future towards you.
 

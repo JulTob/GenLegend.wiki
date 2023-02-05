@@ -5,7 +5,7 @@
 > - The VIP
 >   - He is a Frankenstein-type Doctor
 >   - He has a diary on himself. If looked at, nobody else understands the symbols, and not even close to understanding the language. One diagram seems to be of an electrical machine of some kind.
->   - He is a Warlock, pack of the Tome with a _Great Old One_ patron.
+>   - He is a Warlock, pack of the Tome with a _Great Old One_ patron. Emrakul, the Eldrazi corrupter.
 > - The Host:
 >   - He is a vampire, obviously. Sorin, the planeswalker from MTG.
 > - The Assassin

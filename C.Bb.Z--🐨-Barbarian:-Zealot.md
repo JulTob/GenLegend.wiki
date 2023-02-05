@@ -1,3 +1,6 @@
+<img src="https://cards.scryfall.io/art_crop/front/7/7/77f4c9cb-f364-4556-8673-4b19d52a2cff.jpg?1562738043"
+width= 300 align="right">
+
 # Barbarian: Path of the Zealot
 
 Some deities inspire their followers to pitch themselves into a ferocious battle fury. These barbarians are zealots – warriors who channel their rage into powerful displays of divine power.

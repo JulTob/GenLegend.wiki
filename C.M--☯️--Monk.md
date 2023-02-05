@@ -39,6 +39,8 @@ Level | Proficiency Bonus | Martial Arts | Ki Points | Unarmored Movement | Feat
 19th | +6 | 1d10 | 19 | +30 ft. | Ability Score Improvement
 20th | +6 | 1d10 | 20 | +30 ft. | Perfect Self
 
+<img src="https://cards.scryfall.io/art_crop/front/0/f/0f786a1d-4703-4bac-abba-632506d2726c.jpg?1562782598"
+width= 300 align="right">
 
 #  Class Features
 As a monk, you gain the following class features.

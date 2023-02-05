@@ -1,5 +1,8 @@
 # Cleric
 
+<img src="https://cards.scryfall.io/art_crop/front/c/6/c6a4a15d-9f16-4aa1-adc0-5d4c85991062.jpg?1562741476"
+width= 300 align="right">
+
 > _Clerics are intermediaries between the mortal world and the distant planes of the gods. As varied as the gods they serve, clerics strive to embody the handiwork of their deities. No ordinary priest, a cleric is imbued with divine magic._
 
 [![Multiclass Video](https://img.youtube.com/vi/kTg1GxaFTt4/maxresdefault.jpg)](https://youtu.be/kTg1GxaFTt4)

@@ -58,6 +58,8 @@ Level | Proficiency Bonus | Features | Rages | Rage Damage
 20th | +6 | Primal Champion | Unlimited | +4
 
 
+<img src="https://cards.scryfall.io/art_crop/front/f/6/f670c380-6faa-42ec-ab41-6be8137169b2.jpg?1631048279"
+width= 300 align="right">
 
 ## Class Features
 

@@ -651,6 +651,9 @@ Charming Gramola Scroll Green Wise Monkey Warrior Club Frog Fox Blue Red Pink Ne
 
 
 
+
+
+
 # Tiefling, Demons, Devils
 [1](https://www.fantasynamegenerators.com/hellhound-names.php)
 [2](https://www.fantasynamegenerators.com/puritan-names.php)
@@ -682,14 +685,16 @@ Ariatari Wit Azizi Dawala Nushim crimsonfur kazguuk khuch bruluad gloomclaws kur
 
 
 
+
+
 # Vampires 
 [1](https://www.fantasynamegenerators.com/german-renaissance-names.php)
 [2](https://www.fantasynamegenerators.com/zoroastrian-names.php)
 [3](https://www.fantasynamegenerators.com/elizabethan-names.php)
 [4](https://www.seventhsanctum.com/generate.php?Genname=vampnamer)
 ```Ada
-Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia Eslavor Ansiare Lestrat Estesia Nosferatu Barnabas Count Lestat Louis Claudia Blade Lux Xado Selene Eli Stefan Salvatore Damon Morbius Katherine Marceline Akasha Alexander Baltazar Caius Caelan Cain Casanova Claudia Demian Darius Dorian Alucard Tepes Vladracul Vlad Tepes Eudoxia Gabrielle Laurent Lilith Magnus Maladict Neferata Neferet Nicodemus Pandora Sauron Socrates Xander Zafrina Alexander Lucard Tesla Caleb Daedalus Eramus Incongitus Judas Iscariot Kraven Marcus Seras Victoria Siddharth Vladimir Valentine Hellsing Dumas Kain Lazarus Orpheus Drarian Lesaricus Orinus Kasandre Lorian Sidarta Selena Elektra Edipo Alazane Lefair Samael Benedict Barnard Solomon Rose Hanibal Beatrice Alice Bastavar Melkor Gaspar Baltasar Aerik Siamak Astaroz Roxana Helena Agripa Cornelius Magnus Belladona Jerico Albion Bane Claw Lance Valentine Valentina Krauss Casandra Pompadour Moriarty Delacroix Kurt Lucrecia Romulus Solomon Salizar Salazar Andromeda Xavier Xosefus Isabella Mortensen Vondrak Jezebell Barlow Crowley Josephine Kristopher Luther Vincent Ambrose Cornelius Diego Devon Lucius Luna Samuel Sirius Zane Demetrius Orlando Fausto Ofelia Ulises Nemo Dante Leonor Rouge Remus Victor Virgil Virginia Samaras 
-```
+Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia Eslavor Ansiare Lestrat Estesia Nosferatu Barnabas Count Lestat Louis Claudia Blade Lux Xado Selene Eli Stefan Salvatore Damon Morbius Katherine Marceline Akasha Alexander Baltazar Caius Caelan Cain Casanova Claudia Demian Darius Dorian Alucard Tepes Vladracul Vlad Tepes Eudoxia Gabrielle Laurent Lilith Magnus Maladict Neferata Neferet Nicodemus Pandora Sauron Socrates Xander Zafrina Alexander Lucard Tesla Caleb Daedalus Eramus Incongitus Judas Iscariot Kraven Marcus Seras Victoria Siddharth Vladimir Valentine Hellsing Dumas Kain Lazarus Orpheus Drarian Lesaricus Orinus Kasandre Lorian Sidarta Selena Elektra Edipo Alazane Lefair Samael Benedict Barnard Solomon Rose Hanibal Beatrice Alice Bastavar Melkor Gaspar Baltasar Aerik Siamak Astaroz Roxana Helena Agripa Cornelius Magnus Belladona Jerico Albion Bane Claw Lance Valentine Valentina Krauss Casandra Pompadour Moriarty Delacroix Kurt Lucrecia Romulus Solomon Salizar Salazar Andromeda Xavier Xosefus Isabella Mortensen Vondrak Jezebell Barlow Crowley Josephine Kristopher Luther Vincent Ambrose Cornelius Diego Devon Lucius Luna Samuel Sirius Zane Demetrius Orlando Fausto Ofelia Ulises Nemo Dante Leonor Rouge Remus Victor Virgil Virginia Samaras Sorin Markov Felisa Fang Valentin Crovax Kazarov Florian Voldaren Henrika Odric Olivia Estrefan Elenda Vona Vito Maurer Kinzu Vraan Anhelo Cormela Evelyn Xander Zoltan Baron Sergin Sangre Sanguineo Drana Licia Monoxa Nocturno Astarion
+``` 
 
 
 

@@ -47,6 +47,12 @@ A region containing a beholder's lair is warped by the creature's unnatural pres
 If the beholder dies, these effects fade over the course of 1d10 days.
 
 
+<img 
+src="https://cards.scryfall.io/art_crop/front/3/f/3f9e5402-690f-497d-ada3-aa41fa900fdd.jpg?1627704757"
+alt="DD" 
+width= 300
+align="right">
+
 # Beholder
 _Large Aberration, Lawful Evil_
 

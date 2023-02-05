@@ -1,4 +1,4 @@
-# Cleric
+# $Cleric$
 
 <img src="https://cards.scryfall.io/art_crop/front/c/6/c6a4a15d-9f16-4aa1-adc0-5d4c85991062.jpg?1562741476"
 width= 300 align="right">

@@ -429,6 +429,8 @@ Fleurdepomme Pomme Avocat Banane Mure Cerise Chataigne Clementine Coco Datte Fig
 
 
 
+
+
 # Human
 [1](https://www.fantasynamegenerators.com/british-english-names.php)
 [2](https://www.fantasynamegenerators.com/knight-names.php)
@@ -561,11 +563,19 @@ Nimu Bronzeplume Silverplume Goldenplume Goldplume Bronzetalon Silvertalon Golde
 
 
 
+
+
+
 # Pirate Ships
 [1](https://www.seventhsanctum.com/generate.php?Genname=pirateshipnamer)
 ```Ada
 Captain Davy Jones Barnacle Ocean Seagull Interceptor Lightning Shadow Cruel Seawolf Wolf Eastern Northern Star Estela Dulcinea Pride Seven Seas Serpent Liberator Vicious Jack Sparrow Boots Billie Calypso Damnation Poison Saber Southern Anger Coral Golden Insanity Madness Corsair Caribbean Black Pearl White Coral Storm Atlantis Treasure Dirty Calamar Hangman Trident Jewel Ruby Devil Morbid Pride Plunder Mermaid Siren Compass Curse Buccaneer Raider
 ```
+
+
+
+
+
 
 
 
@@ -580,6 +590,8 @@ Captain Davy Jones Barnacle Ocean Seagull Interceptor Lightning Shadow Cruel Sea
 ```Ada
 Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Fauno Erxidor Herald Hector Augustus Agosto Callipe Pantao Canadi Famtos Famtoros Toros Faustou Fladora Minos Pamtus Faeral Fauna 
 ```
+
+
 
 
 
@@ -698,8 +710,12 @@ Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabet
 [7](https://www.fantasynamegenerators.com/old-high-german-names.php)
 [8](https://www.fantasynamegenerators.com/german-names.php)
 ```Ada
-Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu Glyn Boliver Licnos Adiatumarus  Lleulu Wren Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin Estrid Wolfau Brol Lopu Zolveu Janume Reus Lone Erus Estiat Jane Selena Warden Hunter Raven
+ Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu  Boliver Licnos Adiatumarus  Lleulu  Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin Estrid Wolfau Brol Lopu Zolveu Janume Reus Lone Erus Estiat Jane Selena Warden Hunter Raven Aeron Wren Glyn
 ```
+
+
+
+
 
 
 
@@ -713,6 +729,11 @@ Aeron Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu G
 ```Ada
 Babayaga Ada Petrovna Tasha Wednesday Morgana Budapest Roma Damascus Damasco Lefay Merlin Galileo Galilea Alexandra Faust Dante Nicolas Flamel Abramelin Hermes Simon Magus Abel Cain Bane King Reaper Morgana Lefay 
 ```
+
+
+
+
+
 
 
 

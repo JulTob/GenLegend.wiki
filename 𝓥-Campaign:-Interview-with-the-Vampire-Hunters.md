@@ -120,6 +120,7 @@ align="right">
 
 The party goes to the forests around the castle, following the tracks of the Lycan VIP. 
 
-They hear the sounds of wolves under the full moon. They are agitated.
+They hear the sounds of wolves under the full moon. They are agitated. Some attack the party.
+
 
 

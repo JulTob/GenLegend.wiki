@@ -12,14 +12,7 @@ align="char">
 
 ***
 
-> <img 
-src="https://i.pinimg.com/originals/ce/3e/87/ce3e879fa097ee7dbf1882f8f14c1d77.jpg"
-alt="Barbarian" 
-width= 300
-align="char">
-> **Doctor Henry Jekyll, *alias* Mr. Edward Hyde**, a chemistry-based barbarian of the Path of the Berserker
 
-***
 
 <img 
 src="https://media0.giphy.com/media/nkbHJf196TV7y/200w.webp?cid=ecf05e47pgrqj1bvvjg4ylxrl6ga83u5pya3dbo5dc9cwzak&rid=200w.webp&ct=g"

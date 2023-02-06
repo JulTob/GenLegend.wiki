@@ -1,3 +1,6 @@
+<img src="https://cards.scryfall.io/art_crop/front/f/2/f27c0b84-6446-43eb-8705-def24ea5996b.jpg?1656868800"
+width= 300 align="right">
+
 > _Monks of the Way of the Sun Soul learn to channel their own life energy into searing bolts of light. They teach that meditation can unlock the ability to unleash the indomitable light shed by the soul of every living creature._
 
 # Radiant Sun Bolt

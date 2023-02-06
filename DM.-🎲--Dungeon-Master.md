@@ -108,6 +108,7 @@ align="right">
 
 
 
+
 ***
 
 <img 
@@ -116,29 +117,29 @@ alt="DD"
 width= 300
 align="right">
 
-# DM Tips
+# ☝🏻 DM Tips
 
 
 
 
 
 
-## _When in doubt, make it up._
-It's better to keep the game
-moving than to get bogged down in the rules.
+## ☝🏼 _When in doubt, make it up._
+- 👉🏼 It's better to keep the game moving than to get bogged down in the rules.
 
 
 
 
 
 
-## _Embrace the shared story_. 
+## ☝🏼 _Embrace the shared story_. 
 
-D&D is about telling a story
+- 👉🏽D&D is about telling a story
 as a group, so let the players 
 contribute to the outcome 
 through the words and deeds of 
-their characters. If some 
+their characters.
+- 👉🏽 If some 
 players are reluctant to speak 
 up, remember to ask them what 
 their characters are doing.
@@ -149,12 +150,9 @@ their characters are doing.
 
 
 
-## _It's not a competition._ 
-The DM isn't competing against 
-the player characters. Your job 
-is to referee the rules, run 
-monsters, and keep the story 
-moving.
+## ☝🏽 _It's not a competition._ 
+- 👉🏾 The DM isn't competing against the player characters. 
+- 👉🏿 Your job is to referee the rules, run monsters, and keep the story moving.
 
 
 
@@ -164,24 +162,52 @@ moving.
 
 
 
-## _Be consistent and fair._
-
-If you decide that a rule 
-works a certain way, make 
-sure it works that way the 
-next time it comes into 
-play. Treat the rules and 
-your players in a fair, 
-impartial manner.
 
 
 
 
-## _Modify the adventure to suit your tastes_. 
-The adventure has no prescribed outcome. You can alter any encounter to make it more interesting and fun for your particular group of players.
 
-## _Keep a notepad and some graph paper handy._
- Use the notepad to keep track of details such as the characters' marching order. Graph paper will be helpful if you need to draw a quick map for your players.
+
+
+## ☝🏾 _Be consistent and fair._
+
+- 👉🏻 If you decide that a rule works a certain way, make sure it works that way the next time it comes into play. 
+- 👉🏼 Treat the rules and your players in a fair, impartial manner.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## ☝🏿 _Modify the adventure to suit your tastes_. 
+- 👉🏽 The adventure has no prescribed outcome. 
+- 👉🏾 You can alter any encounter to make it more interesting and fun for your particular group of players.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## ☝🏻 _Keep a notepad and some graph paper handy._
+- 👉🏿 Use the notepad to keep track of details such as the characters' marching order. 
+- 👉🏻 Graph paper will be helpful if you need to draw a quick map for your players.
 
 
 

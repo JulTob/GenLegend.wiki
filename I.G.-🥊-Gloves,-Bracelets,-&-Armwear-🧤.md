@@ -1,7 +1,9 @@
+
+
+***
 <img src="https://cards.scryfall.io/art_crop/front/7/9/794fe9d4-2af4-40b0-bbb2-8015b6206972.jpg?1601080884"
 width= 300 align="right">
 
-***
 
 # Bracers of Defense
 >  Wondrous Item, rare (requires attunement) 
@@ -9,6 +11,8 @@ width= 300 align="right">
 While wearing these bracers, you gain a +2 bonus to AC if you are wearing no armor and using no shield.
 
 ***
+<img src="https://cards.scryfall.io/art_crop/front/7/9/794fe9d4-2af4-40b0-bbb2-8015b6206972.jpg?1601080884"
+width= 300 align="right">
 
 # Gloves of Soul Catching
 

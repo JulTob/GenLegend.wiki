@@ -1,3 +1,6 @@
+<img src="https://cards.scryfall.io/art_crop/front/f/2/f210adb7-b389-4672-a3eb-0ced9bfe190c.jpg?1562795852"
+width= 300 align="right">
+
 > _You follow a monastic tradition that teaches you to harness the elements. When you focus your ki, you can align yourself with the forces of creation and bend the four elements to your will, using them as an extension of your body. Some members of this tradition dedicate themselves to a single element, but others weave the elements together._
 
 > _Many monks of this tradition tattoo their bodies with representations of their ki powers, commonly imagined as coiling dragons, but also as phoenixes, fish, plants, mountains, and cresting waves._

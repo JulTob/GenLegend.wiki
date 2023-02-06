@@ -16,6 +16,9 @@ Cleric Level | Spells
 9th | Animate Objects, Creation
 
 
+<img src="https://cards.scryfall.io/art_crop/front/f/3/f3a5a044-d474-43f4-95a9-e67808908e6c.jpg?1675644369"
+width= 300 align="right">
+
 # Bonus Proficiencies
 
 When you choose this domain at 1st level, you gain proficiency with heavy armor and smith's tools.

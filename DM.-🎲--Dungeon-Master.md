@@ -94,7 +94,7 @@ align="right">
 
 
 
-# The most important thing 
+# 🧞‍♂️ The most important thing 
 - 👉🏻 Remember: 
   - 👆🏻The rules are a tool to help you and the players have fun. 
   - 👆🏼 The rules aren't in charge

@@ -1,3 +1,6 @@
+<img src="https://cards.scryfall.io/art_crop/front/0/7/0727f65b-cfbe-47d5-87c6-239cf8d93ca6.jpg?1627709289"
+width= 300 align="right">
+
 ***
 
 # Bracers of Defense

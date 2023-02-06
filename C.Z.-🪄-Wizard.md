@@ -10,5 +10,5 @@ align="right">
 <img src="https://cards.scryfall.io/art_crop/front/1/f/1f824caf-b32c-442a-8631-887831a57360.jpg?1624591811"
 width= 300 align="right">
 
-<img src="https://cards.scryfall.io/art_crop/front/c/6/c6a4a15d-9f16-4aa1-adc0-5d4c85991062.jpg?1562741476"
+<img src="https://cards.scryfall.io/art_crop/front/6/e/6e7b0e29-09d9-4b3e-ab94-f1f4a61d9159.jpg?1675202675"
 width= 300 align="right">

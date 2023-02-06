@@ -1,7 +1,9 @@
-<img src="https://cards.scryfall.io/art_crop/front/7/7/77f4c9cb-f364-4556-8673-4b19d52a2cff.jpg?1562738043"
-width= 300 align="right">
+
 
 # Barbarian: Path of the Zealot
+
+<img src="https://cards.scryfall.io/art_crop/front/7/7/77f4c9cb-f364-4556-8673-4b19d52a2cff.jpg?1562738043"
+width= 300 align="right">
 
 Some deities inspire their followers to pitch themselves into a ferocious battle fury. These barbarians are zealots – warriors who channel their rage into powerful displays of divine power.
 
@@ -14,6 +16,9 @@ Source: Xanathar's Guide to Everything
 Starting when you choose this path at 3rd level, you can channel divine fury into your weapon strikes. While you're raging, the first creature you hit on each of your turns with a weapon attack takes extra damage equal to 1d6 + half your Barbarian level. The extra damage is necrotic or radiant; you choose the type of damage when you gain this feature.
 
 # Warrior of the Gods
+
+<img src="https://cards.scryfall.io/art_crop/front/3/f/3fcfc2d3-8719-4ba1-b4c5-b2f8f6bab634.jpg?1543674752"
+width= 300 align="right">
 
 At 3rd level, your soul is marked for endless battle. If a spell, such as [Raise Dead](http://dnd5e.wikidot.com/spell:raise-dead), has the sole effect of restoring you to life (but not undeath), the caster doesn't need material components to cast the spell on you.
 

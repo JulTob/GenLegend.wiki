@@ -62,6 +62,10 @@ align="right">
 
 
 
+<img src="https://cards.scryfall.io/art_crop/front/c/c/cc339d3b-9c89-4679-bc83-8399d9a864c7.jpg?1674141813"
+width= 300 align="right">
+
+
 
 
 👩🏿‍⚖️ As consequences are concerned, the consequences and goals of the actions of the character are related to its alignment. It may also be beneficial to consider this next table. The Consequences can be two different effects or one effect that contains both good and bad consequences. Read as "The Goal it wants is going to be X to them, but also Y to their Tribe", "It's going to be X for the tribe, and Y to everybody else".  "It will bring this X benefit to the tribe, but also this Y different benefit."

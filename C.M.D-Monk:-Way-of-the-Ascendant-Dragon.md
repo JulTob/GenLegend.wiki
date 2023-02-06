@@ -1,3 +1,6 @@
+<img src="https://cards.scryfall.io/art_crop/front/e/8/e8455229-6fec-4843-b888-e701c09620af.jpg?1562795295"
+width= 300 align="right">
+
 > _The fundamental teaching of this tradition holds that by emulating dragons, a monk becomes a more integrated part of the world and its magic. By altering their spirit to resonate with draconic might, monks who follow this tradition augment their prowess in battle, bolster their allies, and can even soar through the air on draconic wings. But all this power is in service of a greater goal: achieving a spiritual unity with the essence of the Material Plane._
 
 As a follower of this Monastic Tradition, you decide how you unlocked the power of dragons through your ki. The Ascendant Dragon Origin table offers some possibilities.

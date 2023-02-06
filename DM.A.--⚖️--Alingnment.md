@@ -1,21 +1,35 @@
 
-
-
 <img 
 src="https://media1.giphy.com/media/cTkInt2o7fussUon0C/giphy.gif?cid=790b76116a16e8df670efb708d996f9dd9a9e6eeb138bcbf&rid=giphy.gif&ct=g"
 alt="DD" 
 width= 300
 align="right">
 
-# Alignment
 
-Alignment is a philosophical nightmare.
 
-This said, generally the two INDEPENDENT alignments are
+
+
+
+
+
+
+
+
+
+# 👼🏻 Alignment
+
+
+👩🏻‍⚖️ Alignment is a philosophical nightmare.
+
+
+👩🏼‍⚖️ This said, generally speaking, the two INDEPENDENT alignments are
+
+
 
 Lawful | Neutral | Chaotic 
 ------ | ------- | -------
 They Follow a Code | They Consider Benefits | They Follow their Feelings
+
 
 
 Evil             | Neutral           | Good
@@ -24,7 +38,12 @@ Prioritizes Self | Prioritizes Tribe | Prioritizes All
 
 
 
-> _Tribe_ can be any ingroup the character belongs to, such as Family, City, Team, Party, or Guild..., while All stands for the "general good".
+
+> 👩🏽‍⚖️ _Tribe_ can be any ingroup the character belongs to, such as Family, City, Team, Party, or Guild..., while _All_ stands for the "general good".
+
+
+
+
 
 
 <img 
@@ -34,10 +53,19 @@ width= 300
 align="right">
 
 
-The main point of morality is the choices we make as we give priority to one consequence over another, as compared to our personal objectives. We can claim to be Evil but then get out of our way to feed a puppy in the rain, to no benefit to us. Or process to be Good, but maintain a structure of hierarchies that ultimately benefits us, but produces great pains to the disempowered. I have to mention that this example would include the archetypical Paladin, a noble knight that fights for a system (monarchy) that is ultimately unfair and damaging to the peasantry. ¡This is how you can have Lawful Good enemies!
 
 
-As consequence, the consequences and goals of the actions of the character are related to its alignment. It may also be beneficial to consider this next table. The Consequences can be two different effects or one effect that contains both good and bad consequences. Read as "The Goal it wants is going to be X to them, but also Y to their Tribe", "It's going to be X for the tribe, and Y to everybody else".  "It will bring this X benefit to the tribe, but also this Y different benefit."
+
+
+
+👩🏾‍⚖️ The main point of morality is the choices we make as we give priority to one consequence over another, as compared to our personal objectives. We can claim to be Evil but then get out of our way to feed a puppy in the rain, to no benefit to us. Or process to be Good, but maintain a structure of hierarchies that ultimately benefits us, but produces great pains to the disempowered. I have to mention that this example would include the archetypical Paladin, a noble knight that fights for a system (monarchy) that is ultimately unfair and damaging to the peasantry. ¡This is how you can have Lawful Good enemies!
+
+
+
+
+
+👩🏿‍⚖️ As consequences are concerned, the consequences and goals of the actions of the character are related to its alignment. It may also be beneficial to consider this next table. The Consequences can be two different effects or one effect that contains both good and bad consequences. Read as "The Goal it wants is going to be X to them, but also Y to their Tribe", "It's going to be X for the tribe, and Y to everybody else".  "It will bring this X benefit to the tribe, but also this Y different benefit."
+
 
 Bad \ Good   | Good To Self | Good to Tribe | Good to All
 ------------ | ------------ | ------------- | ------------
@@ -45,32 +73,34 @@ Bad To Self  | Chaotic Any  | Lawful Good   | Any Good
 Bad To Tribe | Chaotic Evil | Lawful Any    | Chaotic Good
 Bad To All   | Any Evil     | Lawful Evil   | Neutral 
 
-Keep in mind that it's for perceived consequences, some people will follow a risky situation for themselves because it can bring a great benefit. To live is to risk. But these consequences have to be predictable and foreseen for it to be morality. Unknown consequences don't weigh toward morality.
 
-### Chaotic Good Archetypes
+
+🧑🏻‍⚖️ Keep in mind that it's for perceived consequences, some people will follow a risky situation for themselves because it can bring a great benefit. To live is to risk. But these consequences have to be predictable and foreseen for it to be morality. **Unknown consequences don't weigh toward morality**.
+
+### 👨🏻‍🎤 Chaotic Good Archetypes
 Han Solo, Batman, Robin Hood, Toph (Avatar), Anarchism, Captain America, V for Vendetta, Zorro
 >-  Screw the Rules, I'm Doing What's Right!  
 
-### Neutral Good Archetypes
+### 🧑🏼‍🌾 Neutral Good Archetypes
 Socialism, Captain Kirk, Captain Marvel, 
 
-### Lawful Good Archetypes
+### 👮🏻 Lawful Good Archetypes
 Superman, Communism, Robocop I, Hermione, Ned Stark, Green Lantern, Aang
 
-### Chaotic Neutral Archetypes
+### 🧗🏼 Chaotic Neutral Archetypes
 Republicanism, Libertarianism, Ryandism, Jack Sparrow, Deadpool
 
-### True Neutral Archetypes
+### 👨🏻‍💼 True Neutral Archetypes
 Ecologism, Lara Croft, The Oracle (Matrix)
 
-### Lawful Neutral
+### 👨🏻‍⚖️ Lawful Neutral
 Beurocracy, Sherlock Holmes, Javert, The Men in Black,
 
-### Chaotic Evil Archetypes
+### 🧑🏻‍🔬 Chaotic Evil Archetypes
 The Joker, Capitalism, Bellatrix
 
-### Neutral Evil Archetypes
+### 🥷🏼 Neutral Evil Archetypes
 Monarchy, Magneto, Voldemort,
 
-### Lawful Evil Archetypes
+### 🤴🏼 Lawful Evil Archetypes
 Darth Vader, The Emperor, Lex Luthor, Fascism, Dolores Umbridge, Stalin, Big Brother, Thanos, 

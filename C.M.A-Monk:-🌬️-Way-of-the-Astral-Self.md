@@ -1,3 +1,6 @@
+<img src="https://cards.scryfall.io/art_crop/front/f/c/fc3a4e7d-6667-4c2f-b6b4-484f401b0455.jpg?1562831870"
+width= 300 align="right">
+
 > _A monk who follows the Way of the Astral Self believes their body is an illusion. They see their ki as a representation of their true form, an astral self. This astral self has the capacity to be a force of order or disorder, with some monasteries training students to use their power to protect the weak and other instructing aspirants in how to manifest their true selves in service to the mighty._
 
 # Arms of the Astral Self

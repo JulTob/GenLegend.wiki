@@ -12,3 +12,6 @@ src="https://media2.giphy.com/media/vkKQEUa6gjrwasgeG9/giphy.gif?cid=790b7611fa7
 alt="Druid" 
 width= 500
 align="right">
+
+<img src="https://cards.scryfall.io/art_crop/front/f/2/f235060a-eb49-4a73-bb5f-01228c3c4070.jpg?1624592751"
+width= 300 align="right">

@@ -7,3 +7,8 @@ src="https://media1.giphy.com/media/ruOMDd2PPtvri/giphy.gif?cid=790b7611ee99456a
 alt="DD" 
 width= 300
 align="right">
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/8/7/87b56584-8a61-40bc-99b5-7434a681fcdc.jpg?1674265487"
+width= 300 align="right">

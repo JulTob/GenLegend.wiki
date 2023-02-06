@@ -64,7 +64,8 @@ align="right">
 
 
 ## 📖 The DM is a **storyteller**. 
-The DM sets the pace of the story and presents the various challenges and encounters that the players must overcome. The DM is the players' interface to the D&D world, as well as the one who reads (and sometimes also writes) the adventure and describes what happens in response to the characters' actions.
+- 👉🏼 The DM sets the pace of the story and presents the various challenges and encounters that the players must overcome. 
+- 👉🏽 The DM is the players' interface to the D&D world, as well as the one who reads (and sometimes also writes) the adventure and describes what happens in response to the characters' actions.
 
 
 
@@ -88,9 +89,16 @@ width= 300
 align="right">
 
 
-The DM plays the monsters and villains in the adventure, choosing their actions and rolling dice for their attacks. The DM also plays the parts of all the other characters who the adventurers meet, including helpful ones.
+- 👉🏾 The DM plays the monsters and villains in the adventure, choosing their actions and rolling dice for their attacks. 
+- 👉🏿 The DM also plays the parts of all the other characters who the adventurers meet, including helpful ones.
 
-The most important thing to remember about being a good DM is that the rules are a tool to help you and the players have fun. The rules aren't in charge. You're the DM-you're in charge of the game.
+
+
+# The most important thing 
+- 👉🏻 Remember: 
+  - 👆🏻The rules are a tool to help you and the players have fun. 
+  - 👆🏼 The rules aren't in charge
+  - 👆🏽 You're the DM. You're in charge of the game
 
 
 

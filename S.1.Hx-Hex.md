@@ -1,4 +1,7 @@
 
+<img src="https://sites.google.com/site/criticald20des/_/rsrc/1476285713634/home/reglas/classes/warlock/Female_TieflingWitch.jpg?height=400&width=309"
+width= 300 align="right">
+
 # Hex 
 > $1$ 
 

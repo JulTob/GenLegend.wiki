@@ -1,3 +1,6 @@
+<img src="https://cards.scryfall.io/art_crop/front/f/f/ff0c16b0-bdab-44e1-b235-47fe8d32f4d2.jpg?1619401095"
+width= 300 align="right">
+
 > _Monks of the Way of the Long Death are obsessed with the meaning and mechanics of dying. They capture creatures and prepare elaborate experiments to capture, record, and understand the moments of their demise. They then use this knowledge to guide their understanding of martial arts, yielding a deadly fighting style._
 
 # Touch of Death

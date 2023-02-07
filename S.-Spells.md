@@ -21,9 +21,26 @@ align="right">](https://youtu.be/dXZEnkEzr2A)
 # [Spellcasting](https://roll20.net/compendium/dnd5e/Spellcasting#h-Spellcasting)
 [Magic](https://roll20.net/compendium/dnd5e/Magic#h-Magic) permeates fantasy gaming worlds and often appears in the form of a spell.
 
+<img src="https://cards.scryfall.io/art_crop/front/0/1/019ad92d-8803-4569-98c8-4a7416799cfc.jpg?1562895313"
+width= 300 align="right">
+
 
 # [What is a Spell?](https://roll20.net/compendium/dnd5e/What%20is%20a%20Spell%3F#h-What%20is%20a%20Spell%3F)
-A spell is a discrete [Magical](https://roll20.net/compendium/dnd5e/The%20Pickling%20Guild#h-Magical) [Effect](https://roll20.net/compendium/dnd5e/Wheel%20of%20Fortune#h-Effect), a single shaping of the [Magical](https://roll20.net/compendium/dnd5e/The%20Pickling%20Guild#h-Magical) energies that suffuse the multiverse into a specific, limited expression. In [Casting a Spell](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Casting%20a%20Spell), a character carefully plucks at the [Invisible](https://roll20.net/compendium/dnd5e/Conditions#h-Invisible) strands of [Raw Magic](https://roll20.net/compendium/dnd5e/Sorcerer#h-Raw%20Magic) suffusing the world, pins them in place in a particular pattern, sets them vibrating in a specific way, and then releases them to unleash the desired effect—in most cases, all in the span of seconds.
+A spell is a discrete 
+[Magical](https://roll20.net/compendium/dnd5e/The%20Pickling%20Guild#h-Magical) 
+[Effect](https://roll20.net/compendium/dnd5e/Wheel%20of%20Fortune#h-Effect)
+, a single shaping of the 
+[Magical](https://roll20.net/compendium/dnd5e/The%20Pickling%20Guild#h-Magical)
+energies that suffuse the multiverse into a specific, limited expression. 
+
+In 
+[Casting a Spell](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Casting%20a%20Spell)
+, a character carefully plucks at the 
+[Invisible](https://roll20.net/compendium/dnd5e/Conditions#h-Invisible)
+ strands of 
+[Raw Magic](https://roll20.net/compendium/dnd5e/Sorcerer#h-Raw%20Magic) 
+suffusing the world, pins them in place in a particular pattern, sets them vibrating in a specific way, and then releases them to unleash the desired effect—in most cases, all in the span of seconds.
+
 
 [Spells](https://roll20.net/compendium/dnd5e/Midgard%20Heroes%20Handbook#h-Spells) can be [Versatile](https://roll20.net/compendium/dnd5e/Weapons#h-Versatile) tools, [Weapons](https://roll20.net/compendium/dnd5e/Weapons#h-Weapons), or protective wards. They can deal damage or undo it, impose or remove [Conditions](https://roll20.net/compendium/dnd5e/Conditions#h-Conditions) , drain life energy away, and restore life to the dead.
 

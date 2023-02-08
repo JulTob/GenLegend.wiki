@@ -1,3 +1,9 @@
+
+<img src="https://cards.scryfall.io/art_crop/front/5/e/5e2a8ebf-f882-43fa-9749-8b78fa7b5e41.jpg?1674074992"
+width= 300 align="right">
+
+
+
 <h1>Pseudodragon</h1>
 <div class="description" bis_skin_checked="1"><p><em>Tiny dragon, neutral good</em></p><p><strong>Armor Class</strong> 13 (natural armor)</p><p><strong>Hit Points</strong> 7 (2d4 + 2)</p><p><strong>Speed</strong> 15 ft., fly 60 ft.</p>
 

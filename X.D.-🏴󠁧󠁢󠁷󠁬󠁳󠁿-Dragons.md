@@ -6,26 +6,50 @@ ______
 
 
 
+ Armor Class | Hit Points 
+------------ | ---------
+13 (natural armor) | 7 (2d4 + 2)
 
-______
+# Speed
+- 15 ft., fly 60 ft
 
-
-
-
-
-
-<h1>Pseudodragon</h1>
-<div class="description" bis_skin_checked="1"><p><em>Tiny dragon, neutral good</em></p><p><strong>Armor Class</strong> 13 (natural armor)</p><p><strong>Hit Points</strong> 7 (2d4 + 2)</p><p><strong>Speed</strong> 15 ft., fly 60 ft.</p>
-
-STR | DEX | CON | INT | WIS | CHA
--- | -- | -- | -- | -- | --
+STR    | DEX     | CON     | INT     | WIS     | CHA
+------ | ------- | ------- | ------- | ------- | ------
 6 (-2) | 15 (+2) | 13 (+1) | 10 (+0) | 12 (+1) | 10 (+0)
 
-<p><strong>Skills</strong> Perception +3, Stealth +4</p><p><strong>Senses</strong> blindsight 10 ft., darkvision 60 ft., passive Perception 13</p><p><strong>Languages</strong> understands Common and Draconic but can't speak</p><p><strong>Challenge</strong> 1/4 (50 XP)</p><p><strong>Keen Senses</strong>: The pseudodragon has advantage on Wisdom (Perception) checks that rely on sight, hearing, or smell.</p><p><strong>Magic Resistance</strong>: The pseudodragon has advantage on saving throws against spells and other magical effects.</p><p><strong>Limited Telepathy</strong>:
- The pseudodragon can magically communicate simple ideas, emotions, and 
+
+# Skills
+ - Perception +3, Stealth +4
+
+# Senses
+- blindsight 10 ft., darkvision 60 ft., 
+
+## passive Perception 13
+
+# Languages
+- understands Common and Draconic but can't speak
+
+Challenge
+- 1/4 (50 XP)
+
+# Keen Senses
+- The pseudodragon has advantage on Wisdom (Perception) checks that rely on sight, hearing, or smell.
+
+# Magic Resistance
+- The pseudodragon has advantage on saving throws against spells and other magical effects.
+
+# Limited Telepathy
+- The pseudodragon can magically communicate simple ideas, emotions, and 
 images telepathically with any creature within 100 feet of it that can 
-understand a language.</p>
-<h3>Actions</h3><p><strong>Bite</strong>: <em>Melee Weapon Attack</em>: +4 to hit, reach 5 ft., one target. <em>Hit</em>: 4 (1d4 + 2) piercing damage.</p><p><strong>Sting</strong>: <em>Melee Weapon Attack</em>: +4 to hit, reach 5 ft., one creature. <em>Hit</em>: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or become <em>poisoned</em> for 1 hour. If the saving throw fails by 5 or more, the target falls <em>unconscious</em> for the same duration, or until it takes damage or another creature uses an action to shake it awake.</p></div>
+understand a language.
+
+# Actions
+## Bite
+Melee Weapon Attack
+- +4 to hit, reach 5 ft., one target. <em>Hit</em>: 4 (1d4 + 2) piercing damage.
+## Sting
+Melee Weapon Attack
+- +4 to hit, reach 5 ft., one creature. <em>Hit</em>: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or become <em>poisoned</em> for 1 hour. If the saving throw fails by 5 or more, the target falls <em>unconscious</em> for the same duration, or until it takes damage or another creature uses an action to shake it awake.</p></div>
 
 
 

@@ -2,6 +2,16 @@
 <img src="https://cards.scryfall.io/art_crop/front/5/e/5e2a8ebf-f882-43fa-9749-8b78fa7b5e41.jpg?1674074992"
 width= 300 align="right">
 
+______
+
+
+
+
+______
+
+
+
+
 
 
 <h1>Pseudodragon</h1>

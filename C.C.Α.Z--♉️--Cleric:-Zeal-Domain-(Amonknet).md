@@ -1,3 +1,6 @@
+<img src="https://cards.scryfall.io/art_crop/front/8/d/8de80f71-82b5-499c-afc0-6bbae6b896ad.jpg?1674772862"
+width= 300 align="right">
+
 > _Zeal is the fifth and final virtue of Amonkhet's society. The God-Pharaoh expects those he welcomes into the afterlife to desire it above all other pleasures and achievements, and for them to show their dedication, passion, and fervor through their actions. Hazoret is charged with cultivating this zeal in the initiates who come under her care, and she has undertaken the task with appropriate enthusiasm. She recognizes, however, that the best way to teach zeal is by demonstrating it._
 
 # Zeal Domain Spells

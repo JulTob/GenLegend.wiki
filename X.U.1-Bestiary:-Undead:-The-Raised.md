@@ -13,8 +13,9 @@ ___
 > - [Dinosaur](https://5e.tools/bestiary.html#dinosaur%20skeleton_jttrc)
 > - [Bone Swarm](https://5e.tools/bestiary.html#skeletal%20swarm_gos)
 
-   <img src="https://cards.scryfall.io/art_crop/front/a/4/a447bd2a-110c-46fa-97db-8b92aade1d1f.jpg?1674674809"
+<img src="https://cards.scryfall.io/art_crop/front/d/e/de1365aa-e814-471b-8c9e-cf4c5011bcc3.jpg?1626093563"
 width= 300 align="right">
+
 ___
 > ## [Zombie](https://5e.tools/bestiary.html#zombie_mm)
 >*Medium/Small undead, neutral evil*     
@@ -29,6 +30,9 @@ ___
 >*Medium undead, chaotic evil*
 > 💀| 2
 ___
+   <img src="https://cards.scryfall.io/art_crop/front/a/4/a447bd2a-110c-46fa-97db-8b92aade1d1f.jpg?1674674809"
+width= 300 align="right">
+
 >## [Undying Soldier](https://5e.tools/bestiary.html#undying%20soldier_erlw)
 >*Medium undead, neutral good*    
 

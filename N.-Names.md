@@ -499,8 +499,10 @@ Akira Kai Akemi Tsuneo Zenkichi Bemei Fumio Hisashi Hyosuki Masanori Masayoshi M
 
 
 
-
-
+# Lizardfolk
+```Ada
+Unga Gonga Monga Kunga Hanko Monke Minko Hanke Ganku Pongu Tonka Xinku Punk Gunk Kunpa 
+```
 
 
 
@@ -778,11 +780,11 @@ Babayaga Ada Petrovna Tasha Wednesday Morgana Budapest Roma Damascus Damasco Lef
 
 
 
-# Yuan-Ti, Gorgones 
+# Yuan-Ti, Gorgones, snakes
 [1](https://www.fantasynamegenerators.com/dnd-yuan-ti-names.php)
 [2](https://www.fantasynamegenerators.com/gorgon-names.php)
 ```Ada
-Python Cobra Snape 
+Python Cobra Snape Serpentes Ophidia Viper Acanzofis Acanthophis Akalinus Achalinus Acrantophis Acrocordus Acuto Adelophis Adelphicos Visoninum Aeluroglena Afronatrix Bibroni Nanus Obtusus Nigrocandidus Punctatus Agkis Agkistrodon Ahaetulla Nasuta Prasina Aipysurus Laevis Allaudina Alsophis Amastridium Katan Katangensis Teitana Arenensis Amero Amerotyphlops Amnesteophis Amphiesma Amphiemoides Amplorhinus Anilios Aspinus Diversus Fossor Grypus Ligatus Silvia Waitii Zonula Anomalepis Aspinosus Anomochilus Weberi Anoplohydrus Aemulan Antaioserpens Albiceps Warro Antaresia Childreni Maculosa Perthensis Aparallactus Aplopeltura Apostolepis Arenaria Assimilis Tophis Argyro Ophis Fuscus Arizona Pacata Aspi Aspidites Aspidura Atheris Azeris Desaxi Fallax Atractus Apophis Avernus Cerberus Dunni Heyeri Imperfectus Insipidus Macondo Atractus Medusa Modestus Obesus Savagei Serranus Surucucu Tartarus  Titanicus Typhon Atretium Atropoides Austrelaps Azemiops Balanophis Bamaniphis Bitia Bitis Cornuta Armata Heraldica Blythia Boa Imperator Constrictor Boaedon Virgatus Bogertophis Boiga Angulata Cynodon Boiruna Sartaneja Bothrops Bozrop Alcatraz Asper Brazili Incinctus Buhoma Bungarus Amarali Cacophis Calabaria Calamophis Calliophis Candoia Cantoria Caraiba Carphophis Casarea Causus Cemophora Cerastes Cerberus Cercophis CerrophidionGodmani Chamaelycus Chapinophis Charina Karina Chersodromus Kersodromus Chilomeniscus Chironius Clelia Clonophis Coelognathus Helena Coluber Compsophis Coniofanes Conofis Conopsis Contia Corallus Batesi Coronella Crisantofis Crotalus Criofis Cubofis Uroboro Uroborus Daboia Dasylpetis Atra Acutus Demansia Dendrelaphis Denisonia Diadofis Dipsas Dipsina Disfolidius Ditaxodon Drepanoides Drymobius Duberria Echinanthera Echiopsis Echis Eirenis Elaphe Elapotinus Enulius Epacrofis Efalofis Epicrates Epictia Eristicofis Erpeton Eryx Eunectes Exiliboa Farancia Ferania Ficimia Fimbrios Fordonia Furina Garzius Geagras Heofis Gerarsa Gerrhopilus Gloydius Gomesofis Gonyosoma Grayia Gyalopion Gyofis Haitiofis Haldea Hebius HelicopsHelofis Hemerofis Hemiaspis Herpetoreas Heterodon Heurnia Hierofis Homalofis Homalopsis Hormonotus Hydrablabes Hydrelaps Hydrodynastes Hydromorphus Hydrofis Hydrophys Hydrops Hypnale Ialtris Iguanognathus Imantodes Inyoka Isanophis Izizifus Karnsofis Kualatahan Kualatan Lachesis Lakesis Lamprofis Langaha Laticuada Leptodeira Zamenis Xylophis Xenofolis Xenopholis Xenophidon Xenofidon Xenopeltis Xenodon Xenodermus Xenokrofis Xenochrophis Xenocalmus Xenelafis Virginia Vipera Graeca Berus Aspis Altaica Vermicella Urozeca Uropeltis Uromacerina Uromancer Uromacer Ungaliofis Tropidofis Tropidolaemus Tropidodryas Tropidodipsas Tropidechis Tau Trimetopon Trimeresus Trilepida Trachyboa Trachischium Toxicodryas Toxicocalamus Tomodon Thrasops Themophis Thamanophis Thalassofis Tetralepsis Taretrutus Synophis Symfolis SutaSumatranus Subsessor
 ```
 
 

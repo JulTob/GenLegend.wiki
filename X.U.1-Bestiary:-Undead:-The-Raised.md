@@ -12,10 +12,10 @@ ___
 > - [Ogre](https://5e.tools/bestiary.html#ogre%20skeleton_tftyp)
 > - [Dinosaur](https://5e.tools/bestiary.html#dinosaur%20skeleton_jttrc)
 > - [Bone Swarm](https://5e.tools/bestiary.html#skeletal%20swarm_gos)
-___
+
    <img src="https://cards.scryfall.io/art_crop/front/a/4/a447bd2a-110c-46fa-97db-8b92aade1d1f.jpg?1674674809"
 width= 300 align="right">
-
+___
 > ## [Zombie](https://5e.tools/bestiary.html#zombie_mm)
 >*Medium/Small undead, neutral evil*     
 > 💀 | 1:4, 

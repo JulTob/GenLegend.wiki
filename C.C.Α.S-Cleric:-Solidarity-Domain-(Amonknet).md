@@ -1,3 +1,7 @@
+<img src="https://cards.scryfall.io/art_crop/front/c/2/c2e6fdc0-bdd4-4bba-b8f1-bbc8dfad038e.jpg?1594734810"
+width= 300 align="right">
+
+
 > _Solidarity is the first virtue of Amonkhet's society. Oketra is charged with expounding upon this teaching of the God-Pharaoh, instilling in every initiate the virtue of solidarity. She forges each group of children into a crop of acolytes with just one purpose: to be judged worthy of a glorious afterlife. And she instills in each crop the ability to unite in a single action in pursuit of that purpose. She is fond of poetic imagery to communicate her ideals._
 
 

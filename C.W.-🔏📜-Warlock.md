@@ -226,6 +226,9 @@ Additionally, when you gain a level in this class, you can choose one of the inv
 
 # Pact Boon
 
+<img src="https://cards.scryfall.io/art_crop/front/0/3/0333ccf1-239a-4de2-bb0a-9b4ac1649adf.jpg?1632099599"
+width= 300 align="right">
+
 At 3rd level, your otherworldly patron bestows a gift upon you for your loyal service. You gain one of the following features of your choice.
 
 ##  Pact of the Chain

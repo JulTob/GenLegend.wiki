@@ -226,8 +226,7 @@ Additionally, when you gain a level in this class, you can choose one of the inv
 
 # Pact Boon
 
-<img src="https://cards.scryfall.io/art_crop/front/0/3/0333ccf1-239a-4de2-bb0a-9b4ac1649adf.jpg?1632099599"
-width= 300 align="right">
+
 
 At 3rd level, your otherworldly patron bestows a gift upon you for your loyal service. You gain one of the following features of your choice.
 
@@ -254,6 +253,9 @@ The weapon ceases being your pact weapon if you die, if you perform the 1-hour r
 The weapon appears at your feet if it is in the extradimensional space when the bond breaks.
 
 ## Pact of the Tome
+
+<img src="https://cards.scryfall.io/art_crop/front/0/3/0333ccf1-239a-4de2-bb0a-9b4ac1649adf.jpg?1632099599"
+width= 300 align="right">
 
 Your patron gives you a grimoire called a Book of Shadows. When you gain this feature, choose three cantrips from any class’s spell list. While the book is on your person, you can cast those cantrips at will.
 

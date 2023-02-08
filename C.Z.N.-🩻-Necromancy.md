@@ -17,8 +17,8 @@ At 2nd level, you gain the ability to reap life energy from creatures you kill w
 At 6th level, you add the animate dead spell to your spellbook if it is not there already. When you cast animate dead, you can target one additional corpse or pile of bones, creating another zombie or skeleton, as appropriate. Whenever you create an undead using a necromancy
 spell, it has additional benefits:
 
-    The creature’s hit point maximum is increased by an amount equal to your wizard level.
-    The creature adds your proficiency bonus to its weapon damage rolls.
+- The creature’s hit point maximum is increased by an amount equal to your wizard level.
+- The creature adds your proficiency bonus to its weapon damage rolls.
 
 # Inured to Undeath
 Beginning at 10th level, you have resistance to necrotic damage, and your hit point maximum can't be reduced. You have spent so much time dealing with undead and the forces that animate them that you have become inured to some of their worst effects.

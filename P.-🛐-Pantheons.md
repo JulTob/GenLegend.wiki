@@ -94,6 +94,8 @@ Thoth, god of knowledge and Wisdom | N | Knowledge | Ibis
 
 
 
+<img src="https://cards.scryfall.io/art_crop/front/5/d/5d131784-c1a3-463e-a37b-b720af67ab62.jpg?1665157358"
+width= 300 align="right">
 
 # [The Norse Pantheon](https://roll20.net/compendium/dnd5e/Fantasy%20Historical%20Pantheons#h-The%20Norse%20Pantheon)
 Where the land plummets from the snowy hills into the icy fjords below, where the longboats draw up on to the beach, where the glaciers flow forward and retreat with every fall and spring—this is the land of the Vikings, the home of [The Norse Pantheon](https://roll20.net/compendium/dnd5e/Fantasy%20Historical%20Pantheons#h-The%20Norse%20Pantheon). It’s a brutal clime, and one that calls for brutal living. The warriors of the land have had to adapt to the harsh [Conditions](https://roll20.net/compendium/dnd5e/Conditions#h-Conditions) in order to survive, but they haven’t been too twisted by the needs of their [Environment](https://roll20.net/compendium/dnd5e/Kobolds#h-Environment). Given the necessity of raiding for food and [Wealth](https://roll20.net/compendium/dnd5e/Equipment#h-Wealth), it’s surprising the mortals turned out as well as they did. Their [Powers](https://roll20.net/compendium/dnd5e/Grim%20Accord%20NPC%20Realm#h-Powers) reflect the need these warriors had for strong [Leadership](https://roll20.net/compendium/dnd5e/Tletepec%20Gazetteer#h-Leadership) and decisive [Action](https://roll20.net/compendium/dnd5e/Dybbuk#h-Action). Thus, they see their deities in every bend of a river, hear them in the crash of the thunder and the booming of the glaciers, and smell them in the smoke of a burning longhouse.

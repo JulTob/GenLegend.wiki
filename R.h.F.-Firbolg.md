@@ -1,4 +1,8 @@
 # Firbolg
+
+<img src="https://cards.scryfall.io/art_crop/front/0/b/0bf92744-0acc-4c7e-819c-51b0696facad.jpg?1562897407"
+width= 300 align="right">
+
 * Ability Score Increase. Your Wisdom score increases by 2, and your Strength score increases by 1.
 * Age. As humanoids related to the fey, firbolg have long lifespans. A firbolg reaches adulthood around 30, and the oldest of them can live for 500 years.
 * Alignment. As people who follow the rhythm of nature and see themselves as its caretakers, firbolg are typically neutral good. Evil firbolg are rare and are usually the sworn enemies of the rest of their kind.

@@ -1,4 +1,6 @@
-———————————————————————
+<img src="https://cards.scryfall.io/art_crop/front/6/2/62a37646-8f7c-40fc-851d-e3fdd205b012.jpg?1615126311"
+width= 300 align="right">
+________
 # 
 [Professor NPC][Library Staff]
 Please excuse me, Student. I need you to intervene.
@@ -9,7 +11,7 @@ Some expelled ex-students came back to steal our precious books. Traitors, punks
 
 Please, take care of those punks. You don't have to kill them all, just make sure they'll never return. If you capture them alive I'll make it worth your time even more.
 
-————————————————————————
+________
 #
 [Student NPC]
 Forgive me, Student. I'm relieved to see you.

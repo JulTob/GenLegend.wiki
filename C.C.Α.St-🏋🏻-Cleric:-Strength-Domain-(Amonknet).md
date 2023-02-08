@@ -1,3 +1,6 @@
+<img src="https://cards.scryfall.io/art_crop/front/2/b/2b45fb19-450d-40bd-91c7-b5ace4a77f2a.jpg?1625771739"
+width= 300 align="right">
+
 > _Strength is the third virtue of Amonkhet's society. It falls to Rhonas to instill this teaching in those who would enter the afterlife—but to his mind, the words themselves don’t matter. Strength can’t be taught. It must be built through practice and training. Rhonas demonstrates his teachings by his example, rather than by giving his students any kind of academic instruction. He welcomes the people of Naktamun to stand by the Hekma and watch him as he storms into the desert to battle the greatest horrors. He encourages them to observe his indomitable strength, for though they will never equal it, they can aspire to mimicry. He invites them to scrutinize every move and practice what they see._
 
 # Strength Domain Spells

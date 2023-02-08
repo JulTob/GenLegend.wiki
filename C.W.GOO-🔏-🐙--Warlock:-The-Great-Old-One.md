@@ -1,6 +1,7 @@
 # Patrons
-Chutchulu 
-Hadar
+$Chutchulu$ 
+$Hadar$ 
+
 
 
 ## The Great Old One

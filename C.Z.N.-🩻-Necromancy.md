@@ -1,4 +1,9 @@
 # School of Necromancy
+
+
+<img src="https://cards.scryfall.io/art_crop/front/a/8/a8fcc939-6a31-4fb3-abe7-7663b85868dd.jpg?1543676386"
+width= 300 align="right">
+
 The School of Necrom ancy explores the cosmic forces of life, death, and undeath. As you focus your studies in this tradition, you learn to manipulate the energy that animates all living things. As you progress, you learn to sap the life force from a creature as your magic destroys
 its body, transforming that vital energy into magical power you can manipulate. Most people see necromancers as menacing, or even villainous, due to the close association with death. Not all necromancers are evil, but the forces they manipulate are considered taboo by many societies.
 

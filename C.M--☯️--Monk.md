@@ -75,9 +75,19 @@ You start with the following equipment, in addition to the equipment granted by 
    * (a) a dungeoneer's pack or (b) an explorer's pack
    * 10 darts
 
+
+
+
+
+
 # Unarmored Defense
 
 Beginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your Wisdom modifier.
+
+
+
+
+
 
 
 # Martial Arts
@@ -97,7 +107,16 @@ You gain the following benefits while you are unarmed or wielding only monk weap
 
 Certain monasteries use specialized forms of the monk weapons. For example, you might use a club that is two lengths of wood connected by a short chain (called a nunchaku) or a sickle with a shorter, straighter blade (called a kama). Whatever name you use for a monk weapon, you can use the game statistics provided for the weapon on the [Weapons](http://dnd5e.wikidot.com/weapons) page.
 
+
+
+
+
+
+
 # Ki
+
+<img src="https://cards.scryfall.io/art_crop/front/0/e/0eb00508-afc5-4c54-aa93-bce93583a8be.jpg?1562701598"
+width= 300 align="right">
 
 Starting at 2nd level, your training allows you to harness the mystic energy of ki. Your access to this energy is represented by a number of ki points. Your monk level determines the number of points you have, as shown in the Ki Points column of the Monk table.
 

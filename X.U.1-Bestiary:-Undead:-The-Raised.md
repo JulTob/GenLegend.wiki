@@ -13,7 +13,7 @@ ___
 > - [Dinosaur](https://5e.tools/bestiary.html#dinosaur%20skeleton_jttrc)
 > - [Bone Swarm](https://5e.tools/bestiary.html#skeletal%20swarm_gos)
 
-<img src="https://cards.scryfall.io/art_crop/front/d/e/de1365aa-e814-471b-8c9e-cf4c5011bcc3.jpg?1626093563"
+<img src="https://cards.scryfall.io/art_crop/front/4/f/4f153ca0-0e55-4f3c-9780-570708844fd3.jpg?1643599426"
 width= 300 align="right">
 
 ___

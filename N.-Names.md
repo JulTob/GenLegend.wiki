@@ -547,9 +547,11 @@ Akira Kai Akemi Tsuneo Zenkichi Bemei Fumio Hisashi Hyosuki Masanori Masayoshi M
 
 
 # Lizardfolk
-`Coatl = snake`
+`Coatl = snake` <br>
 Most names are taken from Mesoamerican cultures. The (real or invented by colonizers) colourful cultures of Precolumbian America are a good insertion onto the Lizardfolk. Quetzalcoatl is a good inspiration for deities for lizard peoples. Keep a mysterious and foreign El Dorado vibe to it but DON'T relate these traits to the _Lizard_ but to the **Folk**. Mesoamericans had a rich and überscientific priesthood and complex political systems. Keep it in mind. <br>
-Avoid making anything alike a cast system. That makes no sense for lizards. They are not prosocial. But you can make them super individualistic, $neoliberal$ $Randian$ style.
+Avoid making anything alike a cast system. That makes no sense for lizards. They are not prosocial. But you can make them super individualistic, $neoliberal$ $Randian$ style. <br>
+Reptiles have complex rituals for mating, making them excellent $Bards$. <br>
+Consider making them feathery reptiles and farm dinosaurs for flavour.
 ```Ada
 Unga Gonga Monga Kunga Hanko Monke Minko Hanke Ganku Pongu Tonka Xinku Punk Gunk Kunpa Rex Yoshi Bambam Spike Fang Eragon Dino Darwin Zilla Liz Goana Coco Kiwi Suki Spot Jojo Grunt Aapo Babjide Cadmael Eadrich Gabor Itzel Akna Xoc Zackuk Pacal Chimalmat Colel Ahuic Anacaona Atzi Chantico Chicomecoatl Chiconahui Chimalma Chipahua Cihuaton Coatlicue Cualtzin Erendira Itzapapalotl Jatziri Mayahuel Metztli Nahuatl Nenetl Sugey Tayanna Toci Tozi Tonalnan Tonantzin Xilonen Xiloxoch Xiomara Xitlali Xochitl Xoco Xocotzin Zelzin Zaniyah Acalan Ácatl Ahuatzi Atlatl Atzi Chiconahui Citlalic Coaxoch Nenetl Quetzal Tayanna Tonalnan Xochil Zyanya Zaniyah Zeltzin Acalan Chicahua Chimalley Coatl Itzcoatl Ohtli Quetzalcoatl Xipilli Xopilli Yaotl Atl Aztec Itotia Ixtli Izel Mazatl Meztli Tenoch Xipil Yolotli Zuma 
 ```

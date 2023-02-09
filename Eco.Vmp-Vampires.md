@@ -40,6 +40,8 @@ width= 300 align="right">
 
 Also, Middle European vampires are overused, right? Maybe add some variety. An Aztec vampire that feeds on hearts specifically, not blood. An Egyptian _mummy raiser_ hoarding undead slaves and hordes of skeletons. A Celtic _dream-stealer_ that keeps emotional depression on its way. A vampire from the desert who steals the water from your body. A greek Vampirate on their own Odyssey commanding a ghost boat with black flags. Or a nomad sun worshiper healer with a conscience that is looking for a cure to vampirism. 
 
+<img src="https://cards.scryfall.io/art_crop/front/2/c/2c3ddb1f-a1de-4fea-9042-5e9caa16ceb2.jpg?1643587382"
+width= 300 align="right">
 
 This is ONE vampire's effect. But what about the Society of Vampires?
 

@@ -550,7 +550,7 @@ Akira Kai Akemi Tsuneo Zenkichi Bemei Fumio Hisashi Hyosuki Masanori Masayoshi M
 `Coatl = snake` <br>
 
 ```Ada
-Unga Gonga Monga Kunga Hanko Monke Minko Hanke Ganku Pongu Tonka Xinku Punk Gunk Kunpa Rex Yoshi Bambam Spike Fang Eragon Dino Darwin Zilla Liz Goana Coco Kiwi Suki Spot Jojo Grunt Aapo Babjide Cadmael Eadrich Gabor Itzel Akna Xoc Zackuk Pacal Chimalmat Colel Ahuic Anacaona Atzi Chantico Chicomecoatl Chiconahui Chimalma Chipahua Cihuaton Coatlicue Cualtzin Erendira Itzapapalotl Jatziri Mayahuel Metztli Nahuatl Nenetl Sugey Tayanna Toci Tozi Tonalnan Tonantzin Xilonen Xiloxoch Xiomara Xitlali Xochitl Xoco Xocotzin Zelzin Zaniyah Acalan Ácatl Ahuatzi Atlatl Atzi Chiconahui Citlalic Coaxoch Nenetl Quetzal Tayanna Tonalnan Xochil Zyanya Zaniyah Zeltzin Acalan Chicahua Chimalley Coatl Itzcoatl Ohtli Quetzalcoatl Xipilli Xopilli Yaotl Atl Aztec Itotia Ixtli Izel Mazatl Meztli Tenoch Xipil Yolotli Zuma Amoztli Atzi Chimalma Metztli Necahual Nenetl Quetzal Quetzalli Tayanna Tonalnan Tozi Xochil Yaretzi Zyanya Zelzin Acalan Acatl Chicahua Chimalli Coatl Coyotl Itzcoatl Ocotlan Ohtli Tlacelel Tupoc Xipilli Xochipilli Yaotl Atl Azxtec Cualli Eztli Ichtaca Itotia Ixtli Izel Mazatl Meztli Nahuatl Tenoch Toltecatl Xipil Yolotli Zuma Tlaloc Tezcatlipoca Quetzalcoatl Cualli Ichtaca Itotia Ixtli Izel Necalli Nenetl Patli Quetzal Yaretzi Yolotli Zaniyah Zuma Zyanya Kinich Bembe Chan Jasaw Kan Apoxpalon Izamna Ajtzak Acan Acalan Xibalba Popol Vucub Zipacna Babajide Hadwin Abund Balam Kukulkan Yuritzi Abi Tikal Nikte Atziri Atzuri Maya Xoc Fa 
+Unga Gonga Monga Kunga Hanko Monke Minko Hanke Ganku Pongu Tonka Xinku Punk Gunk Kunpa Rex Yoshi Bambam Spike Fang Eragon Dino Darwin Zilla Liz Goana Coco Kiwi Suki Spot Jojo Grunt Aapo Babjide Cadmael Eadrich Gabor Itzel Akna Xoc Zackuk Pacal Chimalmat Colel Ahuic Anacaona Atzi Chantico Chicomecoatl Chiconahui Chimalma Chipahua Cihuaton Coatlicue Cualtzin Erendira Itzapapalotl Jatziri Mayahuel Metztli Nahuatl Nenetl Sugey Tayanna Toci Tozi Tonalnan Tonantzin Xilonen Xiloxoch Xiomara Xitlali Xochitl Xoco Xocotzin Zelzin Zaniyah Acalan Ácatl Ahuatzi Atlatl Atzi Chiconahui Citlalic Coaxoch Nenetl Quetzal Tayanna Tonalnan Xochil Zyanya Zaniyah Zeltzin Acalan Chicahua Chimalley Coatl Itzcoatl Ohtli Quetzalcoatl Xipilli Xopilli Yaotl Atl Aztec Itotia Ixtli Izel Mazatl Meztli Tenoch Xipil Yolotli Zuma Amoztli Atzi Chimalma Metztli Necahual Nenetl Quetzal Quetzalli Tayanna Tonalnan Tozi Xochil Yaretzi Zyanya Zelzin Acalan Acatl Chicahua Chimalli Coatl Coyotl Itzcoatl Ocotlan Ohtli Tlacelel Tupoc Xipilli Xochipilli Yaotl Atl Azxtec Cualli Eztli Ichtaca Itotia Ixtli Izel Mazatl Meztli Nahuatl Tenoch Toltecatl Xipil Yolotli Zuma Tlaloc Tezcatlipoca Quetzalcoatl Cualli Ichtaca Itotia Ixtli Izel Necalli Nenetl Patli Quetzal Yaretzi Yolotli Zaniyah Zuma Zyanya Kinich Bembe Chan Jasaw Kan Apoxpalon Izamna Ajtzak Acan Acalan Xibalba Popol Vucub Zipacna Babajide Hadwin Abund Balam Kukulkan Yuritzi Abi Tikal Nikte Atziri Atzuri Maya Xoc Fa Balam Ixchel Kinich Nicte Yatzil Zazil 
 ```
 
 
@@ -617,8 +617,9 @@ Arnsson Atlisson Fastfulfsson Osvifsson Warysson Skardisson Tofisson Borksson Or
 
 
 # Owlin
+> Maori
 ```Ada
-Nimu Bronzeplume Silverplume Goldenplume Goldplume Bronzetalon Silvertalon Goldentalon Goldtalon Silumeronze Nimenzeronz
+Nimu Bronzeplume Silverplume Goldenplume Goldplume Bronzetalon Silvertalon Goldentalon Goldtalon Silumeronze Nimenzeronz Anaru Aroha Awhina Hemi Hine Hohepa Kauri Kiri Maaata Manaia Mere Mikaere Moana Nikau Paora Roimata Ruiha Tamati Timoti Tipene Wiremu 
 ```
 
 
@@ -656,7 +657,7 @@ Captain Davy Jones Barnacle Ocean Seagull Interceptor Lightning Shadow Cruel Sea
 [3](https://www.fantasynamegenerators.com/ancient-greek-names.php)
 [4](https://www.fantasynamegenerators.com/hellenic-names.php)
 ```Ada
-Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Fauno Erxidor Herald Hector Augustus Agosto Callipe Pantao Canadi Famtos Famtoros Toros Faustou Fladora Minos Pamtus Faeral Fauna 
+Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Fauno Erxidor Herald Hector Augustus Agosto Callipe Pantao Canadi Famtos Famtoros Toros Faustou Fladora Minos Pamtus Faeral Fauna Minos 
 ```
 
 
@@ -682,8 +683,9 @@ Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Faun
 
 
 # Shifter
+> Shifters have multiple identities. Their _use_ names are focused around a common feature they always have, usually a poetic or important core characteristic. They go by $"The ..."$
 ```Ada
- Ditto 
+ Doctor Pirate Buccaneer Corsair Explorer Navegator Nomad Friend Loner Biliotecarian Librarian Cosmologist Taleteller Cuentacuentos Singer Inventor Stargazer Sivarist Thief Whisperer Watcher Master Samurai Clockmaker Collector Archeologist Shaman Burglar Electrificer Captain Monitor Engineer Door Scientist Rage Silencer Builder Politician Priest Professor Chancellor Inquisitor Necromancer Commander Elder Warlord Citylord Underlord Apothecary Archivist Booklord Curator Artlord Songlord Swordlord Shield Firelord Icelord Shadowlord Flylord Scumlord 
 ```
 
 

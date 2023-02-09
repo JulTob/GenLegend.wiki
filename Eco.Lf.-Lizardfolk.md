@@ -3,7 +3,7 @@ Malayan [Language stand](https://translate.google.com/?sl=es&tl=ms&text=Bienveni
 <img src="https://cards.scryfall.io/art_crop/front/0/2/02fdc551-0b22-49f4-8765-143ad82f16a3.jpg?1624591927"
 width= 300 align="right">
 
-[Most names](https://github.com/JulTob/D-D/wiki/N.-Names#lizardfolk) are taken from Mesoamerican cultures. 
+[Most names](https://github.com/JulTob/D-D/wiki/N.-Names#lizardfolk) are taken from Mesoamerican and Pacific cultures. The sound of these names is highly percusive and extremely foreign to the typical European medieval fantasy game, while still sounding beautiful and natural.
 
 The (real or invented by colonizers) colourful cultures of Precolumbian America are a good insertion onto the Lizardfolk. 
 

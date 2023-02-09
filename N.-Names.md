@@ -169,7 +169,7 @@ Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia
 
 
 
-# Aasimar (HALF ANGEL)(Angels, gods, divine beings...)
+# Aasimar (HALF ANGEL)(Angels, gods, divines, olimpians...)
 [1](https://www.fantasynamegenerators.com/tibetan-names.php)
 [2](https://www.fantasynamegenerators.com/hellenic-names.php)
 [3](https://www.fantasynamegenerators.com/sanskrit-names.php)
@@ -177,9 +177,30 @@ Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia
 [5](https://www.fantasynamegenerators.com/latin-names.php)
 [6](https://www.seventhsanctum.com/generate.php?Genname=adname)
 ```Ada
-Brunhildr Kara Herja Rota Sanngrizr Sigrun Reginleif Séraphine Eif Saraphil Serafin Heru Trinity Morpheo Postumus Cispius Maximinus Caius Cain Abel Septimus Sextus Secundus Armenia Atria Suria Emerita Camelia Luperca Verina Veritas Decimus Aurelianus Labenius Lartius Appius Helvetius Vespillo Flavius Civilis Galerius Sentius Vocula Acilia Vassenia Carvilia Livia Victricia Sertorius Tacitus Oranius Ulixes Manius Flavius Arpagia Assania Orientalis Vergilia Alanus Scapha Castus Viridia Angela Angel Quietus Serin Sereri Orust Velitan Eir Brunhilde Hilda Celestine Celestino Sampson Samson Sera Seraphim Serafim Seraphin Serafin Sol Solaris Sulien Surya Abellona Akosua Apollonia Apollo Zeus Arpina Cyra Eilid Electra Elektra Electrum Elaine Eliane Elidi Helia Hestia Idalia Aphrodite Kalinda Mirri Nuria Oriane Salana Savita Seraphina Solana Selena Soleil Solveig Solvei Sunniva Tanwen Vesta Arpina Eilidh Hestia Idalia Kalinda Mehri Nomalanga Nuria Oriane Salana Savita Solana Sunniva Soleil Stella Estela Udia Vesta Aarush Anatole Apollo Barak Bhaskara Cymbeline Cyrus Conley Elio Finlo Ishaan Langa Loki Ra Sulien Vulcan Kiran Mirri Idalia Seraphina Apolo Soleil Adramelech Adramalej Agneya Amaterasu Anshul Anwar Aod Arpina Aprina Arinna Arinit Arpina Aster Astral Astro Baskara Brenna Cymbeline Damini Helio Helios Elios Emberleigh Endellion Esfir Estella Estela Estel Estell Ester Esther Hester Gabieta Gabika Halo Hestia Horus Iansa Idalia Ila Ishaan Joash Jowansin Kamar Kresnik Langa Mariel Mehri Mirri Nantosuelta Neyanki Nomalanga Nuri Nuria Oriane Oya Paratyl Roksana Rosana Sachmis Salana Sekhmet Serafina Solveig Sulien Tanwen Thor Theor Odin Freya Turgmam Tana Udia Uri Uto Vatroslav Vesta Xol Gabriel Yansa Zurong Damini Luz Sabrina Lucerne Aphrodite Afrodita Elita Atlas Elin Arana Suruel Raphael Raguel Michael Saraquel Gabriel Sususs Galileo Kepler Knighheart Lionheart Elohim Lord Ragnarok Dawn Eternity Arca Alianza Griffon Comet Urano Pluton Aries Pluto Leo Aries Leo Scorpius Taurus Andrómeda Aquarius Aquila Ara Aries Auriga Bootes Cáncer Canis Major Canis Minor Capricornus Casiopea Centaurus Cefeo Cetus Corona Australis Corona Borealis Corvus Cráter Cygnus Delphinus Draco Equuleus Eridanus Gemini Hércules Hydra Lepus Libra Lupus Lyra Ophiuchus Orion Pegaso Perseo Pisces Piscis Austrinus Sagitta Sagittarius Serpens Triangulum Osa Mayor Ursa Virgo Crux Triangulum Australe Coma Berenices Columba Apus Chamaeleon Dorado Grus Hydrus Indus Musca Pavo Phoenix Tucana Volans Camelopardalis Monoceros Canes Venatici Lacerta Leo Minor Lynx Scutum Sextans Vulpecula Antlia Caelum Carina Circinus Fornax Horologium Mensa Microscopium Norma Octans Pictor Puppis Pyxis Reticulum Sculptor Telescopium Vela Aerol Raptael Ahasael Omenar Saturn Shiva
+Brunhildr Kara Herja Rota Sanngrizr Sigrun Reginleif Séraphine Eif Saraphil Serafin Heru Trinity Morpheo Postumus Cispius Maximinus Caius Cain Abel Septimus Sextus Secundus Armenia Atria Suria Emerita Camelia Luperca Verina Veritas Decimus Aurelianus Labenius Lartius Appius Helvetius Vespillo Flavius Civilis Galerius Sentius Vocula Acilia Vassenia Carvilia Livia Victricia Sertorius Tacitus Oranius Ulixes Manius Flavius Arpagia Assania Orientalis Vergilia Alanus Scapha Castus Viridia Angela Angel Quietus Serin Sereri Orust Velitan Eir Brunhilde Hilda Celestine Celestino Sampson Samson Sera Seraphim Serafim Seraphin Serafin Sol Solaris Sulien Surya Abellona Akosua Apollonia Apollo Zeus Arpina Cyra Eilid Electra Elektra Electrum Elaine Eliane Elidi Helia Hestia Idalia Aphrodite Kalinda Mirri Nuria Oriane Salana Savita Seraphina Solana Selena Soleil Solveig Solvei Sunniva Tanwen Vesta Arpina Eilidh Hestia Idalia Kalinda Mehri Nomalanga Nuria Oriane Salana Savita Solana Sunniva Soleil Stella Estela Udia Vesta Aarush Anatole Apollo Barak Bhaskara Cymbeline Cyrus Conley Elio Finlo Ishaan Langa Loki Ra Sulien Vulcan Kiran Mirri Idalia Seraphina Apolo Soleil Adramelech Adramalej Agneya Amaterasu Anshul Anwar Aod Arpina Aprina Arinna Arinit Arpina Aster Astral Astro Baskara Brenna Cymbeline Damini Helio Helios Elios Emberleigh Endellion Esfir Estella Estela Estel Estell Ester Esther Hester Gabieta Gabika Halo Hestia Horus Iansa Idalia Ila Ishaan Joash Jowansin Kamar Kresnik Langa Mariel Mehri Mirri Nantosuelta Neyanki Nomalanga Nuri Nuria Oriane Oya Paratyl Roksana Rosana Sachmis Salana Sekhmet Serafina Solveig Sulien Tanwen Thor Theor Odin Freya Turgmam Tana Udia Uri Uto Vatroslav Vesta Xol Gabriel Yansa Zurong Damini Luz Sabrina Lucerne Aphrodite Afrodita Elita Atlas Elin Arana Suruel Raphael Raguel Michael Saraquel Gabriel Sususs Galileo Kepler Knighheart Lionheart Elohim Lord Ragnarok Dawn Eternity Arca Alianza Griffon Comet Urano Pluton Aries Pluto Leo Aries Leo Scorpius Taurus Andrómeda Aquarius Aquila Ara Aries Auriga Bootes Cáncer Canis Major Canis Minor Capricornus Casiopea Centaurus Cefeo Cetus Corona Australis Corona Borealis Corvus Cráter Cygnus Delphinus Draco Equuleus Eridanus Gemini Hércules Hydra Lepus Libra Lupus Lyra Ophiuchus Orion Pegaso Perseo Pisces Piscis Austrinus Sagitta Sagittarius Serpens Triangulum Osa Mayor Ursa Virgo Crux Triangulum Australe Coma Berenices Columba Apus Chamaeleon Dorado Grus Hydrus Indus Musca Pavo Phoenix Tucana Volans Camelopardalis Monoceros Canes Venatici Lacerta Leo Minor Lynx Scutum Sextans Vulpecula Antlia Caelum Carina Circinus Fornax Horologium Mensa Microscopium Norma Octans Pictor Puppis Pyxis Reticulum Sculptor Telescopium Vela Aerol Raptael Ahasael Omenar Saturn Shiva Olimpia Olimpion Titan
 ```
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Catfolf (Tabaxi, Leonin)
+[1](https://www.seventhsanctum.com/generate.php?Genname=catbeingnamer)
+```Ada
+Panthura Panthera Feline Felidae Felis Felix Catus Garfield Kitty Salem Boots Simba Nala Tigger Domesticus Catus Miau Silvestris Kat Katze Gato Gat Mao Kato Katua Chatte Muur Neko Pusi Gata Pisica Maew Kedi Ikati Kiniun Lev Aslan Kedi Singto Lejon Libaax Paka Shumba Lav Leona Lev Leu Leo Lew Sera Love Sinha Arslan Sinha Raiona Iljun Singa Sang Aristan Raion Leone Leonessa Oroszlan Sher Liontari Lion Lionne Leono Saja Shizi Tao Sinha Birala Lowin Lowe Leu Felina Caracal Puma Catopuma Cato Silvestris Leopardus Braccatus Pardalis Tigrinus Lynx Rufus Pantherina Leo Nubica Persica Pardus Tigris Uncia Atilax Mordax Galerella Helogale Herpestes Fuscus Javanicus Urva Mungos Suricata Crocuta Pantherina Neofelis Smilodon Lynx Tiger Tigre Tereon Smilodon Lurus Leopard Jaguar Pardofelis Caracal Serval Kodkod Ocelot Margay Leopardus Iberian Bob Cougar Cheetah Jubatus Felidae Felinae Bengalensis Chaus Nigripes Margarita Bieti Lybica Silvestris Caracal Serval Margay Ocelot Oncilla Pampas Jaguarundi Sunda Sibala Sice Chelac Singa Santu Helisa Sisto Catin Miau Mew Niut 
+```
 
 
 
@@ -229,7 +250,7 @@ the Eternal, the Powerful, the Grumpy, the Mysterious, the Evil One, Firebreath,
 [1](https://www.fantasynamegenerators.com/spanish-renaissance-names.php)
 [2](https://www.fantasynamegenerators.com/spanish-names.php)
 ```Ada
-Rodrigo Iñigo Beltrán Ramonet Graviel Juan Fernan Enrique Mariana Aularia Inés Blanca Ignacio Gonzalo Rafael Igon Juana Marian Aurelio Alfredo Ramon Ramona Eulario Paca Francisca Paco Francisco Antonio Leonor Juanes Juliana Ramono Angela Arturo Leandro Cornelio Feliz Jose Josejuan Joseramon Josealberto Josenrique Joseantonio Lucia Diego Armando Samuel Enrique Antonio Antonia Miguel Bernardo Alberto Adelaida Adelita Adora Adrian Agustin Agustina Aida Ainara Ainoa Aitana Aitor Alba Alejandra Alejandro Alejo Alex Alfonso Alfredo Almudena Alonso Alvaro Amadeo Amancio Amaya Ambrosio Amparo Belen Anacleto Isabel Maria Sofia Angustias Anibal Anselmo Antonio Apolonia Apolonio Araceli Armando Aroa Arsenio Arturo Ascensión Asunción Atanasio Atilio Aureliano Aurelio Avelina Azucena Baldomero Bárbara Bartolomé Basilio Beatriz Begoña Benita Bermudo Bernarda Borja Brigida Calisto Camila Candelaria Candida Carlos Carlota Carmela Carmelo Casilda Casimiro Catalina Cecili Celeste Celestino Celino Chema Clara Clarisa Claudia Claudio Clemente Cleto Constantino Consuela Corina Cornelio Cosmo Cristian Cristina Cristobal Curro Custodia Custodio Dagoberto Damian Daniel Daniela Danilo Dariel Darío Debora Demetrio Desideria Desiderio Diego Domingo Domitilda Eberardo Edelmira Edmundo Eduardo Eladio Eleuterio Eligio Elisa Eliseo Elodia Emigdia Emiliano Emilio Encarnación Enriqueta Erasmo Esmeralda Esperanza Opalo Esteban Estefanía Eulogia Eulogio Eustaquio Eva Evangelina Evaristo Ezequiel Fabián Fabiola Facundo Fátima Faustina Federico Felipe Fernanda Fernando Filomena Fina Flavia Flavio Flora Floro Fulgencio Gabriel Geraldo Gilberta Godofredo Gonzalo Gregoria Gregorio Grimaldo Guadalupe Guillermo Haroldo Hector Herminia Hernando Hortensia Humberto Iban Ignacia Ignacio Inés Iñigo Inmaculada Inocencio Isidora Isidoro Jacinta Jacinto Jeremías Jerónimo Jesusa Jimeno Jimena Jorge Jose Joseangel Joseantonio Josefa Joseluis Josemanuel Josemari Josemaria Juan Juana Juancho Juancarlos Juanfran Juanita Juanjosé Juanma Juanpablo Justina Justino Justo Kiko Laura Lázaro Leandro Lope Lucas Lucrecio Lucrecia Luisa Manolo Manola Manuel Marcelo Marcela Marcos Margarita Maribel Mario Marta Martín Mateo Mauro Melania Mercedes Ignacio Natalio Nicodemo Nieves Norberto Octavia Octavio Olegario Pascual Pascuala Patricia Patricio Patrocinia Patrocinio Paulino Pedro Pelayo Placido Placida Prospero Raimundo Ramón Raúl Remedios Ricardo Roberta Robertina Roberto Rocío Rodrigo Rogelio Rolando Rosendo Rufina Rufino Roberto Roberta Sabrino Saturnino Sebastiana Segismundo Severiano Severo Silvestre Simón Susana Tácito Tadeo Telesforo Teodomiro Teodora Teodosio Trinidad Tristán Tulio Ulises Urbana Urbano Valente Valeria Vanesa Varinia Verónica Vicenta Victoriano Virgilio Virtudes Yago 
+Rodrigo Iñigo Beltrán Ramonet Graviel Juan Fernan Enrique Mariana Aularia Inés Blanca Ignacio Gonzalo Rafael Igon Juana Marian Aurelio Alfredo Ramon Ramona Eulario Paca Francisca Paco Francisco Antonio Leonor Juanes Juliana Ramono Angela Arturo Leandro Cornelio Feliz Jose Josejuan Joseramon Josealberto Josenrique Joseantonio Lucia Diego Armando Samuel Enrique Antonio Antonia Miguel Bernardo Alberto Adelaida Adelita Adora Adrian Agustin Agustina Aida Ainara Ainoa Aitana Aitor Alba Alejandra Alejandro Alejo Alex Alfonso Alfredo Almudena Alonso Alvaro Amadeo Amancio Amaya Ambrosio Amparo Belen Anacleto Isabel Maria Sofia Angustias Anibal Anselmo Antonio Apolonia Apolonio Araceli Armando Aroa Arsenio Arturo Ascensión Asunción Atanasio Atilio Aureliano Aurelio Avelina Azucena Baldomero Bárbara Bartolomé Basilio Beatriz Begoña Benita Bermudo Bernarda Borja Brigida Calisto Camila Candelaria Candida Carlos Carlota Carmela Carmelo Casilda Casimiro Catalina Cecili Celeste Celestino Celino Chema Clara Clarisa Claudia Claudio Clemente Cleto Constantino Consuela Corina Cornelio Cosmo Cristian Cristina Cristobal Curro Custodia Custodio Dagoberto Damian Daniel Daniela Danilo Dariel Darío Debora Demetrio Desideria Desiderio Diego Domingo Domitilda Eberardo Edelmira Edmundo Eduardo Eladio Eleuterio Eligio Elisa Eliseo Elodia Emigdia Emiliano Emilio Encarnación Enriqueta Erasmo Esmeralda Esperanza Opalo Esteban Estefanía Eulogia Eulogio Eustaquio Eva Evangelina Evaristo Ezequiel Fabián Fabiola Facundo Fátima Faustina Federico Felipe Fernanda Fernando Filomena Fina Flavia Flavio Flora Floro Fulgencio Gabriel Geraldo Gilberta Godofredo Gonzalo Gregoria Gregorio Grimaldo Guadalupe Guillermo Haroldo Hector Herminia Hernando Hortensia Humberto Iban Ignacia Ignacio Inés Iñigo Inmaculada Inocencio Isidora Isidoro Jacinta Jacinto Jeremías Jerónimo Jesusa Jimeno Jimena Jorge Jose Joseangel Joseantonio Josefa Joseluis Josemanuel Josemari Josemaria Juan Juana Juancho Juancarlos Juanfran Juanita Juanjosé Juanma Juanpablo Justina Justino Justo Kiko Laura Lázaro Leandro Lope Lucas Lucrecio Lucrecia Luisa Manolo Manola Manuel Marcelo Marcela Marcos Margarita Maribel Mario Marta Martín Mateo Mauro Melania Mercedes Ignacio Natalio Nicodemo Nieves Norberto Octavia Octavio Olegario Pascual Pascuala Patricia Patricio Patrocinia Patrocinio Paulino Pedro Pelayo Placido Placida Prospero Raimundo Ramón Raúl Remedios Ricardo Roberta Robertina Roberto Rocío Rodrigo Rogelio Rolando Rosendo Rufina Rufino Roberto Roberta Sabrino Saturnino Sebastiana Segismundo Severiano Severo Silvestre Simón Susana Tácito Tadeo Telesforo Teodomiro Teodora Teodosio Trinidad Tristán Tulio Ulises Urbana Urbano Valente Valeria Vanesa Varinia Verónica Vicenta Victoriano Virgilio Virtudes Yago Fabio
 ```
 ### Surnames
 ```Ada
@@ -412,6 +433,7 @@ Adam Eve Lilit Edun Adan Adamah Unit Necron Shrike Terminator Chain Tinman One A
 ```Ada
 Samwise Gamwick Herleva Fairfut Berta Underfut Pamfila Grinhand Adaldrida Lifwalker Regina Jasmine Trim Sam Pipim Crim Pint Caramel Mint Chocolaty Love Afiry Cuki Chunk Dairy Peanut Buter Cake Milk Cone Canoli Caramel Canela Chis Chery Chip Browny Chuby Tofy Cofy Dublin Bake Joint Widy Milky Minty Cuky Pistacho Pumpin Almond Fresy Berry Cake Vanilla Sutra Tiramisu Whisky Bacon Banana Beer Bluemoon Bubble Gum Coffee Apple Cream Candy Cotton Dulce Garlic Grape Punch Ponche Uva Grape Tea Lucuma Mango Maple Chip Napolito Napolita Pistacho Mora Rum Ron Ginebra Gin Martin Martini Martina Licor Melon Almond Almendra Manela Manzana Apple Apricot Balsamic Basil Berry Pepper Bourbon Bread Sugar Palomita Palomito Cacao Corn Caramel Carrot Cardamom Cheddar Chili Chocolate Canela Cinnamon Coconut Nut Coffee Cranberry Apricot Durian Espresso Ferrero Fig Garlic Ginger Guinness Hazelnut Honey Jam Bean Jelly Kaffir Lime Kiwi Fruit Lemon Macadamia Mango Maple Mocha Nutella Nocciola Nuts Olive Pear Peppermint Pickle Pineaple Pistachio Plum Praline Vino Pumpkin Raisin Rose Rum Tangerine Violet Walnut Oreo Avocado Amaretto Almendra Aguacate Amarula Aqua Burbon Cognac Chai Creme Coconut Pie Tarta Choc Custard Dorian Elderflower Evermint Fresa Fraise Fejoa Fragola Fruitella Granada Granadilla Macedonia Grosella Guava Hazelnut Honeycomb Habanero Puro Cigarro Hunny Honey Miel Crema Limon Cafe Kinder Kitkat Leche Piruleta Nougat Neapolitana Neopolitan Nectarina Nuggets Orange Naranja Onion Cebolla Oresos Orchid Orangina Cacahuete Mani Peach Pomme Pera Rubarb Raisin Toblerone Truffle Walnuss Waffle Yogurt Yema Yuzu Carlota Carrot Zanahoria Zitron Picho Beler Sune Numea Orelle Trafa Marb Sanue Nenara Nanut Egumugoni Maximus Maximo Meridio 
 ```
+Surnames
 ```Ada
 Fleurdepomme Pomme Avocat Banane Mure Cerise Chataigne Clementine Coco Datte Figue Goyave Raisin Pamplemousse Noisette Kiwi Citron Lime Mandarine Mangue Melon Olive Orange Papaye Peche Poire Anananas Prune Pomelo Framboise Fraise Noix Melon Groseille Boire Jouer Jus Tomate Raisin Limonade Lait Fromage Glace Champagne Vin Bonbon Oeuf Pain Fromage Fruit Salade Mere 
 ```
@@ -467,6 +489,17 @@ Kenku Murder Corvid Corvus Cuervo Raven Murderfoe Corvo Crow Kraai Taruja Sorre 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 # Kingdoms (Realms, countries...)
 ```Ada
 Afghanistan Albania Algeria Andorra Angola Antigua Deps Argentina Armenia Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Barbados Belarus Belgium Belize Benin Bhutan Bolivia Bosnia Herzegovina Botswana Brazil Brunei Bulgaria Burkina Burundi Cambodia Cameroon Canada Cape Verde Central African Chad Chile China Colombia Comoros Congo Congo Democratic Costa Rica Croatia Cuba Cyprus Czech Republic Denmark Djibouti Dominica Dominican Republic East Timor Ecuador Egypt El Salvador Equatorial Guinea Eritrea Estonia Ethiopia Fiji Finland France Gabon Gambia Georgia Germany Ghana Greece Grenada Guatemala Guinea Guinea Bissau Guyana Haiti Honduras Hungary Iceland India Indonesia Iran Iraq Ireland Republic Israel Italia Ivory Coast Jamaica Japan Jordan Kazakhstan Kenya Kiribati Korea North Korea South Kosovo Kuwait Kyrgyzstan Laos Latvia Lebanon Lesotho Liberia Libya Liechtenstein Lithuania Luxembourg Macedonia Madagascar Malawi Malaysia Maldives Mali Malta Marshall Islands Mauritania Mauritius Mexico Micronesia Moldova Monaco Mongolia Montenegro Morocco Mozambique Myanmar Burma Namibia Nauru Nepal Netherlands New Zealand Nicaragua Niger Nigeria Norway Oman Pakistan Palau Panama Papua New Guinea Paraguay Peru Philippines Poland Portugal Qatar Romania Russian Federation Rwanda Saint Kitts Nevis Lucia Saint Vincent & the Grenadines Samoa San Marino Sao Tome & Principe Saudi Arabia Senegal Serbia Seychelles Sierra Leone Singapore Slovakia Slovenia Solomon Islands Somalia South Africa South Sudan Spain Sri Lanka Sudan Suriname Swaziland Sweden Switzerland Syria Taiwan Tajikistan Tanzania Thailand Togo Tonga Trinidad Tobago Tunisia Turkey Turkmenistan Tuvalu Uganda Ukraine United Arab Emirates United Kingdom United States Uruguay Uzbekistan Vanuatu Vatican Venezuela Vietnam Yemen Zambia Zimbabwe
@@ -514,9 +547,14 @@ Akira Kai Akemi Tsuneo Zenkichi Bemei Fumio Hisashi Hyosuki Masanori Masayoshi M
 
 
 # Lizardfolk
+`Coatl = snake`
+Most names are taken from Mesoamerican cultures. The (real or invented by colonizers) colourful cultures of Precolumbian America are a good insertion onto the Lizardfolk. Quetzalcoatl is a good inspiration for deities for lizard peoples. Keep a mysterious and foreign El Dorado vibe to it but DON'T relate these traits to the _Lizard_ but to the **Folk**. Mesoamericans had a rich and überscientific priesthood and complex political systems. Keep it in mind. <br>
+Avoid making anything alike a cast system. That makes no sense for lizards. They are not prosocial. But you can make them super individualistic, $neoliberal$ $Randian$ style.
 ```Ada
-Unga Gonga Monga Kunga Hanko Monke Minko Hanke Ganku Pongu Tonka Xinku Punk Gunk Kunpa Rex Yoshi Bambam Spike Fang Eragon Dino Darwin Zilla Liz Goana Coco Kiwi Suki Spot Jojo Grunt 
+Unga Gonga Monga Kunga Hanko Monke Minko Hanke Ganku Pongu Tonka Xinku Punk Gunk Kunpa Rex Yoshi Bambam Spike Fang Eragon Dino Darwin Zilla Liz Goana Coco Kiwi Suki Spot Jojo Grunt Aapo Babjide Cadmael Eadrich Gabor Itzel Akna Xoc Zackuk Pacal Chimalmat Colel Ahuic Anacaona Atzi Chantico Chicomecoatl Chiconahui Chimalma Chipahua Cihuaton Coatlicue Cualtzin Erendira Itzapapalotl Jatziri Mayahuel Metztli Nahuatl Nenetl Sugey Tayanna Toci Tozi Tonalnan Tonantzin Xilonen Xiloxoch Xiomara Xitlali Xochitl Xoco Xocotzin Zelzin Zaniyah Acalan Ácatl Ahuatzi Atlatl Atzi Chiconahui Citlalic Coaxoch Nenetl Quetzal Tayanna Tonalnan Xochil Zyanya Zaniyah Zeltzin Acalan Chicahua Chimalley Coatl Itzcoatl Ohtli Quetzalcoatl Xipilli Xopilli Yaotl Atl Aztec Itotia Ixtli Izel Mazatl Meztli Tenoch Xipil Yolotli Zuma 
 ```
+
+
 
 
 
@@ -532,7 +570,7 @@ Unga Gonga Monga Kunga Hanko Monke Minko Hanke Ganku Pongu Tonka Xinku Punk Gunk
 [2](https://www.fantasynamegenerators.com/hellenic-names.php)
 Add `-ia` at the end.
 ```Ada
-Numia Nustia Talria Dalia Naussia Jussia Ejamia Elyria Venusia Artemisia Aidenia Rihannia Calliopia Tallia Talia Artemia Nusia Nalia Vemia Alia Nusia Nalia Venia Artenia Elisia Venia Sinia Rosia Celestia 
+Numia Nustia Talria Dalia Naussia Jussia Ejamia Elyria Venusia Artemisia Aidenia Rihannia Calliopia Tallia Talia Artemia Nusia Nalia Vemia Alia Nusia Nalia Venia Artenia Elisia Venia Sinia Rosia Celestia Titania 
 ```
 
 
@@ -662,11 +700,7 @@ Pan Aras Feoros Channadi Gotae Nicolaos Antoniopoulos Lamtus Fannus Faunnus Faun
 
 
 
-# Tabaxi (Leonin)
-[1](https://www.seventhsanctum.com/generate.php?Genname=catbeingnamer)
-```Ada
-Panthura Panthera Feline Felidae Felis Felix Catus Garfield Kitty Salem Boots Simba Nala Tigger Domesticus Catus Miau Silvestris Kat Katze Gato Gat Mao Kato Katua Chatte Muur Neko Pusi Gata Pisica Maew Kedi Ikati Kiniun Lev Aslan Kedi Singto Lejon Libaax Paka Shumba Lav Leona Lev Leu Leo Lew Sera Love Sinha Arslan Sinha Raiona Iljun Singa Sang Aristan Raion Leone Leonessa Oroszlan Sher Liontari Lion Lionne Leono Saja Shizi Tao Sinha Birala Lowin Lowe Leu Felina Caracal Puma Catopuma Cato Silvestris Leopardus Braccatus Pardalis Tigrinus Lynx Rufus Pantherina Leo Nubica Persica Pardus Tigris Uncia Atilax Mordax Galerella Helogale Herpestes Fuscus Javanicus Urva Mungos Suricata Crocuta Pantherina Neofelis Smilodon Lynx Tiger Tigre Tereon Smilodon Lurus Leopard Jaguar Pardofelis Caracal Serval Kodkod Ocelot Margay Leopardus Iberian Bob Cougar Cheetah Jubatus Felidae Felinae Bengalensis Chaus Nigripes Margarita Bieti Lybica Silvestris Caracal Serval Margay Ocelot Oncilla Pampas Jaguarundi Sunda Sibala Sice Chelac Singa Santu Helisa Sisto Catin Miau Mew Niut 
-```
+
 
 
 

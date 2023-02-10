@@ -62,22 +62,35 @@ Chromatic dragons are united by their sense of superiority, believing themselves
 
 A dragon's lair serves as the seat of its power and a vault for its treasure. With its innate toughness and tolerance for severe environmental effects, a dragon selects or builds a lair not for shelter but for defense, favoring multiple entrances and exits, and security for its hoard.
 
+<img src="https://cards.scryfall.io/art_crop/front/4/4/44d544dc-1d2a-4b33-ae62-d0e0217db0a2.jpg?1674141374"
+width= 300 align="right">
+
 Most chromatic dragon lairs are hidden in dangerous and remote locations to prevent all but the most audacious mortals from reaching them. A black dragon might lair in the heart of a vast swamp, while a red dragon might claim the caldera of an active volcano. In addition to the natural defenses of their lairs, powerful chromatic dragons use magical guardians, traps, and subservient creatures to protect their treasures.
 
 #### Queen of Evil Dragons
 
 Tiamat the Dragon Queen is the chief deity of evil dragonkind. She dwells on Avernus, the first layer of the Nine Hells. As a lesser god, Tiamat has the power to grant spells to her worshipers, though she is loath to share her power. She epitomizes the avarice of evil dragons, believing that the multiverse and all its treasures will one day be hers and hers alone.
 
+<img src="https://cards.scryfall.io/art_crop/front/f/9/f9e22bb7-eb50-434e-a0d0-2151bb9eb5a7.jpg?1637631549"
+width= 300 align="right">
+
 Tiamat is a gigantic dragon whose five heads reflect the forms of the chromatic dragons that worship her-black, blue, green, red, and white. She is a terror on the battlefield, capable of annihilating whole armies with her five breath weapons, her formidable spellcasting, and her fearsome claws.
 
 Tiamat's most hated enemy is Bahamut the Platinum Dragon, with whom she shares control of the faith of dragonkind. She also holds a special enmity for Asmodeus, who long ago stripped her of the rule of Avernus and who continues to curb the Dragon Queen's power.
 True dragons are winged reptiles of ancient lineage and fearsome power. They are known and feared for their predatory cunning and greed, with the oldest dragons accounted as some of the most powerful creatures in the world. Dragons are also magical creatures whose innate power fuels their dreaded breath weapons and other preternatural abilities.
+
+<img src="https://cards.scryfall.io/art_crop/front/5/b/5beffa4c-4188-48c1-8374-3ac3e8ea1900.jpg?1572482783"
+width= 300 align="right">
+
 Many creatures, including wyverns and dragon turtles, have draconic blood. However, true dragons fall into the two broad categories of chromatic and metallic dragons. The black, blue, green, red, and white dragons are selfish, evil, and feared by all. The brass, bronze, copper, gold, and silver dragons are noble, good, and highly respected by the wise.
 Though their goals and ideals vary tremendously, all true dragons covet wealth, hoarding mounds of coins and gathering gems, jewels, and magic items. Dragons with large hoards are loath to leave them for long, venturing out of their lairs only to patrol or feed.
 True dragons pass through four distinct stages of life, from lowly wyrmlings to ancient dragons, which can live for over a thousand years. In that time, their might can become unrivaled and their hoards can grow beyond price.
 
 
 # Dragon Age Categories
+
+<img src="https://cards.scryfall.io/art_crop/front/a/f/af7979d8-21f3-40ba-8a2e-7ebad210e48b.jpg?1654566767"
+width= 300 align="right">
 
 | Category | Size       | Age Range         |
 |----------|------------|-------------------|
@@ -92,6 +105,7 @@ True dragons pass through four distinct stages of life, from lowly wyrmlings to 
 ___
 >## Blue Dragon Wyrmling
 >*Medium dragon, lawful evil*
+> <img src="https://cards.scryfall.io/art_crop/front/3/5/35517572-b5d4-4dbf-b090-4e4c4b040a0d.jpg?1673148766" width= 300 align="right">
 >___
 >- **Armor Class** 17 (natural armor)
 >- **Hit Points** 52 (8d8 + 16)
@@ -114,6 +128,7 @@ ___
 >
 >***Lightning Breath (Recharge 5–6).*** The dragon exhales lightning in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one.
 
+> <img src="https://cards.scryfall.io/art_crop/front/6/7/670fbc63-4c9b-4e57-b53e-4ca4d7a224ba.jpg?1674140837" width= 300 align="right">
 
 ***
 
@@ -136,6 +151,7 @@ ___
 >- **Languages** Common, Draconic
 >- **Challenge** 9 (5,000 XP)
 >- **Proficiency Bonus** +4
+> <img src="https://cards.scryfall.io/art_crop/front/3/5/35943c5a-24ea-48dc-8ba3-956e0ec93cc6.jpg?1562273396" width= 300 align="right">
 >___
 >### Actions
 >***Multiattack.*** The dragon makes three attacks: one with its bite and two with its claws.  

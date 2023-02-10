@@ -3,7 +3,13 @@ width= 300 align="right">
 
 The most covetous of the true dragons, red dragons tirelessly seek to increase their treasure hoards. They are exceptionally vain, even for dragons, and their conceit is reflected in their proud bearing and their disdain for other creatures. The odor of sulfur and pumice surrounds a red dragon, whose swept-back horns and spinal frill define its silhouette. Its beaked snout vents smoke at all times, and its eyes dance with flame when it is angry. Its wings are the longest of any chromatic dragon, and have a blue-black tint along the trailing edge that resembles metal burned blue by fire.
 
+
+
+
 The scales of a red dragon wyrmling are a bright glossy scarlet, turning a dull, deeper red and becoming as thick and strong as metal as the dragon ages. Its pupils also fade as it ages, and the oldest red dragons have eyes that resemble molten lava orbs.
+
+<img src="https://cards.scryfall.io/art_crop/front/b/9/b9a6c085-80d5-4bdf-ba4f-b1bed9fa10c5.jpg?1660688257"
+width= 300 align="right">
 
 ***Mountain Masters.*** Red dragons prefer mountainous terrain, badlands, and any other locale where they can perch high and survey their domain. Their preference for mountains brings them into conflict with the hill-dwelling copper dragons from time to time.
 
@@ -11,13 +17,23 @@ The scales of a red dragon wyrmling are a bright glossy scarlet, turning a dull,
 
 No other dragon comes close to the arrogance of the red dragon. These creatures see themselves as kings and emperors, and view the rest of dragonkind as inferior. Believing that they are chosen by Tiamat to rule in her name, red dragons consider the world and every creature in it as theirs to command.
 
+<img src="https://cards.scryfall.io/art_crop/front/3/5/352c3c86-1662-4055-b814-026826632cff.jpg?1562702731"
+width= 300 align="right">
+
 ***Status and Slaves.*** Red dragons are fiercely territorial and isolationist. However, they yearn to know about events in the wider world, and they make use of lesser creatures as informants, messengers, and spies. They are most interested in news about other red dragons, with which they compete constantly for status.
 
 When it requires servants, a red dragon demands fealty from chaotic evil humanoids. If allegiance isn't forthcoming, it slaughters a tribe's leaders and claims lordship over the survivors. Creatures serving a red dragon live in constant terror of being roasted and eaten for displeasing it. They spend most of their time fawning over the creature in an attempt to stay alive.
 
+<img src="https://cards.scryfall.io/art_crop/front/7/c/7cf57369-b8e2-481c-89d4-c83c617499a3.jpg?1627706749"
+width= 300 align="right">
+
+
 ***Obsessive Collectors.*** Red dragons value wealth above all else, and their treasure hoards are legendary. They covet anything of monetary value, and can often judge the worth of a bauble to within a copper piece at a glance. A red dragon has a special affection for treasure claimed from powerful enemies it has slain, exhibiting that treasure to prove its superiority.
 
 A red dragon knows the value and provenance of every item in its hoard, along with each item's exact location. It might notice the absence of a single coin, igniting its rage as it tracks down and slays the thief without mercy. If the thief can't be found, the dragon goes on a rampage, laying waste to towns and villages in an attempt to sate its wrath.
+
+<img src="https://cards.scryfall.io/art_crop/front/a/c/acd207de-eec3-4d82-b8b9-b1e60a7bad12.jpg?1674136879"
+width= 300 align="right">
 
 ***A Red Dragon's Lair.*** Red dragons lair in high mountains or hills, dwelling in caverns under snow-capped peaks, or within the deep halls of abandoned mines and dwarven strongholds. Caves with volcanic or geothermal activity are the most highly prized red dragon lairs, creating hazards that hinder intruders and letting searing heat and volcanic gases wash over a dragon as it sleeps. With its hoard well protected deep within the lair, a red dragon spends as much of its time outside the mountain as in it. For a red dragon, the great heights of the world are the throne from which it can look out to survey all it controls-and the wider world it seeks to control.
 
@@ -26,9 +42,17 @@ Throughout the lair complex, servants erect monuments to the dragon's power, tel
 
 The black, blue, green, red, and white dragons represent the evil side of dragonkind. Aggressive, gluttonous, and vain, chromatic dragons are dark sages and powerful tyrants feared by all creatures-including each other.
 
+<img src="https://cards.scryfall.io/art_crop/front/0/8/08219fbc-c155-4d1d-a08c-d2546c44bccc.jpg?1674141910"
+width= 300 align="right">
+
 #### Driven by Greed
 
  Chromatic dragons lust after treasure, and this greed colors their every scheme and plot. They believe that the world's wealth belongs to them by right, and a chromatic dragon seizes that wealth without regard for the humanoids and other creatures that have "stolen" it. With its piles of coins, gleaming gems, and magic items, a dragon's hoard is the stuff of legend. However, chromatic dragons have no interest in commerce, amassing wealth for no other reason than to have it.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/4/6/46419d29-21a1-4753-a2f0-1d0d996ec54e.jpg?1608910463"
+width= 300 align="right">
+
 
 #### Creatures of Ego
 
@@ -36,11 +60,16 @@ Chromatic dragons are united by their sense of superiority, believing themselves
 
 #### Dangerous Lairs
 
+<img src="https://cards.scryfall.io/art_crop/front/7/c/7cf57369-b8e2-481c-89d4-c83c617499a3.jpg?1627706749"
+width= 300 align="right">
+
 A dragon's lair serves as the seat of its power and a vault for its treasure. With its innate toughness and tolerance for severe environmental effects, a dragon selects or builds a lair not for shelter but for defense, favoring multiple entrances and exits, and security for its hoard.
 
 Most chromatic dragon lairs are hidden in dangerous and remote locations to prevent all but the most audacious mortals from reaching them. A black dragon might lair in the heart of a vast swamp, while a red dragon might claim the caldera of an active volcano. In addition to the natural defenses of their lairs, powerful chromatic dragons use magical guardians, traps, and subservient creatures to protect their treasures.
 
 #### Queen of Evil Dragons
+<img src="https://cards.scryfall.io/art_crop/front/6/c/6ca026be-d204-4ec2-a349-aac5fc3a05ec.jpg?1599706642"
+width= 300 align="right">
 
 Tiamat the Dragon Queen is the chief deity of evil dragonkind. She dwells on Avernus, the first layer of the Nine Hells. As a lesser god, Tiamat has the power to grant spells to her worshipers, though she is loath to share her power. She epitomizes the avarice of evil dragons, believing that the multiverse and all its treasures will one day be hers and hers alone.
 

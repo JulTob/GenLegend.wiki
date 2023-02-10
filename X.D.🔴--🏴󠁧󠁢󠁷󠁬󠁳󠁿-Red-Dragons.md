@@ -244,6 +244,8 @@ ___
 >- **Wing Attack (Costs 2 Actions).** The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a DC 25 Dexterity saving throw or take 17 (2d6 + 10) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.
 
 
+<img src="https://cards.scryfall.io/art_crop/front/9/d/9d914868-9000-4df2-a818-0ef8a7f636ae.jpg?1665343456"
+width= 300 align="right">
 
 
 # 🔥 Red Guard Drake.

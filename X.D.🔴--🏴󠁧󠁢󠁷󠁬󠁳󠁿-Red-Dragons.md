@@ -73,14 +73,23 @@ width= 300 align="right">
 
 Tiamat the Dragon Queen is the chief deity of evil dragonkind. She dwells on Avernus, the first layer of the Nine Hells. As a lesser god, Tiamat has the power to grant spells to her worshipers, though she is loath to share her power. She epitomizes the avarice of evil dragons, believing that the multiverse and all its treasures will one day be hers and hers alone.
 
+
+
 Tiamat is a gigantic dragon whose five heads reflect the forms of the chromatic dragons that worship her-black, blue, green, red, and white. She is a terror on the battlefield, capable of annihilating whole armies with her five breath weapons, her formidable spellcasting, and her fearsome claws.
+
+<img src="https://cards.scryfall.io/art_crop/front/8/b/8b027eb1-9010-4700-a941-fa024a688d3e.jpg?1592710166"
+width= 300 align="right">
 
 Tiamat's most hated enemy is Bahamut the Platinum Dragon, with whom she shares control of the faith of dragonkind. She also holds a special enmity for Asmodeus, who long ago stripped her of the rule of Avernus and who continues to curb the Dragon Queen's power.
 True dragons are winged reptiles of ancient lineage and fearsome power. They are known and feared for their predatory cunning and greed, with the oldest dragons accounted as some of the most powerful creatures in the world. Dragons are also magical creatures whose innate power fuels their dreaded breath weapons and other preternatural abilities.
 Many creatures, including wyverns and dragon turtles, have draconic blood. However, true dragons fall into the two broad categories of chromatic and metallic dragons. The black, blue, green, red, and white dragons are selfish, evil, and feared by all. The brass, bronze, copper, gold, and silver dragons are noble, good, and highly respected by the wise.
 Though their goals and ideals vary tremendously, all true dragons covet wealth, hoarding mounds of coins and gathering gems, jewels, and magic items. Dragons with large hoards are loath to leave them for long, venturing out of their lairs only to patrol or feed.
 True dragons pass through four distinct stages of life, from lowly wyrmlings to ancient dragons, which can live for over a thousand years. In that time, their might can become unrivaled and their hoards can grow beyond price.
-Dragon Age Categories
+
+<img src="https://cards.scryfall.io/art_crop/front/b/6/b669d2d9-649b-4941-9a76-9833bdf77ca4.jpg?1562707735"
+width= 300 align="right">
+
+### Dragon Age Categories
 | Category | Size       | Age Range         |
 |----------|------------|-------------------|
 | Wyrmling | Medium     | 5 years or less   |
@@ -90,6 +99,8 @@ Dragon Age Categories
 
 ___
 >## Red Dragon Wyrmling
+> <img src="https://cards.scryfall.io/art_crop/front/b/2/b278baec-573a-4864-9bc5-4941ceb5adb2.jpg?1562932627" width= 300 align="right">
+>
 >*Medium dragon, chaotic evil*
 >___
 >- **Armor Class** 17 (natural armor)
@@ -116,6 +127,8 @@ ___
 ___
 >## Young Red Dragon
 >*Large dragon, chaotic evil*
+> <img src="https://cards.scryfall.io/art_crop/front/2/2/227cf1b5-f85b-41fe-be98-66e383652039.jpg?1592518393" width= 300 align="right">
+>
 >___
 >- **Armor Class** 18 (natural armor)
 >- **Hit Points** 178 (17d10 + 85)
@@ -144,6 +157,8 @@ ___
 
 ___
 >## Adult Red Dragon
+> <img src="https://cards.scryfall.io/art_crop/front/1/2/12dc18f7-f4d4-421e-869e-c2e7598a9c77.jpg?1562782868" width= 300 align="right">
+>
 >*Huge dragon, chaotic evil*
 >___
 >- **Armor Class** 19 (natural armor)
@@ -186,6 +201,8 @@ ___
 
 ___
 >## Ancient Red Dragon
+> <img src="https://cards.scryfall.io/art_crop/front/2/f/2f4c5867-73c4-4e10-bbf5-6a69df879547.jpg?1631587237" width= 300 align="right">
+>
 >*Gargantuan dragon, chaotic evil*
 >___
 >- **Armor Class** 22 (natural armor)

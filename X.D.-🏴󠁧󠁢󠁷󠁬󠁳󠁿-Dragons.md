@@ -8,29 +8,88 @@ ______
 
  Armor Class | Hit Points 
 ------------ | ---------
-13 (natural armor) | 7 (2d4 + 2)
+12 (natural armor) | 7 (2d4 + 2)
+13 (natural armor) | 22 (4d6 + 8)
+14 (natural armor) | 32 (5d8 + 10)
+15 (natural armor) | 27 (5d8 + 5)
+16 (natural armor) | 16 (3d8 + 3)
+16 (natural armor) | 22 (4d8 + 4)
+17 (natural armor) | 27 (5d8 + 5)
+17 (natural armor) | 33 (6d8 + 6)
+
+
+
 
 # Speed
+
+- 30 ft.
 - 15 ft., fly 60 ft
+- 30 ft., fly 60 ft., swim 30 ft.
+- 30 ft., fly 60 ft., climb 30 ft.
+- 30 ft., burrow 15 ft., fly 60 ft.
+- 30 ft., burrow 15 ft., fly 60 ft., swim 30 ft.
+- 30 ft., burrow 15 ft., fly 60 ft., climb 30 ft.
+
 
 STR    | DEX     | CON     | INT     | WIS     | CHA
 ------ | ------- | ------- | ------- | ------- | ------
 6 (-2) | 15 (+2) | 13 (+1) | 10 (+0) | 12 (+1) | 10 (+0)
+13 (+1) | 15 (+2) | 14 (+2) | 4 (-3) | 11 (+0) | 6 (-2)
+13 (+1) | 14 (+2) | 13 (+1) | 10 (+0) | 11 (+0) | 13 (+1)
+14 (+2) | 11 (+0) | 12 (+1) | 11 (+0) | 12 (+1) | 13 (+1)
+15 (+2) | 10 (+0) | 13 (+1) | 10 (+0) | 11 (+0) | 13 (+1)
+15 (+2) | 12 (+1) | 13 (+1) | 14 (+2) | 11 (+0) | 13 (+1)
+15 (+2) | 10 (+0) | 13 (+1) | 12 (+1) | 11 (+0) | 15 (+2)
 
+
+
+
+
+
+
+
+
+
+# Saving Throws 
+- Dex +2, Con +3, Wis +2, Cha +3
+- Dex +2, Con +3, Wis +3, Cha +3
+- Dex +3, Con +3, Wis +2, Cha +3
+- Dex +4, Con +3, Wis +2, Cha +3
+- Dex +2, Con +3, Wis +2, Cha +4
 
 # Skills
- - Perception +3, Stealth +4
+- Perception +3, Stealth +4
+- Perception +3, Persuasion +3, Stealth +4
+- Perception +4, Stealth +2
+- Perception +4, Stealth +3
+- Perception +4, Stealth +4
+
+# Damage Resistances 
+- poison
+- poison, psychic
+
+# Damage Immunities 
+- fire
+- acid
+- lightning
+
+# Condition Immunities 
+- charmed, frightened, poisoned 
 
 # Senses
+- darkvision 60 ft.,
 - blindsight 10 ft., darkvision 60 ft., 
+- blindsight 10 ft., darkvision 60 ft., passive Perception 14
+- blindsight 10 ft., darkvision 90 ft., passive Perception 13
 
-## passive Perception 13
+- passive Perception 14
+- passive Perception 13
 
 # Languages
 - understands Common and Draconic but can't speak
+- Draconic
 
-Challenge
-- 1/4 (50 XP)
+
 
 # Keen Senses
 - The pseudodragon has advantage on Wisdom (Perception) checks that rely on sight, hearing, or smell.
@@ -43,15 +102,63 @@ Challenge
 images telepathically with any creature within 100 feet of it that can 
 understand a language.
 
+# Pack Tactics.
+- The drake has advantage on an attack roll against a creature if at least one of the drake's allies is within 5 feet of the creature and the ally isn't [incapacitated](https://5e.tools/conditionsdiseases.html#incapacitated_phb).
+
+#  Surprise Attack.
+- If the drake surprises a creature and hits it with an attack during the first round of combat, the target takes an extra 7 (2d6) damage from the attack.
+
+#  Amphibious.
+The dragon can breathe air and water.
+
+
 # Actions
 ## Bite
-Melee Weapon Attack
-- +4 to hit, reach 5 ft., one target. <em>Hit</em>: 4 (1d4 + 2) piercing damage.
+> Melee Weapon Attack   
+- +4 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage.
+- +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) piercing damage.
+- +4 to hit, reach 5 ft., one target. Hit: 9 (3d4 + 2) piercing damage.
+- +7 to hit, reach 5 ft., one creature. Hit: 1 piercing damage.
+
 ## Sting
-Melee Weapon Attack
-- +4 to hit, reach 5 ft., one creature. <em>Hit</em>: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or become <em>poisoned</em> for 1 hour. If the saving throw fails by 5 or more, the target falls <em>unconscious</em> for the same duration, or until it takes damage or another creature uses an action to shake it awake.</p></div>
+> Melee Weapon Attack
+- +4 to hit, reach 5 ft., one creature. Hit: 9 (3d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or become [poisoned](https://5e.tools/conditionsdiseases.html#poisoned_phb) for 1 hour. If the saving throw fails by 5 or more, the target falls [unconscious](https://5e.tools/conditionsdiseases.html#unconscious_phb) for the same duration, or until it takes damage or another creature uses an action to shake it awake.
 
 
+#  Breath Weapons (Recharge 5–6).
+The dragon uses one of the following breath weapons.
+
+## Fire Breath. 
+- The dragon exhales fire in a 20-foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much damage on a successful one.
+
+## Sleep Breath. 
+- The dragon exhales sleep gas in a 15-foot cone. Each creature in that area must succeed on a DC 11 Constitution saving throw or fall [unconscious](https://5e.tools/conditionsdiseases.html#unconscious_phb) for 1 minute. This effect ends for a creature if the creature takes damage or someone uses an action to wake it.
+
+## Acid Breath. 
+- The dragon exhales acid in a 20-foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 18 (4d8) acid damage on a failed save, or half as much damage on a successful one.
+
+## Slowing Breath.
+- The dragon exhales gas in a 15-foot cone. Each creature in that area must succeed on a DC 11 Constitution saving throw. On a failed save, the creature can't use reactions, its speed is halved, and it can't make more than one attack on its turn. In addition, the creature can use either an action or a bonus action on its turn, but not both. These effects last for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself with a successful save.
+
+
+## Nightmare Breath
+The dragon exhales a cloud of spores in a 15-foot cone. Each creature in that area must make a DC 11 Wisdom saving throw. On a failed save, the creature takes 5 (1d10) psychic damage, and it is [frightened](https://5e.tools/conditionsdiseases.html#frightened_phb) of the dragon for 1 minute. On a successful save, the creature takes half as much damage with no additional effects. A [frightened](https://5e.tools/conditionsdiseases.html#frightened_phb) creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
+
+
+## Euphoria Breath (Recharge 5–6).
+The dragon exhales a puff of euphoria gas at one creature within 5 feet of it. The target must succeed on a DC 11 Wisdom saving throw, or for 1 minute, the target can't take reactions and must roll a d6 at the start of each of its turns to determine its behavior during the turn:
+- 1–4. The target takes no action or bonus action and uses all of its movement to move in a random direction.
+- 5–6. The target doesn't move, and the only thing it can do on its turn is make a DC 11 Wisdom saving throw, ending the effect on itself on a success.
+
+
+##  Acid Breath 
+The dragon exhales acid in a 15-foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 18 (4d8) acid damage on a failed save, or half as much damage on a successful one.
+
+## Lightning Breath. 
+The dragon exhales lightning in a 40-foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 11 (2d10) lightning damage on a failed save, or half as much damage on a successful one.
+
+##  Repulsion Breath. 
+The dragon exhales repulsion energy in a 30-foot cone. Each creature in that area must succeed on a DC 12 Strength saving throw. On a failed save, the creature is pushed 30 feet away from the dragon.
 
 ***
 # Faerie Dragon

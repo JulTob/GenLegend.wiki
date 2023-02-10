@@ -11,9 +11,12 @@ ______
 12 (natural armor) | 7 (2d4 + 2)
 13 (natural armor) | 22 (4d6 + 8)
 14 (natural armor) | 32 (5d8 + 10)
+14 (natural armor) | 45 (7d8 + 14)
 15 (natural armor) | 27 (5d8 + 5)
+15 | 14 (4d4+4)
 16 (natural armor) | 16 (3d8 + 3)
 16 (natural armor) | 22 (4d8 + 4)
+16 (natural armor) | 33 (6d8 + 6)
 17 (natural armor) | 27 (5d8 + 5)
 17 (natural armor) | 33 (6d8 + 6)
 
@@ -29,17 +32,24 @@ ______
 - 30 ft., burrow 15 ft., fly 60 ft.
 - 30 ft., burrow 15 ft., fly 60 ft., swim 30 ft.
 - 30 ft., burrow 15 ft., fly 60 ft., climb 30 ft.
+- 30 ft., burrow 20 ft., fly 60 ft.
 
-
-STR    | DEX     | CON     | INT     | WIS     | CHA
------- | ------- | ------- | ------- | ------- | ------
-6 (-2) | 15 (+2) | 13 (+1) | 10 (+0) | 12 (+1) | 10 (+0)
-13 (+1) | 15 (+2) | 14 (+2) | 4 (-3) | 11 (+0) | 6 (-2)
+STR     | DEX     | CON     | INT     | WIS     | CHA
+------- | ------- | ------- | ------- | ------- | ------
+ 3 (-4) | 20 (+5) | 13 (+1) | 14 (+2) | 12 (+1) | 16 (+3)
+ 6 (-2) | 15 (+2) | 13 (+1) | 10 (+0) | 12 (+1) | 10 (+0)
+13 (+1) | 12 (+1) | 13 (+1) | 14 (+2) | 12 (+1) | 14 (+2)
+13 (+1) | 15 (+2) | 14 (+2) |  4 (-3) | 11 (+0) | 6 (-2)
 13 (+1) | 14 (+2) | 13 (+1) | 10 (+0) | 11 (+0) | 13 (+1)
 14 (+2) | 11 (+0) | 12 (+1) | 11 (+0) | 12 (+1) | 13 (+1)
+14 (+2) | 11 (+0) | 14 (+2) |  4 (-3) | 10 (+0) | 7 (-2)
 15 (+2) | 10 (+0) | 13 (+1) | 10 (+0) | 11 (+0) | 13 (+1)
 15 (+2) | 12 (+1) | 13 (+1) | 14 (+2) | 11 (+0) | 13 (+1)
 15 (+2) | 10 (+0) | 13 (+1) | 12 (+1) | 11 (+0) | 15 (+2)
+
+
+
+
 
 
 
@@ -54,19 +64,24 @@ STR    | DEX     | CON     | INT     | WIS     | CHA
 - Dex +2, Con +3, Wis +2, Cha +3
 - Dex +2, Con +3, Wis +3, Cha +3
 - Dex +3, Con +3, Wis +2, Cha +3
+- Dex +3, Con +3, Wis +3, Cha +4
 - Dex +4, Con +3, Wis +2, Cha +3
 - Dex +2, Con +3, Wis +2, Cha +4
 
 # Skills
+- Perception +2
 - Perception +3, Stealth +4
-- Perception +3, Persuasion +3, Stealth +4
 - Perception +4, Stealth +2
 - Perception +4, Stealth +3
 - Perception +4, Stealth +4
+- Perception +3, Persuasion +3, Stealth +4
+- Arcana +4, Perception +3, Stealth +7
+- Arcana +4, Deception +4, Perception +5, Stealth +3
 
 # Damage Resistances 
 - poison
 - poison, psychic
+- fire, psychic
 
 # Damage Immunities 
 - fire
@@ -80,15 +95,19 @@ STR    | DEX     | CON     | INT     | WIS     | CHA
 - darkvision 60 ft.,
 - blindsight 10 ft., darkvision 60 ft., 
 - blindsight 10 ft., darkvision 60 ft., passive Perception 14
+- blindsight 10 ft., darkvision 60 ft., passive Perception 15
 - blindsight 10 ft., darkvision 90 ft., passive Perception 13
 
+ 
+- passive Perception 12
 - passive Perception 14
 - passive Perception 13
 
 # Languages
 - understands Common and Draconic but can't speak
 - Draconic
-
+- Draconic, Sylvan
+- Draconic, telepathy 120 ft.
 
 
 # Keen Senses
@@ -111,14 +130,33 @@ understand a language.
 #  Amphibious.
 The dragon can breathe air and water.
 
+# Tunneler.
+The dragon can burrow through solid rock at half its burrowing speed and can leave a 10-foot-diameter tunnel in its wake.
+
+# Limited Telepathy.
+Using telepathy, the dragon can magically communicate with any other faerie dragon within 60 feet of it.
+
+# Magic Resistance.
+The faerie dragon has advantage on saving throws against spells and other magical effects.
+
+# Superior Invisibility.
+As a bonus action, the dragon can magically turn [invisible](https://5e.tools/conditionsdiseases.html#invisible_phb) until its concentration ends (as if concentrating on a spell). Any equipment the dragon wears or carries is [invisible](https://5e.tools/conditionsdiseases.html#invisible_phb) with it.
 
 # Actions
+##  Multiattack.
+The guard drake makes one Bite attack and one Tail attack.
+
 ## Bite
 > Melee Weapon Attack   
 - +4 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage.
 - +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) piercing damage.
-- +4 to hit, reach 5 ft., one target. Hit: 9 (3d4 + 2) piercing damage.
+- +4 to hit, reach 5 ft., one target. Hit: 9  (3d4 + 2) piercing damage.
+- +4 to hit, reach 10 ft., one target. Hit: 6 (1d10 + 1) piercing damage plus 3 (1d6) psychic damage.
+- +5 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.
 - +7 to hit, reach 5 ft., one creature. Hit: 1 piercing damage.
+
+## Tail.
+- Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage.
 
 ## Sting
 > Melee Weapon Attack
@@ -159,6 +197,83 @@ The dragon exhales lightning in a 40-foot line that is 5 feet wide. Each creatur
 
 ##  Repulsion Breath. 
 The dragon exhales repulsion energy in a 30-foot cone. Each creature in that area must succeed on a DC 12 Strength saving throw. On a failed save, the creature is pushed 30 feet away from the dragon.
+
+##  Disorienting Breath  
+The dragon exhales a wave of psychic dissonance in a 15-foot cone. Each creature in that area must make a DC 12 Intelligence saving throw. On a failed save, the creature takes 14 (4d6) psychic damage, and until the end of its next turn, when the creature makes an attack roll or an ability check, it must roll a d4 and reduce the total by the number rolled. On a successful save, the creature takes half as much damage with no additional effects.
+
+
+
+# Spellcasting.
+
+The dragon casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 12)(spell save DC 13).:
+
+- At will: 
+  - Mage hand (the hand is invisible)
+  - Minor illusion
+
+- 1/day each
+  - color spray
+  - dancing lights
+  - hallucinatory terrain
+  - mage hand
+  - major image
+  - minor illusion
+  - mirror image
+  - polymorph
+  - suggestion
+
+# Lair Actions
+### Chaotic Aura. 
+The faerie dragon creates misdirecting currents of air and magic around itself. Until initiative count 20 on the next round, whenever a ranged attack roll misses the dragon, reroll the attack against a random creature within 30 feet of the dragon that doesn't have total cover against the attack.
+
+### Grasping Plants. 
+The faerie dragon causes roots and vines to temporarily grow around it; until initiative count 20 on the next round, the ground within 20 feet of the dragon is [difficult terrain](https://5e.tools/book.html#PHB,8,difficult%20terrain,0).
+
+
+
+
+
+
+# Regional Effects
+
+
+The region containing a faerie dragon's lair can be transformed by its presence, creating one or more of the following effects
+
+## Compulsory Offering. 
+The first time a creature comes within 1 mile of the faerie dragon's  lair, the creature must succeed on a DC 15 Wisdom saving throw or feel  an overwhelming compulsion to leave an offering worth at least 5 gp  stashed in an out-of-the-way place. The dragon immediately senses the  location of this gift. A creature can be affected only once by this  compulsion.
+
+## Malleable Time. 
+Time is fluid within 1 mile of the faerie dragon's lair, flowing somewhere between half and twice its normal speed.
+
+## Mischief Afoot.  
+Sapient creatures that spend a year within 5 miles of the faerie  dragon's lair feel the persistent urge to play pranks on others.
+
+
+If the faerie dragon dies, these effects fade over the course of 1d10 days.
+
+
+
+
+
+
+
+
+***
+#  Black Guard Drake.
+The drake can breathe air and water, has a swimming speed of 30 feet, and has resistance to acid damage.
+
+# Blue Guard Drake.
+The drake has a burrowing speed of 20 feet and resistance to lightning damage.
+
+# Green Guard Drake.
+The drake can breathe air and water, has a swimming speed of 30 feet, and has resistance to poison damage.
+
+# Red Guard Drake.
+The drake has climbing speed of 30 feet and resistance to fire damage.
+
+# White Guard Drake.
+The drake has a burrowing speed of 20 feet, a climbing speed of 30 feet, and resistance to cold damage.
+
 
 ***
 # Faerie Dragon

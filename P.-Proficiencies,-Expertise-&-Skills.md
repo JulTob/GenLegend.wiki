@@ -136,6 +136,8 @@ If you have a Critical Hit, you Double the Damage Die (and then add the bonus)
 
 
 
+# [Armor](https://roll20.net/compendium/dnd5e/Magic%20Items#h-Armor) [Proficiency](https://roll20.net/compendium/dnd5e/Proficiency#h-Proficiency)
 
+Anyone can put on a suit of armor or strap a [Shield](https://roll20.net/compendium/dnd5e/Shield#h-Shield) to an arm. Only those proficient in the armor’s use know how to wear it effectively, however. Your class gives you [Proficiency](https://roll20.net/compendium/dnd5e/Proficiency#h-Proficiency) with certain types of armor. If you wear armor that you lack [Proficiency](https://roll20.net/compendium/dnd5e/Proficiency#h-Proficiency) with, you have disadvantage on any ability check, saving throw, or [Attack](https://roll20.net/compendium/dnd5e/Combat#h-Attack) roll that involves [Strength](https://roll20.net/compendium/dnd5e/Ability%20Scores#h-Strength) or [Dexterity](https://roll20.net/compendium/dnd5e/Ability%20Scores#h-Dexterity), and you can’t cast [Spells](https://roll20.net/compendium/dnd5e/Spells#h-Spells).
 
 

@@ -1,8 +1,14 @@
+<img src="https://5e.tools/img/bestiary/MM/Blue%20Dragon%20Wyrmling.webp"
+width= 300 align="right">
+
 Vain and territorial, blue dragons soar through the skies over deserts, preying on caravans and plundering herds and settlements in the verdant lands beyond the desert's reach. These dragons can also be found in dry steppes, searing badlands, and rocky coasts. They guard their territories against all potential competitors, especially brass dragons.
 
 A blue dragon is recognized by its dramatic frilled ears and the massive ridged horn atop its blunt head. Rows of spikes extend back from its nostrils to line its brow, and cluster on its jutting lower jaw.
 
 A blue dragon's scales vary in color from an iridescent azure to a deep indigo, polished to a glossy finish by the desert sands. As the dragon ages, its scales become thicker and harder, and its hide hums and crackles with static electricity. These effects intensify when the dragon is angry or about to attack, giving off an odor of ozone and dusty air.
+
+<img src="https://5e.tools/img/bestiary/MM/Young%20Blue%20Dragon.webp"
+width= 300 align="right">
 
 ***Vain and Deadly.*** A blue dragon will not stand for any remark or insinuation that it is weak or inferior, taking great pleasure in lording its power over humanoids and other lesser creatures.
 
@@ -10,11 +16,18 @@ A blue dragon is a patient and methodical combatant. When fighting on its own te
 
 ***Desert Predators.*** Though they sometimes eat cacti and other desert plants to sate their great hunger, blue dragons are carnivores. They prefer to dine on herd animals, cooking those creatures with their lightning breath before gorging themselves. Their dining habits make blue dragons an enormous threat to desert caravans and nomadic tribes, which become convenient collections of food and treasure to a dragon's eye.
 
+<img src="https://5e.tools/img/bestiary/MM/Adult%20Blue%20Dragon.webp"
+width= 300 align="right">
+
+
 When it hunts, a blue dragon buries itself in the desert sand so that only the horn on its nose pokes above the surface, appearing to be an outcropping of stone. When prey draws near, the dragon rises up, sand pouring from its wings like an avalanche as it attacks.
 
 ***Overlords and Minions.*** Blue dragons covet valuable and talented creatures whose service reinforces their sense of superiority. Bards, sages, artists, wizards, and assassins can become valuable agents for a blue dragon, which rewards loyal service handsomely.
 
 A blue dragon keeps its lair secret and well protected, and even its most trusted servants are rarely allowed within. It encourages ankhegs, giant scorpions, and other creatures of the desert to dwell near its lair for additional security. Older blue dragons sometimes attract air elementals and other creatures to serve them.
+
+<img src="https://5e.tools/img/bestiary/MM/Ancient%20Blue%20Dragon.webp"
+width= 300 align="right">
 
 ***Hoarders of Gems.*** Though blue dragons collect anything that looks valuable, they are especially fond of gems. Considering blue to be the most noble and beautiful of colors, they covet sapphires, favoring jewelery and magic items adorned with those gems.
 
@@ -25,6 +38,10 @@ A blue dragon buries its most valuable treasures deep in the sand, while scatter
 Thunderstorms rage around a legendary blue dragon's lair, and narrow tubes lined with glassy sand ventilate the lair, all the while avoiding the deadly sinkholes that are the dragon's first line of defense.
 
 A blue dragon will collapse the caverns that make up its lair if that lair is invaded. The dragon then burrows out, leaving its attackers to be crushed and suffocated. When it returns later, it collects its possessions-along with the wealth of the dead intruders.
+
+<img src="https://cards.scryfall.io/art_crop/front/5/6/56b0f66b-dca9-4a01-9394-20a513c2b225.jpg?1674135899"
+width= 300 align="right">
+
 ### Chromatic Dragons
 
 The black, blue, green, red, and white dragons represent the evil side of dragonkind. Aggressive, gluttonous, and vain, chromatic dragons are dark sages and powerful tyrants feared by all creatures-including each other.
@@ -32,6 +49,10 @@ The black, blue, green, red, and white dragons represent the evil side of dragon
 #### Driven by Greed
 
  Chromatic dragons lust after treasure, and this greed colors their every scheme and plot. They believe that the world's wealth belongs to them by right, and a chromatic dragon seizes that wealth without regard for the humanoids and other creatures that have "stolen" it. With its piles of coins, gleaming gems, and magic items, a dragon's hoard is the stuff of legend. However, chromatic dragons have no interest in commerce, amassing wealth for no other reason than to have it.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/c/3/c3e6025d-d273-4ae4-9929-5e588612f1b3.jpg?1627703415"
+width= 300 align="right">
 
 #### Creatures of Ego
 
@@ -64,3 +85,153 @@ True dragons pass through four distinct stages of life, from lowly wyrmlings to 
 | Young    | Large      | 6–100 years       |
 | Adult    | Huge       | 101–800 years     |
 | Ancient  | Gargantuan | 801 years or more |
+
+
+
+
+___
+>## Blue Dragon Wyrmling
+>*Medium dragon, lawful evil*
+>___
+>- **Armor Class** 17 (natural armor)
+>- **Hit Points** 52 (8d8 + 16)
+>- **Speed** 30 ft., burrow 15 ft., fly 60 ft.
+>___
+>|STR|DEX|CON|INT|WIS|CHA|
+>|:---:|:---:|:---:|:---:|:---:|:---:|
+>|17 (+3)|10 (+0)|15 (+2)|12 (+1)|11 (+0)|15 (+2)|
+>___
+>- **Saving Throws** Dex +2, Con +4, Wis +2, Cha +4
+>- **Skills** Perception +4, Stealth +2
+>- **Damage Immunities** lightning
+>- **Senses** blindsight 10 ft., darkvision 60 ft., passive Perception 14
+>- **Languages** Draconic
+>- **Challenge** 3 (700 XP)
+>- **Proficiency Bonus** +2
+>___
+>### Actions
+>***Bite.*** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) piercing damage plus 3 (1d6) lightning damage.  
+>
+>***Lightning Breath (Recharge 5–6).*** The dragon exhales lightning in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one.
+
+
+***
+
+___
+>## Young Blue Dragon
+>*Large dragon, lawful evil*
+>___
+>- **Armor Class** 18 (natural armor)
+>- **Hit Points** 152 (16d10 + 64)
+>- **Speed** 40 ft., burrow 20 ft., fly 80 ft.
+>___
+>|STR|DEX|CON|INT|WIS|CHA|
+>|:---:|:---:|:---:|:---:|:---:|:---:|
+>|21 (+5)|10 (+0)|19 (+4)|14 (+2)|13 (+1)|17 (+3)|
+>___
+>- **Saving Throws** Dex +4, Con +8, Wis +5, Cha +7
+>- **Skills** Perception +9, Stealth +4
+>- **Damage Immunities** lightning
+>- **Senses** blindsight 30 ft., darkvision 120 ft., passive Perception 19
+>- **Languages** Common, Draconic
+>- **Challenge** 9 (5,000 XP)
+>- **Proficiency Bonus** +4
+>___
+>### Actions
+>***Multiattack.*** The dragon makes three attacks: one with its bite and two with its claws.  
+>
+>***Bite.*** *Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 16 (2d10 + 5) piercing damage plus 5 (1d10) lightning damage.  
+>
+>***Claw.*** *Melee Weapon Attack:* +9 to hit, reach 5 ft., one target. *Hit:* 12 (2d6 + 5) slashing damage.  
+>
+>***Lightning Breath (Recharge 5–6).*** The dragon exhales lightning in a 60-foot line that is 5 feet wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 55 (10d10) lightning damage on a failed save, or half as much damage on a successful one.
+
+
+***
+
+___
+>## Adult Blue Dragon
+>*Huge dragon, lawful evil*
+>___
+>- **Armor Class** 19 (natural armor)
+>- **Hit Points** 225 (18d12 + 108)
+>- **Speed** 40 ft., burrow 30 ft., fly 80 ft.
+>___
+>|STR|DEX|CON|INT|WIS|CHA|
+>|:---:|:---:|:---:|:---:|:---:|:---:|
+>|25 (+7)|10 (+0)|23 (+6)|16 (+3)|15 (+2)|19 (+4)|
+>___
+>- **Saving Throws** Dex +5, Con +11, Wis +7, Cha +9
+>- **Skills** Perception +12, Stealth +5
+>- **Damage Immunities** lightning
+>- **Senses** blindsight 60 ft., darkvision 120 ft., passive Perception 22
+>- **Languages** Common, Draconic
+>- **Challenge** 16 (15,000 XP)
+>- **Proficiency Bonus** +5
+>___
+>***Legendary Resistance (3/Day).*** If the dragon fails a saving throw, it can choose to succeed instead.  
+>
+>### Actions
+>***Multiattack.*** The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws.  
+>
+>***Bite.*** *Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 18 (2d10 + 7) piercing damage plus 5 (1d10) lightning damage.  
+>
+>***Claw.*** *Melee Weapon Attack:* +12 to hit, reach 5 ft., one target. *Hit:* 14 (2d6 + 7) slashing damage.  
+>
+>***Tail.*** *Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 16 (2d8 + 7) bludgeoning damage.  
+>
+>***Frightful Presence.*** Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours.  
+>
+>***Lightning Breath (Recharge 5–6).*** The dragon exhales lightning in a 90-foot line that is 5 feet wide. Each creature in that line must make a DC 19 Dexterity saving throw, taking 66 (12d10) lightning damage on a failed save, or half as much damage on a successful one.  
+>
+>### Legendary Actions
+>The dragon can take 3 legendary actions, choosing from the options below. Only one legendary action can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn.
+>
+>- **Detect.** The dragon makes a Wisdom (Perception) check.
+>- **Tail Attack.** The dragon makes a tail attack.
+>- **Wing Attack (Costs 2 Actions).** The dragon beats its wings. Each creature within 10 feet of the dragon must succeed on a DC 20 Dexterity saving throw or take 14 (2d6 + 7) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.
+
+
+***
+
+___
+>## Ancient Blue Dragon
+>*Gargantuan dragon, lawful evil*
+>___
+>- **Armor Class** 22 (natural armor)
+>- **Hit Points** 481 (26d20 + 208)
+>- **Speed** 40 ft., burrow 40 ft., fly 80 ft.
+>___
+>|STR|DEX|CON|INT|WIS|CHA|
+>|:---:|:---:|:---:|:---:|:---:|:---:|
+>|29 (+9)|10 (+0)|27 (+8)|18 (+4)|17 (+3)|21 (+5)|
+>___
+>- **Saving Throws** Dex +7, Con +15, Wis +10, Cha +12
+>- **Skills** Perception +17, Stealth +7
+>- **Damage Immunities** lightning
+>- **Senses** blindsight 60 ft., darkvision 120 ft., passive Perception 27
+>- **Languages** Common, Draconic
+>- **Challenge** 23 (50,000 XP)
+>- **Proficiency Bonus** +7
+>___
+>***Legendary Resistance (3/Day).*** If the dragon fails a saving throw, it can choose to succeed instead.  
+>
+>### Actions
+>***Multiattack.*** The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws.  
+>
+>***Bite.*** *Melee Weapon Attack:* +16 to hit, reach 15 ft., one target. *Hit:* 20 (2d10 + 9) piercing damage plus 11 (2d10) lightning damage.  
+>
+>***Claw.*** *Melee Weapon Attack:* +16 to hit, reach 10 ft., one target. *Hit:* 16 (2d6 + 9) slashing damage.  
+>
+>***Tail.*** *Melee Weapon Attack:* +16 to hit, reach 20 ft., one target. *Hit:* 18 (2d8 + 9) bludgeoning damage.  
+>
+>***Frightful Presence.*** Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 20 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours.  
+>
+>***Lightning Breath (Recharge 5–6).*** The dragon exhales lightning in a 120-foot line that is 10 feet wide. Each creature in that line must make a DC 23 Dexterity saving throw, taking 88 (16d10) lightning damage on a failed save, or half as much damage on a successful one.  
+>
+>### Legendary Actions
+>The dragon can take 3 legendary actions, choosing from the options below. Only one legendary action can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn.
+>
+>- **Detect.** The dragon makes a Wisdom (Perception) check.
+>- **Tail Attack.** The dragon makes a tail attack.
+>- **Wing Attack (Costs 2 Actions).** The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a DC 24 Dexterity saving throw or take 16 (2d6 + 9) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.

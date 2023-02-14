@@ -25,4 +25,15 @@ The presence of Shifters may imply the existence of Hunters. Both legendary know
 The curse of lycanthropy can spread on different ecosystems differently.
 
 ## Forest
-Mainly dominated by Wolves, bears, or boars, the forest biome is characterized by hard winters, 
+Mainly dominated by Wolves, bears, or boars, the forest biome is characterized by hard winters, rough conditions, and a balance of nature. Many Lycans may be part of it, coexisting in a balance of allyships and harmony.
+
+## Jungle
+Tigers, panthers, snakes, and many jungle animals can propagate a lycanthropic curse.
+
+## Desert
+Foxes, reptiles, scorpions, and other creatures from the desert can be the spirit animal of desertic lycans.
+
+## Cities
+Dogs, rats, and felines are the main city dwellers. 
+
+Crows may also coexist in cities, moved by the allure of shiny things.

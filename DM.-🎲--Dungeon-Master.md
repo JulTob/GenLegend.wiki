@@ -47,7 +47,8 @@ align="right">
 
 ## 🚦 The DM is a **referee**.
 - 👉🏻 When it's not clear what ought to happen next, the DM decides how to apply the rules and keep the story going.
-
+- 👉🏽  The players describe what they want to do.
+- 👉🏾  The DM narrates the results of the adventurers' actions. 
 
 
 

@@ -796,7 +796,7 @@ Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabet
 [7](https://www.fantasynamegenerators.com/old-high-german-names.php)
 [8](https://www.fantasynamegenerators.com/german-names.php)
 ```Ada
- Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu  Boliver Licnos Adiatumarus  Lleulu  Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin Estrid Wolfau Brol Lopu Zolveu Janume Reus Lone Erus Estiat Jane Selena Warden Hunter Raven Aeron Wren Glyn
+ Esau Afanen Guilliams Bloodwen Vaughn Sangreroja Sang Fang Bussia Sumenu  Boliver Licnos Adiatumarus  Lleulu  Luned Erwood Willow Hartley Zoe Whitehead Carwyn Ellis Harry Dunn Reuben Freeman Daniel Brown Jack Jackal Wolf Lobo Lopus Wolven Wolverine Lobezno Isarn Anselme Loup Sophia Aurèle Justine Quentin Diego Edwin Estrid Wolfau Brol Lopu Zolveu Janume Reus Lone Erus Estiat Jane Selena Warden Hunter Raven Aeron Wren Glyn Argent Plata Silver Mercurio 
 ```
 
 

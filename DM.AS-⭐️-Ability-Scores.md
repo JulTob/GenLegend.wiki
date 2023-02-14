@@ -35,3 +35,20 @@ Being generally cool.
 - Ability checks using tools you're proficient with 
 - Saving throws you're proficient in
 - Saving throw DCs for spells you cast
+
+
+
+# Score determination
+## Rolling Dice
+
+## Standard Array
+15 | 14 | 13 | 12 | 10 | 8
+-- | -- | -- | -- | -- | -- 
+
+## Points
+`+27` points to add to
+
+ 8 |  8 |  8 |  8 |  8 | 8
+-- | -- | -- | -- | -- | -- 
+
+max of 15

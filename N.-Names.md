@@ -37,6 +37,7 @@ The Climate -
 The Chain -
 The Chief -
 The Deadly -
+The Death -
 The Dawning -
 The Dark -
 The Equinox -
@@ -96,6 +97,8 @@ The Wind -
 - Bard 
 - Diamond
 - Death
+- Doctor
+- Enforcer
 - Flutist
 - Grandmaster
 - Hand
@@ -127,13 +130,16 @@ The Wind -
 - Of The Forest
 - Of The Sands
 - Of The Hills
+- Outlaw
 - Prophet
 - Paw
+- Ranger
 - Ruby
 - Sorcerer
 - Shadow
 - Skull
 - Scientist
+- Surgeon
 - Terror
 - Wizard
 - Witch
@@ -156,7 +162,7 @@ The Wind -
 
 # Generally Cool Names
 ```Ada
-Caspian Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia Anakin Draven Furiosa Goku Jareth Maleficent Kratos Xena Zorro 
+Caspian Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia Anakin Draven Furiosa Goku Jareth Maleficent Kratos Xena Zorro Forajido
 ```
 
 

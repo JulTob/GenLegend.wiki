@@ -28,12 +28,39 @@ The curse of lycanthropy can spread on different ecosystems differently.
 Mainly dominated by Wolves, bears, or boars, the forest biome is characterized by hard winters, rough conditions, and a balance of nature. Many Lycans may be part of it, coexisting in a balance of allyships and harmony.
 
 ## Jungle
-Tigers, panthers, snakes, and many jungle animals can propagate a lycanthropic curse.
+Tigers, panthers, apes, lizards and snakes, and many jungle animals can propagate a lycanthropic curse.
 
-## Desert
-Foxes, reptiles, scorpions, and other creatures from the desert can be the spirit animal of desertic lycans.
+## Desert and Sabanah 
+Foxes, Lions, Eagles, sabertooth, leopards, reptiles, scorpions, and other creatures from the desert can be the spirit animal of desertic lycans.
+
+# Arctic
+Arctic deserts can contain polar bears, snow foxes, white wolves, and mammoths...
 
 ## Cities
 Dogs, rats, and felines are the main city dwellers. 
 
 Crows may also coexist in cities, moved by the allure of shiny things.
+
+## Oceans
+Sharks, Whales, Orcas... many animals can bear the spiritual curse in artic climates.
+
+## Other
+The existence of monsters in your world implies a huge number of possible curses.
+
+- Draconic
+- Dinosaurs
+- Sabertooths
+
+
+# The Weres
+Were comes from an old English word meaning men, or people.
+
+Take a second to think about what humanoids are the base for a lycan curse.
+
+- Goliath Polar Bears
+- Lizardfolk Dinosaurs 
+- Halfling Foxes
+- Elven Crows
+- Orc Boars
+- Elven Cats
+- Draconic Dragonborn

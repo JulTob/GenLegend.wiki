@@ -66,7 +66,7 @@ align="right">
 ## 📖 The DM is a **storyteller**. 
 - 👉🏼 The DM sets the pace of the story and presents the various challenges and encounters that the players must overcome. 
 - 👉🏽 The DM is the players' interface to the D&D world, as well as the one who reads (and sometimes also writes) the adventure and describes what happens in response to the characters' actions.
-
+- 👉🏼 The DM describes the environment. 
 
 
 

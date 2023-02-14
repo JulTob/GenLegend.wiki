@@ -28,6 +28,7 @@
 ```Ada
 The Air -
 The Alcoholic -
+The Alpha - 
 The Aberrant -
 The Brass -
 The Bursting -
@@ -69,7 +70,9 @@ The Mad -
 The Mirror -
 The Mist -
 The Moon -
+The Mutant -
 The Night -
+The Nightmare -
 The New -
 The Orange -
 The Old -
@@ -85,21 +88,32 @@ The Spell -
 The Tender -
 The True -
 The Undead -
+The Void -
 The Warping -
 The Water -
 The White -
 The Wind -
 ```
 ```Ada
+- Abomination
 - Alchemist
 - Arrow
-- Blade
+- Assassin
 - Bard 
+- Benefactor
+- Berserker
+- Blade
+- Chemist
+- Darkness
 - Diamond
 - Death
 - Doctor
+- Dragon
+- Druid
 - Enforcer
 - Flutist
+- Genius
+- Geneticist 
 - Grandmaster
 - Hand
 - Horror
@@ -119,6 +133,7 @@ The Wind -
 - Monk
 - Monster
 - Moon
+- Nightmare
 - Nomad
 - Of Justice
 - Of The North
@@ -130,17 +145,22 @@ The Wind -
 - Of The Forest
 - Of The Sands
 - Of The Hills
+- Oni
 - Outlaw
+- Pathologist
 - Prophet
 - Paw
 - Ranger
+- Reptile 
 - Ruby
-- Sorcerer
-- Shadow
-- Skull
 - Scientist
+- Shadow
+- Sorcerer
+- Skull
 - Surgeon
+- Spirit
 - Terror
+- Void
 - Wizard
 - Witch
 - Witchhunter

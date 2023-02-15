@@ -1,5 +1,13 @@
 # Hulk Hyde
 
+
+
+ 🟥 STR | 🟧 DEX | 🟨 CON | 🟩 INT | 🟦 WIS | 🟪 CHA
+ ------ | ------ | ------ | ------ | ------ | ------
+ 15     | -1     | 14     | 13     | +2     | +4
+
+
+
 ## Human (Variant)
 
 - Ability Score Increase. 

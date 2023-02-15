@@ -4,7 +4,14 @@
 
  🟥 STR | 🟧 DEX | 🟨 CON | 🟩 INT | 🟦 WIS | 🟪 CHA
  ------ | ------ | ------ | ------ | ------ | ------
- 15     | -1     | 14     | 13     | +2     | +4
+ 15+1   | 10     | 14     | 13+1   | 12     | 8
+ +3     | +0     | +2     |   +2   | +1     | -1
+
+
+
+
+
+
 
 
 
@@ -60,4 +67,13 @@
   - Though others must often endure extensive interviews and significant fees to gain access to even the most common archives in your library, you have free and easy access to the majority of the library, though it might also have repositories of lore that are too valuable, magical, or secret to permit anyone immediate access.
   - You have a working knowledge of your cloister's personnel and bureaucracy, and you know how to navigate those connections with some ease.
   - Additionally, you are likely to gain preferential treatment at other libraries across the Realms, as professional courtesy shown to a fellow scholar.
+
+
+
+# Level 1: Artificer (1)
+- ## Hit Points
+  - Hit Dice: 1d8 per artificer level
+  - Hit Points at 1st Level: 8 + your Constitution modifier
+  - Hit Points at Higher Levels: 1d8 (or 5) + your Constitution modifier per artificer level after 1st
+
 

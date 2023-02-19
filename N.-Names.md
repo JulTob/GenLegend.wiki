@@ -34,6 +34,7 @@ The Brass -
 The Bursting -
 The Blending -
 The Black -
+The Blue -
 The Climate -
 The Chain -
 The Chief -
@@ -41,6 +42,7 @@ The Deadly -
 The Death -
 The Dawning -
 The Dark -
+The Doctor - 
 The Equinox -
 The Equivalence -
 The Emphasising -
@@ -65,8 +67,10 @@ The Jewelcraft -
 The Life -
 The Lightning -
 The Lord Of the -
+The Lord Of -
 The Master -
 The Mad -
+The Mind -
 The Mirror -
 The Mist -
 The Moon -
@@ -76,11 +80,14 @@ The Nightmare -
 The New -
 The Orange -
 The Old -
+The Pain -
 The Powder -
+The Power -
 The Purifying -
 The Rainstorm -
 The Red -
 The Ruby -
+The Rune -
 The Storm -
 The Start -
 The Spark -
@@ -98,8 +105,10 @@ The Wind -
 - Abomination
 - Alchemist
 - Arrow
+- Ash
 - Assassin
 - Bard 
+- Battle 
 - Benefactor
 - Berserker
 - Blade
@@ -108,9 +117,12 @@ The Wind -
 - Diamond
 - Death
 - Doctor
+- Doom
 - Dragon
 - Druid
+- Eater
 - Enforcer
+- Fire 
 - Flutist
 - Genius
 - Geneticist 
@@ -130,6 +142,7 @@ The Wind -
 - Mage
 - Master
 - Martyr
+- Mind
 - Monk
 - Monster
 - Moon
@@ -148,11 +161,13 @@ The Wind -
 - Oni
 - Outlaw
 - Pathologist
-- Prophet
 - Paw
+- Poet
+- Prophet
 - Ranger
 - Reptile 
 - Ruby
+- Rune
 - Scientist
 - Shadow
 - Sorcerer
@@ -161,11 +176,12 @@ The Wind -
 - Spirit
 - Terror
 - Void
+- Warlock
 - Wizard
 - Witch
 - Witchhunter
-- Warlock
 - Wolf
+- Writter 
 ```
 
 

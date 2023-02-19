@@ -416,7 +416,7 @@ Tigsar Rotder Flunfum Bunce Calamundis Droroc Gerdur Grad Bridget Ananias Atlas 
 [1](https://www.fantasynamegenerators.com/italian-renaissance-names.php)
 [2](https://www.fantasynamegenerators.com/old-high-german-names.php)
 ```Ada
-Cristofano Bernardo Lando Fideli Jacopo Acerbi Orsini Domenico Montefeltro Zane Garzoni Orsa Rosso Masina Anzola Bonzi Martinella Caldarini Chola Novella Babilonio Calvis Contarini Antonia Barbolani Amideo Federigo Bonzi Malipiero Barbeta Fabiano Calis Vasari Ludovico Vittoria Caliara Flora Catalina Corner Mudazo Loredana Grana Fiorensi Joanna Bascio Nezetta Cecilia Canasi Basariona Maneli Candet Wedekind Romuald Guido Reinhold Hartwig Sunnhild Linde Gerlinde Huguette Engel Ralf Norbert Alberich Waldemar Markolf Guerino Hugo Hugh 
+Cristofano Bernardo Lando Fideli Jacopo Acerbi Orsini Domenico Montefeltro Zane Garzoni Orsa Rosso Masina Anzola Bonzi Martinella Caldarini Chola Novella Babilonio Calvis Contarini Antonia Barbolani Amideo Federigo Bonzi Malipiero Barbeta Fabiano Calis Vasari Ludovico Vittoria Caliara Flora Catalina Corner Mudazo Loredana Grana Fiorensi Joanna Bascio Nezetta Cecilia Canasi Basariona Maneli Candet Wedekind Romuald Guido Reinhold Hartwig Sunnhild Linde Gerlinde Huguette Engel Ralf Norbert Alberich Waldemar Markolf Guerino Hugo Hugh Donella 
 ```
 
 

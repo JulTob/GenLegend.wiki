@@ -14,17 +14,14 @@
 
 
 
-# ⚗️ Artificer
+# 🧪 Barbarian
 ## 👤 Human (Variant)
 ###  Background: 🔬 Cloistered Scholar
 
 - ### Ability Score Increase. 
   - 👤 Two different ability scores of your choice increase by 1.
 
-- ### Skills. 
-  - 👤 You gain proficiency in one skill of your choice.
-  - 🔬 History
-  - 🔬 Nature
+
 
 - ### Feat. 
   - 👤 You gain one [Feat](http://dnd5e.wikidot.com/#toc6) of your choice.
@@ -51,21 +48,20 @@
 
 - ## 🪷 Proficiencies
   - Armor
-    - ⚗️ Light armor
-    - ⚗️ Medium armor 
-    - ⚗️ Shields
+    - 🧪 Light armor
+    - 🧪 medium armor
+    - 🧪 shields
   - Weapons
-    - ⚗️ Simple weapons
-    - ⚗️ Firearm
+    - 🧪 Simple weapons
+    - 🧪 Martial weapons
   - Tools
-    - ⚗️ Thieves’ tools
-    - ⚗️ Tinker’s tools
-    - ### ⚗️ Alchemist’s supplies
 
-- ## 🪶 Skills
-  - ⚗️ Investigation
-  - ⚗️ Perception
-
+- ###  🪶 Skills
+  - 👤 You gain proficiency in one skill of your choice.
+  - 🔬 History
+  - 🔬 Nature
+  - 🧪 Perception
+  - 🧪 Survival
 
 
 - # 💼 Equipment: 
@@ -77,13 +73,11 @@
     - A small penknife
   - 🔬 A borrowed book on the subject of your current study,
   - 🔬 A pouch containing 10gp
-  - ⚗️ Two Handaxes
-     - 5 gp | 1d6 slashing | 2 lb. | Light, thrown (range 20/60)
+  -  🧪 Greataxe 
+  -  🧪 Two handaxes
+  -  🧪 An explorer's pack 
+  -  🧪 four javelins
 
-  - ⚗️ a light crossbow and 20 bolts
-  - ⚗️ studded leather armor 
-  - ⚗️ thieves’ tools 
-  - ⚗️ dungeoneer’s pack
 
 - 🔬 Library Access
   - Though others must often endure extensive interviews and significant fees to gain access to even the most common archives in your library, you have free and easy access to the majority of the library, though it might also have repositories of lore that are too valuable, magical, or secret to permit anyone immediate access.
@@ -92,51 +86,34 @@
 
 
 
-# ⚗️ Level 1: Artificer (1)
-- ## Hit Points
-  - Hit Dice: 1d8 per artificer level
-  - Hit Points at 1st Level: 8 + your Constitution modifier
-  - Hit Points at Higher Levels: 1d8 (or 5) + your Constitution modifier per artificer level after 1st
 
 
+Level | Features
+----- | --------
+1 🧪  | Rage, Unarmored Defense
+2 🧪  | Reckless Attack, Danger Sense
+3 🧪  | Primal Path (Berserker), Primal Knowledge, Frenzy
+4 🧪  | Ability Score Improvement
+5 🧪  | Extra Attack, Fast Movement
+6 🧪  | Mindless Rage
+7 🧪  | Feral Instinct, Instinctive Pounce 
+8 🧪  | ASI
+9 🧪  | Brutal Critical $1$
+10 🧪 | Intimidating Presence, Primal Knowledge
+11 🧪 | Relentless Rage 
+12 🧪 | ASI
+13 🧪 | Brutal Critical $2$
+14 🧪 | Retaliation
+15 🧪 | Persistent Rage 
+16 🧪 | ASI
+17 🧪 | Brutal Critical $3$
+18 🧪 | Indomitable Might
+19 🧪 | ASI
+20 🧪 | Primal Champion
 
-- ## Saving Throws
-  - ⚗️ Constitution
-  - ⚗️ Intelligence
-
-
-
-
-
-
-- ## ⚗️ Magical Tinkering
-
-- ## ⚗️ Spellcasting
-  - ⚗️ Tools Required: Alchemist’s supplies
-
-- ####  ⚗️ Cantrip: 
-  - Guidance
-  - Acid Splash
-
-# Level 2: Barbarian (1)
+# Hit Points
+- Hit Dice: 1d12 per barbarian level
+- Hit Points at 1st Level: 12 + your Constitution modifier
 - Hit Points at Higher Levels: 1d12 (or 7) + your Constitution modifier per barbarian level after 1st
 
-- ## Proficiencies
-   - Armor:   shields
-   - Weapons: Simple weapons, martial weapons
-
-- # Rage
-  -  On your turn, you can enter a rage as a bonus action.
-  - While raging, you gain the following benefits if you aren't wearing heavy armor:
-    - You have advantage on Strength checks and Strength saving throws.
-    - When you make a melee weapon attack using Strength, you gain a bonus to the damage roll that increases as you gain levels as a barbarian, as shown in the Rage Damage column of the Barbarian table.
-    - You have resistance to bludgeoning, piercing, and slashing damage.
-  - Your rage lasts for 1 minute. It ends early if you are knocked unconscious or if your turn ends and you haven't attacked a hostile creature since your last turn or taken damage since then. You can also end your rage on your turn as a bonus action.
-  - Once you have raged the number of times shown for your barbarian level in the Rages column of the Barbarian table, you must finish a long rest before you can rage again.
-
-- ## Unarmored Defense
-  - `10 + your Dexterity modifier + your Constitution modifier`
-
-
-# Barbarian Path: Berserker
-# Artificer Specialist: Alchemist
+ Saving Throws: Strength, Constitution

@@ -18,38 +18,38 @@
 ## 👤 Human (Variant)
 ###  Background: 🔬 Cloistered Scholar
 
-- Ability Score Increase. 
+- ### Ability Score Increase. 
   - 👤 Two different ability scores of your choice increase by 1.
 
-- Skills. 
+- ### Skills. 
   - 👤 You gain proficiency in one skill of your choice.
   - 🔬 History
   - 🔬 Nature
 
-- Feat. 
+- ### Feat. 
   - 👤 You gain one [Feat](http://dnd5e.wikidot.com/#toc6) of your choice.
-  - Savage Attacker
+  - 👤 Savage Attacker
     - Once per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice and use either total.
 
 - 👤 Age. 
   - `27`.
 
-- Alignment. 
+- 🎭 Alignment. 
   - Chaotic Good
 
 - 👤 Size. 
   - Medium.
 
-- Speed. 
+- 🥾 Speed. 
   - 👤 Your base walking speed is 30 feet.
 
-- Languages. 
+- 🇪🇺 Languages. 
   - 👤 Common
   - 👤 Giant 
   - 🔬 Elvish
   - 🔬 Dwarvish
 
-- ## Proficiencies
+- ## 🪷 Proficiencies
   - Armor
     - ⚗️ Light armor
     - ⚗️ Medium armor 
@@ -62,13 +62,13 @@
     - ⚗️ Tinker’s tools
     - ### ⚗️ Alchemist’s supplies
 
-- ## Skills
+- ## 🪶 Skills
   - ⚗️ Investigation
   - ⚗️ Perception
 
 
 
-- Equipment: 
+- # 💼 Equipment: 
   - 🔬 The scholar's robes of your cloister
   - 🔬 A writing kit: small pouch with 
     - A quill
@@ -109,13 +109,13 @@
 
 
 
-- ##  Magical Tinkering
+- ## ⚗️ Magical Tinkering
 
-- ##  Spellcasting
+- ## ⚗️ Spellcasting
   - ⚗️ Tools Required: Alchemist’s supplies
 
-- ##  Cantrip: 
-  - Poison Spray
+- ####  ⚗️ Cantrip: 
+  - Guidance
   - Acid Splash
 
 # Level 2: Barbarian (1)

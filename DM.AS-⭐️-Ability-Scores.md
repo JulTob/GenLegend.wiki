@@ -19,7 +19,7 @@ Measures: Physical agility, reflexes, balance, poise
 
 ***
 
-<img src="https://cards.scryfall.io/art_crop/front/4/0/4091a3cf-8a7d-4104-bd41-f0d893188730.jpg?1646016122"
+<img src="https://cards.scryfall.io/art_crop/front/e/0/e086a062-d39b-4e2a-bde0-f4d6d1797a5f.jpg?1562836168"
 width= 150 align="right">
 
 
@@ -28,14 +28,25 @@ Measures: HeaJth, stamina, vital force
 
 ________
 
+<img src="https://cards.scryfall.io/art_crop/front/5/5/554c0b9b-3c92-44b3-90b4-a725c7b68a73.jpg?1675648462"
+width= 150 align="right">
+
 ## Intelligence
 Measures: Mental acuity, information recall, analytical skill
 
 
 ________
+<img src="https://cards.scryfall.io/art_crop/front/0/6/06f9f54d-b8c7-407d-bc25-dad4db833208.jpg?1562628483"
+width= 150 align="right">
 
 ## Wisdom
 Measures: Awareness, intuition, insight
+
+
+________
+
+<img src="https://cards.scryfall.io/art_crop/front/7/1/712c64bc-ba0c-4bab-9329-54805f4efa8a.jpg?1562705286"
+width= 150 align="right">
 
 ## Charisma
 Confidence, eloquence, leadership
@@ -59,6 +70,7 @@ Being generally cool.
 
 # Score determination
 ## Rolling Dice
+Roll $5D6$ and choose the 3 greatest and add them. That for each score.
 
 ## Standard Array
 15 | 14 | 13 | 12 | 10 | 8

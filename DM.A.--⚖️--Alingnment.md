@@ -22,7 +22,7 @@ align="right">
 👩🏻‍⚖️ Alignment is a philosophical nightmare.
 
 
-👩🏼‍⚖️ This said, generally speaking, the two INDEPENDENT alignments are
+👩🏼‍⚖️ This said, generally speaking, the two INDEPENDENT alignment dimensions are
 
 
 

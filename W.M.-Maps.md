@@ -8,6 +8,7 @@ These Maps are good inspirations for making them for encounters.
 
 [DysonLogos](https://dysonlogos.blog/tag/maps/)
 
+[Mike Schley](https://mikeschley.com)
 
 
 

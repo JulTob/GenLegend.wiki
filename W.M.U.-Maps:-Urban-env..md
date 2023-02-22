@@ -56,6 +56,8 @@
 # Towns
 ![Town](https://pro2-bar-s3-cdn-cf.myportfolio.com/b6995f0dd8973d41d32271aa7bc4c60a/8302124994d46026e50aad77_rw_1200.jpg?h=a04f92fd3fd06708654b484b6050eaa8)
 
+![Town](https://pro2-bar-s3-cdn-cf1.myportfolio.com/b6995f0dd8973d41d32271aa7bc4c60a/c37478d762f74e138ad6e2e2_rw_1920.jpg?h=37b516942dbf294db2f0b8d19120f280)
+
 # City
 
 ![City](https://i0.wp.com/www.fantasticmaps.com/wp-content/uploads/2010/06/redwallwebres1.jpg?w=850)

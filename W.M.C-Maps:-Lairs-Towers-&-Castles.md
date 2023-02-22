@@ -34,3 +34,6 @@
 
 
 ![Ice Throne](https://i.pinimg.com/564x/30/ac/48/30ac48478d0f08ba60e659590aeb430c.jpg)
+
+# Castles
+![Militar Castle](https://i0.wp.com/www.fantasticmaps.com/wp-content/uploads/2016/01/BlackCliffKeep_Web.jpg)

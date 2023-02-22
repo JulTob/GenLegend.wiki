@@ -37,3 +37,7 @@
 
 # Castles
 ![Militar Castle](https://i0.wp.com/www.fantasticmaps.com/wp-content/uploads/2016/01/BlackCliffKeep_Web.jpg)
+
+
+# Fort
+![Fort](https://i0.wp.com/www.fantasticmaps.com/wp-content/uploads/2010/06/fortweb2.jpg?w=850)

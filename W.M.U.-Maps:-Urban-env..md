@@ -53,6 +53,8 @@
 ![Outpost](https://2minutetabletop.com/wp-content/uploads/2016/06/Dwarven-Outpost-1.jpg)
 
 
+# Towns
+![Town](https://pro2-bar-s3-cdn-cf.myportfolio.com/b6995f0dd8973d41d32271aa7bc4c60a/8302124994d46026e50aad77_rw_1200.jpg?h=a04f92fd3fd06708654b484b6050eaa8)
 
 # City
 

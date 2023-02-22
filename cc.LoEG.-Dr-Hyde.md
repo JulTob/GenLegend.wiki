@@ -1,4 +1,5 @@
-# Hulk Hyde
+# LEAGE OF EXTRAORDINARY GENTLEMAN
+# $Dr. Hyde$
 
 
 

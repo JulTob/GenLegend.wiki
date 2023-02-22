@@ -75,7 +75,7 @@ Confidence, eloquence, leadership
 
 
 # Ability Modifiers
-Generally `% = round_down( (Sore-10) :2 )`
+Generally `% = round_down( (Score-10) :2 )`
 
 
 # PROFICIENCY BONUS

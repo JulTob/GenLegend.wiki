@@ -1,6 +1,7 @@
 
 # Lairs
 
+![Lair](https://i0.wp.com/www.fantasticmaps.com/wp-content/uploads/2010/06/kq9banditlairisometric.jpg?w=1680)
 
 ![Lair](https://images-geeknative-com.exactdn.com/wp-content/uploads/2019/11/30231458/Ventatus-Maps-dragon-island.jpg?strip=all&lossy=1&sharp=1&ssl=1)
 

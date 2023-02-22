@@ -1,8 +1,5 @@
-<img 
-src="https://media.giphy.com/media/FyergqcsGuBnLjMHep/giphy.gif"
-alt="DD" 
-width= 400
-align="right">
+<img src="https://media.giphy.com/media/FyergqcsGuBnLjMHep/giphy.gif"
+width= 400 align="right">
 
 
 # Feats
@@ -23,6 +20,10 @@ align="right">
 
 
 # Spell Sniper
+
+<img src="https://media2.giphy.com/media/j45buM1Qd8hOcClJJi/giphy.gif?cid=ecf05e47v0z6k0w9u6v23pc4gdnwik86j6gig5sd3qwjqik6&rid=giphy.gif&ct=g"
+width= 400 align="right">
+
 _Prerequisite: The ability to cast at least one spell_
 You have learned techniques to enhance your attacks with certain kinds of spells, gaining the following benefits:
 - When you cast a spell that requires you to make an attack roll, the spell's range is doubled.
@@ -32,7 +33,16 @@ You have learned techniques to enhance your attacks with certain kinds of spells
 
 ***
 
+
+
+
+
+
+
 # War Caster
+<img src="https://media4.giphy.com/media/Q66JIkwDxxXXSEjdOc/giphy.gif?cid=ecf05e47qb478r9d4wmktwe82h9awsdb2an31if2fe9t2gcp&rid=giphy.gif&ct=g"
+width= 400 align="right">
+
 [ [Mage de guerre](https://www.aidedd.org/dnd/dons.php?vf=mage-de-guerre) ]   
 
 > Prerequisite: The ability to cast at least one spell
@@ -47,7 +57,13 @@ You have practiced casting spells in the midst of combat, learning techniques th
 
 
 
+
+
+
 # Actor
+
+<img src="https://media3.giphy.com/media/eFvtHXlaanAwD3VNyN/giphy.gif?cid=ecf05e47vzvsqplwpod1r2lrwwsy94736mxw81nax234ydw5&rid=giphy.gif&ct=g"
+width= 400 align="right">
 
 Skilled at mimicry and dramatics, you gain the following benefits:
 
@@ -63,6 +79,8 @@ Skilled at mimicry and dramatics, you gain the following benefits:
 
 
 # Alert
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTdmZWMzYWFiYjA1NGVjZTNiMTMzZjNmNmM5YzNjNmQ0MDk4YThiMiZjdD1n/j2KFaRrqc8oc2yu79u/giphy.gif"
+width= 400 align="right">
 
 Always on the lookout for danger, you gain the following benefits:
 
@@ -561,6 +579,9 @@ ____
 
 
 # Mobile
+
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTUwYzRjM2ZhZWMwYTRmMjVhMGU5OGE2ZTk3YzQ2ODU2MTFkNjYyMSZjdD1n/XdAaGgl8pK0CiR8RZX/giphy.gif"
+width= 400 align="right">
 
 You are exceptionally speedy and agile. You gain the following benefits:
 

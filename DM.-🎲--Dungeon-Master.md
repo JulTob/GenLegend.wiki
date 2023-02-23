@@ -82,7 +82,7 @@ width= 300 align="right">
 
 <img 
 src="https://media4.giphy.com/media/SBJAjueluj4yGcR2uv/giphy.gif?cid=790b761145e5f93424231a525df2d42063eeef92390c6fc5&rid=giphy.gif&ct=g"
-width= 300 align="left">
+width= 300 align="right">
 
 
 - 👉🏾 The DM plays the monsters and villains in the adventure, choosing their actions and rolling dice for their attacks. 
@@ -111,7 +111,7 @@ width= 300 align="left">
 src="https://media1.giphy.com/media/ELWEWWhuecFmHQw4Qs/giphy.gif?cid=ecf05e479cpxhx8gvybb4ahkh284w27i2m5l9zqv3ov9kzz9&rid=giphy.gif&ct=g"
 alt="DD" 
 width= 300
-align="right">
+align="left">
 
 # ☝🏻 DM Tips
 

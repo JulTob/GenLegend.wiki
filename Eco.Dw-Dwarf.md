@@ -56,6 +56,9 @@ width= 300 align="right">
 Most dwarves are lawful, believing firmly in the benefits of a well-ordered society. They tend
 toward good as well, with a strong sense of fair play and a belief that everyone deserves to share in the benefits of ajust order.
 
+## Size. 
+Dwarves stand between 4 and 5 feet tall and average about 150 pounds. Their size is Medium.
+
 <img src="https://cards.scryfall.io/art_crop/front/2/4/2411c341-a470-4484-9248-7c1d3ca12978.jpg?1631048886"
 width= 300 align="right">
 <img src="https://cards.scryfall.io/art_crop/front/8/a/8a270d07-29da-4c31-ae6a-5f60c162f508.jpg?1674137049"

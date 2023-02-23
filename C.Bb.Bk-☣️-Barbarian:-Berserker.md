@@ -2,7 +2,7 @@
 src="https://i.pinimg.com/originals/ce/3e/87/ce3e879fa097ee7dbf1882f8f14c1d77.jpg"
 alt="Barbarian" 
 width= 300
-align="char">
+align="left">
 > **Doctor Henry Jekyll, *alias* Mr. Edward Hyde**, a chemistry-based barbarian of the Path of the Berserker
 
 ***
@@ -10,10 +10,12 @@ align="char">
 <img 
 src="https://media4.giphy.com/media/pUp9Nb1czvHMY/giphy.gif?cid=ecf05e470ktakz89nmf8lkgizo6gxjyiopjfi27899ekeel3&rid=giphy.gif&ct=g"
 alt="Barbarian" 
-width= 250
+width= 300
 align="right">
 
 > For some barbarians, rage is a means to an end – that end being violence. The Path of the Berserker is a path of untrammeled fury, slick with blood. As you enter the berserker's rage, you thrill in the chaos of battle, heedless of your own health or well-being.
+
+
 
 
 
@@ -23,7 +25,9 @@ align="right">
 src="https://media3.giphy.com/media/xUNd9JdmvY6vhoN4OY/giphy.gif?cid=790b76110365e08bb3a00e2e92a8d6b2199da00cce706bf1&rid=giphy.gif&ct=g"
 alt="Barbarian" 
 width= 300
-align="right">
+align="left">
+
+
 
 Starting when you choose this path at 3rd level, you can go into a frenzy when you rage. If you do so, for the duration of your rage you can make a single melee weapon attack as a bonus action on each of your turns after this one. When your rage ends, you suffer one level of exhaustion.
 

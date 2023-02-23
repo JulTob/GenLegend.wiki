@@ -51,6 +51,11 @@ A Dwarf may march into an adventure for various reasons: Honor, Glory, Wealth, F
 
 <img src="https://cards.scryfall.io/art_crop/front/6/8/6896c311-5593-4437-b945-43ade9665e43.jpg?1627708772"
 width= 300 align="right">
+
+## Alignment. 
+Most dwarves are lawful, believing firmly in the benefits of a well-ordered society. They tend
+toward good as well, with a strong sense of fair play and a belief that everyone deserves to share in the benefits of ajust order.
+
 <img src="https://cards.scryfall.io/art_crop/front/2/4/2411c341-a470-4484-9248-7c1d3ca12978.jpg?1631048886"
 width= 300 align="right">
 <img src="https://cards.scryfall.io/art_crop/front/8/a/8a270d07-29da-4c31-ae6a-5f60c162f508.jpg?1674137049"

@@ -6,7 +6,8 @@
 Dwarf
 --
 * Ability Score Increase. Constitution=+2
-* Size: Medium  Speed. 25 feet. Your speed is not reduced by wearing heavy armor. 
+* Size: Medium  
+* Speed. 25 feet. Your speed is not reduced by wearing heavy armor. 
 * Darkvision: 60 feet.
 * Dwarven Resilience. You have advantage on saving throws against poison, and you have resistance against poison damage.
 * Dwarven Combat Training. You have proficiency with the battleaxe, handaxe, light hammer, and warhammer.

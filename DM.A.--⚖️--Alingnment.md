@@ -1,9 +1,6 @@
 
-<img 
-src="https://media1.giphy.com/media/cTkInt2o7fussUon0C/giphy.gif?cid=790b76116a16e8df670efb708d996f9dd9a9e6eeb138bcbf&rid=giphy.gif&ct=g"
-alt="DD" 
-width= 300
-align="right">
+<img src="https://media1.giphy.com/media/cTkInt2o7fussUon0C/giphy.gif?cid=790b76116a16e8df670efb708d996f9dd9a9e6eeb138bcbf&rid=giphy.gif&ct=g"
+width= 300 align="left">
 
 
 
@@ -32,6 +29,11 @@ They Follow a Code | They Consider Benefits | They Follow their Feelings
 
 
 
+<img src="https://media1.giphy.com/media/sDvehH9mRGvaJMevs4/giphy.gif?cid=ecf05e473iyumaqy7ql560blqzsgr3vzs9ngm48oohfawifg&rid=giphy.gif&ct=g"
+width= 300 align="right">
+
+
+
 Evil             | Neutral           | Good
 ---------------- | ----------------- | --------------- 
 Prioritizes Self | Prioritizes Tribe | Prioritizes All
@@ -46,14 +48,6 @@ Prioritizes Self | Prioritizes Tribe | Prioritizes All
 
 
 
-<img 
-src="https://media2.giphy.com/media/FUPFSP4e5tcM8/giphy.gif?cid=790b76113b3781faf520d9827f648842b4e39fc78f89f707&rid=giphy.gif&ct=g"
-alt="DD" 
-width= 300
-align="right">
-
-
-
 
 
 
@@ -63,7 +57,7 @@ align="right">
 
 
 <img src="https://cards.scryfall.io/art_crop/front/c/c/cc339d3b-9c89-4679-bc83-8399d9a864c7.jpg?1674141813"
-width= 300 align="right">
+width= 300 align="left">
 
 
 

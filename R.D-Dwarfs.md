@@ -1,16 +1,5 @@
 [![Multiclass Video](https://img.youtube.com/vi/KB0ZuQ3s1OI/maxresdefault.jpg)](https://youtu.be/KB0ZuQ3s1OI)
 
-# [Dwarf Names](https://www.fantasynamegenerators.com/spanish-renaissance-names.php)
-
-# Dwarven Runes
-```Ada
-ᚠ ᚡ ᚢ ᚣ ᚤ ᚥ ᚦ ᚧ ᚨ ᚩ ᚪ ᚵ ᚴ ᚳ ᚲ ᚱ ᚰ ᚯ ᚮ ᚭ ᚬ ᚫ ᚶ ᚷ ᚸ ᚹ ᚺ ᚻ ᚼ ᚽ ᚾ ᚿ ᛀ ᛋ ᛊ ᛉ ᛈ ᛇ ᛆ ᛅ ᛄ ᛃ ᛂ ᛁ ᛌ ᛍ ᛎ ᛏ ᛐ ᛑ ᛒ ᛓ ᛔ ᛕ ᛡ ᛠ ᛟ ᛞ ᛝ ᛜ ᛛ ᛚ ᛙ ᛘ ᛗ ᛢ ᛣ ᛖ ᛤ ᛥ ᛦ ᛧ ᛨ ᛩ ᛪ ᛫ ᛬ ᛭ ᛮ ᛯ ᛰ 
-```
-
-# Clan Symbols
-```Ada
-⚒ ☭ ⛏ ⚒️ 🪓  
-```
 
 # Base Dwarf
 

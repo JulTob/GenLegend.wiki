@@ -1,6 +1,5 @@
 # Dwarves
-<img src="https://cards.scryfall.io/art_crop/front/2/4/2404a028-05f5-469b-80e0-e820721ff266.jpg?1627701668"
-width= 300 align="right">
+
 
 # [Dwarf Names](https://www.fantasynamegenerators.com/spanish-renaissance-names.php)
 
@@ -13,6 +12,8 @@ width= 300 align="right">
 ```Ada
 ⚒ ☭ ⛏ ⚒️ 🪓  
 ```
+<img src="https://cards.scryfall.io/art_crop/front/2/4/2404a028-05f5-469b-80e0-e820721ff266.jpg?1627701668"
+width= 300 align="right">
 
 # Cultural Traits
 Short and Stout. With wide backs and short stature, Dwarves are an impressive view when mining and forging.

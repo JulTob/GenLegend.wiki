@@ -2,6 +2,19 @@
 <img src="https://cards.scryfall.io/art_crop/front/2/4/2404a028-05f5-469b-80e0-e820721ff266.jpg?1627701668"
 width= 300 align="right">
 
+# [Dwarf Names](https://www.fantasynamegenerators.com/spanish-renaissance-names.php)
+
+# Dwarven Runes
+```math
+ᚠ ᚡ ᚢ ᚣ ᚤ ᚥ ᚦ ᚧ ᚨ ᚩ ᚪ ᚵ ᚴ ᚳ ᚲ ᚱ ᚰ ᚯ ᚮ ᚭ ᚬ ᚫ ᚶ ᚷ ᚸ ᚹ ᚺ ᚻ ᚼ ᚽ ᚾ ᚿ ᛀ ᛋ ᛊ ᛉ ᛈ ᛇ ᛆ ᛅ ᛄ ᛃ ᛂ ᛁ ᛌ ᛍ ᛎ ᛏ ᛐ ᛑ ᛒ ᛓ ᛔ ᛕ ᛡ ᛠ ᛟ ᛞ ᛝ ᛜ ᛛ ᛚ ᛙ ᛘ ᛗ ᛢ ᛣ ᛖ ᛤ ᛥ ᛦ ᛧ ᛨ ᛩ ᛪ ᛫ ᛬ ᛭ ᛮ ᛯ ᛰ 
+```
+
+# Clan Symbols
+```Ada
+⚒ ☭ ⛏ ⚒️ 🪓  
+```
+
+# Cultural Traits
 Short and Stout. With wide backs and short stature, Dwarves are an impressive view when mining and forging.
 
 Their skins take a wide range of earth tones, and their beards reach great lengths. 

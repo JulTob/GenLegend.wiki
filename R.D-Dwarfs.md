@@ -16,6 +16,14 @@ Dwarf
 * Stonecunning. Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.
 * Languages. Common & Dwarvish.
 
+# Hill Dwarf
+- Ability Score Increase. Your Wisdom score increases by 1.
+- Dwarven Toughness. Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.
+
+# Mountain Dwarf
+- Ability Score Increase. Your Strength score increases by 2.
+- Dwarven Armor Training. You have proficiency with light and medium armor.
+
 
 # Duergar (Gray Dwarf)
 
@@ -78,18 +86,6 @@ Languages. Your character can speak, read, and write Common and one other langua
 
 
 
-
-# Hill Dwarf
-- Ability Score Increase. Your Wisdom score increases by 1.
-- Dwarven Toughness. Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.
-
-
-
-
-
-# Mountain Dwarf
-- Ability Score Increase. Your Strength score increases by 2.
-- Dwarven Armor Training. You have proficiency with light and medium armor.
 
 
 

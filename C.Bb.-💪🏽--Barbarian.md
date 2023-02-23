@@ -7,7 +7,7 @@
 src="https://cdn.britannica.com/64/182864-004-4C7205C2/Scene-The-Incredible-Hulk-Louis-Leterrier.jpg?s=1500x700&q=85"
 alt="Barbarian" 
 width= 500
-align="char">
+align="left">
 > **Doctor Bruce Banner, *alias* The Hulk**, a physics-based barbarian of the Path of the Berserker
 
 ***

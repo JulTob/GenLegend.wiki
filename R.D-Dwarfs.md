@@ -6,6 +6,7 @@
 Dwarf
 --
 * Ability Score Increase. Constitution=+2
+* __Age__. Dwarves mature at the same rate as humans, but they're considered young until they reach the age of 50, On average, they live about 350 years.
 * Size: Medium  
 * Speed. 25 feet. Your speed is not reduced by wearing heavy armor. 
 * Darkvision: 60 feet.

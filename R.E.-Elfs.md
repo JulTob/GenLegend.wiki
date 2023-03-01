@@ -25,6 +25,19 @@ __Alignment__. Elves love freedom, variety, and self-expression, so they lean st
 
 __Size__. Elves range from under 5 to over 6 feet tall and have slender builds. Your size is Medium.
 
+<img src="https://cards.scryfall.io/art_crop/front/4/b/4b81165e-f091-4211-8b47-5ea6868b0d4c.jpg?1562435427"
+width= 300 align="right">
+
+<img src="https://cards.scryfall.io/art_crop/front/c/f/cfcd60dc-9534-412d-af48-31fcd8ea0843.jpg?1674137294"
+width= 300 align="right">
+
+<img src="https://cards.scryfall.io/art_crop/front/5/e/5e9925c5-98d5-4eb9-8aaa-a96b63a5812d.jpg?1562787704"
+width= 300 align="right">
+
+<img src="https://cards.scryfall.io/art_crop/front/3/8/38807f17-1cf2-4736-ad10-df6c8b1a9f55.jpg?1631235210"
+width= 300 align="right">
+
+
 Speed. Your base walking speed is 30 feet.
 
 Darkvision. Accustomed to twilit forests and the oight sky, you have superior vision io dark aod dim cooditioos. Vou cao see io dim light withio 60 feet of you as if it

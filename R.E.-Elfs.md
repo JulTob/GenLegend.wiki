@@ -18,24 +18,30 @@ Your elf character has a variety of natural abilities, the result of thousands o
 __Ability Score Increase__. Your Dexterity score
 increases by 2.
 
-__Age__. Although elves reach physical maturity at about
-the same age as humans, the elven understanding of adulthood goes beyond physical growth to encompass worldly experience. Ao elf typically c1aims adulthood and an adult name around the age of 100 and can live to be 750 years old.
-
-__Alignment__. Elves love freedom, variety, and self-expression, so they lean strongly toward the gentler aspects of chaos. They value and protect others' freedom as well as their own, and they are more often good than 001. The drow are an exception; their exile into the Underdark has made them vicious and dangerous. Drow are more often evil than not.
-
-__Size__. Elves range from under 5 to over 6 feet tall and have slender builds. Your size is Medium.
-
 <img src="https://cards.scryfall.io/art_crop/front/4/b/4b81165e-f091-4211-8b47-5ea6868b0d4c.jpg?1562435427"
 width= 300 align="right">
 
+__Age__. Although elves reach physical maturity at about
+the same age as humans, the elven understanding of adulthood goes beyond physical growth to encompass worldly experience. Ao elf typically c1aims adulthood and an adult name around the age of 100 and can live to be 750 years old.
+
 <img src="https://cards.scryfall.io/art_crop/front/c/f/cfcd60dc-9534-412d-af48-31fcd8ea0843.jpg?1674137294"
-width= 300 align="right">
+width= 300 align="left">
+
+__Alignment__. Elves love freedom, variety, and self-expression, so they lean strongly toward the gentler aspects of chaos. They value and protect others' freedom as well as their own, and they are more often good than 001. The drow are an exception; their exile into the Underdark has made them vicious and dangerous. Drow are more often evil than not.
 
 <img src="https://cards.scryfall.io/art_crop/front/5/e/5e9925c5-98d5-4eb9-8aaa-a96b63a5812d.jpg?1562787704"
 width= 300 align="right">
 
+__Size__. Elves range from under 5 to over 6 feet tall and have slender builds. Your size is Medium.
+
+
+
+
+
+
+
 <img src="https://cards.scryfall.io/art_crop/front/3/8/38807f17-1cf2-4736-ad10-df6c8b1a9f55.jpg?1631235210"
-width= 300 align="right">
+width= 300 align="left">
 
 
 Speed. Your base walking speed is 30 feet.

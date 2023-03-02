@@ -47,4 +47,8 @@ Retaliation
 
 
 # Retaliation	$14$
+
+<img src="https://cards.scryfall.io/art_crop/front/b/6/b64e974a-3cf7-49f1-9d5a-c74f920f0169.jpg?1576384657"
+width= 300 align="left">
+
 Starting at 14th level, when you take damage from a creature that is within 5 feet of you, you can use your reaction to make a melee weapon attack against that creature.

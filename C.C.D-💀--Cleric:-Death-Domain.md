@@ -29,7 +29,7 @@ When you choose this domain at 1st level, you gain proficiency with martial weap
 At 1st level, you learn one necromancy cantrip of your choice from [any spell list](http://dnd5e.wikidot.com/spells). When you cast a necromancy cantrip that normally targets only one creature, the spell can instead target two creatures within range and within 5 feet of each other.
 
 <img src="https://cards.scryfall.io/art_crop/front/9/9/99e82d47-9bbb-4bf9-a935-2c0b27b64a84.jpg?1562931289"
-width= 300 align="right"> 
+width= 300 align="LEFT"> 
 
 # Channel Divinity: Touch of Death $2$
 
@@ -42,7 +42,7 @@ Starting at 6th level, your ability to channel negative energy becomes more pote
 <img src="https://cards.scryfall.io/art_crop/front/4/c/4c539843-4e3f-47a7-92e1-412eaaa2d9c5.jpg?1646666263"
 width= 300 align="right"> 
 
-# Divine Strike $8$ $144
+# Divine Strike $8$ $14$
 
 At 8th level, you gain the ability to infuse your weapon strikes with necrotic energy. Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an aditional 1d8 necrotic damage to the target. When you reach 14th level, the extra damage increases to 2d8.
 

@@ -1,4 +1,4 @@
-# Barbarian: Path of the Totem Warrior
+# Barbarian: Path of the Totem Warrior  $3$
 
 <img src="https://cards.scryfall.io/art_crop/front/2/f/2f4122e5-4c40-4598-b666-aeebf22d57b6.jpg?1573512219"
 width= 300 align="right">
@@ -7,18 +7,29 @@ The Path of the Totem Warrior is a spiritual journey, as the barbarian accepts a
 
 Most barbarian tribes consider a totem animal to be kin to a particular clan. In such cases, it is unusual for an individual to have more than one totem animal spirit, though exceptions exist.
 
-Source: Player's Handbook
 
-# Spirit Seeker
+
+
+# Spirit Seeker   $3$
+
+<img src="https://cards.scryfall.io/art_crop/front/c/3/c334e6f3-1378-4429-b4f1-fa8ed7ab7123.jpg?1562563501"
+width= 300 align="left">
 
 Yours is a path that seeks attunement with the natural world, giving you a kinship with beasts. At 3rd level when you adopt this path, you gain the ability to cast the [Beast Sense](http://dnd5e.wikidot.com/spell:beast-sense) and [Speak with Animals](http://dnd5e.wikidot.com/spell:speak-with-animals) spells, but only as rituals.
 
 
+
+
+
 # Totem Spirit
+
+<img src="https://cards.scryfall.io/art_crop/front/7/3/73f079db-1ace-4bb2-9f64-7b29039f1627.jpg?1656559123"
+width= 300 align="right">
 
 At 3rd level, when you adopt this path, you choose a totem spirit and gain its feature. You must make or acquire a physical totem object – an amulet or similar adornment – that incorporates fur or feathers, claws, teeth, or bones of the totem animal. At your option, you also gain minor physical attributes that are reminiscent of your totem spirit. For example, if you have a bear totem spirit, you might be unusually hairy and thick-skinned, or if your totem is the eagle, your eyes turn bright yellow.
 
 Your totem animal might be an animal related to those listed here but more appropriate to your homeland. For example, you could choose a hawk or vulture in place of an eagle.
+
 
 ### Bear. 
 While raging, you have resistance to all damage except psychic damage. The spirit of the bear makes you tough enough to stand up to any punishment.
@@ -35,7 +46,15 @@ While raging, you can add 10 feet to your long jump distance and 3 feet to your 
 ### Wolf. 
 While you're raging, your friends have advantage on melee attack rolls against any creature within 5 feet of you that is hostile to you. The spirit of the wolf makes you a leader of hunters.
 
-# Aspect of the Beast
+
+
+
+
+
+# Aspect of the Beast  $6$
+
+<img src="https://cards.scryfall.io/art_crop/front/8/0/8048bab7-8fd1-446c-80e9-cc2ffb154295.jpg?1608910914"
+width= 300 align="right">
 
 At 6th level, you gain a magical benefit based on the totem animal of your choice. You can choose the same animal you selected at 3rd level or a different one.
 
@@ -54,11 +73,29 @@ You gain proficiency in two skills from the following list: Athletics, Acrobatic
 ### Wolf. 
 You gain the hunting sensibilities of a wolf. You can track other creatures while traveling at a fast pace, and you can move stealthily while traveling at a normal pace.
 
-# Spirit Walker
+
+
+
+
+
+# Spirit Walker   $10$
+
+<img src="https://cards.scryfall.io/art_crop/front/c/1/c11f5d27-37f3-430a-833c-84e249b5e744.jpg?1673147782"
+width= 300 align="left">
 
 At 10th level, you can cast the [Commune with Nature](http://dnd5e.wikidot.com/spell:commune-with-nature) spell, but only as a ritual. When you do so, a spiritual version of one of the animals you chose for Totem Spirit or Aspect of the Beast appears to you to convey the information you seek.
 
-# Totemic Attunement
+
+
+
+
+
+
+
+# Totemic Attunement   $14$
+
+<img src="https://cards.scryfall.io/art_crop/front/a/8/a873164f-d8eb-460e-a8cc-8b2a663dcf3a.jpg?1562828567"
+width= 300 align="right">
 
 At 14th level, you gain a magical benefit based on a totem animal of your choice. You can choose the same animal you selected previously or a different one.
 

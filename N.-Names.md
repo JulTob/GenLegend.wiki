@@ -902,5 +902,5 @@ Python Cobra Snape Serpentes Ophidia Viper Acanzofis Acanthophis Akalinus Achali
 [2](https://www.fantasynamegenerators.com/ghoul-names.php)
 [3](https://www.seventhsanctum.com/generate.php?Genname=kaijuname)
 ```Ada
-Zombie Skelleton Wolf Direwolf Dragon Drake Vampire Koron Kod Vik Ghoul Grifo Hipogrifo Hipopotamo Lebiatan Basilisk Diablo 
+Zombie Skeleton Wolf Direwolf Dragon Drake Vampire Koron Kod Vik Ghoul Grifo Hipogrifo Hipopotamo Lebiatan Basilisk Diablo Kopon Zog Basilisk 
 ```

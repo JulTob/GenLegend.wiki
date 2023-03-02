@@ -72,9 +72,16 @@ If these Larvae don't infect a host they grow into monstrous size worms that see
 
 
 
+<img src="https://cards.scryfall.io/art_crop/front/a/6/a6cb10f5-ee9f-49e6-826a-a2a2395daa92.jpg?1674141401"
+width= 300 align="left">
+
 I keep going back to the thought that these creatures should be pirates. They can use telekinetics to move a ship against wind. They can keep an Elder Brain in the ship and hunt in many different ports, keeping away hunters and adventurers (Gith) to their location. They can keep greater and older Eldest Brains on an Island that would make a great lair. And they are very sea-creature looking. And in every victory against a ship, they can convert the troops gaining a navy of great soldiers. Consider them as horrific pirates that fight and fly before you can answer to their attack. And grown larvae become great monsters that resemble krakens of horror. 
  
 
+<img src="https://cards.scryfall.io/art_crop/front/a/6/a652ac92-4e61-45ec-866e-baafefd355e5.jpg?1636287936"
+width= 300 align="right">
 
+The other very interesting story hook for mind flayers is the _Secret Invasion_. A tale of cosmic horror of the kind of Lovecraft himself. A hive, weak but gaining power, slowly rising from the sewers by cleansing the city. Taking first the sick and forgotten in the streets. The homeless and the urchin. They give them shelter and food, but absorb them into their embrace. Mercy in a way. Purpose. Safety. A better life than what the streets offer. And then, slowly rising from the Underdark. Capturing key influential people. Making them only partially Illithid (a process that uses young larvae that only transforms the brain), being part of the hive but looking humanoid. Except for some weird quirks and talking to themselves way too often.
 
-
+<img src="https://cards.scryfall.io/art_crop/front/a/5/a5d57db6-0aa5-4e28-b156-e97b74af2cee.jpg?1674140721"
+width= 300 align="right">

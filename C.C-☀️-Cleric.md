@@ -227,7 +227,7 @@ A turned creature must spend its turns trying to move as far away from you as it
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/6/2/62f69602-b5fd-46d6-8dae-d77df35e378c.jpg?1592515963"
+<img src="https://cards.scryfall.io/art_crop/front/9/5/953db280-6999-4b91-bc40-c6e7f7dd13ef.jpg?1604200022"
 width= 300 align="right"> 
 
 # Harness Divine Power _(Optional)_ $2$ $6$ $18$

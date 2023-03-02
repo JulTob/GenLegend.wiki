@@ -7,7 +7,7 @@
 src="https://cdn.britannica.com/64/182864-004-4C7205C2/Scene-The-Incredible-Hulk-Louis-Leterrier.jpg?s=1500x700&q=85"
 alt="Barbarian" 
 width= 500
-align="left">
+align="char">
 > **Doctor Bruce Banner, *alias* The Hulk**, a physics-based barbarian of the Path of the Berserker
 
 ***
@@ -27,12 +27,22 @@ align="right">
 
 > For some, their rage springs from a communion with fierce animal spirits. Others draw from a roiling reservoir of anger at a world full of pain. For every barbarian, rage is a power that fuels not just a battle frenzy but also uncanny reflexes, resilience, and feats of strength.
 
+> People of towns and cities take pride in how their civilized ways set them apart from animaIs, as if denying one's own nature was a mark of superiority. To a barbarian, though, civilization is no virtue, but a sign of weakness. The strong embrace their animal nature- keen instincts, primaI physicality, and ferocious rage. Barbarians are uncomfortable when hedged in by walls and crowds. They thrive in the wilds of their homelands: the tundra, jungle, or grasslands where their tribes
+live and hunt.
+
+
+When creating a barbarian character, think about where your character comes from and his or her place in the world. Talk with your DM about an appropriate origin for your barbarian. Did you come from a distant land, making you a stranger in the area of the campaign?
+Or is the campaign set in a rough-and-tumble frontier where barbarians are common? What led you to take up the adventuring life? Were you lured to settled lands by the promise of riches? Did you join forces with soldiers of those lands to face a shared threat? Did monsters or an invading horde drive you out of your homeland, making you a rootless refugee? Perhaps you were a prisoner of war, brought in chains to "civilized" lands and only now able to win your freedom. Or you might have been cast out from your people because of a crime you committed, a taboo you violated, or a coup that removed you from a position of authority.
+
 <p><em>You must have a Strength score of 13 or higher in order to multiclass in or out of this class.</em></p>
 
 
 The Barbarian
 --
 
+
+> ### QUICK BUILD
+> You can make a barbarian quickly by following these suggestions. First, put your highest ability score in Strength, followed by Constitution. Second, choose the outlander background.
 
 Level | Proficiency Bonus | Features | Rages | Rage Damage
 --- | -- | -- | -- | --
@@ -61,30 +71,32 @@ Level | Proficiency Bonus | Features | Rages | Rage Damage
 <img src="https://cards.scryfall.io/art_crop/front/f/6/f670c380-6faa-42ec-ab41-6be8137169b2.jpg?1631048279"
 width= 300 align="right">
 
-## Class Features
+# Class Features
 
 As a barbarian, you gain the following class features.
 
 ### Hit Points
 
-Hit Dice: 1d12 per barbarian level
-Hit Points at 1st Level: 12 + your Constitution modifier
-Hit Points at Higher Levels: 1d12 (or 7) + your Constitution modifier per barbarian level after 1st
+__Hit Dice:__ 1d12 per barbarian level   
+___Hit Points at 1st Level:___ 12 + your Constitution modifier   
+___Hit Points at Higher Levels:___ 1d12 (or 7) + your Constitution modifier per barbarian level after 1st   
 
 ### Proficiencies
 
-Armor: Light armor, medium armor, shields    
-Weapons: Simple weapons, martial weapons    
-Tools: None   
-Saving Throws: Strength, Constitution    
-Skills: Choose two from Animal Handling, Athletics, Intimidation, Nature, Perception, and Survival
-Equipment     
+__Armor__: Light armor, medium armor, shields    
+__Weapons__: Simple weapons, martial weapons    
+__Tools__: None   
+__Saving Throws__: Strength, Constitution    
+__Skills__: Choose two from Animal Handling, Athletics, Intimidation, Nature, Perception, and Survival
+
+# Equipment     
 
 You start with the following equipment, in addition to the equipment granted by your background:
 
-    (a) a greataxe or (b) any martial melee weapon
-    (a) two handaxes or (b) any simple weapon
-    An explorer's pack and four javelins
+   - (a) a greataxe or (b) any martial melee weapon
+   - (a) two handaxes or (b) any simple weapon
+   - An explorer's pack 
+   - Four javelins
 
 <img 
 src="https://media1.giphy.com/media/W7GVQmetyK7jkRfbOd/giphy.gif?cid=790b76111f56a3e22178fb688ca4190740f4145b19a6846a&rid=giphy.gif&ct=g"
@@ -92,7 +104,7 @@ alt="Barbarian"
 width= 300
 align="right">
 
-# Rage
+# Rage 	$1$
 
 In battle, you fight with primal ferocity. On your turn, you can enter a rage as a bonus action.
 
@@ -108,19 +120,18 @@ Your rage lasts for 1 minute. It ends early if you are knocked unconscious or if
 
 Once you have raged the number of times shown for your barbarian level in the Rages column of the Barbarian table, you must finish a long rest before you can rage again.
 
-### Unarmored Defense
+# Unarmored Defense 	 $1$ 
 
 While you are not wearing any armor, your armor class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield and still gain this benefit.
 
-### Danger Sense
+# Danger Sense 	 $2$
 
 At 2nd level, you gain an uncanny sense of when things nearby aren't as they should be, giving you an edge when you dodge away from danger. You have advantage on Dexterity saving throws against effects that you can see, such as traps and spells. To gain this benefit, you can't be blinded, deafened, or incapacitated.
 
-### Reckless Attack
-
+# Reckless Attack 	$2$
 Starting at 2nd level, you can throw aside all concern for defense to attack with fierce desperation. When you make your first attack on your turn, you can decide to attack recklessly. Doing so gives you advantage on melee weapon attack rolls using Strength during this turn, but attack rolls against you have advantage until your next turn.
 
-### Primal Path
+# Primal Path 	$3$ 	$6$ 	$10$	 $14$
 
 At 3rd level, you choose a path that shapes the nature of your rage. Your choice grants you features at 3rd level and again at 6th, 10th, and 14th levels.
 
@@ -133,53 +144,53 @@ At 3rd level, you choose a path that shapes the nature of your rage. Your choice
 [Wild Magic](http://dnd5e.wikidot.com/barbarian:wild-magic) 	Tasha's Cauldron of Everything          
 [Zealot](http://dnd5e.wikidot.com/barbarian:zealot) 	Xanathar's Guide to Everything         
 
-### Primal Knowledge (Optional)
+# Primal Knowledge $(Optional)$ 	$3$	$10$
 
 When you reach 3rd level and again at 10th level, you gain proficiency in one skill of your choice from the list of skills available to barbarians at 1st level.
 
-### Ability Score Improvement
+# Ability Score Improvement	$4$	$8$	$12$	$16$	$19$
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 
-### Extra Attack
+# Extra Attack 	$5$
 
 Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
-### Fast Movement
+# Fast Movement 	$5$
 
 Starting at 5th level, your speed increases by 10 feet while you aren't wearing heavy armor.
 
-### Feral Instinct
+# Feral Instinct 	$7$ 
 
 By 7th level, your instincts are so honed that you have advantage on initiative rolls.
 
 Additionally, if you are surprised at the beginning of combat and aren't incapacitated, you can act normally on your first turn, but only if you enter your rage before doing anything else on that turn.
 
-### Instinctive Pounce (Optional)
+# Instinctive Pounce _(Optional)_ 	$7$
 
 At 7th level, as part of the bonus action you take to enter your rage, you can move up to half your speed.
 
-### Brutal Critical
+# Brutal Critical 	$9$ $13$ $17$
 
 Beginning at 9th level, you can roll one additional weapon damage die when determining the extra damage for a critical hit with a melee attack.
 
 This increases to two additional dice at 13th level and three additional dice at 17th level.
 
-### Relentless Rage
+# Relentless Rage	$11$
 
 Starting at 11th level, your rage can keep you fighting despite grievous wounds. If you drop to 0 hit points while you're raging and don't die outright, you can make a DC 10 Constitution saving throw. If you succeed, you drop to 1 hit point instead.
 
 Each time you use this feature after the first, the DC increases by 5. When you finish a short or long rest, the DC resets to 10.
 
-### Persistent Rage
+# Persistent Rage	$15$
 
 Beginning at 15th level, your rage is so fierce that it ends early only if you fall unconscious or if you choose to end it.
 
-### Indomitable Might
+# Indomitable Might	$18$
 
 Beginning at 18th level, if your total for a Strength check is less than your Strength score, you can use that score in place of the total.
 
-### Primal Champion
+# Primal Champion	$20$
 
 At 20th level, you embody the power of the wilds. Your Strength and Constitution scores increase by 4. Your maximum for those scores is now 24.
 

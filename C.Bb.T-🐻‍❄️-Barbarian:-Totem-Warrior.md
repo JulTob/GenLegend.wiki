@@ -21,7 +21,7 @@ Yours is a path that seeks attunement with the natural world, giving you a kinsh
 
 
 
-# Totem Spirit
+# Totem Spirit  $3$
 
 <img src="https://cards.scryfall.io/art_crop/front/7/3/73f079db-1ace-4bb2-9f64-7b29039f1627.jpg?1656559123"
 width= 300 align="right">

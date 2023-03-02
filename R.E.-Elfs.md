@@ -75,7 +75,8 @@ eyes are golden, silver, or black. Moon elves (also called silver elves or gray 
 Ability Score Increase. Your lotelligeoce score iocreases by I.
 ElfWeapon Training. Vou have proficiency with lhe longsword, shortsword, shortbow, and longbow Cantrip. Vou know one Canlrip of your choice from lhe wizard spelllisl. Inlelligence is your spellcasling abilily for il. ',."
 Extra Language. Vou can speak, read, and wrile one exlra language of your choice.
-WOOD ELF
+
+# WOOD ELF
 As a wood elf, you have keen senses and inluilion, and your fleel feel carry you quickly and sleallhily lhrough your nalive foresls. This calegory includes lhe wild elves (grugach) of Greyhawk and lhe Kagonesli of Dragonlance, as well as lhe races called wood elves in Greyhawk and lhe Forgolten Realms. [n Faenln, wood elves (also called wild elves. green elves, or foresl elves) are reclusive and dislrusling of non-elves.
 Wood elves' skin lends lo be copperish in hue, somelimes wilh lraces of green. Their hair lends loward browns and blacks, bul il is occasionally blond or copper-colored. Their eyes are green, brown, or hazel.
 Ability Score Increase. Your Wisdom score increases by 1.
@@ -84,7 +85,7 @@ F1eet ofFoot. Your base walking speed increases lo 35 feel.
 Mask ofthe Wild. Vou can altempllo hide even when you are only lighlly obscured by foliage, heavy rain, falling snow, misl, and olher nalural phenomena.
 
 
-DARK ELF (DROW)
+# DARK ELF (DROW)
 Descended from an earlier subrace of dark-skinned
 elves; lhedrow were banished from lhe surface world for following lhe goddess Lollh down lhe palh lo
 evil and corruplion. Now lhey have builllheir own civilizalion in lhe deplhs of lhe Underdark, palterned afler lhe Way of Lollh. Also called dark elves. lhe drow have black skin lhal resemb[es polished obsidian and slark while ar pale yellow hair. They commonly have very pale eyes (so pale as lObe mislaken for while) in shades of lilac, silver, pink, red, and blue. They lend lo be smaller and lhinner lhan mosl elves.
@@ -93,5 +94,24 @@ if you can play a drow characler.
 Ability Score Increase. Your Charisma score increases by 1.
 Superior Darkvision. Your darkvision has a radius of 120 feel.
 SunJight Sensitivity. Vou have disadvanlage on altack rolls and on Wisdom (Perceplion) checks lhal rely on sighl when you, lhe largel of your altack, ar whalever you are trying to perceive is in direcl sunlighl.
-Drow Magic. Vou know lhe dancing Jights canlrip. When you reach 3rd levei, you can casllhe faerie tire spell once per day. When you reach 51h levei, you can also casl lhe darkness spell once per day. Charisma is your spellcasling abilily for lhese spells.
-Drow Weapon Training. Vou have proficiency with rapiers, shorlswords, and hand crossbows.
+Drow Magic. Vou know lhe dancing Jights cantrip. When you reach 3rd level, you can casllhe faerie tire spell once per day. When you reach 51h level, you can also casl lhe darkness spell once per day. Charisma is your spellcasting ability for lhese spells.
+Drow Weapon Training. You have proficiency with rapiers, shorlswords, and hand crossbows.
+
+# HALF-ELF
+
+HALF- ELF TRAITS
+Vour half-elf character has some qualities in common with elves and some that are unique to half-elves.
+AbiJity Score Increase. Vour Charisma score increases by 2, and two other ability scores of your choice increase by I.
+Age. Half-elves mature at the same rate humans do and reach adulthood around the age of 20. They live much longer than humans, however, often exceeding 180 years.
+AJignment. Half-elves share the chaotic bent of their elven heritage. They value both personal freedom and crealive expression, demonstrating neither love
+of Jeaders nor desire for followers. They chafe at rules, resenl others' demands, and sometimes prove unreliable, or at least unpredictable.
+Size. HaIf-eIves are about the same size as humans, ranging from 5 to 6 feet taIl. Vour size is Medium.
+Speed. Vour base walking speed is 30 feel.
+Darkvision. Thanks to your elfblood, you have superior vision in dark and dim conditions. Vou can
+see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim lighl. Vou can't discern color in darkness, only shades of gray.
+Fey Ancestry. Vou have advantage on saving throws against being charmed, and magic can't put you to sleep.
+Skill VersatiJity. Vou gain proficiency in two skilIs ofyour choice.
+Languages. Voucan speak, read, and write Common, EIvish, and one extra language of your choice,
+
+
+

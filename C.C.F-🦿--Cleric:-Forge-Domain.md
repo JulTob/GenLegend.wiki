@@ -17,19 +17,24 @@ Cleric Level | Spells
 
 
 <img src="https://cards.scryfall.io/art_crop/front/f/3/f3a5a044-d474-43f4-95a9-e67808908e6c.jpg?1675644369"
-width= 300 align="right">
+width= 300 align="left">
 
-# Bonus Proficiencies
+# Bonus Proficiencies $1$
 
 When you choose this domain at 1st level, you gain proficiency with heavy armor and smith's tools.
 
-# Blessing of the Forge
+# Blessing of the Forge $1$
 
 At 1st level, you gain the ability to imbue magic into a weapon or armor. At the end of a long rest, you can touch one nonmagical object that is a suit of armor or a simple or martial weapon. Until the end of your next long rest or until you die, the object becomes a magic item, granting a +1 bonus to AC if it’s armor or a +1 bonus to attack and damage rolls if it’s a weapon.
 
 Once you use this feature, you can’t use it again until you finish a long rest.
 
-# Channel Divinity: Artisan's Blessing
+
+
+<img src="https://cards.scryfall.io/art_crop/front/2/0/201f06ef-c180-4ce3-afaf-bec3b14c0222.jpg?1674134981"
+width= 300 align="right">
+
+# Channel Divinity: Artisan's Blessing $2$
 
 Starting at 2nd level, you can use your Channel Divinity to create simple items.
 
@@ -39,7 +44,11 @@ The thing you create can be something that is worth no more than 100 gp. As part
 
 The ritual can create a duplicate of a nonmagical item that contains metal, such as a key, if you possess the original during the ritual.
 
-# Soul of the Forge
+
+<img src="https://cards.scryfall.io/art_crop/front/e/7/e7429a5b-5579-4c4e-89ff-ee7f43db37e4.jpg?1674135100"
+width= 300 align="left">
+
+# Soul of the Forge $6$
 
 Starting at 6th level, your mastery of the forge grants you special abilities:
 
@@ -47,11 +56,15 @@ Starting at 6th level, your mastery of the forge grants you special abilities:
 
   *  While wearing heavy armor, you gain a +1 bonus to AC.
 
-# Divine Strike
+# Divine Strike $8$ $14$
 
 At 8th level, you gain the ability to infuse your weapon strikes with the fiery power of the forge. Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an extra 1d8 fire damage to the target. When you reach 14th level, the extra damage increases to 2d8.
 
-# Saint of Forge and Fire
+<img src="https://cards.scryfall.io/art_crop/front/b/4/b4c4f694-618a-43ed-8781-2a51a234ba8e.jpg?1592765335"
+width= 300 align="right">
+
+
+# Saint of Forge and Fire $17$
 
 At 17th level, your blessed affinity with fire and metal becomes more powerful:
 

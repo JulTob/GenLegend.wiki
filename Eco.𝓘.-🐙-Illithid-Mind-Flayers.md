@@ -2,4 +2,4 @@
 
 ... are extremely interesting species.
 
-Classified in $MTG$ as $Horrors$ and their own species in $D&D$ 
+Classified in $MTG$ as $Horrors$ and their own species in $D﹠D$ 

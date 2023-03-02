@@ -125,6 +125,9 @@ The [Bard](https://roll20.net/compendium/dnd5e/Classes%20by%20Guild#h-Bard) tabl
 
 For example, if you know the 1st-level spell [Cure Wounds](https://roll20.net/compendium/dnd5e/Cure%20Wounds#h-Cure%20Wounds) and have a 1st-level and a 2nd-level spell slot available, you can cast [Cure Wounds](https://roll20.net/compendium/dnd5e/Cure%20Wounds#h-Cure%20Wounds) using either slot.
 
+<img src="https://cards.scryfall.io/art_crop/front/0/e/0e7466e5-9443-4b38-a7e9-e0d615a35667.jpg?1576381686"
+width= 300 align="right">
+
 ## [Spells](https://roll20.net/compendium/dnd5e/Spells#h-Spells) Known of 1st [Level](https://roll20.net/compendium/dnd5e/Step-by-Step%20Characters#h-Level) and Higher
 
 You know four 1st-level [Spells](https://roll20.net/compendium/dnd5e/Spells#h-Spells) of your choice from the bard spell list.
@@ -251,11 +254,21 @@ width= 300 align="right">
 
 
 
+
+<img src="https://cards.scryfall.io/art_crop/front/5/a/5a43acea-4768-4411-9653-a711770011d2.jpg?1673917821"
+width= 300 align="left">
+
 # Font of [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) $5$
 [Beginning](https://roll20.net/compendium/dnd5e/Adventure%20Structure#h-Beginning) when you reach [5th Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-5th%20Level), you regain all of your expended uses of Bardic [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) when you finish a short or [Long Rest](https://roll20.net/compendium/dnd5e/Resting#h-Long%20Rest).
 
 
 
+
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/1/0/10a4801c-fa69-47a0-bdfa-f5f110fd0976.jpg?1562826859"
+width= 300 align="right">
 
 # [Countercharm](https://roll20.net/compendium/dnd5e/Countercharm#h-Countercharm) $6$
 At [6th Level](https://roll20.net/compendium/dnd5e/Illrigger%20Spell%20List#h-6th%20Level), you gain the ability to use musical notes or words of power to disrupt mind-influencing [Effects](https://roll20.net/compendium/dnd5e/Designing%20Simple%20Traps#h-Effects). As an [Action](https://roll20.net/compendium/dnd5e/Dybbuk#h-Action), you can start a [Performance](https://roll20.net/compendium/dnd5e/Performance#h-Performance) that lasts until the end of your next turn. During that time, you and any friendly [Creatures](https://roll20.net/compendium/dnd5e/Creatures#h-Creatures) within 30 feet of you have advantage on [Saving Throws](https://roll20.net/compendium/dnd5e/Saving%20Throws#h-Saving%20Throws) against being [Frightened](https://roll20.net/compendium/dnd5e/Conditions#h-Frightened) or [Charmed](https://roll20.net/compendium/dnd5e/Conditions#h-Charmed). A creature must be able to hear you to gain this benefit. The [Performance](https://roll20.net/compendium/dnd5e/Performance#h-Performance) ends early if you are [Incapacitated](https://roll20.net/compendium/dnd5e/Conditions#h-Incapacitated) or silenced or if you voluntarily end it (no [Action](https://roll20.net/compendium/dnd5e/Dybbuk#h-Action) required).
@@ -268,6 +281,9 @@ At [6th Level](https://roll20.net/compendium/dnd5e/Illrigger%20Spell%20List#h-6t
 
 
 
+<img src="https://cards.scryfall.io/art_crop/front/a/7/a7f10198-1eef-4577-b375-b900b15060e1.jpg?1562823794"
+width= 300 align="left">
+
 # [Magical](https://roll20.net/compendium/dnd5e/The%20Pickling%20Guild#h-Magical) [Secrets](https://roll20.net/compendium/dnd5e/Cleric#h-Secrets) $10$ $14$ $18$
 By 10th level, you have plundered [Magical](https://roll20.net/compendium/dnd5e/The%20Pickling%20Guild#h-Magical) knowledge from a wide spectrum of disciplines. Choose two [Spells](https://roll20.net/compendium/dnd5e/Spells#h-Spells) from any class, including this one. A spell you choose must be of a level you can cast, as shown on the [Bard](https://roll20.net/compendium/dnd5e/Classes%20by%20Guild#h-Bard) table, or a cantrip.
 
@@ -275,6 +291,11 @@ The chosen [Spells](https://roll20.net/compendium/dnd5e/Spells#h-Spells) count a
 
 You learn two additional [Spells](https://roll20.net/compendium/dnd5e/Spells#h-Spells) from any class at 14th level and again at 18th level.
 
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/6/f/6fdacb38-8f75-4d4f-bcb1-d2641f4d817f.jpg?1562488413"
+width= 300 align="right">
 
 # Superior [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) $20$
 At 20th level, when you roll [Initiative](https://roll20.net/compendium/dnd5e/Designing%20Complex%20Traps#h-Initiative) and have no uses of Bardic [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) left, you regain one use.

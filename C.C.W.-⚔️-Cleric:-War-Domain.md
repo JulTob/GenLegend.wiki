@@ -73,7 +73,7 @@ At 8th level, you gain the ability to infuse your weapon strikes with divine ene
 
 
 <img src="https://cards.scryfall.io/art_crop/front/3/3/334bc010-5b60-4075-be12-0b36f41f32c6.jpg?1674136308"
-width= 300 align="right">
+width= 300 align="left">
 # Avatar of Battle  $17$
 
 At 17th level, you gain resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks.

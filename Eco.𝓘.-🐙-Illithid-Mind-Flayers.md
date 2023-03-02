@@ -85,3 +85,8 @@ The other very interesting story hook for mind flayers is the _Secret Invasion_.
 
 <img src="https://cards.scryfall.io/art_crop/front/a/5/a5d57db6-0aa5-4e28-b156-e97b74af2cee.jpg?1674140721"
 width= 300 align="left">
+
+
+
+<img src="https://i.pinimg.com/564x/72/b2/ea/72b2ea602dc7048a5e6b91539f3ef6aa.jpg"
+width= 600 align="left">

@@ -1,7 +1,8 @@
 
 # Classes
 
-
+Class is the primary definition of what your character can do, It's more than a profession; it's your character's calling. Class shapes the way you think about the
+world and interact with it and your relationship with other people and powers in the multiverse. 
 
 Class | Description | Hit Die | Primary Ability | Saving ThrowProficiencies | Armor and WeaponProficiencies
 -- | -- | -- | -- | -- | --

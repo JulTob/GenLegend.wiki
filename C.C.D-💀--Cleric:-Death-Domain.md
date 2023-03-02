@@ -1,5 +1,5 @@
 <img src="https://cards.scryfall.io/art_crop/front/d/f/df70f155-2336-421c-8a9d-69772d2b51a8.jpg?1559959340"
-width= 300 align="right">
+width= 400 align="right">
 
 # Cleric: Death Domain
 

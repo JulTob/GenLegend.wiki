@@ -83,7 +83,7 @@ Starting at 6th level, you can draw on the mystical power of night to rise into 
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/d/c/dcd27fa3-f6b6-4137-9b6c-4cba7187664c.jpg?1673483738"
+<img src="https://cards.scryfall.io/art_crop/front/0/f/0f6e668d-2502-4e82-b4c2-ef34c9afa27e.jpg?1636207815"
 width= 300 align="right">
 
 # Divine Strike $8$ $14$

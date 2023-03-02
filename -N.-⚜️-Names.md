@@ -149,15 +149,15 @@ The Wind -
 - Nightmare
 - Nomad
 - Of Justice
-- Of The North
-- Of The South
 - Of The East
-- Of The West
-- Of The Sea
-- Of The Mountain
 - Of The Forest
-- Of The Sands
 - Of The Hills
+- Of The North
+- Of The Mountain
+- Of The Sands
+- Of The Sea
+- Of The South
+- Of The West
 - Oni
 - Outlaw
 - Pathologist

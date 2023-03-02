@@ -23,16 +23,16 @@ alt="Barbarian"
 width= 300
 align="left">
 
-# Frenzy
+# Frenzy  	$3$
 
 
 Starting when you choose this path at 3rd level, you can go into a frenzy when you rage. If you do so, for the duration of your rage you can make a single melee weapon attack as a bonus action on each of your turns after this one. When your rage ends, you suffer one level of exhaustion.
 
-# Mindless Rage
+# Mindless Rage	$6$
 
 Beginning at 6th level, you can't be charmed or frightened while raging. If you are charmed or frightened when you enter your rage, the effect is suspended for the duration of the rage.
 
-# Intimidating Presence
+# Intimidating Presence 	$10$
 
 <img 
 src="https://media1.giphy.com/media/pNx09ajeVCJ3O/giphy.gif?cid=790b76114b020e34e1c921e2c36fa79dc61af356e0cecffd&rid=giphy.gif&ct=g"
@@ -45,4 +45,6 @@ Beginning at 10th level, you can use your action to frighten someone with your m
 If the creature succeeds on its saving throw, you can't use this feature on that creature again for 24 hours.
 Retaliation
 
+
+# Retaliation	$14$
 Starting at 14th level, when you take damage from a creature that is within 5 feet of you, you can use your reaction to make a melee weapon attack against that creature.

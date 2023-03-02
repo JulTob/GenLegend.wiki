@@ -39,7 +39,7 @@ Starting at 2nd level, you can use Channel Divinity to destroy another creature'
 
 Starting at 6th level, your ability to channel negative energy becomes more potent. Necrotic damage dealt by your cleric spells and Channel Divinity options ignores resistance to necrotic damage.
 
-<img src="https://cards.scryfall.io/art_crop/front/9/9/99e82d47-9bbb-4bf9-a935-2c0b27b64a84.jpg?1562931289"
+<img src="https://cards.scryfall.io/art_crop/front/4/c/4c539843-4e3f-47a7-92e1-412eaaa2d9c5.jpg?1646666263"
 width= 300 align="right"> 
 
 # Divine Strike $8$ $144
@@ -48,7 +48,7 @@ At 8th level, you gain the ability to infuse your weapon strikes with necrotic e
 
 
 <img src="https://cards.scryfall.io/art_crop/front/7/f/7f3a6148-d005-49c1-a7fc-867c4e8251cd.jpg?1631048063"
-width= 300 align="right"> 
+width= 300 align="LEFT"> 
 
 # Improved Reaper  $17$
 

@@ -32,7 +32,7 @@ live and hunt.
 
 
 <img src="https://cards.scryfall.io/art_crop/front/8/b/8baf28ee-22d3-4bfe-84ee-ec3d2ad34179.jpg?1656629687"
-width= 300 align="right">
+width= 300 align="left">
 
 When creating a barbarian character, think about where your character comes from and his or her place in the world. Talk with your DM about an appropriate origin for your barbarian. Did you come from a distant land, making you a stranger in the area of the campaign?
 Or is the campaign set in a rough-and-tumble frontier where barbarians are common? What led you to take up the adventuring life? Were you lured to settled lands by the promise of riches? Did you join forces with soldiers of those lands to face a shared threat? Did monsters or an invading horde drive you out of your homeland, making you a rootless refugee? Perhaps you were a prisoner of war, brought in chains to "civilized" lands and only now able to win your freedom. Or you might have been cast out from your people because of a crime you committed, a taboo you violated, or a coup that removed you from a position of authority.
@@ -78,6 +78,9 @@ width= 300 align="right">
 
 As a barbarian, you gain the following class features.
 
+
+
+
 ### Hit Points
 
 __Hit Dice:__ 1d12 per barbarian level   
@@ -85,6 +88,9 @@ ___Hit Points at 1st Level:___ 12 + your Constitution modifier
 ___Hit Points at Higher Levels:___ 1d12 (or 7) + your Constitution modifier per barbarian level after 1st   
 
 ### Proficiencies
+
+<img src="https://cards.scryfall.io/art_crop/front/c/1/c1c42d56-5b0e-4624-8831-77280f8d56cf.jpg?1674421262"
+width= 300 align="left">
 
 __Armor__: Light armor, medium armor, shields    
 __Weapons__: Simple weapons, martial weapons    
@@ -113,6 +119,8 @@ In battle, you fight with primal ferocity. On your turn, you can enter a rage as
 
 While raging, you gain the following benefits if you aren't wearing heavy armor:
 
+
+
 - You have advantage on Strength checks and Strength saving throws.
 - When you make a melee weapon attack using Strength, you gain a bonus to the damage roll that increases as you gain levels as a barbarian, as shown in the Rage Damage column of the Barbarian table.
 - You have resistance to bludgeoning, piercing, and slashing damage.
@@ -123,16 +131,37 @@ Your rage lasts for 1 minute. It ends early if you are knocked unconscious or if
 
 Once you have raged the number of times shown for your barbarian level in the Rages column of the Barbarian table, you must finish a long rest before you can rage again.
 
+
+
+<img src="https://cards.scryfall.io/art_crop/front/6/8/683ca7f0-e9df-459b-a8e3-cf80b39c732d.jpg?1632335388"
+width= 300 align="left">
+
 # Unarmored Defense 	 $1$ 
 
 While you are not wearing any armor, your armor class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield and still gain this benefit.
+
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/4/6/46e0c229-aa31-4c79-bafe-28a8d8e64c61.jpg?1627706830"
+width= 300 align="right">
 
 # Danger Sense 	 $2$
 
 At 2nd level, you gain an uncanny sense of when things nearby aren't as they should be, giving you an edge when you dodge away from danger. You have advantage on Dexterity saving throws against effects that you can see, such as traps and spells. To gain this benefit, you can't be blinded, deafened, or incapacitated.
 
+
+
+<img src="https://cards.scryfall.io/art_crop/front/f/7/f7c0aa86-fd3b-4e0f-9d37-ce1ea8922243.jpg?1627706385"
+width= 300 align="left">
+
 # Reckless Attack 	$2$
 Starting at 2nd level, you can throw aside all concern for defense to attack with fierce desperation. When you make your first attack on your turn, you can decide to attack recklessly. Doing so gives you advantage on melee weapon attack rolls using Strength during this turn, but attack rolls against you have advantage until your next turn.
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/0/9/09abb6df-2aa1-4999-b550-db2892faa8c7.jpg?1674136480"
+width= 300 align="right">
 
 # Primal Path 	$3$ 	$6$ 	$10$	 $14$
 
@@ -147,21 +176,49 @@ At 3rd level, you choose a path that shapes the nature of your rage. Your choice
 [Wild Magic](http://dnd5e.wikidot.com/barbarian:wild-magic) 	Tasha's Cauldron of Everything          
 [Zealot](http://dnd5e.wikidot.com/barbarian:zealot) 	Xanathar's Guide to Everything         
 
+
+<img src="https://cards.scryfall.io/art_crop/front/f/e/fe32f853-4afb-4a91-8b4c-0d647ce9c216.jpg?1562443282"
+width= 300 align="right">
+
 # Primal Knowledge $(Optional)$ 	$3$	$10$
 
 When you reach 3rd level and again at 10th level, you gain proficiency in one skill of your choice from the list of skills available to barbarians at 1st level.
+
+
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/e/4/e4b73092-0b65-4f59-b171-e5649b75a125.jpg?1638533712"
+width= 300 align="left">
 
 # Ability Score Improvement	$4$	$8$	$12$	$16$	$19$
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/3/9/3923708a-60b8-4fb0-beb2-9ab18f5fd381.jpg?1587784329"
+width= 300 align="right">
+
 # Extra Attack 	$5$
 
 Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/3/e/3eeea9e5-3041-4439-bc52-fd00ec83c7a1.jpg?1592516987"
+width= 300 align="left">
+
 # Fast Movement 	$5$
 
 Starting at 5th level, your speed increases by 10 feet while you aren't wearing heavy armor.
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/b/3/b3c185b9-5d97-4a5a-af0b-8b9c44dcd235.jpg?1592516807"
+width= 300 align="right">
 
 # Feral Instinct 	$7$ 
 
@@ -169,9 +226,17 @@ By 7th level, your instincts are so honed that you have advantage on initiative 
 
 Additionally, if you are surprised at the beginning of combat and aren't incapacitated, you can act normally on your first turn, but only if you enter your rage before doing anything else on that turn.
 
+
+<img src="https://cards.scryfall.io/art_crop/front/b/d/bd35667d-ac93-4d04-a45f-59a74b6d0925.jpg?1569004372"
+width= 300 align="left">
+
 # Instinctive Pounce _(Optional)_ 	$7$
 
 At 7th level, as part of the bonus action you take to enter your rage, you can move up to half your speed.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/d/a/da9aa48f-c960-4148-b03a-026a027e436b.jpg?1622846371"
+width= 300 align="right">
 
 # Brutal Critical 	$9$ $13$ $17$
 
@@ -179,19 +244,36 @@ Beginning at 9th level, you can roll one additional weapon damage die when deter
 
 This increases to two additional dice at 13th level and three additional dice at 17th level.
 
+
+<img src="https://cards.scryfall.io/art_crop/front/5/c/5c4fcde3-03c9-43e6-a34b-29f6ce44e7c4.jpg?1562800279"
+width= 300 align="left">
+
 # Relentless Rage	$11$
 
 Starting at 11th level, your rage can keep you fighting despite grievous wounds. If you drop to 0 hit points while you're raging and don't die outright, you can make a DC 10 Constitution saving throw. If you succeed, you drop to 1 hit point instead.
 
 Each time you use this feature after the first, the DC increases by 5. When you finish a short or long rest, the DC resets to 10.
 
+
+
+<img src="https://cards.scryfall.io/art_crop/front/1/f/1f2f7d4b-aa65-42ed-a441-8e35be96743c.jpg?1626117901"
+width= 300 align="right">
+
 # Persistent Rage	$15$
 
 Beginning at 15th level, your rage is so fierce that it ends early only if you fall unconscious or if you choose to end it.
 
+
+<img src="https://cards.scryfall.io/art_crop/front/4/3/436ce901-6ac6-4f8c-8ff0-18103f2642b8.jpg?1576382229"
+width= 300 align="left">
+
 # Indomitable Might	$18$
 
 Beginning at 18th level, if your total for a Strength check is less than your Strength score, you can use that score in place of the total.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/c/b/cb13420d-d295-4000-9c38-fa5d10e06ece.jpg?1584832449"
+width= 300 align="right">
 
 # Primal Champion	$20$
 

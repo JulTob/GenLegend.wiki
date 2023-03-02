@@ -63,6 +63,8 @@ Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | {1}Spell 
 
 
 
+
+
 <img src="https://cards.scryfall.io/art_crop/front/0/b/0b33db66-d205-4164-b168-6084df562ebb.jpg?1627707800"
 width= 300 align="left">
 
@@ -73,6 +75,8 @@ As a bard, you gain the following class features.
 __Hit Dice__: 1d8 per bard level  
 __Hit Points at 1st Level__: 8 + your Constitution modifier Hit Points at Higher LeveIs: Id8 (or 5) + your
 Constitution modifier per bard level after 1st  
+
+
 
 
 
@@ -89,6 +93,8 @@ __Skills__: Choose any three
 
 
 
+
+
 <img src="https://cards.scryfall.io/art_crop/front/9/b/9b9850d6-49d3-45ec-9a45-75aa0fce9ee5.jpg?1673481666"
 width= 300 align="left">
 
@@ -99,6 +105,9 @@ You start with the following equipment, in addition to the equipment granted by 
 - (a) a lute or (b) any other musical instrument
 - Leather armor 
 - A dagger
+
+
+
 
 
 <img src="https://cards.scryfall.io/art_crop/front/f/e/fe2d08ac-6c24-4158-87a1-c59d1cd447a8.jpg?1674137554"
@@ -131,14 +140,29 @@ Additionally, when you gain a level in this class, you can choose one of the bar
 __Spell save DC__ = 8 + your [Proficiency](https://roll20.net/compendium/dnd5e/Proficiency#h-Proficiency) bonus + your [Charisma](https://roll20.net/compendium/dnd5e/Ability%20Scores#h-Charisma) modifier
 __Spell [Attack](https://roll20.net/compendium/dnd5e/Actions%20in%20Combat#h-Attack) modifier__ = your [Proficiency](https://roll20.net/compendium/dnd5e/Proficiency#h-Proficiency) bonus + your [Charisma](https://roll20.net/compendium/dnd5e/Ability%20Scores#h-Charisma) modifier
 
+
 # Ritual Casting
 
 You can cast any bard spell you know as a ritual if that spell has the ritual tag.
+
+
+
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/a/b/ab76e956-5d6c-49b8-991c-c39d5b18b876.jpg?1655196413"
+width= 300 align="right">
 
 # [Spellcasting](https://roll20.net/compendium/dnd5e/Spellcasting#h-Spellcasting) Focus
 
 You can use a musical instrument (see "Equipment") as a [Spellcasting](https://roll20.net/compendium/dnd5e/Spellcasting#h-Spellcasting) focus for your bard [Spells](https://roll20.net/compendium/dnd5e/Spells#h-Spells).
 
+
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/f/d/fd2fc2d4-c4fb-4dcb-93fa-aaf8c1182f15.jpg?1674185810"
+width= 300 align="left">
 
 # Bardic [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) $1$ $5$ $10$ $15$
 You can inspire [Others](https://roll20.net/compendium/dnd5e/Changelings%20-%20Embracing%20Change#h-Others) through stirring words or music. To do so, you use a bonus [Action](https://roll20.net/compendium/dnd5e/Dybbuk#h-Action) on [Your Turn](https://roll20.net/compendium/dnd5e/Your%20Turn#h-Your%20Turn) to choose one creature other than yourself within 60 feet of you who can hear you. That creature gains one Bardic [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) die, a d6.
@@ -149,6 +173,13 @@ You can use this feature a number of times equal to your [Charisma](https://roll
 
 Your Bardic [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) die changes when you reach certain levels in this class. The die becomes a d8 at [5th Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-5th%20Level), a d10 at 10th level, and a d12 at 15th level.
 
+
+
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/1/2/12fbe237-8c6a-4089-b372-3ef984839c38.jpg?1564079872"
+width= 300 align="right">
 
 # [Jack of All Trades](https://roll20.net/compendium/dnd5e/Jack%20of%20All%20Trades#h-Jack%20of%20All%20Trades) $2$
 Starting at [2nd Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-2nd%20Level), you can add half your [Proficiency](https://roll20.net/compendium/dnd5e/Proficiency#h-Proficiency) bonus, rounded down, to any ability check you make that doesn't already include your [Proficiency](https://roll20.net/compendium/dnd5e/Proficiency#h-Proficiency) bonus.
@@ -161,7 +192,7 @@ Starting at [2nd Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20
 
 
 <img src="https://cards.scryfall.io/art_crop/front/d/3/d3c7f123-31c8-469b-85e5-d20c4d21b2a0.jpg?1627708544"
-width= 300 align="right">
+width= 300 align="left">
 
 # [Song of Rest](https://roll20.net/compendium/dnd5e/Song%20of%20Rest#h-Song%20of%20Rest) $2$ $9$ $13$ $17$
 [Beginning](https://roll20.net/compendium/dnd5e/Adventure%20Structure#h-Beginning) at [2nd Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-2nd%20Level), you can use soothing music or oration to help [Revitalize](https://roll20.net/compendium/dnd5e/Hunger%20Domain#h-Revitalize) your wounded [Allies](https://roll20.net/compendium/dnd5e/The%20Arcanists#h-Allies) during a [Short Rest](https://roll20.net/compendium/dnd5e/Resting#h-Short%20Rest). If you or any friendly [Creatures](https://roll20.net/compendium/dnd5e/Creatures#h-Creatures) who can hear your [Performance](https://roll20.net/compendium/dnd5e/Performance#h-Performance) regain [Hit Points](https://roll20.net/compendium/dnd5e/Monsters#h-Hit%20Points) by spending Hit [Dice](https://roll20.net/compendium/dnd5e/Dice#h-Dice) at the end of the [Short Rest](https://roll20.net/compendium/dnd5e/Resting#h-Short%20Rest), each of those [Creatures](https://roll20.net/compendium/dnd5e/Creatures#h-Creatures) regains an extra 1d6 [Hit Points](https://roll20.net/compendium/dnd5e/Monsters#h-Hit%20Points).
@@ -180,7 +211,7 @@ The extra [Hit Points](https://roll20.net/compendium/dnd5e/Monsters#h-Hit%20Poin
 
 
 <img src="https://cards.scryfall.io/art_crop/front/d/0/d06d9d83-d1e6-4499-a1ac-6f865159f6b6.jpg?1674136737"
-width= 300 align="left">
+width= 300 align="right">
 
 # [Bard](https://roll20.net/compendium/dnd5e/Classes%20by%20Guild#h-Bard) College $3$ $6$ $14$
 At [3rd Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-3rd%20Level), you delve into the advanced [Techniques](https://roll20.net/compendium/dnd5e/Duelist#h-Techniques) of a [Bard College](https://roll20.net/compendium/dnd5e/College%20of%20Entropy#h-Bard%20College) of your choice, such as the College of [Lore](https://roll20.net/compendium/dnd5e/Volo%27s%20Guide%20to%20Monsters#h-Lore). Your choice grants you [Features](https://roll20.net/compendium/dnd5e/Grim%20Accord%20NPC%20Realm#h-Features) at [3rd Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-3rd%20Level) and again at 6th and 14th level.
@@ -194,7 +225,7 @@ At [3rd Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-3r
 
 
 <img src="https://cards.scryfall.io/art_crop/front/2/4/248d71f9-89ef-492e-a854-a890f7d91ef8.jpg?1673482164"
-width= 300 align="right">
+width= 300 align="left">
 
 # [Expertise](https://roll20.net/compendium/dnd5e/Expert#h-Expertise)  $3$ $10$
 At [3rd Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-3rd%20Level), choose two of your skill [Proficiencies](https://roll20.net/compendium/dnd5e/Proficiencies#h-Proficiencies). Your [Proficiency](https://roll20.net/compendium/dnd5e/Proficiency#h-Proficiency) bonus is doubled for any ability check you make that uses either of the chosen [Proficiencies](https://roll20.net/compendium/dnd5e/Proficiencies#h-Proficiencies).
@@ -208,6 +239,9 @@ At 10th level, you can choose another two skill [Proficiencies](https://roll20.n
 
 
 
+
+<img src="https://cards.scryfall.io/art_crop/front/b/a/ba946cfb-a729-406b-be35-0defaf95283e.jpg?1631234265"
+width= 300 align="right">
 
 # [Ability Score Improvement](https://roll20.net/compendium/dnd5e/Artificer#h-Ability%20Score%20Improvement) $4$ $8$ $12$ $16$ $19$
 [When](https://roll20.net/compendium/dnd5e/Intrigue%20and%20Mystery#h-When) you reach [4th Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-4th%20Level), and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two [Ability Scores](https://roll20.net/compendium/dnd5e/Ability%20Scores#h-Ability%20Scores) of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.

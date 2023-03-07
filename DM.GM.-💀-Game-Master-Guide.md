@@ -1,3 +1,6 @@
+<img src="https://www.dndbeyond.com/attachments/thumbnails/4/984/850/951/401.png" 
+align="left" width= 300>
+
 # Encounter building:
 
 ## Location Matters!

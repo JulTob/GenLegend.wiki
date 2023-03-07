@@ -51,3 +51,11 @@ Sometimes, telling it out is best.
 - Yes and...
 
 # Fear Not The Strange
+
+# Meeting Strangers
+- Fill the World with Npc
+- List of names
+- Have a cache of NPCs
+  - With story hooks
+
+# Reward with magic items

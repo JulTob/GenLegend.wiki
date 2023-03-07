@@ -3,6 +3,11 @@ width= 500 align="right">
 
 > 🪶 _The gods of knowledge – including Oghma, Boccob, Gilean, Aureon, and Thoth – value learning and understanding above all. Some teach that knowledge is to be gathered and shared in libraries and universities, or promote the practical knowledge of craft and invention. Some deities hoard knowledge and keep its secrets to themselves. And some promise their followers that they will gain tremendous power if they unlock the secrets of the multiverse. Followers of these gods study esoteric lore, collect old tomes, delve into the secret places of the earth, and learn all they can. Some gods of knowledge promote the practical knowledge of craft and invention, including smith deities like Gond, Reorx, Onatar, Moradin, Hephaestus, and Goibhniu._
 
+
+
+<img src="https://cards.scryfall.io/art_crop/front/5/8/586d5000-1fdb-4bfe-aa34-63b25ee94bb9.jpg?1562302217"
+width= 300 align="left">
+
 > 🪶 _In Amonkhet, knowledge is the second virtue of society. Kefnet’s task is to pass on this teaching of the God-Pharaoh and elucidate its meaning. He teaches that the afterlife will be inhabited only by those who have proved by their wits that they are worthy of dwelling in the glorious presence of the God-Pharaoh. He trains acolytes and initiates to push their limits and challenge their mental capacity with spells of ever-greater power._
 
 
@@ -16,6 +21,13 @@ Cleric Level | Spells
 5th | Nondetection, Speak with Dead
 7th | Arcane Eye, Confusion
 9th | Legend Lore, Scrying
+
+
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/5/8/586d5000-1fdb-4bfe-aa34-63b25ee94bb9.jpg?1562302217"
+width= 300 align="left">
 
 # 📘 __Blessings of Knowledge__ $1$
 
@@ -61,6 +73,11 @@ Cleric Level | Spells
 🪶 Holding an object as you meditate, you can see visions of the object's previous owner.  
 🪶 After meditating for 1 minute, you learn how the owner acquired and lost the object, as well as the most recent significant event involving the object and that owner.  
 🪶 If the object was owned by another creature in the recent past (within a number of days equal to your Wisdom score), you can spend 1 additional minute for each owner to learn the same information about that creature.
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/7/e/7e897f14-8775-4bc3-a3b2-b149f79ec702.jpg?1562805173"
+width= 300 align="right">
 
 ### 🔎 Area Reading. 
 🪶 As you meditate, you see visions of recent events in your immediate vicinity (a room, street, tunnel, clearing, or the like, up to a 50-foot cube), going back a number of days equal to your Wisdom score.  

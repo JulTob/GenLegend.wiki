@@ -31,7 +31,16 @@ Always drive the plot forward and challenge your players.
 - 
 
 
+# Fight or Flight
+Retreat when it makes sense to do so.
+
+
 
 # Work on the Players
 - Space Marine
 
+# Victory not Assured
+Heroes do not always win.
+
+# Use your Words 
+Sometimes, telling it out is best.

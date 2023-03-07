@@ -1,17 +1,18 @@
-
-[![Multiclass Video](https://img.youtube.com/vi/TRUuhZxWxEk/maxresdefault.jpg)](https://youtu.be/TRUuhZxWxEk)
-
-***
-
-> <img 
-src="https://cdn.britannica.com/64/182864-004-4C7205C2/Scene-The-Incredible-Hulk-Louis-Leterrier.jpg?s=1500x700&q=85"
-alt="Barbarian" 
+<img 
+src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-004.holga.png"
+alt="DD" 
 width= 500
-align="char">
-> **Doctor Bruce Banner, *alias* The Hulk**, a physics-based barbarian of the Path of the Berserker
+align="right">
 
-***
 
+
+
+
+
+
+
+
+# Barbarian
 
 
 <img 
@@ -19,10 +20,6 @@ src="https://media0.giphy.com/media/nkbHJf196TV7y/200w.webp?cid=ecf05e47pgrqj1bv
 alt="Barbarian" 
 width= 300
 align="right">
-
-
-# Barbarian
-
 
 
 > For some, their rage springs from a communion with fierce animal spirits. Others draw from a roiling reservoir of anger at a world full of pain. For every barbarian, rage is a power that fuels not just a battle frenzy but also uncanny reflexes, resilience, and feats of strength.
@@ -36,6 +33,9 @@ width= 300 align="left">
 
 When creating a barbarian character, think about where your character comes from and his or her place in the world. Talk with your DM about an appropriate origin for your barbarian. Did you come from a distant land, making you a stranger in the area of the campaign?
 Or is the campaign set in a rough-and-tumble frontier where barbarians are common? What led you to take up the adventuring life? Were you lured to settled lands by the promise of riches? Did you join forces with soldiers of those lands to face a shared threat? Did monsters or an invading horde drive you out of your homeland, making you a rootless refugee? Perhaps you were a prisoner of war, brought in chains to "civilized" lands and only now able to win your freedom. Or you might have been cast out from your people because of a crime you committed, a taboo you violated, or a coup that removed you from a position of authority.
+
+
+[![Multiclass Video](https://img.youtube.com/vi/TRUuhZxWxEk/maxresdefault.jpg)](https://youtu.be/TRUuhZxWxEk)
 
 <p><em>You must have a Strength score of 13 or higher in order to multiclass in or out of this class.</em></p>
 
@@ -279,3 +279,16 @@ width= 300 align="right">
 
 At 20th level, you embody the power of the wilds. Your Strength and Constitution scores increase by 4. Your maximum for those scores is now 24.
 
+
+
+
+***
+
+<img 
+src="https://cdn.britannica.com/64/182864-004-4C7205C2/Scene-The-Incredible-Hulk-Louis-Leterrier.jpg?s=1500x700&q=85"
+alt="Barbarian" 
+width= 500
+align="char">
+> **Doctor Bruce Banner, *alias* The Hulk**, a physics-based barbarian of the Path of the Berserker
+
+***

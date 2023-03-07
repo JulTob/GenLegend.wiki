@@ -44,3 +44,10 @@ Heroes do not always win.
 
 # Use your Words 
 Sometimes, telling it out is best.
+
+# Stay Flexible
+
+- Don't deny players' actions
+- Yes and...
+
+# Fear Not The Strange

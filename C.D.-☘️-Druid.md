@@ -1,36 +1,52 @@
+# 🍀 Druid
+
+<img src="https://media4.giphy.com/media/7NkyOb0hraA6Y/giphy.gif?cid=790b7611e5b212e60d5ec61a45e0792d87e5aaf3a151ad7e&rid=giphy.gif&ct=g"
+alt="Druid"  width= 300 align="left">
+
+> 🌱 Holding high a gnarled staff wreathed with holly, an elf summons the fury of the storm and calls down explosive bolts of lightning to smite the torch-carrying orcs who threaten her forest.  
+> 🌱 Crouching out of sight on a high tree branch in the form of a leopard, a human peers out of the jungle at the strange construction of a temple of Evil Elemental Air, keeping a close eye on the cultists’ activities.  
+> 🌱 Swinging a blade formed of pure fire, a half-elf charges into a mass of skeletal soldiers, sundering the unnatural magic that gives the foul creatures the mocking semblance of life.  
+> 🌱 Whether calling on the elemental forces of nature or emulating the creatures of the animal world, druids are an embodiment of nature’s resilience, cunning, and fury. They claim no mastery over nature. Instead, they see themselves as extensions of nature’s indomitable will.  
+
 [![Multiclass Video](https://img.youtube.com/vi/aFWAxkl1Ms8/maxresdefault.jpg)](https://youtu.be/aFWAxkl1Ms8)
 
-# Druid
 
 
-<img 
-src="https://media4.giphy.com/media/7NkyOb0hraA6Y/giphy.gif?cid=790b7611e5b212e60d5ec61a45e0792d87e5aaf3a151ad7e&rid=giphy.gif&ct=g"
-alt="Druid" 
-width= 300
-align="right">
-
-Holding high a gnarled staff wreathed with holly, an elf summons the fury of the storm and calls down explosive bolts of lightning to smite the torch-carrying orcs who threaten her forest. Crouching out of sight on a high tree branch in the form of a leopard, a human peers out of the jungle at the strange construction of a temple of Evil Elemental Air, keeping a close eye on the cultists’ activities. Swinging a blade formed of pure fire, a half-elf charges into a mass of skeletal soldiers, sundering the unnatural magic that gives the foul creatures the mocking semblance of life. Whether calling on the elemental forces of nature or emulating the creatures of the animal world, druids are an embodiment of nature’s resilience, cunning, and fury. They claim no mastery over nature. Instead, they see themselves as extensions of nature’s indomitable will.  
-
-# Power of Nature
-Druids revere nature above all, gaining their spells and other magical powers either from the force of nature itself or from a nature deity. Many druids pursue a mystic spirituality of transcendent union with nature rather than devotion to a divine entity, while others serve gods of wild nature, animals, or elemental forces. The ancient druidic traditions are sometimes called the Old Faith, in contrast to the worship of gods in temples and shrines. Druid spells are oriented toward nature and animals-the power of tooth and claw, of sun and moon, of fire and storm. Druids also gain the ability to take on animal forms, and some druids make a particular study of this practice, even to the point where they prefer animal form to their natural form.
-
-<img 
-src="https://i.giphy.com/media/vkKQEUa6gjrwasgeG9/giphy.webp"
-alt="Druid" 
-width= 300
-align="right">
 
 
-# Preserve the Balance
 
-For druids, nature exists in a precarious balance. The four elements that make up a world—air, earth, fire, and water—must remain in equilibrium. If one element were to gain power over the others, the world could be destroyed, drawn into one of the elemental planes and broken apart into its component elements. Thus, druids oppose cults of Elemental Evil and others who promote one element to the exclusion of others. Druids are also concerned with the delicate ecological balance that sustains plant and animal life, and the need for civilized folk to live in harmony with nature, not in opposition to it. Druids accept that which is cruel in nature, and they hate that which is unnatural, including aberrations (such as beholders and mind flayers) and undead (such as zom bies and vampires). Druids sometimes lead raids against such creatures, especially when the monsters encroach on the druids’ territory. Druids are often found guarding sacred sites or
-watching over regions of unspoiled nature. But when a significant danger arises, threatening nature’s balance or the lands they protect, druids take on a more active role in combating the threat, as adventurers.
+
+
+<img src="https://i.giphy.com/media/vkKQEUa6gjrwasgeG9/giphy.webp"
+alt="Druid" width= 300 align="right">
+
+# 🪷 Power of Nature
+🎋 Druids revere nature above all, gaining their spells and other magical powers either from the force of nature itself or from a nature deity.  
+🎋 Many druids pursue a mystic spirituality of transcendent union with nature rather than devotion to a divine entity, while others serve gods of wild nature, animals, or elemental forces.  
+🎋 The ancient druidic traditions are sometimes called the Old Faith, in contrast to the worship of gods in temples and shrines.  
+🎋 Druid spells are oriented toward nature and animals-the power of tooth and claw, of sun and moon, of fire and storm.  
+🎋 Druids also gain the ability to take on animal forms, and some druids make a particular study of this practice, even to the point where they prefer animal form to their natural form.
+
+
+
+
+# 🍃  Preserve the Balance
+
+🌵 For druids, nature exists in a precarious balance.  
+🌵 The four elements that make up a world—air, earth, fire, and water—must remain in equilibrium.  
+🌵 If one element were to gain power over the others, the world could be destroyed, drawn into one of the elemental planes and broken apart into its component elements.  
+🌵 Thus, druids oppose cults of Elemental Evil and others who promote one element to the exclusion of others.  
+🌵 Druids are also concerned with the delicate ecological balance that sustains plant and animal life, and the need for civilized folk to live in harmony with nature, not in opposition to it.  
+🌵 Druids accept that which is cruel in nature, and they hate that which is unnatural, including aberrations (such as beholders and mind flayers) and undead (such as zombies and vampires).  
+🌵 Druids sometimes lead raids against such creatures, especially when the monsters encroach on the druids’ territory.  
+🌵 Druids are often found guarding sacred sites or watching over regions of unspoiled nature.  
+🌵 But when a significant danger arises, threatening nature’s balance or the lands they protect, druids take on a more active role in combating the threat, as adventurers.
 
 
 
 
 Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 1st | +2 | Druidic, Spellcasting | 2 | 2 | - | - | - | - | - | - | - | -
 2nd | +2 | Wild Shape, Druid Circle | 2 | 3 | - | - | - | - | - | - | - | -
 3rd | +2 | - | 2 | 4 | 2 | - | - | - | - | - | - | -
@@ -57,38 +73,65 @@ Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 
 <img src="https://cards.scryfall.io/art_crop/front/f/2/f235060a-eb49-4a73-bb5f-01228c3c4070.jpg?1624592751"
 width= 300 align="right">
 
-# Creating a Druid
-When making a druid, consider why your character has such a close bond with nature. Perhaps your character lives in a society where the Old Faith still thrives, or was raised by a druid after being abandoned in the depths of a forest. Perhaps your character had a dramatic encounter with the spirits of nature, coming face to face with a giant eagle or dire wolf and surviving the experience. Maybe your character was born during an epic storm or a volcanic eruption, which was interpreted as a sign that becoming a druid was part of your character’s destiny. Have you always been an adventurer as part of your druidic calling, or did you first spend time as a caretaker of a sacred grove or spring? Perhaps your homeland was befouled by evil, and you took up an adventuring life in hopes of finding a new home or purpose.
+# 🌿 Creating a Druid
+🎍 When making a druid, consider why your character has such a close bond with nature.  
+🎍 Perhaps your character lives in a society where the Old Faith still thrives, or was raised by a druid after being abandoned in the depths of a forest.  
+🎍 Perhaps your character had a dramatic encounter with the spirits of nature, coming face to face with a giant eagle or dire wolf and surviving the experience.  
+🎍 Maybe your character was born during an epic storm or a volcanic eruption, which was interpreted as a sign that becoming a druid was part of your character’s destiny.  
+🎍 Have you always been an adventurer as part of your druidic calling, or did you first spend time as a caretaker of a sacred grove or spring?  
+🎍 Perhaps your homeland was befouled by evil, and you took up an adventuring life in hopes of finding a new home or purpose.
 
 <img src="https://cards.scryfall.io/art_crop/front/c/b/cb1d08ad-0375-4170-86d9-959f60183a79.jpg?1675619698"
 width= 300 align="right">
 
-# Quick Build
-You can make a druid quickly by following these suggestions. First, Wisdom should be your highest ability score, followed by Constitution. Second, choose the hermit background.
+# 🍁 Quick Build
+🌾 You can make a druid quickly by following these suggestions.  
+- 🌾 First, Wisdom should be your highest ability score, followed by Constitution.
+- 🌾 Second, choose the hermit background.
 
 
-# Class Features
+# 🪷 Class Features
 
-## Hit Points
+## 🌺 Hit Points
 
-- Hit Dice: 1d8 per druid level
-- Hit Points at 1st Level: 8+ your Constitution modifier
-- Hit Points at Higher Levels: 1d8 (or 5) + your Constitution modifier per druid level after 1st
+- 🐺 ___Hit Dice:___ `1d8 per druid level`
+- 🐺 ___Hit Points at 1st Level:___ `8+ your Constitution modifier`
+- 🐺 ___Hit Points at Higher Levels:___ `1d8 (or 5) + your Constitution modifier per druid level after 1st`
 
-## Proficiencies
+## 🦅 Proficiencies
 
-- Armor: Light armor, medium armor, shields (druids will not wear armor or use shields made of metal)
-- Weapons: Clubs, daggers, darts, javelins, maces, quarterstaffs, scimitars, sickles, slings, spears
-- Tools: Herbalism kit
-- Saving Throws: Intelligence, Wisdom
-- Skills: Choose two from Arcana, Animal Handling, Insight, Medicine, Nature, Perception, Religion, and Survival
+- 🪲 Armor: 
+  - Light armor
+  - Medium armor
+  - Shields
+  - Druids will not wear armor or use shields made of metal
+- 🕷️ Weapons
+  - Clubs
+  - Daggers
+  - darts
+  - javelins
+  - maces
+  - quarterstaffs
+  - scimitars
+  - sickles
+  - slings
+  - spears
+- 🦂 Tools
+  - Herbalism kit
+- 🐢 Saving Throws
+  - Intelligence
+  - Wisdom
+- 🐍 Skills
+  - Choose two from Arcana, Animal Handling, Insight, Medicine, Nature, Perception, Religion, and Survival
 
-## Equipment
+## 🦎 Equipment
 You start with the following equipment, in addition to the equipment granted by your background:
 
 - (a) a wooden shield or (b) any simple weapon
 - (a) a scimitar or (b) any simple melee weapon
-- Leather armor, an explorer’s pack, and a druidic focus
+- Leather armor
+- An explorer’s pack
+- A druidic focus
 
 
 #  Druidic

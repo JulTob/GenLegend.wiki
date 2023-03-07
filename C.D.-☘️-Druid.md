@@ -30,6 +30,9 @@ alt="Druid" width= 300 align="right">
 
 
 
+<img src="https://cards.scryfall.io/art_crop/front/3/4/34e501e6-38da-44ad-abe2-53ea7f0eb4ae.jpg?1562904796"
+alt="Druid" width= 300 align="left">
+
 # 🍃  Preserve the Balance
 
 🌵 For druids, nature exists in a precarious balance.  
@@ -71,7 +74,7 @@ Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 
 
 
 <img src="https://cards.scryfall.io/art_crop/front/f/2/f235060a-eb49-4a73-bb5f-01228c3c4070.jpg?1624592751"
-width= 300 align="right">
+width= 300 align="left">
 
 # 🌿 Creating a Druid
 🎍 When making a druid, consider why your character has such a close bond with nature.  
@@ -90,6 +93,10 @@ width= 300 align="right">
 - 🌾 Second, choose the hermit background.
 
 
+
+<img src="https://cards.scryfall.io/art_crop/front/c/3/c332dc82-7664-44d0-b92a-a3d867399884.jpg?1562742431"
+alt="Druid" width= 300 align="left">
+
 # 🪷 Class Features
 
 ## 🌺 Hit Points
@@ -97,6 +104,10 @@ width= 300 align="right">
 - 🐺 ___Hit Dice:___ `1d8 per druid level`
 - 🐺 ___Hit Points at 1st Level:___ `8+ your Constitution modifier`
 - 🐺 ___Hit Points at Higher Levels:___ `1d8 (or 5) + your Constitution modifier per druid level after 1st`
+
+
+<img src="https://cards.scryfall.io/art_crop/front/0/9/09278e95-eaae-4cd4-a0d8-a2d15b0abb58.jpg?1665822447"
+alt="Druid" width= 300 align="left">
 
 ## 🦅 Proficiencies
 
@@ -124,6 +135,10 @@ width= 300 align="right">
 - 🐍 Skills
   - Choose two from Arcana, Animal Handling, Insight, Medicine, Nature, Perception, Religion, and Survival
 
+
+<img src="https://cards.scryfall.io/art_crop/front/9/4/94ccb098-f016-454b-a8ba-8f429eb77632.jpg?1562922647"
+alt="Druid" width= 300 align="right">
+
 ## 🦎 Equipment
 You start with the following equipment, in addition to the equipment granted by your background:
 
@@ -134,53 +149,177 @@ You start with the following equipment, in addition to the equipment granted by 
 - A druidic focus
 
 
-#  Druidic
-You know Druidic, the secret language of druids. You can speak the language and use it to leave hidden messages. You and others who know this language automatically spot such a message. Others spot the message’s presence with a successful DC 15 Wisdom (Perception) check but can’t decipher it without magic
-
-> # Sacred Plants and Wood
-> A druid holds certain plants to be sacred, particularly alder, ash, birch, elder, hazel, holly, juniper, mistletoe, oak, rowan, willow, and yew. Druids often use such plants as part of a spellcasting focus, incorporating lengths of oak or yew or sprigs of mistletoe. Similarly, a druid uses such woods to make other objects, such as weapons and shields. Yew is associated with death and rebirth, so weapon handles for scimitars or sickles might be fashioned from it. Ash is associated with life and oak with strength. These woods make excellent hafts or whole weapons, such as clubs or quarterstaffs, as well as shields. Alder is associated with air, and it might be used for thrown weapons, such as darts or javelins. Druids from regions that lack the plants described here have chosen other plants to take on similar uses. For instance, a druid of a desert region might value the yucca tree and cactus plants.
 
 
+<img src="https://cards.scryfall.io/art_crop/front/4/b/4b0f478c-54f8-4087-ad52-d089e2049dda.jpg?1557576985"
+alt="Druid" width= 300 align="left">
 
-# Spellcasting
-Drawing on the divine essence of nature itself, you can cast spells to shape that essence to your will.
-
-- **Cantrips**. At 1st level, you know two cantrips of your choice from the druid spell list. You learn additional druid cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Druid table.
-- **Preparing and Casting Spells**. The Druid table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these druid spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. You prepare the list of druid spells that are available for you to cast, choosing from the druid spell list. When you do so, choose a number of druid spells equal to your Wisdom modifier + your druid level (minimum of one spell). The spells must be of a level for which you have spell slots. For example, if you are a 3rd-level druid, you have four 1st-level and two 2nd-level spell slots. With a Wisdom of 16, your list of prepared spells can include six spells of 1st or 2nd level, in any combination. If you prepare the 1st-level spell cure wounds, you can cast it using a 1st-level or 2nd-level slot. Casting the spell doesn’t remove it from your list of prepared spells. You can also change your list of prepared spells when you finish a long rest. Preparing a new list of druid spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list.
-- **Spellcasting Ability**. Wisdom is your spellcasting ability for your druid spells, since your magic draws upon your devotion and attunement to nature. You use your Wisdom whenever a spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a druid spell you cast and when making an attack roll with one.
-   - **Spell save DC** = 8 + your proficiency bonus + your Wisdom modifier
-   - **Spell attack modifier** = your proficiency bonus + your Wisdom modifier
-- **Ritual Casting**. You can cast a druid spell as a ritual if that spell has the ritual tag and you have the spell prepared.
-- **Spellcasting Focus**. You can use a druidic focus as a spellcasting focus for your druid spells.
+# 🐻 Druidic
+🐻‍❄️ You know Druidic, the secret language of druids.  
+🐻‍❄️ You can speak the language and use it to leave hidden messages.  
+🐻‍❄️ You and others who know this language automatically spot such a message.  
+🐻‍❄️ Others spot the message’s presence with a successful DC 15 Wisdom (Perception) check but can’t decipher it without magic
 
 
-# Wild Shape
-Starting at 2nd level, you can use your action to magically assume the shape of a beast that you have seen before. You can use this feature twice. You regain expended uses when you finish a short or long rest. Your druid level determ ines the beasts you can transform into, as shown in the Beast Shapes table. At 2nd level, for example, you can transform into any beast that has a challenge rating of 1/4 or lower that doesn’t have a flying or swimming speed. You can stay in a beast shape for a number of hours equal to half your druid level (rounded down). You then revert to your normal form unless you expend another use of this feature. You can revert to your normal form earlier by using a bonus action on your turn. You automatically revert if you fall unconscious, drop to 0 hit points, or die.
+<img src="https://cards.scryfall.io/art_crop/front/e/9/e928f694-c53b-46c5-8390-fa24b53f559c.jpg?1576384851"
+alt="Druid" width= 300 align="right">
 
-While you are transformed, the following rules apply:
-- Your game statistics are replaced by the statistics of the beast, but you retain your alignment, personality, and Intelligence, Wisdom, and Charisma scores. You also retain all of your skill and saving throw proficiencies, in addition to gaining those of the creature. If the creature has the same proficiency as you and the bonus in its stat block is higher than yours, use the creature’s bonus instead of yours. If the creature has any legendary or lair actions, you can't use them.
-- When you transform, you assume the beast’s hit points and Hit Dice. When you revert to your normal form, you return to the number of hit points you had before you transformed. However, if you revert as a result of dropping to 0 hit points, any excess damage carries over to your normal form. For example, if you take 10 damage in animal form and have only 1 hit point left, you revert and take 9 damage. As long as the excess damage doesn’t reduce your normal form to 0 hit points, you aren’t knocked unconscious.
-- You can’t cast spells, and your ability to speak or take any action that requires hands is limited to the capabilities of your beast form. Transforming doesn’t break your concentration on a spell you’ve already cast, however, or prevent you from taking actions that are part of a spell, such as call lightning, that you’ve already cast.
-- You retain the benefit of any features from your class, race, or other source and can use them if the new form is physically capable of doing so. However, you can’t use any of your special senses, such as darkvision, unless your new form also has that sense.
-- You choose whether your equipment falls to the ground in your space, merges into your new form, or is worn by it. Worn equipment functions as normal, but the DM decides whether it is practical for the new form to wear a piece of equipment, based on the creature’s shape and size. Your equipment doesn’t change size or shape to match the new form, and any equipment that the new form can’t wear must either fall to the ground or merge with it. Equipment that merges with the form has no effect until you leave the form.
-
-# Druid Circle
-At 2nd level, you choose to identify with a circle of druids: the Circle of the Land or the Circle of the Moon, both detailed at the end of the class description. Your choice grants you features at 2nd level and again at 6th, 10th, and 14th level.
-
-
-# Ability Score Improvement
-When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.
+> # 🪴 Sacred Plants and Wood
+> 🍂 A druid holds certain plants to be sacred, particularly alder, ash, birch, elder, hazel, holly, juniper, mistletoe, oak, rowan, willow, and yew.   
+> 🍂 Druids often use such plants as part of a spellcasting focus, incorporating lengths of oak or yew or sprigs of mistletoe.  
+> 🍂 Similarly, a druid uses such woods to make other objects, such as weapons and shields.  
+> 🍂 Yew is associated with death and rebirth, so weapon handles for scimitars or sickles might be fashioned from it.  
+> 🍂 Ash is associated with life.  
+> 🍂 Oak with strength. These woods make excellent hafts or whole weapons, such as clubs or quarterstaffs, as well as shields.  
+> 🍂 Alder is associated with air, and it might be used for thrown weapons, such as darts or javelins.   
+> 🍂 Druids from regions that lack the plants described here have chosen other plants to take on similar uses.  
+> 🍂 For instance, a druid of a desert region might value the yucca tree and cactus plants.
 
 
-# Timeless Body
-Starting at 18th level, the primal magic that you wield causes you to age more slowly. For every 10 years that pass, your body ages only 1 year.
 
 
-# Beast Spells
-Beginning at 18th level, you can cast many of your druid spells in any shape you assume using Wild Shape. You can perform the somatic and verbal components of a druid spell while in a beast shape, but you aren’t able to provide material components.
+<img src="https://cards.scryfall.io/art_crop/front/9/8/987e0ffe-ea75-4985-b6a3-b874bef78719.jpg?1608910870"
+alt="Druid" width= 300 align="right">
+
+# 🦋  Spellcasting
+🦚 Drawing on the divine essence of nature itself, you can cast spells to shape that essence to your will.
+
+- 🕊️ **Cantrips**. 
+  - 🐇 At 1st level, you know two cantrips of your choice from the druid spell list. 
+  - 🐇 You learn additional druid cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Druid table.
 
 
-# Archdruid
-At 20th level, you can use your Wild Shape an unlimited number of times. Additionally, you can ignore the verbal and somatic components of your druid spells, as well as any material components that lack a cost and aren’t consumed by a spell. You gain this benefit in both your normal shape and your beast shape from Wild Shape.
+
+<img src="https://cards.scryfall.io/art_crop/front/b/f/bf95ef60-e67b-466d-a6cb-d487ffa88b72.jpg?1562742183"
+alt="Druid" width= 300 align="left">
+
+- 🦦 **Preparing and Casting Spells**. 
+  - 🦥 The Druid table shows how many spell slots you have to cast your spells of 1st level and higher.  
+  - 🦥 To cast one of these druid spells, you must expend a slot of the spell’s level or higher.  
+  - 🦥 You regain all expended spell slots when you finish a long rest. 
+  - 🦥 You prepare the list of druid spells that are available for you to cast, choosing from the druid spell list.  
+  - 🦥 When you do so, choose a number of druid spells equal to `your Wisdom modifier + your druid level (minimum of one spell)`.
+  - 🦥 The spells must be of a level for which you have spell slots.  
+  - 🦥 Casting the spell doesn’t remove it from your list of prepared spells. 
+  - 🦥 You can also change your list of prepared spells when you finish a long rest. 
+  - 🦥 Preparing a new list of druid spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/6/a/6a67f32c-4c9a-4bda-92f4-037b99999777.jpg?1673304694"
+alt="Druid" width= 300 align="right">
+
+- 🐿️ **Spellcasting Ability**. 
+  - 🦔 Wisdom is your spellcasting ability for your druid spells, since your magic draws upon your devotion and attunement to nature. 
+  - 🦔 You use your Wisdom whenever a spell refers to your spellcasting ability. 
+  - 🦔 In addition, you use your Wisdom modifier when setting the saving throw DC for a druid spell you cast and when making an attack roll with one.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/a/9/a913f9b3-abbd-424b-8dea-061e15364fb0.jpg?1562880598"
+alt="Druid" width= 300 align="left">
+
+### 🌵 **Spell save DC** 
+🌲 `= 8 + your proficiency bonus + your Wisdom modifier`
+
+### 🌳 **Spell attack modifier**
+🌴 ` = your proficiency bonus + your Wisdom modifier`
+
+### 🪵 **Ritual Casting**. 
+🌱 You can cast a druid spell as a ritual if that spell has the ritual tag and you have the spell prepared.
+
+### 🌿 **Spellcasting Focus**.
+☘️ You can use a druidic focus as a spellcasting focus for your druid spells.
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/4/d/4d3fffa5-50ec-4502-9f03-bd9618f1771e.jpg?1631234798"
+alt="Druid" width= 300 align="right">
+
+# 🍀 Wild Shape
+🦅 Starting at 2nd level, you can use your action to magically assume the shape of a beast that you have seen before.  
+🦉 You can use this feature twice.  
+🦇 You regain expended uses when you finish a short or long rest.  
+🐺 Your druid level determines the beasts you can transform into, as shown in the Beast Shapes table.  
+🐗 You can stay in a beast shape for a number of hours equal to half your druid level (rounded down).  
+🐴 You then revert to your normal form unless you expend another use of this feature.  
+🐝 You can revert to your normal form earlier by using a bonus action on your turn.  
+🦋 You automatically revert if you fall unconscious, drop to 0 hit points, or die.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/7/0/700c9ed8-6bfe-4f1e-855a-5f31e0d2fc9b.jpg?1627707288"
+alt="Druid" width= 300 align="left">
+
+🐞 While you are transformed, the following rules apply:
+- 🐜 Your game statistics are replaced by the statistics of the beast, but you retain your alignment, personality, and Intelligence, Wisdom, and Charisma scores. 
+- 🪰 You also retain all of your skill and saving throw proficiencies, in addition to gaining those of the creature.  
+- 🪲 If the creature has the same proficiency as you and the bonus in its stat block is higher than yours, use the creature’s bonus instead of yours. 
+- 🕷️ If the creature has any legendary or lair actions, you can't use them.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/a/2/a2b767ec-3e0f-473b-b81d-e3f912c464e0.jpg?1656829210"
+alt="Druid" width= 300 align="right">
+
+- ### 🦂 When you transform, you assume the beast’s hit points and Hit Dice. 
+- 🐢 When you revert to your normal form, you return to the number of hit points you had before you transformed. 
+- 🐍 However, if you revert as a result of dropping to 0 hit points, any excess damage carries over to your normal form. 
+  - 🦎 For example, if you take 10 damage in animal form and have only 1 hit point left, you revert and take 9 damage. 
+  - 🦖 As long as the excess damage doesn’t reduce your normal form to 0 hit points, you aren’t knocked unconscious.
+- 🦕 You can’t cast spells, and your ability to speak or take any action that requires hands is limited to the capabilities of your beast form. 
+- 🦑 Transforming doesn’t break your concentration on a spell you’ve already cast, however, or prevent you from taking actions that are part of a spell, such as call lightning, that you’ve already cast.
+- 🦀 You retain the benefit of any features from your class, race, or other source and can use them if the new form is physically capable of doing so. 
+- 🐡 However, you can’t use any of your special senses, such as darkvision, unless your new form also has that sense.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/5/e/5e185e5c-b6f9-4d36-a6b1-d7315de38fca.jpg?1674137127"
+alt="Druid" width= 300 align="left">
+
+- ### 🐬 You choose whether your equipment falls to the ground in your space, merges into your new form, or is worn by it. 
+- 🐋 Worn equipment functions as normal, but the DM decides whether it is practical for the new form to wear a piece of equipment, based on the creature’s shape and size. 
+- 🦈 Your equipment doesn’t change size or shape to match the new form, and any equipment that the new form can’t wear must either fall to the ground or merge with it. 
+- 🦭 Equipment that merges with the form has no effect until you leave the form.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/6/3/6351adc8-2e44-4e5c-ae58-975b7332155e.jpg?1674137545"
+alt="Druid" width= 300 align="right">
+
+# 🐊 Druid Circle
+🐅 At 2nd level, you choose to identify with a circle of druids
+- 🏔️  the Circle of the Land 
+- 🌘 the Circle of the Moon
+🐆 Both detailed at the end of the class description.  
+🦓 Your choice grants you features at 2nd level and again at 6th, 10th, and 14th level.
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/7/6/76ceff1d-9e83-41cc-b54b-8bf90d985da9.jpg?1562302734"
+alt="Druid" width= 300 align="left">
+
+# 🦍 Ability Score Improvement
+🦧 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1.  
+🐘 As normal, you can’t increase an ability score above 20 using this feature.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/4/7/473d3633-6dc7-4026-a50e-3ea76b9e8c20.jpg?1593275370"
+alt="Druid" width= 300 align="right">
+
+# 🦣 Timeless Body
+🦛 Starting at 18th level, the primal magic that you wield causes you to age more slowly.  
+🦏 For every 10 years that pass, your body ages only 1 year.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/7/d/7de98df4-9552-4ba6-a324-1669dc077d4c.jpg?1601082122"
+alt="Druid" width= 300 align="left">
+
+# 🐪 Beast Spells
+🐫 Beginning at 18th level, you can cast many of your druid spells in any shape you assume using Wild Shape.  
+🦒 You can perform the somatic and verbal components of a druid spell while in a beast shape, but you aren’t able to provide material components.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/1/0/1056ab38-416c-450b-9e99-1a3eefc39f32.jpg?1562271911"
+alt="Druid" width= 500 align="right">
+
+# 🦬 Archdruid
+🦌 At 20th level, you can use your Wild Shape an unlimited number of times.  
+🐕 Additionally, you can ignore the verbal and somatic components of your druid spells, as well as any material components that lack a cost and aren’t consumed by a spell.  
+🦤 You gain this benefit in both your normal shape and your beast shape from Wild Shape.
 
 

@@ -1,19 +1,29 @@
 <img 
-src="https://cards.scryfall.io/art_crop/front/4/9/49215be1-88ed-4302-a708-99496d90d175.jpg?1645415483"
+src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-002.edgin.png"
 alt="DD" 
-width= 300
-align="right">
+width= 500
+align="left">
+
+
+
 
 > _A disharmonious cacophony of sound fills the night air as two colorfully dressed figures stand opposite each other, each vying for the attention of the crowd that is listening with awe. Flashes of arcane energy twirl around each bard, evidence of how their music manipulates the essence of creation itself as they play._
 
 # BARD
 
-<img src="https://cards.scryfall.io/art_crop/front/1/a/1a2f4abd-089e-4015-a207-8a62616668b1.jpg?1673912986"
-width= 300 align="left">
+<img 
+src="https://cards.scryfall.io/art_crop/front/4/9/49215be1-88ed-4302-a708-99496d90d175.jpg?1645415483"
+alt="DD" 
+width= 300
+align="right">
 
 ## MUSIC AND MAGIC
 
 The bard is a master of song, speech, and the magic they contain. 
+
+
+<img src="https://cards.scryfall.io/art_crop/front/1/a/1a2f4abd-089e-4015-a207-8a62616668b1.jpg?1673912986"
+width= 300 align="left">
 
 ## LEARNING FROM EXPERIENCE
 Every adventure is an opportunity to learn, practice a variety of skills, enter long-forgotten tombs, discover lost works of magic, decipher old tomes, travel to strange places, or encounter exotic creatures. 

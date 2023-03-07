@@ -18,115 +18,97 @@ Magic Items
 The more powerful an NPC, the more likely it has one or more magic items in its possession. An archmage, for example, might have a magic staff or wand, as well as one or more potions and scrolls. Giving an NPC a potent damage-dealing magic item could alter its challenge rating.
 NPC Descriptions
 
-[Acolyte](https://www.dndbeyond.com/monsters/16763-acolyte)
 
-Medium humanoid (any race), any alignment
+______
 
-Armor Class 10
-
-Hit Points 9 (2d8)
-
-Speed 30 ft.
-STR
-10(+0)
-DEX
-10(+0)
-CON
-10(+0)
-INT
-10(+0)
-WIS
-14(+2)
-CHA
-11(+0)
-
-Skills [Medicine](https://www.dndbeyond.com/compendium/rules/basic-rules/using-ability-scores#Medicine) +4, [Religion](https://www.dndbeyond.com/compendium/rules/basic-rules/using-ability-scores#Religion) +2
-
-Senses passive Perception 12
-
-Languages any one language (usually Common)
-
-Challenge 1/4 (50 XP)
-
-Spellcasting. The acolyte is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The acolyte has following cleric spells prepared:
-
-Cantrips (at will): [light](https://www.dndbeyond.com/spells/light), [sacred flame](https://www.dndbeyond.com/spells/sacred-flame), [thaumaturgy](https://www.dndbeyond.com/spells/thaumaturgy)
-
-1st level (3 slots): [bless](https://www.dndbeyond.com/spells/bless), [cure wounds](https://www.dndbeyond.com/spells/cure-wounds), [sanctuary](https://www.dndbeyond.com/spells/sanctuary)
-
-Actions
-
-Club. Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.
-
+# [Acolyte](https://5e.tools/bestiary.html#acolyte_mm)
 Acolytes are junior members of a clergy, usually answerable to a priest. They perform a variety of functions in a temple and are granted minor spellcasting power by their deities.
+>*Medium humanoid (any race), any alignment*
+>___
+>- **Armor Class** 10
+>- **Hit Points** 9 (2d8)
+>- **Speed** 30 ft.
+>___
+>|STR|DEX|CON|INT|WIS|CHA|
+>|:---:|:---:|:---:|:---:|:---:|:---:|
+>|10 (+0)|10 (+0)|10 (+0)|10 (+0)|14 (+2)|11 (+0)|
+>___
+>- **Skills** Medicine +4, Religion +2
+>- **Senses** passive Perception 12
+>- **Languages** any one language (usually Common)
+>- **Challenge** 1/4 (50 XP)
+>- **Proficiency Bonus** +2
+>___
+>***Spellcasting.*** The acolyte is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The acolyte has following cleric spells prepared:  
+>
+>Cantrips (at will): *light*, *sacred flame*, *thaumaturgy*  
+>1st level (3 slots): *bless*, *cure wounds*, *sanctuary*  
+>
+>### Actions
+>***Club.*** *Melee Weapon Attack:* +2 to hit, reach 5 ft., one target. *Hit:* 2 (1d4) bludgeoning damage.
 
-[Archmage](https://www.dndbeyond.com/monsters/16789-archmage)
 
-Medium humanoid (any race), any alignment
 
-Armor Class 12 (15 with [mage armor](https://www.dndbeyond.com/spells/mage-armor))
 
-Hit Points 99 (18d8 + 18)
 
-Speed 30 ft.
-STR
-10(+0)
-DEX
-14(+2)
-CON
-12(+1)
-INT
-20(+5)
-WIS
-15(+2)
-CHA
-16(+3)
 
-Saving Throws Int +9, Wis +6
 
-Skills [Arcana](https://www.dndbeyond.com/compendium/rules/basic-rules/using-ability-scores#Arcana) +13, [History](https://www.dndbeyond.com/compendium/rules/basic-rules/using-ability-scores#History) +13
 
-Damage Resistance damage from spells; nonmagical bludgeoning, piercing, and slashing (from [stoneskin](https://www.dndbeyond.com/spells/stoneskin))
 
-Senses passive Perception 12
 
-Languages any six languages
 
-Challenge 12 (8,400 XP)
-
-Magic Resistance. The archmage has advantage on saving throws against spells and other magical effects.
-
-Spellcasting. The archmage is an 18th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). The archmage can cast [disguise self](https://www.dndbeyond.com/spells/disguise-self) and [invisibility](https://www.dndbeyond.com/spells/invisibility) at will and has the following wizard spells prepared:
-
-Cantrips (at will): [fire bolt](https://www.dndbeyond.com/spells/fire-bolt), [light](https://www.dndbeyond.com/spells/light), [mage hand](https://www.dndbeyond.com/spells/mage-hand), [prestidigitation](https://www.dndbeyond.com/spells/prestidigitation), [shocking grasp](https://www.dndbeyond.com/spells/shocking-grasp)
-
-1st level (4 slots): [detect magic](https://www.dndbeyond.com/spells/detect-magic), [identify](https://www.dndbeyond.com/spells/identify), [mage armor](https://www.dndbeyond.com/spells/mage-armor),* [magic missile](https://www.dndbeyond.com/spells/magic-missile)
-
-2nd level (3 slots): [detect thoughts](https://www.dndbeyond.com/spells/detect-thoughts), [mirror image](https://www.dndbeyond.com/spells/mirror-image), [misty step](https://www.dndbeyond.com/spells/misty-step)
-
-3rd level (3 slots): [counterspell](https://www.dndbeyond.com/spells/counterspell), [fly](https://www.dndbeyond.com/spells/fly), [lightning bolt](https://www.dndbeyond.com/spells/lightning-bolt)
-
-4th level (3 slots): [banishment](https://www.dndbeyond.com/spells/banishment), [fire shield](https://www.dndbeyond.com/spells/fire-shield), [stoneskin](https://www.dndbeyond.com/spells/stoneskin)*
-
-5th level (3 slots): [cone of cold](https://www.dndbeyond.com/spells/cone-of-cold), [scrying](https://www.dndbeyond.com/spells/scrying), [wall of force](https://www.dndbeyond.com/spells/wall-of-force)
-
-6th level (1 slot): [globe of invulnerability](https://www.dndbeyond.com/spells/globe-of-invulnerability)
-
-7th level (1 slot): [teleport](https://www.dndbeyond.com/spells/teleport)
-
-8th level (1 slot): [mind blank](https://www.dndbeyond.com/spells/mind-blank)*
-
-9th level (1 slot): [time stop](https://www.dndbeyond.com/spells/time-stop)
-
-*The archmage casts these spells on itself before combat.
-
-Actions
-
-Dagger. Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.
+# [Archmage](https://5e.tools/bestiary.html#archmage_mm)
 
 Archmages are powerful (and usually quite old) spellcasters dedicated to the study of the arcane arts. Benevolent ones counsel kings and queens, while evil ones rule as tyrants and pursue lichdom. Those who are neither good nor evil sequester themselves in remote towers to practice their magic without interruption.
 
-An archmage typically has one or more apprentice mages, and an archmage’s abode has numerous magical wards and guardians to discourage interlopers.
+An archmage typically has one or more apprentice mages, and an archmage's abode has numerous magical wards and guardians to discourage interlopers.
+
+>*Medium humanoid (any race), any alignment*
+>___
+>- **Armor Class** 12 (15 with *mage armor*)
+>- **Hit Points** 99 (18d8 + 18)
+>- **Speed** 30 ft.
+>___
+>|STR|DEX|CON|INT|WIS|CHA|
+>|:---:|:---:|:---:|:---:|:---:|:---:|
+>|10 (+0)|14 (+2)|12 (+1)|20 (+5)|15 (+2)|16 (+3)|
+>___
+>- **Saving Throws** Int +9, Wis +6
+>- **Skills** Arcana +13, History +13
+>- **Damage Resistances** damage from spells; nonmagical bludgeoning, piercing, and slashing (from stoneskin)
+>- **Senses** passive Perception 12
+>- **Languages** any six languages
+>- **Challenge** 12 (8,400 XP)
+>- **Proficiency Bonus** +4
+>___
+>***Magic Resistance.*** The archmage has advantage on saving throws against spells and other magical effects.  
+>
+>***Spellcasting.*** The archmage is an 18th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). The archmage can cast *disguise self* and *invisibility* at will and has the following wizard spells prepared:  
+>
+>Cantrips (at will): *fire bolt*, *light*, *mage hand*, *prestidigitation*, *shocking grasp*  
+>1st level (4 slots): *detect magic*, *identify*, *mage armor**, *magic missile*  
+>2nd level (3 slots): *detect thoughts*, *mirror image*, *misty step*  
+>3rd level (3 slots): *counterspell*, *fly*, *lightning bolt*  
+>4th level (3 slots): *banishment*, *fire shield*, *stoneskin**  
+>5th level (3 slots): *cone of cold*, *scrying*, *wall of force*  
+>6th level (1 slot): *globe of invulnerability*  
+>7th level (1 slot): *teleport*  
+>8th level (1 slot): *mind blank**  
+>9th level (1 slot): *time stop*  
+>
+>*The archmage casts these spells on itself before combat.  
+>
+>
+>### Actions
+>***Dagger.*** *Melee  or Ranged Weapon Attack:* +6 to hit, reach 5 ft. or range 20/60 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage.
+
+
+
+
+
+
+
+
 
 [Assassin](https://www.dndbeyond.com/monsters/16790-assassin)
 

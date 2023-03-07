@@ -80,10 +80,15 @@ width= 300 align="left">
 🪶 Starting at $8th$ level, you add your Wisdom modifier to the damage you deal with any cleric cantrip.
 
 
+
+
+
+# 📘 Visions of the Past $17$
+
 <img src="https://cards.scryfall.io/art_crop/front/5/9/59d38ef7-5017-4ea3-b97f-a8fe12d03e98.jpg?1594735761"
 width= 300 align="right">
 
-# 📘 Visions of the Past $17$
+
 
 🪶 Starting at 17th level, you can call up visions of the past that relate to an object you hold or your immediate surroundings.  
 🪶 You spend at least 1 minute in meditation and prayer, then receive dreamlike, shadowy glimpses of recent events.  

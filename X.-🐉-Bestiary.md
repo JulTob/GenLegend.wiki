@@ -24,7 +24,39 @@ align="right">
 
 
 
-# Size
+# SIZE
+
+
+A creature can be Tiny, Small, Medium, Large, Huge, or Gargantuan
+
+Size | Space | Examples
+-- | -- | --
+Tiny | 2 1/2 by 2 1/2 ft. | Imp, sprite
+Small | 5 by 5 ft. | Giant rat, goblin
+Medium | 5 by 5 ft. | Orc, werewolf
+Large | 10 by 10 ft. | Hippogriff, ogre
+Huge | 15 by 15 ft. | Fire giant, treant
+Gargantuan | 20 by 20 ft. or larger | Kraken, purple worm
+
+
+
+# Type
+A monster's type speaks to its fundamental nature. Certain spells, magic items, class features, and other effects in the game interact in special ways with creatures of a particular type.
+
+- __Aberrations__ are utterly alien beings.
+- __Beasts__ are nonhumanoid creatures that are a natural part of the fantasy ecology.
+- __Celestials__ are creatures native to the _Upper Planes_.
+- __Constructs__ are made, not born.
+- __Dragons__ are large reptilian creatures of ancient origin and tremendous power.
+- __Elementals__ are creatures native to the _elemental planes_.
+- __Fey__ are magical creatures closely tied to the forces of nature and the Feywild.
+- __Fiends__ are creatures of wickedness that are native to the Lower Planes.
+- __Giants__ tower over humans and their kind.
+- __Humanoids__ are the main peoples of a fantasy world.
+- __Monstrosities__ are monsters in the strictest sense--frightening creatures that are not ordinary, not truly natural, and almost never benign.
+- __Oozes__ are gelatinous creatures that rarely have a fixed shape
+- __Plants__ in this context are vegetable creatures, not ordinary flora.
+- __Undead__ are once-living creatures brought to a horrifying state of undeath
 
 # SENSES
 The Senses entry notes a creature's passive Wisdom (Perception) score, as well as any special senses the creature might have, such as the following senses.

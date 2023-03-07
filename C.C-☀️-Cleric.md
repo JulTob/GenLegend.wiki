@@ -5,6 +5,10 @@ width= 400 align="right">
 
 > _Clerics are intermediaries between the mortal world and the distant planes of the gods. As varied as the gods they serve, clerics strive to embody the handiwork of their deities. No ordinary priest, a cleric is imbued with divine magic._
 
+# QUICK BUILD
+Vou can make a cleric quickly by following these suggestions. First, Wisdom should be your highest ability score, followed by Strength or Constitution. Second, choose the acolyte background.
+
+
 [![Multiclass Video](https://img.youtube.com/vi/kTg1GxaFTt4/maxresdefault.jpg)](https://youtu.be/kTg1GxaFTt4)
 
 
@@ -109,7 +113,7 @@ At 1st level, you know three cantrips of your choice from the [cleric spell list
 
 The Cleric table shows how many spell slots you have to cast your cleric spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest.
 
-You prepare the list of cleric spells that are available for you to cast, choosing from the cleric spell list. When you do so, choose a number of cleric spells equal to your Wisdom modifier + your cleric level (minimum of one spell). The spells must be of a level for which you have spell slots.
+You prepare the list of cleric spells that are available for you to cast, choosing from the cleric spell list. When you do so, choose a number of cleric spells equal to `your Wisdom modifier + your cleric level (minimum of one spell)`. The spells must be of a level for which you have spell slots.
 
 For example, if you are a 3rd-level cleric, you have four 1st-level and two 2nd-level spell slots. With a Wisdom of 16, your list of prepared spells can include six spells of 1st or 2nd level, in any combination. If you prepare the 1st-level spell [Cure Wounds](http://dnd5e.wikidot.com/spell:cure-wounds), you can cast it using a 1st-level or 2nd-level slot. Casting the spell doesn't remove it from your list of prepared spells.
 

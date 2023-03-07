@@ -289,6 +289,11 @@ alt="Druid" width= 300 align="left">
 alt="Druid" width= 300 align="right">
 
 # 🐊 Druid Circle
+🦜 Though their organization is invisible to most outsiders, druids are part of a society that spans the land, ignoring political borders.  
+🦢 All druids are nominally members of this druidic society, though some individuals are so isolated that they have never seen any high-ranking members of the society or participated in druidic gatherings. 
+🕊️ Druids recognize each other as brothers and sisters.  
+🦫 Like creatures of the wilderness, however, druids sometimes compete with or even prey on each other.  
+🪷 At a local scale, druids are organized into circles that share certain perspectives on nature, balance, and the way of the druid. 
 🐅 At 2nd level, you choose to identify with a circle of druids
 - 🏔️  the Circle of the Land 
 - 🌘 the Circle of the Moon

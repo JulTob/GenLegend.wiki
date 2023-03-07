@@ -335,3 +335,5 @@ alt="Druid" width= 500 align="right">
 🦤 You gain this benefit in both your normal shape and your beast shape from Wild Shape.
 
 
+<img src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-001.doric.png"
+alt="Druid" width= 500 align="left">

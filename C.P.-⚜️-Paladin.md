@@ -1,5 +1,10 @@
-<img src="https://www.dndbeyond.com/avatars/thumbnails/6/365/420/618/636272701937419552.png"
-width= 300 align="left">
+
+
+<img 
+src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-007.xenk.png"
+alt="DD" 
+width= 500
+align="left">
 
 > ###  _Whether sworn before a god's altar and the witness of a priest, in a sacred glade before nature spirits and fey beings, or in a moment of desperation and grief with the dead as the only witness, a paladin's oath is a powerful bond._
 
@@ -16,6 +21,9 @@ Almost by definition, the life of a paladin is an adventuring life. Unless a las
 
 Adventuring paladins take their work seriously. A delve into an ancient ruin or dusty crypt can be a quest driven by a higher purpose than the acquisition of treasure. Evil lurks in dungeons and primeval forests, and even the smallest victory against it can tilt the cosmic balance away from oblivion.
 
+
+<img src="https://www.dndbeyond.com/avatars/thumbnails/6/365/420/618/636272701937419552.png"
+width= 300 align="left">
 
 # Creating a Paladin
 

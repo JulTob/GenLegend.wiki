@@ -13,7 +13,7 @@ You have four superiority dice, which are d8s. A superiority die is expended whe
 __Saving Throws__. 
 Some of your maneuvers require your target to make a saving throw to resist the maneuver's effects. The saving throw DC is calculated as follows:
 
-__Maneuver save DC __
+__Maneuver save DC__  
 `= 8 + your proficiency bonus + your Strength or Dexterity modifier (your choice)`
 
 # Student of War

@@ -244,6 +244,15 @@ alt="Druid" width= 300 align="right">
 🐝 You can revert to your normal form earlier by using a bonus action on your turn.  
 🦋 You automatically revert if you fall unconscious, drop to 0 hit points, or die.
 
+Level | Max. CR | Limitations | Example
+----- | ------- | ----------- | -------
+2nd   | 1:4     | No flying or swimming speed | Wolf
+4th   | 1:2     | No flying speed | Crocodile
+8th   | 1       | | Giant Eagle
+ 
+1/4 No fiyingor swimming speed 1/2 No fiyingspeed
+1
+Example Wolf Crocodile Giant eagle
 
 <img src="https://cards.scryfall.io/art_crop/front/7/0/700c9ed8-6bfe-4f1e-855a-5f31e0d2fc9b.jpg?1627707288"
 alt="Druid" width= 300 align="left">

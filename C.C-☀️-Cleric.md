@@ -1,18 +1,20 @@
-# $Cleric$
+# 🔆 $Cleric$
 
 <img src="https://cards.scryfall.io/art_crop/front/c/6/c6a4a15d-9f16-4aa1-adc0-5d4c85991062.jpg?1562741476"
 width= 400 align="right">                        
 
-> _Clerics are intermediaries between the mortal world and the distant planes of the gods. As varied as the gods they serve, clerics strive to embody the handiwork of their deities. No ordinary priest, a cleric is imbued with divine magic._
+> 🔅 _Clerics are intermediaries between the mortal world and the distant planes of the gods. As varied as the gods they serve, clerics strive to embody the handiwork of their deities. No ordinary priest, a cleric is imbued with divine magic._
 
-# QUICK BUILD
-Vou can make a cleric quickly by following these suggestions. First, Wisdom should be your highest ability score, followed by Strength or Constitution. Second, choose the acolyte background.
+# ☀️ QUICK BUILD
+⭐️ You can make a cleric quickly by following these suggestions. 
+- ⭐️ First, Wisdom should be your highest ability score, followed by Strength or Constitution.
+- ⭐️ Second: choose the acolyte background.
 
 
 [![Multiclass Video](https://img.youtube.com/vi/kTg1GxaFTt4/maxresdefault.jpg)](https://youtu.be/kTg1GxaFTt4)
 
 
-_You must have a Wisdom score of 13 or higher in order to multiclass in or out of this class._
+✨ _You must have a Wisdom score of 13 or higher in order to multiclass in or out of this class._
 
 
 
@@ -46,18 +48,18 @@ width= 300 align="right">
 
 
 
-# Class Features
+# 🔆 Class Features
 
-As a cleric, you gain the following class features.
+✨ As a cleric, you gain the following class features.
 
-## Hit Points
+## 🔅 Hit Points
 
-### Hit Dice
-1d8 per cleric level
-### Hit Points at 1st Level
-8 + your Constitution modifier
-### Hit Points at Higher Levels
-1d8 (or 5) + your Constitution modifier per cleric level after 1st
+### 🔆 Hit Dice
+✨ 1d8 per cleric level
+### 🔆 Hit Points at 1st Level
+✨ 8 + your Constitution modifier
+### 🔆 Hit Points at Higher Levels
+✨ 1d8 (or 5) + your Constitution modifier per cleric level after 1st
 
 
 
@@ -65,18 +67,25 @@ As a cleric, you gain the following class features.
 <img src="https://cards.scryfall.io/art_crop/front/9/c/9c977c67-b0c0-40b0-b129-28de094aaf40.jpg?1594734721"
 width= 300 align="right">   
 
-## Proficiencies
+## ☀️ Proficiencies
 
-### Armor
-Light armor, medium armor, shields
-### Weapons
-All simple weapons
-### Tools
-None
-### Saving Throws
-Wisdom, Charisma
-### Skills
-Choose two from History, Insight, Medicine, Persuasion, and Religion
+### 🔅 Armor
+- ✨ Light armor  
+- ✨ Medium armor
+- ✨ Shields
+
+### 🔅 Weapons
+- ✨ All simple weapons
+
+### 🔆 Tools
+- ✨ None
+
+### 🔆 Saving Throws
+- ☀️ Wisdom
+- ☀️ Charisma
+
+### 🔆 Skills
+- ✨ Choose two from History, Insight, Medicine, Persuasion, and Religion
 
 
 
@@ -85,9 +94,9 @@ Choose two from History, Insight, Medicine, Persuasion, and Religion
 <img src="https://cards.scryfall.io/art_crop/front/9/8/9897074a-0ac4-4d1a-9aac-e77830cc5c78.jpg?1604195368"
 width= 300 align="right"> 
 
-## Equipment
+## ⚔️ Equipment
 
-You start with the following equipment, in addition to the equipment granted by your background:
+⚒️ You start with the following equipment, in addition to the equipment granted by your background:
 
    * (a) a mace or (b) a warhammer (if proficient)
    * (a) scale mail, (b) leather armor, or (c) chain mail (if proficient)
@@ -95,9 +104,11 @@ You start with the following equipment, in addition to the equipment granted by 
    * (a) a priest's pack or (b) an explorer's pack
    * A shield and a holy symbol
 
-# Spellcasting
 
-As a conduit for divine power, you can cast cleric spells.
+
+# 🌟 Spellcasting
+
+⭐️ As a conduit for divine power, you can cast cleric spells.
 
 
 
@@ -105,19 +116,30 @@ As a conduit for divine power, you can cast cleric spells.
 <img src="https://cards.scryfall.io/art_crop/front/3/7/373d6799-e031-4043-8437-ed4880be0de9.jpg?1562864954"
 width= 300 align="right"> 
 
-## Cantrips
+## 🌟 Cantrips
 
-At 1st level, you know three cantrips of your choice from the [cleric spell list](http://dnd5e.wikidot.com/spells:cleric). You learn additional cleric cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Cleric table.
+✨ At 1st level, you know three cantrips of your choice from the [cleric spell list](http://dnd5e.wikidot.com/spells:cleric).  
+✨ You learn additional cleric cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Cleric table.
 
-## Spell Slots
+## 🌟 Spell Slots
 
-The Cleric table shows how many spell slots you have to cast your cleric spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest.
+⭐️ The Cleric table shows how many spell slots you have to cast your cleric spells of 1st level and higher. 
 
-You prepare the list of cleric spells that are available for you to cast, choosing from the cleric spell list. When you do so, choose a number of cleric spells equal to `your Wisdom modifier + your cleric level (minimum of one spell)`. The spells must be of a level for which you have spell slots.
+⭐️ You must expend a slot of the spell's level or higher to cast one of these spells. 
 
-For example, if you are a 3rd-level cleric, you have four 1st-level and two 2nd-level spell slots. With a Wisdom of 16, your list of prepared spells can include six spells of 1st or 2nd level, in any combination. If you prepare the 1st-level spell [Cure Wounds](http://dnd5e.wikidot.com/spell:cure-wounds), you can cast it using a 1st-level or 2nd-level slot. Casting the spell doesn't remove it from your list of prepared spells.
+⭐️ You regain all expended spell slots when you finish a __long rest__.
 
-You can change your list of prepared spells when you finish a long rest. Preparing a new list of cleric spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list.
+☀️ You prepare the list of cleric spells that are available for you to cast, choosing from the cleric spell list. 
+
+☀️ When you do so, choose a number of cleric spells equal to `your Wisdom modifier + your cleric level (minimum of one spell)`. 
+
+☀️ The spells must be of a level for which you have spell slots.
+
+☀️ Casting the spell doesn't remove it from your list of prepared spells.
+
+🌞 You can change your list of prepared spells when you finish a long rest. 
+
+🌞 Preparing a new list of cleric spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list.
 
 
 
@@ -126,58 +148,66 @@ You can change your list of prepared spells when you finish a long rest. Prepari
 <img src="https://cards.scryfall.io/art_crop/front/f/7/f756f0c8-bab6-45cf-a433-409b3c999263.jpg?1645739974"
 width= 300 align="right"> 
 
-## Spellcasting Ability
+## 🔅 Spellcasting Ability
 
-Wisdom is your spellcasting ability for your cleric spells. The power of your spells comes from your devotion to your deity. You use your Wisdom whenever a cleric spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a cleric spell you cast and when making an attack roll with one.
+✴️ Wisdom is your spellcasting ability for your cleric spells. The power of your spells comes from your devotion to your deity. 
 
-### Spell save DC
- = 8 + your proficiency bonus + your Wisdom modifier
+✴️ You use your Wisdom whenever a cleric spell refers to your spellcasting ability. 
 
-### Spell attack modifier 
- = your proficiency bonus + your Wisdom modifier
+✴️ In addition, you use your Wisdom modifier when setting the saving throw DC for a cleric spell you cast and when making an attack roll with one.
 
-## Ritual Casting
+### 🔆 Spell save DC
+✨ ` = 8 + your proficiency bonus + your Wisdom modifier`
+
+### 🔆 Spell attack modifier 
+✨ ` = your proficiency bonus + your Wisdom modifier`
+
+## 🌞 Ritual Casting
 
 
 <img src="https://cards.scryfall.io/art_crop/front/0/8/08a47828-a79a-4189-9eef-2a5fc5125b61.jpg?1562825813"
 width= 300 align="right"> 
 
-You can cast a cleric spell as a ritual if that spell has the ritual tag and you have the spell prepared.
+💫 You can cast a cleric spell as a ritual if that spell has the ritual tag and you have the spell prepared.
 
-# Spellcasting Focus
+# 🪄 Spellcasting Focus
 
-You can use a holy symbol as a spellcasting focus for your cleric spells, substituting the elements for the spell.
-
-
+🎗️ You can use a holy symbol as a spellcasting focus for your cleric spells, substituting the elements for the spell.
 
 
 
 
-# Divine Domain $1$
+
+
+# 🏛️ Divine Domain $1$
 
 <img src="https://cards.scryfall.io/art_crop/front/8/5/85d2ecc7-4a49-48f1-9036-6c3f0f0296c3.jpg?1591319887"
 width= 300 align="right"> 
 
-At 1st level, you choose a domain shaped by your choice of Deity and the gifts they grant you. Your choice grants you domain spells and other features when you choose it at 1st level. It also grants you additional ways to use Channel Divinity when you gain that feature at 2nd level, and additional benefits at 6th, 8th, and 17th levels.
+🏛️ At 1st level, you choose a domain shaped by your choice of Deity and the gifts they grant you. 
+
+🏛️ Your choice grants you domain spells and other features when you choose it at 1st level. 
+
+🏛️ It also grants you additional ways to use Channel Divinity when you gain that feature at 2nd level, and additional benefits at 6th, 8th, and 17th levels.
 
 
 
-Domain | Source
--- | --
-Arcana | Sword Coast Adventurer's Guide
-Death | Dungeon Master's Guide
-Forge | Xanathar's Guide to Everything
-Grave | Xanathar's Guide to Everything
-Knowledge | Player's Handbook
-Life | Player's Handbook
-Light | Player's Handbook
-Nature | Player's Handbook
-Order | Guildmaster's Guide to Ravnica Tasha's Cauldron of Everything
-Peace | Tasha's Cauldron of Everything
-Tempest | Player's Handbook
-Trickery | Player's Handbook
-Twilight | Tasha's Cauldron of Everything
-War | Player's Handbook
+🏛️ Domain | Source
+--------- | ------
+🔮 Arcana | Sword Coast Adventurer's Guide
+💀 Death | Dungeon Master's Guide
+⚒️ Forge | Xanathar's Guide to Everything
+🪦 Grave | Xanathar's Guide to Everything
+📘 Knowledge | Player's Handbook
+💚 Life | Player's Handbook
+🎇 Light | Player's Handbook
+🌳 Nature | Player's Handbook
+⚖️ Order | Guildmaster's Guide to Ravnica Tasha's Cauldron of Everything
+☮️ Peace | Tasha's Cauldron of Everything
+⛈️ Tempest | Player's Handbook
+🃏 Trickery | Player's Handbook
+🌓 Twilight | Tasha's Cauldron of Everything
+⚔️ War | Player's Handbook
 
 
 
@@ -188,18 +218,20 @@ width= 300 align="right">
 
 Amonkhet
 --|
-Solidarity | Amonkhet
-Strength | Amonkhet
-Ambition | Amonkhet
-Zeal | Amonkhet
+💞 Solidarity | Amonkhet
+💗 Strength | Amonkhet
+💖 Ambition | Amonkhet
+💝 Zeal | Amonkhet
 
 
 
-## Domain Spells
+## ⛩️ Domain Spells
 
-Each domain has a list of spells-its domain spells that you gain at the cleric levels noted in the domain description. Once you gain a domain spell, you always have it prepared, and it doesn't count against the number of spells you can prepare each day.
+⛩️ Each domain has a list of spells-its domain spells that you gain at the cleric levels noted in the domain description. 
 
-If you have a domain spell that doesn't appear on the cleric spell list, the spell is nonetheless a cleric spell for you.
+⛩️ Once you gain a domain spell, you always have it prepared, and it doesn't count against the number of spells you can prepare each day.
+
+⛩️ If you have a domain spell that doesn't appear on the cleric spell list, the spell is nonetheless a cleric spell for you.
 
 
 
@@ -210,15 +242,20 @@ If you have a domain spell that doesn't appear on the cleric spell list, the spe
 <img src="https://cards.scryfall.io/art_crop/front/1/0/10aeac19-6892-448e-9e5f-302051a089fc.jpg?1562822548"
 width= 300 align="right"> 
 
-# Channel Divinity $2$ $6$ $18$
+# 🔆 Channel Divinity $2$ $6$ $18$
 
-At 2nd level, you gain the ability to channel divine energy directly from your deity, using that energy to fuel magical effects. You start with two such effects: Turn Undead and an effect determined by your domain. Some domains grant you additional effects as you advance in levels, as noted in the domain description.
+🔅 At 2nd level, you gain the ability to channel divine energy directly from your deity, using that energy to fuel magical effects.  
+🔅You start with two such effects: Turn Undead and an effect determined by your domain.  
+🔅 Some domains grant you additional effects as you advance in levels, as noted in the domain description.
 
-When you use your Channel Divinity, you choose which effect to create. You must then finish a short or long rest to use your Channel Divinity again.
+🌞 When you use your Channel Divinity, you choose which effect to create.  
+🌞 You must then finish a short or long rest to use your Channel Divinity again.
 
-Some Channel Divinity effects require saving throws. When you use such an effect from this class, the DC equals your cleric spell save DC.
+✴️ Some Channel Divinity effects require saving throws.  
+✴️ When you use such an effect from this class, the DC equals your cleric spell save DC.
 
-Beginning at 6th level, you can use your Channel Divinity twice between rests, and beginning at 18th level, you can use it three times between rests. When you finish a short or long rest, you regain your expended uses.
+🌟 Beginning at 6th level, you can use your Channel Divinity twice between rests, and beginning at 18th level, you can use it three times between rests.  
+🌟 When you finish a short or long rest, you regain your expended uses.
 
 
 
@@ -227,11 +264,16 @@ Beginning at 6th level, you can use your Channel Divinity twice between rests, a
 <img src="https://cards.scryfall.io/art_crop/front/6/2/62f69602-b5fd-46d6-8dae-d77df35e378c.jpg?1592515963"
 width= 300 align="right"> 
 
-## Channel Divinity: Turn Undead 
+## ☀️ Channel Divinity: Turn Undead 𓉢
 
-As an action, you present your holy symbol and speak a prayer censuring the undead. Each undead that can see or hear you within 30 feet of you must make a Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage.
+☀️ As an action, you present your holy symbol and speak a prayer censuring the undead.  
+☀️ Each undead that can see or hear you within 30 feet of you must make a Wisdom saving throw.  
+☀️ If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage.
 
-A turned creature must spend its turns trying to move as far away from you as it can, and it can't willingly move to a space within 30 feet of you. It also can't take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there's nowhere to move, the creature can use the Dodge action.
+☀️ A turned creature must spend its turns trying to move as far away from you as it can, and it can't willingly move to a space within 30 feet of you.  
+☀️ It also can't take reactions.  
+☀️ For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving.  
+☀️ If there's nowhere to move, the creature can use the Dodge action.
 
 
 
@@ -240,37 +282,46 @@ A turned creature must spend its turns trying to move as far away from you as it
 <img src="https://cards.scryfall.io/art_crop/front/9/5/953db280-6999-4b91-bc40-c6e7f7dd13ef.jpg?1604200022"
 width= 300 align="right"> 
 
-# Harness Divine Power _(Optional)_ $2$ $6$ $18$
+# 🔅 Harness Divine Power _(Optional)_ $2$ $6$ $18$
 
-At 2nd level, you can expend a use of your Channel Divinity to fuel your spells. As a bonus action, you touch your holy symbol, utter a prayer, and regain one expended spell slot, the level of which can be no higher than half your proficiency bonus (rounded up). The number of times you can use this feature is based on the level you've reached in this class: 2nd level, once; 6th level, twice; and 18th level, thrice. You regain all expended uses when you finish a long rest.
+✨ At 2nd level, you can expend a use of your Channel Divinity to fuel your spells.  
+✨ As a bonus action, you touch your holy symbol, utter a prayer, and regain one expended spell slot, the level of which can be no higher than half your proficiency bonus (rounded up).  
+✨ The number of times you can use this feature is based on the level you've reached in this class: 
+  - ⭐️ 2nd level, once; 
+  - ⭐️ 6th level, twice; 
+  - ⭐️ and 18th level, thrice.  
+✨ You regain all expended uses when you finish a long rest.
 
 
 
 <img src="https://cards.scryfall.io/art_crop/front/0/8/08d1dd97-2675-4953-ab95-d47d23abfe05.jpg?1594734783"
 width= 300 align="right"> 
 
-# Ability Score Improvement $4$ $8$ $12$ $16$ $19$
+# 🏵 Ability Score Improvement $4$ $8$ $12$ $16$ $19$
 
-When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
+🌼 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1.  
+🌼 As normal, you can't increase an ability score above 20 using this feature.
 
-##  Cantrip Versatility (Optional)
+## ⚡️ Cantrip Versatility (Optional)
 
-Whenever you reach a level in this class that grants the Ability Score Improvement feature, you can replace one cantrip you learned from this class's Spellcasting feature with another cantrip from the [cleric spell list](http://dnd5e.wikidot.com/spells:cleric).
+🌼 Whenever you reach a level in this class that grants the Ability Score Improvement feature, you can replace one cantrip you learned from this class's Spellcasting feature with another cantrip from the [cleric spell list](http://dnd5e.wikidot.com/spells:cleric).
 
 
 <img src="https://cards.scryfall.io/art_crop/front/c/f/cf879fc7-9f84-40a7-a7be-9cc98a720af5.jpg?1674141058"
 width= 300 align="right">  
 
-# Destroy Undead $5$
+# ⚡️ Destroy Undead $5$
 
-Starting at 5th level, when an undead fails its saving throw against your Turn Undead feature, the creature is instantly destroyed if its challenge rating is at or below a certain threshold, as shown in the Cleric table above.
+⚡️ Starting at 5th level, when an undead fails its saving throw against your Turn Undead feature, the creature is instantly destroyed if its challenge rating is at or below a certain threshold, as shown in the Cleric table above.
 
 
-# Blessed Strikes (Optional) $8$
+# 💫 Blessed Strikes (Optional) $8$
 
-Replaces the Divine Strike or Potent Spellcasting feature
+💫 Replaces the Divine Strike or Potent Spellcasting feature
 
-When you reach 8th level, you are blessed with divine might in battle. When a creature takes damage from one of your cantrips or weapon attacks, you can also deal 1d8 radiant damage to that creature. Once you deal this damage, you can't use this feature again until the start of your next turn.
+💫 When you reach 8th level, you are blessed with divine might in battle.  
+💫 When a creature takes damage from one of your cantrips or weapon attacks, you can also deal 1d8 radiant damage to that creature. 
+💫 Once you deal this damage, you can't use this feature again until the start of your next turn.
 
 
 
@@ -278,10 +329,15 @@ When you reach 8th level, you are blessed with divine might in battle. When a cr
 
 <img src="https://cards.scryfall.io/art_crop/front/c/a/ca42da05-330d-4050-a580-dc00f6faff24.jpg?1592515977"
 width= 300 align="right">  
-# Divine Intervention $10$ $20$
+# ⚡️ Divine Intervention $10$ $20$
 
-Beginning at 10th level, you can call on your deity to intervene on your behalf when your need is great.
+✨ Beginning at 10th level, you can call on your deity to intervene on your behalf when your need is great.
 
-Imploring your deity's aid requires you to use your action. Describe the assistance you seek, and roll percentile dice. If you roll a number equal to or lower than your cleric level, your deity intervenes. The DM chooses the nature of the intervention; the effect of any cleric spell or cleric domain spell would be appropriate. If your deity intervenes, you can't use this feature again for 7 days. Otherwise, you can use it again after you finish a long rest.
+✨ Imploring your deity's aid requires you to use your action.  
+✨ Describe the assistance you seek, and roll percentile dice.  
+✨ If you roll a number equal to or lower than your cleric level, your deity intervenes.  
+✨ The DM chooses the nature of the intervention; the effect of any cleric spell or cleric domain spell would be appropriate.  
+✨ If your deity intervenes, you can't use this feature again for 7 days.  
+✨ Otherwise, you can use it again after you finish a long rest.
 
-At 20th level, your call for intervention succeeds automatically, no roll required.
+✨🏛️✨ At 20th level, your call for intervention succeeds automatically, no roll required.

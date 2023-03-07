@@ -1,23 +1,14 @@
 > # Ocultista
 
-***
-
-> [<img 
-src="https://phantom-marca.unidadeditorial.es/77297141080be2ac9a805c01eeb2a9a8/resize/1320/f/jpg/assets/multimedia/imagenes/2022/07/06/16571314186866.jpg"
-alt="Warlock" 
-width= 300
-align="char">](https://youtu.be/VIA7VNIer-o)
-> *An Undying Warlock with Pact Of The Tome*
-
-
-***
+<img src="https://www.dndbeyond.com/avatars/thumbnails/6/375/420/618/636272708661726603.png"
+alt="Warlock" width= 300 align="left">
 
 # 🔏📜 Warlock Class
 
 > $Through⠀pacts⠀made⠀with⠀mysterious⠀beings$ $⠀of⠀supernatural⠀power,⠀warlocks⠀unlock⠀$
 $⠀magical⠀effects⠀both⠀subtle⠀and⠀spectacular.$
 
-[![Multiclass Video](https://img.youtube.com/vi/fPIkwvAiwQ8/maxresdefault.jpg)](https://youtu.be/fPIkwvAiwQ8)
+Warlocks are seekers of the knowledge that lies hidden in the fabric of the multiverse. Through pacts made with mysterious beings of supernatural power, warlocks unlock magical effects both subtle and spectacular. Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
 
 A warlock is defined by a pact with an otherworldly being. Sometimes the relationship between warlock and patron is like that of a cleric and a deity, though the beings that serve as patrons for warlocks are not gods.
 
@@ -25,6 +16,8 @@ More often, though, the arrangement is similar to that between a master and an a
 
 Some warlocks find messages from their patrons etched on trees, mingled among tea leaves, or adrift in the clouds—messages that only the warlock can see. Other warlocks converse with their patrons in dreams or waking visions, or deal only with intermediaries.
 
+
+[![Multiclass Video](https://img.youtube.com/vi/fPIkwvAiwQ8/maxresdefault.jpg)](https://youtu.be/fPIkwvAiwQ8)
 
 The Warlock |   |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | --
@@ -315,3 +308,16 @@ Some patrons collect warlocks, doling out mystic knowledge relatively freely or 
 
 Other patrons bestow their power only grudgingly, and might make a pact with only one warlock. Warlocks who serve the same patron might view each other as allies, siblings, or rivals.
 
+
+
+***
+
+> [<img 
+src="https://phantom-marca.unidadeditorial.es/77297141080be2ac9a805c01eeb2a9a8/resize/1320/f/jpg/assets/multimedia/imagenes/2022/07/06/16571314186866.jpg"
+alt="Warlock" 
+width= 300
+align="char">](https://youtu.be/VIA7VNIer-o)
+> *An Undying Warlock with Pact Of The Tome*
+
+
+***

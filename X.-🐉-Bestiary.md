@@ -15,7 +15,7 @@ align="right">
 
 # Monster design
 > - ### Ability Score
-> - ### Size
+> - ### [Size](https://github.com/JulTob/D-D/wiki/X.-%F0%9F%90%89-Bestiary#size-1)
 > - ### Speed
 > - ### Languages
 > - ### Racial Habilities

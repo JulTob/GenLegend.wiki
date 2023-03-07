@@ -26,8 +26,8 @@ Cleric Level | Spells
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/5/8/586d5000-1fdb-4bfe-aa34-63b25ee94bb9.jpg?1562302217"
-width= 300 align="left">
+<img src="https://cards.scryfall.io/art_crop/front/f/3/f386c088-fa37-4134-96bb-9fb784719101.jpg?1562799188"
+width= 300 align="right">
 
 # 📘 __Blessings of Knowledge__ $1$
 
@@ -36,11 +36,25 @@ width= 300 align="left">
 
 🪶 Your proficiency bonus is doubled for any ability check you make that uses either of those skills.
 
+
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/e/d/edad0276-45d1-45e5-a6b1-1cd2a99b4f2c.jpg?1593860950"
+width= 300 align="left">
+
 # 📘 Channel Divinity: _Knowledge of the Ages_  $2$
 
 🪶 Starting at 2nd level, you can use your Channel Divinity to tap into a divine well of knowledge.  
 🪶 As an action, you choose one skill or tool.  
 🪶 For 10 minutes, you have proficiency with the chosen skill or tool.
+
+
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/d/7/d7c6614c-cc2b-4e5b-9c0d-ce8e4b2d8ea7.jpg?1562946467"
+width= 300 align="right">
 
 # 📘 Channel Divinity: _Read Thoughts_ $6$
 
@@ -57,9 +71,17 @@ width= 300 align="left">
 🖊️ During that time, you can use your action to end this effect and cast the [Suggestion](http://dnd5e.wikidot.com/spell:suggestion) spell on the creature without expending a spell slot. 
 🖊️ The target automatically fails its saving throw against the spell.
 
+
+<img src="https://cards.scryfall.io/art_crop/front/3/1/31ae4ee7-c540-4e32-95a4-6a2e7def094f.jpg?1562604175"
+width= 300 align="left">
+
 # 📘 Potent Spellcasting $8$
 
 🪶 Starting at $8th$ level, you add your Wisdom modifier to the damage you deal with any cleric cantrip.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/5/9/59d38ef7-5017-4ea3-b97f-a8fe12d03e98.jpg?1594735761"
+width= 300 align="right">
 
 # 📘 Visions of the Past $17$
 

@@ -1,4 +1,7 @@
-> _Whether sworn before a god's altar and the witness of a priest, in a sacred glade before nature spirits and fey beings, or in a moment of desperation and grief with the dead as the only witness, a paladin's oath is a powerful bond._
+<img src="https://www.dndbeyond.com/avatars/thumbnails/6/365/420/618/636272701937419552.png"
+width= 300 align="left">
+
+> ###  _Whether sworn before a god's altar and the witness of a priest, in a sacred glade before nature spirits and fey beings, or in a moment of desperation and grief with the dead as the only witness, a paladin's oath is a powerful bond._
 
 [![Multiclass Video](https://img.youtube.com/vi/GMsg3QskvtU/maxresdefault.jpg)](https://youtu.be/GMsg3QskvtU)
 

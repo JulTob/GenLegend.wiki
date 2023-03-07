@@ -16,6 +16,8 @@ Find a Theme. When you are lost, "the theme" is your compass
 
 ***
 
+<img src="https://www.dndbeyond.com/attachments/10/275/ways-to-enhance.jpg" 
+align="left">
 
 
 #2 War 

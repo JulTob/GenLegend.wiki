@@ -50,7 +50,7 @@ width= 300 align="left">
 ☀️ A creature takes radiant damage equal to 2d10 + your cleric level on a failed saving throw, and half as much damage on a successful one.  
 ☀️ A creature that has total cover from you is not affected.
 
-<img src="https://cards.scryfall.io/art_crop/front/f/7/f7e152ae-43ec-4b9d-a43f-786c2f6c7366.jpg?1581478985"
+<img src="https://cards.scryfall.io/art_crop/front/d/b/db4d4b14-d774-430c-a483-be04a238718d.jpg?1562947200"
 width= 300 align="right">
 
 # 🔅 Improved Flare $6$

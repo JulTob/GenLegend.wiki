@@ -1,3 +1,7 @@
+<img src="https://www.dndbeyond.com/attachments/0/621/elfintro.png"
+align="char">
+
+
 SLENDER AND GRACEFUL
 
 A TIMELESS PERSPECTIVE

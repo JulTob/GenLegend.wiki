@@ -304,8 +304,8 @@ You learn two additional [Spells](https://roll20.net/compendium/dnd5e/Spells#h-S
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/6/f/6fdacb38-8f75-4d4f-bcb1-d2641f4d817f.jpg?1562488413"
-width= 300 align="right">
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/684/400/406/c3bardintro.png"
+width= 500 align="right">
 
 # Superior [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) $20$
 At 20th level, when you roll [Initiative](https://roll20.net/compendium/dnd5e/Designing%20Complex%20Traps#h-Initiative) and have no uses of Bardic [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) left, you regain one use.

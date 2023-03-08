@@ -1,5 +1,5 @@
-<img src="https://www.dndbeyond.com/attachments/thumbnails/4/984/850/951/401.png" 
-align="left" width= 300>
+<img src="https://www.dndbeyond.com/attachments/thumbnails/3/294/850/909/158865_part3.png" 
+align="char" >
 
 # Encounter building:
 

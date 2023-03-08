@@ -1,6 +1,3 @@
-# Eldritch Invocations
-
-
 
 <img 
 src="https://media2.giphy.com/media/P4bLhbzfxDaM0/giphy.gif?cid=790b76118c713327181b392b000475728fb89c5ed0f02dd2&rid=giphy.gif&ct=g"
@@ -8,7 +5,16 @@ alt="DD"
 width= 300
 align="right">
 
+# Eldritch Invocations
+
+
+
+
+
+
 > If an eldritch invocation has prerequisites, you must meet them to learn it. You can learn the invocation at the same time that you meet its prerequisites.
+
+
 
 ## Agonizing Blast
 
@@ -52,6 +58,10 @@ You can’t cast the spells except as rituals, unless you’ve learned them by
 some other means. You can also cast a warlock spell you know as a ritual if it has the ritual tag.
 
 On your adventures, you can add other ritual spells to your Book of Shadows. When you find such a spell, you can add it to the book if the spell’s level is equal to or less than half your warlock level (rounded up) and if you can spare the time to transcribe the spell. For each level of the spell, the transcription process takes 2 hours and costs 50 gp for the rare inks needed to inscribe it.
+
+
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/758/300/795/c113.png"
+width= 300 align="right">
 
 ## Chains of Carceri
 

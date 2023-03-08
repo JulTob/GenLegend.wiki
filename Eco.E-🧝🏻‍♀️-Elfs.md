@@ -2,7 +2,12 @@
 align="char">
 
 
+
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/649/300/375/elf4.jpg"
+align="right">
+
 SLENDER AND GRACEFUL
+
 
 A TIMELESS PERSPECTIVE
 

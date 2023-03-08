@@ -15,6 +15,8 @@ align="right">
 > If an eldritch invocation has prerequisites, you must meet them to learn it. You can learn the invocation at the same time that you meet its prerequisites.
 
 
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/768/300/668/c117.png"
+width= 300 align="right">
 
 ## Agonizing Blast
 
@@ -83,6 +85,8 @@ You can cast confusion once using a warlock spell slot. You can’t do so again 
 
 You can cast detect magic at will, without expending a spell slot.
 
+
+
 ## Eldritch Spear
 
 Prerequisite: eldritch blast cantrip
@@ -95,6 +99,13 @@ You can read all writing.
 ## Fiendish Vigor
 
 You can cast false life on yourself at will as a 1st-level spell, without expending a spell slot or material components.
+
+
+
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/763/300/668/c118.png"
+width= 300 align="right">
+
+
 
 ## Gaze of Two Minds
 
@@ -145,6 +156,10 @@ When you are in an area of dim light or darkness, you can use your action to bec
 Prerequisite: 9th level
 
 You can cast jump on yourself at will, without expending a spell slot or material com ponents.
+
+
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/769/300/668/c115.png"
+width= 300 align="right">
 
 ## Repelling Blast
 

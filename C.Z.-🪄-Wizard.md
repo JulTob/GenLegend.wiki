@@ -21,6 +21,9 @@ align="right">
 # Scholars of the Arcane
 Wild and enigmatic, varied in form and function, the power of magic draws students who seek to master its mysteries. Some aspire to become like the gods, shaping reality itself. Though the casting of a typical spell requires merely the utterance of a few strange words, fleeting gestures, and sometimes a pinch or clump of exotic materials, these surface components barely hint at the expertise attained after years of apprenticeship and countless hours of study. Wizards live and die by their spells. Everything else is secondary. They learn new spells as they experiment and grow in experience. They can also learn them from other wizards, from ancient tomes or inscriptions, and from ancient creatures (such as the fey) that are steeped in magic.
 
+<img src="https://cards.scryfall.io/art_crop/front/b/4/b443504e-1b25-4565-bad7-2575826c7bb9.jpg?1657266320"
+width= 300 align="left">
+
 # Arcane Traditions
 The study of wizardry is ancient, stretching back to the earliest mortal discoveries of magic. It is firmly established in the worlds of D&D, with various traditions dedicated to its complex study. The m ost common arcane traditions in the multiverse revolve around the schools of magic. Wizards through the ages have cataloged thousands of spells, grouping them into eight categories called schools. In some places, these traditions are literally schools; a wizard might study at the School of Illusion while another studies across town at the School of Enchantment. In other institutions, the schools are more like academic departments, with rival faculties competing for students and funding. Even wizards who train apprentices in the solitude of their own towers use the division of magic into schools as a learning device, since the spells of each school require mastery of different techniques.
 
@@ -58,11 +61,14 @@ Wizards’ lives are seldom mundane. The closest a wizard is likely to come to a
 
 
 <img src="https://cards.scryfall.io/art_crop/front/1/f/1f824caf-b32c-442a-8631-887831a57360.jpg?1624591811"
-width= 300 align="right">
+width= 300 align="left">
 
 # Creating a Wizard
 Creating a wizard character demands a backstory dominated by at least one extraordinary event. How did your character first come into contact with magic? How did you discover you had an aptitude for it? Do you have a natural talent, or did you simply study hard and practice incessantly? Did you encounter a magical creature or an ancient tome that taught you the basics of magic? What drew you forth from your life of study? Did your first taste of magical knowledge leave you hungry for more? Have you received word of a secret repository of knowledge not yet plundered by any other wizard? Perhaps you’re simply eager to put your newfound magical skills to the test in the face of danger.
 
+
+<img src="https://cards.scryfall.io/art_crop/front/d/f/df2f81dc-2346-4bd9-aa3b-aaa2d3873415.jpg?1645415678"
+width= 300 align="right">
 
 # Quick Build
 You can make a wizard quickly by following these suggestions. First, Intelligence should be your highest ability score, followed by Constitution or Dexterity. If you plan to join the School of Enchantment, make Charisma your next-best score. Second, choose the sage background. Third, choose the mage hand, light, and ray of frost cantrips, along with the following 1st-level spells for your spellbook: burning hands, charm person, feather fall, mage armor, magic missile, and sleep.
@@ -70,30 +76,62 @@ You can make a wizard quickly by following these suggestions. First, Intelligenc
 
 
 
+
 # Class Features
 As a wizard, you gain the following class features.
 
+
+
+<img src="https://cards.scryfall.io/art_crop/front/e/b/eb363654-2004-4db8-bbd2-5b121da4f2a0.jpg?1645415464"
+width= 300 align="right">
+
 # Hit Points
 
-    Hit Dice: 1d6 per wizard level
-    Hit Points at 1st Level: 6 + your Constitution modifier 
-    Hit Points at Higher Levels: 1d6 (or 4) + your Constitution modifier per wizard level after 1st
+- Hit Dice: 
+  - 1d6 per wizard level
+- Hit Points at 1st Level: 
+  - 6 + your Constitution modifier 
+- Hit Points at Higher Levels: 
+  - 1d6 (or 4) + your Constitution modifier per wizard level after 1st
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/e/3/e375cfff-7a36-47ba-828c-c9d7402ea68b.jpg?1592754824"
+width= 300 align="right">
 
 # Proficiencies
 
-    Armor: None
-    Weapons: Daggers, darts, slings, quarterstaffs, light crossbows
-    Tools: None
-    Saving Throws: Intelligence, Wisdom
-    Skills: Choose two from Arcana, History, Insight, Investigation, Medicine, and Religion
+- Armor:
+  - None
+- Weapons: 
+  - Daggers, 
+  - darts, 
+  - slings, 
+  - quarterstaffs, 
+  - light crossbows
+- Tools: 
+  - None
+- Saving Throws: 
+  - Intelligence, 
+  - Wisdom
+- Skills: 
+  -Choose two from Arcana, History, Insight, Investigation, Medicine, and Religion
+
+
+<img src="https://cards.scryfall.io/art_crop/front/3/1/31f1b2bd-fe06-45ec-99dc-ff357a7a31d2.jpg?1664411388"
+width= 300 align="right">
 
 # Equipment
 You start with the following equipment, in addition to the equipment granted by your background:
 
-    (a) a quarterstaff or (b) a dagger
-    (a) a component pouch or (b) an arcane focus
-    (a) a scholar’s pack or (b) an explorer’s pack
-    A spellbook
+- (a) a quarterstaff or (b) a dagger
+- (a) a component pouch or (b) an arcane focus
+- (a) a scholar’s pack or (b) an explorer’s pack
+- A spellbook
+
+
+<img src="https://cards.scryfall.io/art_crop/front/3/c/3cad77b5-94eb-4715-9fc1-75c45c28e83a.jpg?1623592164"
+width= 300 align="left">
 
 # Spellcasting
 As a student of arcane magic, you have a spellbook containing spells that show the first glimmerings of your true power.
@@ -105,11 +143,22 @@ At 1st level, you know three cantrips of your choice from the wizard spell list.
 ### Spellbook. 
 At 1st level, you have a spellbook containing six 1st-level wizard spells of your choice.
     
+
+<img src="https://cards.scryfall.io/art_crop/front/5/b/5b43bdc7-e49e-4848-9101-6cad2ecab4dc.jpg?1632261753"
+width= 300 align="left">
+
 ### Preparing and Casting Spells. 
-The Wizard table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. You prepare the list of wizard spells that are available for you to cast. To do so. choose a number of wizard spells from your spellbook equal to your Intelligence modifier + your wizard level (minimum of one spell). The spells must be of a level for which you have spell slots. For example, if you're a 3rd-level wizard, you have four 1st-level and two 2nd-level spell slots. With an Intelligence of 16, your list of prepared 
+The Wizard table shows how many spell slots you have to cast your spells of 1st level and higher. You must expend a slot of the spell’s level or higher to cast one of these spells. You regain all expended spell slots when you finish a long rest. You prepare the list of wizard spells that are available for you to cast. To do so. choose a number of wizard spells from your spellbook equal to your Intelligence modifier + your wizard level (minimum of one spell). The spells must be of a level for which you have spell slots. For example, if you're a 3rd-level wizard, you have four 1st-level and two 2nd-level spell slots. With an Intelligence of 16, your list of prepared 
     
+ <img src="https://cards.scryfall.io/art_crop/front/8/3/83f43730-1c1f-4150-8771-d901c54bedc4.jpg?1571282906"
+width= 300 align="right">
+
  spells can include six spells of 1st or 2nd level, in any combination, chosen from your spellbook. If you prepare the 1st-level spell magic missile, you can cast it using a 1st-level or a 2nd-level slot. Casting the spell doesn’t remove it from your list of prepared spells. You can change your list of prepared spells when you finish a long rest. Preparing a new list of wizard spells requires time spent studying your spellbook and memorizing the incantations and gestures you must make to cast the spell: at least 1 minute per spell level for each spell on your list.
     
+
+<img src="https://cards.scryfall.io/art_crop/front/b/0/b0c7cffe-8751-4da7-8c1c-59f472ef3735.jpg?1572828382"
+width= 300 align="left">
+
 ### Spellcasting Ability. 
 Intelligence is your spellcasting ability for your wizard spells, since you learn your spells through dedicated
     

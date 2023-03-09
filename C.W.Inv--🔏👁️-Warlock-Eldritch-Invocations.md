@@ -125,7 +125,7 @@ You can cast _𝒟isguise 𝒮elf_ at will, without expending a spell slot.
 
 
 
-## $⠀Misty ⠀ Visions⠀$      ⭐️⭐️⭐️
+# $⠀Misty ⠀ Visions⠀$      ⭐️⭐️⭐️
 
 You can cast _𝑆ilent ℑmage_ at will, without expending a spell slot or material components.
 
@@ -136,7 +136,7 @@ You can cast _𝑆ilent ℑmage_ at will, without expending a spell slot or mate
 
 
 
-## $⠀Repelling⠀ Blast⠀$     ⭐️⭐️⭐️
+# $⠀Repelling⠀ Blast⠀$     ⭐️⭐️⭐️
 
 Prerequisite: ___𝐸𝑙𝑑𝑟𝑖𝑡𝑐ℎ 𝐵𝑙𝑎𝑠𝑡___ cantrip
 
@@ -145,7 +145,7 @@ When you hit a creature with ___𝐸𝑙𝑑𝑟𝑖𝑡𝑐ℎ 𝐵𝑙𝑎𝑠
 
 
 
-## $⠀Thief⠀ of⠀ Five⠀ Fates⠀$    ⭐️
+# $⠀Thief⠀ of⠀ Five⠀ Fates⠀$    ⭐️
 
 You can cast bane once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
@@ -196,13 +196,13 @@ Prerequisite: 5th level, [hex](http://dnd5e.wikidot.com/spell:hex) spell or a wa
 
 As a bonus action, you cause a psychic disturbance around the target cursed by your [hex](http://dnd5e.wikidot.com/spell:hex) spell or by a warlock feature of yours, such as Hexblade's Curse and Sign of Ill Omen. When you do so, you deal psychic damage to the cursed target and each creature of your choice within 5 feet of it. The psychic damage equals your Charisma modifier (minimum of 1 damage). To use this invocation, you must be able to see the cursed target, and it must be within 30 feet of you.
 
-## Mire the Mind ⭐️⭐️
+# Mire the Mind ⭐️⭐️
 
 Prerequisite: 5th level
 
 You can cast slow once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
-## One with Shadows ⭐️⭐️⭐️
+# One with Shadows ⭐️⭐️⭐️
 
 Prerequisite: 5th level
 
@@ -211,7 +211,7 @@ When you are in an area of dim light or darkness, you can use your action to bec
 
 
 
-## Sign of Ill Omen  ⭐️⭐️
+# Sign of Ill Omen  ⭐️⭐️
 
 Prerequisite: 5th level
 
@@ -237,13 +237,14 @@ You can cast [animate dead](http://dnd5e.wikidot.com/spell:animate-dead) without
 
 
 # LEVEL $7$
-## Bewitching Whispers  ⭐️
+
+# Bewitching Whispers  ⭐️
 
 Prerequisite: 7th level
 
 You can cast compulsion once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
-## Dreadful Word ⭐️
+# Dreadful Word ⭐️
 
 Prerequisite: 7th level
 
@@ -266,7 +267,7 @@ Prerequisite: 7th level
 You can cast [freedom of movement](http://dnd5e.wikidot.com/spell:freedom-of-movement) once on yourself without expending a spell slot. You regain the ability to do so when you finish a long rest.
 
 
-## Sculptor of Flesh ⭐️⭐️⭐️⭐️
+# Sculptor of Flesh ⭐️⭐️⭐️⭐️
 
 Prerequisite: 7th level
 
@@ -298,7 +299,7 @@ _Prerequisite: 9th level_
 
 You can cast ⠀ ___𝓛ℯ𝓋𝒾𝓉𝒶𝓉ℯ___ ⠀ on yourself at will, without expending a spell slot or material components.
 
-# ## Minions of Chaos ⭐️
+# Minions of Chaos ⭐️
 
 Prerequisite: 9th level
 
@@ -327,14 +328,28 @@ width= 300 align="right">
 
 
 # LEVEL $15$
-## Visions of Distant Realms
+
+# $⠀Shroud ⠀of⠀ Shadow⠀$      ⭐️⭐️🌟⭐️⭐️
+
+Source: Xanathar's Guide to Everything
+Prerequisite: 15th level
+
+You can cast [invisibility](http://dnd5e.wikidot.com/spell:invisibility) at will, without expending a spell slot.
+
+
+# Visions of Distant Realms   ⭐️⭐️🌟⭐️⭐️
 
 Prerequisite: 15th level
 
 You can cast arcane eye at will, without expending a spell slot.
 
 
+# Witch Sight  ⭐️⭐️⭐️
 
+Source: Player's Handbook   
+Prerequisite: 15th level
+
+You can see the true form of any shapechanger or creature concealed by illusion or transmutation magic while the creature is within 30 feet of you and within line of sight.
 
 
 
@@ -344,13 +359,13 @@ You can cast arcane eye at will, without expending a spell slot.
 
 # LEVEL $15$
 
-## Master of Myriad Forms
+# Master of Myriad Forms
 
 _Prerequisite: 15th level_
 
 You can cast alter self at will, without expending a spell slot.
 
-## Witch Sight
+# Witch Sight
 
 Prerequisite: 15th level
 
@@ -452,7 +467,7 @@ Additionally, while perceiving through your familiar’s senses, you can also sp
 
 
 
-## Chains of Carceri ⭐️⭐️⭐️⭐️
+# Chains of Carceri ⭐️⭐️⭐️⭐️
 
 Prerequisite: 15th level, Pact of the Chain feature
 
@@ -496,7 +511,7 @@ Prerequisite: 5th level, Pact of the Blade feature
 Once per turn when you hit a creature with your pact weapon, you can expend a warlock spell slot to deal an extra 1d8 force damage to the target, plus another 1d8 per level of the spell slot, and you can knock the target prone if it is Huge or smaller.
 
 
-## Thirsting Blade ⭐️⭐️⭐️⭐️
+# Thirsting Blade ⭐️⭐️⭐️⭐️
 
 Prerequisite: 5th level, Pact of the Blade feature
 

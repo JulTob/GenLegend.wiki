@@ -152,20 +152,50 @@ You can cast bane once using a warlock spell slot. You can’t do so again until
 
 
 
-<img src="https://www.dndbeyond.com/attachments/thumbnails/0/765/300/668/c1110.png"
+
+
+
+
+
+
+
+
+
+
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/768/300/668/c117.png"
 width= 300 align="right">
 
-
-
-
-
-
-
-
-
-
-
 # LEVEL $5$
+
+# Cloak of Flies  ⭐️⭐️
+
+Source: Xanathar's Guide to Everything  
+Prerequisite: 5th level
+
+As a bonus action, you can surround yourself with a magical aura that looks like buzzing flies. The aura extends 5 feet from you in every direction, but not through total cover. It lasts until you're incapacitated or you dismiss it as a bonus action.
+
+The aura grants you advantage on Charisma (Intimidation) checks but disadvantage on all other Charisma checks. Any other creature that starts its turn in the aura takes poison damage equal to your Charisma modifier (minimum of 0 damage).
+
+Once you use this invocation, you can't use it again until you finish a short or long rest.
+
+
+# Gift of the Depths ⭐️
+
+Source: Xanathar's Guide to Everything  
+Prerequisite: 5th level
+
+You can breathe underwater, and you gain a swimming speed equal to your walking speed.
+
+You can also cast [water breathing](http://dnd5e.wikidot.com/spell:water-breathing) without expending a spell slot. You regain the ability to do so when you finish a long rest.
+
+
+# Maddening Hex
+
+Source: Xanathar's Guide to Everything   
+Prerequisite: 5th level, [hex](http://dnd5e.wikidot.com/spell:hex) spell or a warlock feature that curses
+
+As a bonus action, you cause a psychic disturbance around the target cursed by your [hex](http://dnd5e.wikidot.com/spell:hex) spell or by a warlock feature of yours, such as Hexblade's Curse and Sign of Ill Omen. When you do so, you deal psychic damage to the cursed target and each creature of your choice within 5 feet of it. The psychic damage equals your Charisma modifier (minimum of 1 damage). To use this invocation, you must be able to see the cursed target, and it must be within 30 feet of you.
+
 ## Mire the Mind
 
 Prerequisite: 5th level
@@ -241,9 +271,9 @@ You can cast speak with dead at will, without expending a spell slot.
 
 
 
-<img src="https://www.dndbeyond.com/attachments/thumbnails/0/768/300/668/c117.png"
-width= 300 align="right">
 
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/765/300/668/c1110.png"
+width= 300 align="right">
 
 
 # LEVEL $15$
@@ -290,7 +320,7 @@ You can see the true form of any shapechanger or creature concealed by illusion 
 
 
 
-# PACT of the $TOME$
+# PACT of the $TOME$  📖
 
 # $⠀Aspect ⠀of⠀ the⠀ Moon⠀$     ⭐️
 
@@ -313,12 +343,21 @@ some other means. You can also cast a warlock spell you know as a ritual if it h
 On your adventures, you can add other ritual spells to your Book of Shadows. When you find such a spell, you can add it to the book if the spell’s level is equal to or less than half your warlock level (rounded up) and if you can spare the time to transcribe the spell. For each level of the spell, the transcription process takes 2 hours and costs 50 gp for the rare inks needed to inscribe it.
 
 
+# Far Scribe ⭐️⭐️
+
+Source: Tasha's Cauldron of Everything
+Prerequisite: 5th level, Pact of the Tome feature
+
+A new page appears in your Book of Shadows. With your permission, a creature can use its action to write its name on that page, which can contain a number of names equal to your proficiency bonus.
+
+You can cast the [sending](http://dnd5e.wikidot.com/spell:sending) spell, targeting a creature whose name is on the page, without using a spell slot and without using material components. To do so, you must write the message on the page. The target hears the message in their mind, and if the target replies, their message appears on the page, rather than in your mind. The writing disappears after 1 minute.
+
+As an action, you can magically erase a name on the page by touching it.
 
 
 
 
-
-# PACT of the $CHAIN$
+# PACT of the $CHAIN$ ⛓️
 
 # $⠀Gift⠀ of⠀ the⠀ Ever-Living⠀ Ones$       ⭐️⭐️⭐️
 
@@ -366,7 +405,19 @@ You can cast hold monster at will-targeting a celestial, fiend, or elemental—w
 <img src="https://www.dndbeyond.com/attachments/thumbnails/0/763/300/668/c118.png"
 width= 300 align="right">
 
-# PACT of the $BLADE$
+
+
+
+
+
+
+
+
+
+
+
+
+# PACT of the $BLADE$ 🗡️
 
 # $⠀Improved⠀ Pact⠀ Weapon⠀$   ⭐️⭐️⭐️
 
@@ -378,6 +429,14 @@ You can use any weapon you summon with your Pact of the Blade feature as a spell
 In addition, the weapon gains a +1 bonus to its attack and damage rolls, unless it is a magic weapon that already has a bonus to those rolls.
 
 Finally, the weapon you conjure can be a shortbow, longbow, light crossbow, or heavy crossbow.
+
+# Eldritch Smite ⭐️⭐️
+
+Source: Xanathar's Guide to Everything  
+Prerequisite: 5th level, Pact of the Blade feature
+
+Once per turn when you hit a creature with your pact weapon, you can expend a warlock spell slot to deal an extra 1d8 force damage to the target, plus another 1d8 per level of the spell slot, and you can knock the target prone if it is Huge or smaller.
+
 
 ## Thirsting Blade
 

@@ -189,20 +189,20 @@ You can breathe underwater, and you gain a swimming speed equal to your walking 
 You can also cast [water breathing](http://dnd5e.wikidot.com/spell:water-breathing) without expending a spell slot. You regain the ability to do so when you finish a long rest.
 
 
-# Maddening Hex
+# Maddening Hex   ⭐️⭐️⭐️
 
 Source: Xanathar's Guide to Everything   
 Prerequisite: 5th level, [hex](http://dnd5e.wikidot.com/spell:hex) spell or a warlock feature that curses
 
 As a bonus action, you cause a psychic disturbance around the target cursed by your [hex](http://dnd5e.wikidot.com/spell:hex) spell or by a warlock feature of yours, such as Hexblade's Curse and Sign of Ill Omen. When you do so, you deal psychic damage to the cursed target and each creature of your choice within 5 feet of it. The psychic damage equals your Charisma modifier (minimum of 1 damage). To use this invocation, you must be able to see the cursed target, and it must be within 30 feet of you.
 
-## Mire the Mind
+## Mire the Mind ⭐️⭐️
 
 Prerequisite: 5th level
 
 You can cast slow once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
-## One with Shadows
+## One with Shadows ⭐️⭐️⭐️
 
 Prerequisite: 5th level
 
@@ -211,27 +211,39 @@ When you are in an area of dim light or darkness, you can use your action to bec
 
 
 
-## Sign of Ill Omen
+## Sign of Ill Omen  ⭐️⭐️
 
 Prerequisite: 5th level
 
-You can cast bestow curse once using a warlock spell slot. You can’t do so again until you finish a long rest.
+You can cast ___bestow curse___ once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
 
 
+# Tomb of Levistus
 
+Source: Xanathar's Guide to Everything  ⭐️⭐️
+Prerequisite: 5th level
 
+As a reaction when you take damage, you can entomb yourself in ice, which melts away at the end of your next turn. You gain 10 temporary hit points per warlock level, which take as much of the triggering damage as possible. Immediately after you take the damage, you gain vulnerability to fire damage, your speed is reduced to 0, and you are incapacitated. These effects, including any remaining temporary hit points, all end when the ice melts.
 
+Once you use this invocation, you can't use it again until you finish a short or long rest.
+
+# Undying Servitude
+
+Source: Tasha's Cauldron of Everything  
+Prerequisite: 5th-level warlock
+
+You can cast [animate dead](http://dnd5e.wikidot.com/spell:animate-dead) without using a spell slot. Once you do so, you can't cast it in this way again until you finish a long rest.
 
 
 # LEVEL $7$
-## Bewitching Whispers
+## Bewitching Whispers  ⭐️
 
 Prerequisite: 7th level
 
 You can cast compulsion once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
-## Dreadful Word
+## Dreadful Word ⭐️
 
 Prerequisite: 7th level
 
@@ -245,6 +257,16 @@ Prerequisite: 7th level
 You can cast polymorph once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
 
+
+
+# Ghostly Gaze ⭐️⭐️⭐️⭐️
+
+Source: Xanathar's Guide to Everything  
+Prerequisite: 7th level
+
+As an action, you gain the ability to see through solid objects to a range of 30 feet. Within that range, you have darkvision if you don't already have it. This special sight lasts for 1 minute or until your concentration ends (as if you were concentrating on a spell). During that time, you perceive objects as ghostly, transparent images.
+
+Once you use this invocation, you can't use it again until you finish a short or long rest.
 
 
 
@@ -452,7 +474,7 @@ Prerequisite: 12th level, Pact of the Blade feature
 When you hit a creature with your pact weapon, the creature takes extra necrotic damage equal to your Charisma modifier (minimum 1).
 
 
-# PACT OF THE $TALISMAN$
+# PACT OF THE $TALISMAN$ 🏅
 
 # $⠀Rebuke⠀ of⠀ the⠀ Talisman⠀$ ⭐️⭐️⭐️
 
@@ -460,3 +482,11 @@ Source: Tasha's Cauldron of Everything
 Prerequisite: Pact of the Talisman feature
 
 When the wearer of your talisman is hit by an attacker you can see within 30 feet of you, you can use your reaction to deal psychic damage to the attacker equal to your proficiency bonus and push it up to 10 feet away from the talisman's wearer.
+
+
+# Protection of the Talisman ⭐️⭐️⭐️
+
+Source: Tasha's Cauldron of Everything  
+Prerequisite: 7th level, Pact of the Talisman feature
+
+When the wearer of your talisman fails a saving throw, they can add a d4 to the roll, potentially turning the save into a success. This benefit can be used a number of times equal to your proficiency bonus, and all expended uses are restored when you finish a long rest.

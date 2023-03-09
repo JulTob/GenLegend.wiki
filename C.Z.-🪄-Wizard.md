@@ -165,19 +165,31 @@ Intelligence is your spellcasting ability for your wizard spells, since you lear
 ### study and memorization. 
 You use your Intelligence whenever a spell refers to your spellcasting ability. In addition, you use your Intelligence modifier when setting the saving throw DC for a wizard spell you cast and when making an attack roll with one.
         
+<img src="https://cards.scryfall.io/art_crop/front/3/d/3d344f86-a02d-4de3-82c1-2586dd9ddbfe.jpg?1562015855"
+width= 300 align="right">
+
 ### Spell save DC = 8 + your proficiency bonus + your Intelligence modifier
         
 ### Spell attack modifier = your proficiency bonus + your intelligence modifier
     
+        
+<img src="https://cards.scryfall.io/art_crop/front/3/1/3126d20f-1082-4ebc-b2fa-b12be3ba1bac.jpg?1562904991"
+width= 300 align="left">
+
+
 ### Ritual Casting. 
 You can cast a wizard spell as a ritual if that spell has the ritual tag and you have the spell in your spellbook. You don't need to have the spell prepared.
     
 ### Spellcasting Focus. 
 You can use an arcane focus as a spellcasting focus for your w izard spells.
 
+ 
+
 ### Learning Spells of 1st Level and Higher. 
 Each time you gain a wizard level, you can add two wizard spells of your choice to your spellbook. Each of these spells must be of a level for which you have spell slots, as shown on the Wizard table. On your adventures, you might find other spells that you can add to your spellbook.
 
+<img src="https://cards.scryfall.io/art_crop/front/4/e/4eac2b49-6cb6-4ff4-8fac-2ba669326640.jpg?1674137504"
+width= 500 align="right"> 
 
 # Your Spellbook
  
@@ -189,18 +201,37 @@ Each time you gain a wizard level, you can add two wizard spells of your choice 
 - The Book’s Appearance. 
   - Your spellbook is a unique compilation of spells, with its own decorative flourishes and margin notes. It might be a plain, functional leather volume that you received as a gift from your master, a finely bound gilt-edged tome you found in an ancient library, or even a loose collection of notes scrounged together after you lost your previous spellbook in a mishap.
 
+
+<img src="https://cards.scryfall.io/art_crop/front/d/d/dd60b291-0a88-4e8e-bef8-76cdfd6c8183.jpg?1598303900"
+width= 500 align="right"> 
+
 # Arcane Recovery
 You have learned to regain some of your magical energy by studying your spellbook. Once per day when you finish a short rest, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your wizard level (rounded up), and none of the slots can be 6th level or higher.
 For example, if you’re a 4th-level wizard, you can recover up to two levels worth of spell slots. You can recover either a 2nd-level spell slot or two 1st-level spell slots.
 
+<img src="https://cards.scryfall.io/art_crop/front/1/8/18b8abf0-e8c3-4c19-bdf1-18aabe75a3de.jpg?1674142459"
+width= 300 align="left"> 
+
 # Arcane Tradition
 When you reach 2nd level, you choose an arcane tradition, shaping your practice of m agic through one of eight schools: Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, or Transmutation, all detailed at the end of the class description. Your choice grants you features at 2nd level and again at 6th, 10th, and 14th level.
+
+<img src="https://cards.scryfall.io/art_crop/front/6/4/6473a93f-879f-4f44-8650-ee05a647c763.jpg?1587039375"
+width= 300 align="right"> 
 
 # Ability Score Improvement
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.
 
+
+<img src="https://cards.scryfall.io/art_crop/front/2/0/20d5521d-e9f1-49e0-aa13-8e6de794cb12.jpg?1576384117"
+width= 300 align="left"> 
+
 # Spell Mastery
 At 18th level, you have achieved such mastery over certain spells that you can cast them at will. Choose a 1st-level wizard spell and a 2nd-level wizard spell that are in your spellbook. You can cast those spells at their lowest level without expending a spell slot when you have them prepared. If you want to cast either spell at a higher level, you must expend a spell slot as normal. By spending 8 hours in study, you can exchange one or both of the spells you chose for different spells of the same levels.
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/c/8/c8817585-0d32-4d56-9142-0d29512e86a9.jpg?1598304029"
+width= 500 align="right"> 
 
 # Signature Spells
 When you reach 20th level, you gain mastery over two powerful spells and can cast them with little effort. Choose two 3rd-level wizard spells in your spellbook as your signature spells. You always have these spells prepared, they don’t count against the number of spells you have prepared, and you can cast each of them once at 3rd level without expending a spell slot. When you do so, you can’t do so again until you finish a short or long rest. If you want to cast either spell at a higher level, you must expend a spell slot as normal.

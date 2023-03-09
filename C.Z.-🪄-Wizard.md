@@ -2,7 +2,7 @@
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-006.sofina.png"
 alt="DD" 
 width= 500
-align="right">
+align="left">
 
 
 

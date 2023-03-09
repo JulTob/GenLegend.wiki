@@ -250,11 +250,27 @@ Prerequisite: 7th level
 You can cast confusion once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
 
-## Sculptor of Flesh
+# Relentless Hex ⭐️⭐️⭐️
+
+Source: Xanathar's Guide to Everything  
+Prerequisite: 7th level, [hex](http://dnd5e.wikidot.com/spell:hex) spell or a warlock feature that curses
+
+Your curse creates a temporary bond between you and your target. As a bonus action, you can magically teleport up to 30 feet to an unoccupied space you can see within 5 feet of the target cursed by your [hex](http://dnd5e.wikidot.com/spell:hex) spell or by a warlock feature of yours, such as Hexblade's Curse and Sign of Ill Omen. To teleport in this way, you must be able to see the cursed target.
+
+
+# Trickster's Escape ⭐️⭐️
+
+Source: Xanathar's Guide to Everything  
+Prerequisite: 7th level
+
+You can cast [freedom of movement](http://dnd5e.wikidot.com/spell:freedom-of-movement) once on yourself without expending a spell slot. You regain the ability to do so when you finish a long rest.
+
+
+## Sculptor of Flesh ⭐️⭐️⭐️⭐️
 
 Prerequisite: 7th level
 
-You can cast polymorph once using a warlock spell slot. You can’t do so again until you finish a long rest.
+You can cast __polymorph__ once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
 
 
@@ -276,18 +292,30 @@ Once you use this invocation, you can't use it again until you finish a short or
 
 
 # LEVEL $9$
-# $⠀Ascendant⠀ Step⠀$ 
+# $⠀Ascendant⠀ Step⠀$  ⭐️⭐️⭐️⭐️
 
 _Prerequisite: 9th level_
 
 You can cast ⠀ ___𝓛ℯ𝓋𝒾𝓉𝒶𝓉ℯ___ ⠀ on yourself at will, without expending a spell slot or material components.
 
-## Whispers of the Grave
+# ## Minions of Chaos ⭐️
+
+Prerequisite: 9th level
+
+You can cast conjure elemental once using a warlock spell slot. You can’t do so again until you finish a long rest.
+
+# Whispers of the Grave ⭐️⭐️⭐️
 
 Prerequisite: 9th level
 
 You can cast speak with dead at will, without expending a spell slot.
 
+
+# Other worldly Leap ⭐️
+
+Prerequisite: 9th level
+
+You can cast jump on yourself at will, without expending a spell slot or material components.
 
 
 
@@ -305,18 +333,8 @@ Prerequisite: 15th level
 
 You can cast arcane eye at will, without expending a spell slot.
 
-## Minions of Chaos
-
-Prerequisite: 9th level
-
-You can cast conjure elemental once using a warlock spell slot. You can’t do so again until you finish a long rest.
 
 
-## Other worldly Leap
-
-Prerequisite: 9th level
-
-You can cast jump on yourself at will, without expending a spell slot or material com ponents.
 
 
 
@@ -378,6 +396,24 @@ As an action, you can magically erase a name on the page by touching it.
 
 
 
+# Gift of the Protectors ⭐️⭐️⭐️
+
+Source: Tasha's Cauldron of Everything  
+Prerequisite: 9th level, Pact of the Tome feature
+
+A new page appears in your Book of Shadows. With your permission, a creature can use its action to write its name on that page, which can contain a number of names equal to your proficiency bonus.
+
+When any creature whose name is on the page is reduced to 0 hit points but not killed outright, the creature magically drops to 1 hit point instead. Once this magic is triggered, no creature can benefit from it until you finish a long rest.
+
+As an action, you can magically erase a name on the page by touching it.
+
+
+
+
+
+
+
+
 
 # PACT of the $CHAIN$ ⛓️
 
@@ -416,7 +452,7 @@ Additionally, while perceiving through your familiar’s senses, you can also sp
 
 
 
-## Chains of Carceri
+## Chains of Carceri ⭐️⭐️⭐️⭐️
 
 Prerequisite: 15th level, Pact of the Chain feature
 
@@ -460,14 +496,14 @@ Prerequisite: 5th level, Pact of the Blade feature
 Once per turn when you hit a creature with your pact weapon, you can expend a warlock spell slot to deal an extra 1d8 force damage to the target, plus another 1d8 per level of the spell slot, and you can knock the target prone if it is Huge or smaller.
 
 
-## Thirsting Blade
+## Thirsting Blade ⭐️⭐️⭐️⭐️
 
 Prerequisite: 5th level, Pact of the Blade feature
 
 You can attack with your pact weapon twice, instead of once, whenever you take the Attack action on your turn.
 
 
-# Lifedrinker
+# Lifedrinker ⭐️⭐️⭐️⭐️⭐️
 
 Prerequisite: 12th level, Pact of the Blade feature
 
@@ -490,3 +526,11 @@ Source: Tasha's Cauldron of Everything
 Prerequisite: 7th level, Pact of the Talisman feature
 
 When the wearer of your talisman fails a saving throw, they can add a d4 to the roll, potentially turning the save into a success. This benefit can be used a number of times equal to your proficiency bonus, and all expended uses are restored when you finish a long rest.
+
+
+# Bond of the Talisman  ⭐️⭐️⭐️⭐️
+
+Source: Tasha's Cauldron of Everything
+Prerequisite: 12th level, Pact of the Talisman feature
+
+While someone else is wearing your talisman, you can use your action to teleport to the unoccupied space closest to them, provided the two of you are on the same plane of existence. The wearer of your talisman can do the same thing, using their action to teleport to you. The teleportation can be used a number of times equal to your proficiency bonus, and all expended uses are restored when you finish a long rest.

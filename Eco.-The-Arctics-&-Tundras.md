@@ -1,0 +1,38 @@
+Cold. Icey. Vast extensions of nothingness. Air that hurts any exposed surface. Extreme dryness. Icebergs that move around you too slowly to notice the deadly trap. Predators big as buildings and fast as lightning. Baren soil. 
+
+Peaceful. Silent. Beautiful. 
+
+The Auroras and the stars guide the night travelers of the tundra. And a cold barely rising sun guards the day. 
+
+Who would want to live here?
+
+Well, White Werebears, Vampires, Kitsunes, Giants, Giant Owls... As well as many real-life animals: Foxes, Orcas, Bears, Hares, Owls... and communities of humanoids: herds of Goliaths, White and Silver Dragonborn Clans, Druids from any species, Snow Lizardfolk, Inuit-like Halflings and Humans, Rus and Mongol style kingdoms of men, Vikin orcs...
+
+#  🦉 ༺ 𝒯𝒽𝑒 𝑶𝒘𝒍𝒊𝒏𝒈 𝒜𝓋𝑒𝓃𝓈 ༻
+
+    
+Pure White or dark Black, depending on their hunting times, the Giant Owls are the center of a society of Avens. Closely connected with the  𝑪𝒐𝒖𝒓𝒕 𝒐𝒇 𝑾𝒊𝒏𝒕𝒆𝒓, these creatures are Guardians between the planes.
+
+Bearers of Ancient knowledge, the Owls preside over the Owlings of the north. Owlings are owl-like humanoids of great inquisitive nature and great wisdom. Greatly attuned to many different magics, from the Arcanic to the Fatua and the Occult, but barely to the Devine. 
+
+Their curiosity and intelligence make them great magic users, but they also are creatures of great resilience and stealth. Great warriors that can fly during the night without making a sound. 
+
+
+
+# 𝑭𝒂𝒍𝒍𝒆𝒏 Angels
+Some Angels wander the tundra for their service demands they carry the heart of a storm, or to carry the will of some God from the Ice domain. Their touch is cold and their wings are icy and snowy white. They sometimes search for a warm touch, and fall into the temptation of visiting a settlement. The care of some humanoid sometimes produces Aasimars of white skin and ice crystal halos.
+
+Other Angels from other domains just wander into the Tundra after falling from their graces. Sometimes as self-imposed exile, other times as punishment or vanishment. Their wings turn black and lack light, even their halos turn into shadows.
+
+
+# 𝔗𝔥𝔢 𝔉𝔞𝔢
+The Fae from The 𝑪𝒐𝒖𝒓𝒕 𝒐𝒇 𝑾𝒊𝒏𝒕𝒆𝒓 reside, sometimes permanently, in these lands. Slipping into this plane, they carry the will of 𝒯𝒽𝑒 𝐿𝒶𝒹𝓎 𝒪𝒻 𝐼𝒸𝑒, or wander into the plane for their own adventurous purposes.
+
+Little pixies carry the flakes from the first snows, and can tell if the storm will be devastating or comfortable. Firbolgs embrace the cold and pure air of the mountains and hills snowboarding through the fresh snow chest bare. 
+
+
+# 𝚂𝚗𝚘𝚠𝚢 𝙴𝚕𝚎𝚖𝚎𝚗𝚝𝚊𝚕𝚜
+The Elementals of the Tundra are usually icy or snowy. Like gigantic snowmen, they carry the essence of Snow with their calm and friendly attitude. They let any passerby walk through them to recompose and follow them curiously through their path. Silent and calm.
+Ice Elementals usually are way more sensitive and fragile, as well as deadly. Storm and windy elementals can be extremely cruel, not letting anyone go their way, by rising wind strikes that carry little ice needles and slow any progress. They can make a small walk a deadly event. 
+
+Genashi of the Water element may live among the peoples in the Tundra, attuned to the cold. Great Ice Sculptors and Architects, their cities look like crystal castles in the barren tundra. 

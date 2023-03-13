@@ -51,8 +51,9 @@ Mostly hunters and fishers, Goblins and Hobgoblins keep bases underground where 
 
 
 # White Dragons and Servitude (Dragonborns, Kobolds, and Lizardfolk)
+<img src="https://static.wikia.nocookie.net/forgottenrealms/images/3/38/Adult_White_Dragon.png/revision/latest?cb=20230111211157"
+width= 500 align="right">
 
-https://static.wikia.nocookie.net/forgottenrealms/images/3/38/Adult_White_Dragon.png/revision/latest?cb=20230111211157
 > Yeah, Lizards and snow usually don't mix, but these are MAGIC LIZARDS 😎.
 
 White Dragons and their cohorts usually find bases near Volcanos and peaks of great mountains. From there they fly away easily and the elements provide a natural protection for their hoard.   
@@ -68,7 +69,7 @@ Speaking of:
 - Dragonborn may work for either kind of entity. Their color is independent of alignment, but most are white and silvery.
 
 
-
+Draconic societies, as well as lizardfolk, have used their great adaptative powers to keep themselves not just alive, but a threat. Isolated communities, and a bit sneaky by camouflaging in the snow, these white draconics can dominate vast areas of fishing and hunting, and even (maybe magically) grow some trees for syrup. Hard, but very nice when you get to know them, these societies work for the well-being of their kinds and the accomplishment of the goals of their Dragon Lords.
 
 
 

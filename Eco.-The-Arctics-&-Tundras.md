@@ -28,7 +28,8 @@ Other Angels from other domains just wander into the Tundra after falling from t
 # 𝔗𝔥𝔢 𝔉𝔞𝔢
 The Fae from The 𝑪𝒐𝒖𝒓𝒕 𝒐𝒇 𝑾𝒊𝒏𝒕𝒆𝒓 reside, sometimes permanently, in these lands. Slipping into this plane, they carry the will of 𝒯𝒽𝑒 𝐿𝒶𝒹𝓎 𝒪𝒻 𝐼𝒸𝑒, or wander into the plane for their own adventurous purposes.
 
-Little pixies carry the flakes from the first snows, and can tell if the storm will be devastating or comfortable. Firbolgs embrace the cold and pure air of the mountains and hills snowboarding through the fresh snow chest bare. 
+Little pixies carry the flakes from the first snows, and can tell if the storm will be devastating or comfortable. Firbolgs embrace the cold and pure air of the mountains and hills snowboarding through the fresh snow chest bare. Harengon soldiers and messengers hop through the forest and snow as agile as through lands. And Snow Kitsunes stealth to campers and set traps of magic allure to get anything of value from them, from mementos to dreams, apples, names, brushes and pans, and only rarely Gold. Satyrs, with their umbrellas and thick scarves, may be as surprised to find you as you are to find them. 
+ 
 
 
 # 𝚂𝚗𝚘𝚠𝚢 𝙴𝚕𝚎𝚖𝚎𝚗𝚝𝚊𝚕𝚜
@@ -36,3 +37,10 @@ The Elementals of the Tundra are usually icy or snowy. Like gigantic snowmen, th
 Ice Elementals usually are way more sensitive and fragile, as well as deadly. Storm and windy elementals can be extremely cruel, not letting anyone go their way, by rising wind strikes that carry little ice needles and slow any progress. They can make a small walk a deadly event. 
 
 Genashi of the Water element may live among the peoples in the Tundra, attuned to the cold. Great Ice Sculptors and Architects, their cities look like crystal castles in the barren tundra. 
+
+
+# Giants & Goliaths 
+Goliaths are naturally adapted to the icy tundra. Barely dressed compared to any other races. They are related to giants, and therefore immense in stature for a humanoid. Many of the Polar Werebears are in fact Goliaths, and help any traveler in need. They are widely known as Armored Bears. They are a secluded people, but honorable and proud. The ancient traditions they carry keep them alive, and value every sacrifice for the community. Loyal friends, and terrible foes, Goliaths are the best survivalists in the Icy lands.
+
+Giants do live in the Tundra. Oddly enough, sometimes above the clouds of Storms. At these terrible heights they keep their Cloud Castles. To reach them is to reach the heart of a storm. 
+

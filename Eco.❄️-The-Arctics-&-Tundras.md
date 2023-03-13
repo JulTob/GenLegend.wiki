@@ -44,3 +44,5 @@ Goliaths are naturally adapted to the icy tundra. Barely dressed compared to any
 
 Giants do live in the Tundra. Oddly enough, sometimes above the clouds of Storms. At these terrible heights they keep their Cloud Castles. To reach them is to reach the heart of a storm. 
 
+# Arctic Goblins
+Arctic Goblins are the variety of Goblins you can find in Arctic and Tundra ecosystems. They are small, monkish creatures with flat faces and a tale, mostly covered by white fur. They are skillful as well as dangerous. Like little Bigfoots, they are hard to spot, and also furious to encounter. Mostly hunters and fishers, they keep bases underground where it is warmer, and are well armed. They will protect their kind to the last breath, and venerate a mixture of ancient ghosts, local winter deities, 𝒯𝒽𝑒 𝐿𝒶𝒹𝓎 𝒪𝒻 𝐼𝒸𝑒, and ancient creatures such as White Dragons.

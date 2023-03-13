@@ -12,16 +12,16 @@ align="right">
 [Acid](https://roll20.net/compendium/dnd5e/Acid)  
 Adventuring Gear (Consumable)
 
-
 [Alchemist's Fire](https://roll20.net/compendium/dnd5e/Alchemist's%20Fire)  
 Adventuring Gear (Consumable)
 
 [Alchemist's Supplies](https://roll20.net/compendium/dnd5e/Alchemist's%20Supplies)  
 Adventuring Gear (Artisan's Tools)
 
-
-
 [Antitoxin](https://roll20.net/compendium/dnd5e/Antitoxin)  
+Adventuring Gear (Consumable)
+
+[Basic poison](https://roll20.net/compendium/dnd5e/Basic%20poison)  
 Adventuring Gear (Consumable)
 
 # Armor
@@ -38,26 +38,34 @@ Heavy Armor (Armor)
 [Armor of Vulnerability](https://roll20.net/compendium/dnd5e/Armor%20of%20Vulnerability)  
 Heavy Armor (Cursed Item, Armor)
 
+[Arrow-Catching Shield](https://roll20.net/compendium/dnd5e/Arrow-Catching%20Shield)  
+Shield (Shield)
 
 # Arrows and Ammunition
 
-[Arrow of Slaying](https://roll20.net/compendium/dnd5e/Arrow%20of%20Slaying)  
+[Arrow of Slaying](https://roll20.net/compendium/dnd5e/Arrow%20of%20Slaying)   
 Ammunition (Ammunition)
 
-[Arrow-Catching Shield](https://roll20.net/compendium/dnd5e/Arrow-Catching%20Shield)
-Shield (Shield)
-
-[Arrows](https://roll20.net/compendium/dnd5e/Arrows)
+[Arrows](https://roll20.net/compendium/dnd5e/Arrows)  
 Ammunition (Ammunition)
 
-[Arrows +1](https://roll20.net/compendium/dnd5e/Arrows%20%2B1)
+[Arrows +1](https://roll20.net/compendium/dnd5e/Arrows%20%2B1)  
 Ammunition
 
-[Arrows +2](https://roll20.net/compendium/dnd5e/Arrows%20%2B2)
+[Arrows +2](https://roll20.net/compendium/dnd5e/Arrows%20%2B2)  
 Ammunition
 
-[Arrows +3](https://roll20.net/compendium/dnd5e/Arrows%20%2B3)
+[Arrows +3](https://roll20.net/compendium/dnd5e/Arrows%20%2B3)  
 Ammunition
+
+# Clothes
+
+[Belt of Dwarvenkind](https://roll20.net/compendium/dnd5e/Belt%20of%20Dwarvenkind)   
+Adventuring Gear (Wondrous Item, Belt)
+
+[Belt of Giant Strength](https://roll20.net/compendium/dnd5e/Belt%20of%20Giant%20Strength)  
+Adventuring Gear (Wondrous Item, Belt)
+
 
 # Jewelry
 
@@ -108,6 +116,37 @@ Adventuring Gear (Wondrous Item)
 [Bag of Tricks](https://roll20.net/compendium/dnd5e/Bag%20of%20Tricks)
 Adventuring Gear (Wondrous Item)
 
+[Basket](https://roll20.net/compendium/dnd5e/Basket)  
+Adventuring Gear (Container)
+
+[Ball bearings](https://roll20.net/compendium/dnd5e/Ball%20bearings)
+Adventuring Gear
+
+[Barrel](https://roll20.net/compendium/dnd5e/Barrel)
+Adventuring Gear
+
+[Bead of Force](https://roll20.net/compendium/dnd5e/Bead%20of%20Force)
+Adventuring Gear (Wondrous Item)
+
+[Bedroll](https://roll20.net/compendium/dnd5e/Bedroll)
+Adventuring Gear
+
+[Bell](https://roll20.net/compendium/dnd5e/Bell)
+Adventuring Gear
+
+# Weapons
+
+[Battleaxe](https://roll20.net/compendium/dnd5e/Battleaxe)  
+Melee Weapon (Martial, Axe)
+
+[Battleaxe +1](https://roll20.net/compendium/dnd5e/Battleaxe%20%2B1)  
+Melee Weapon
+
+[Battleaxe +2](https://roll20.net/compendium/dnd5e/Battleaxe%20%2B2)  
+Melee Weapon
+
+[Battleaxe +3](https://roll20.net/compendium/dnd5e/Battleaxe%20%2B3)  
+Melee Weapon
 ________
 
 
@@ -124,44 +163,19 @@ ________
 
 
 
-[Ball bearings](https://roll20.net/compendium/dnd5e/Ball%20bearings)
-Adventuring Gear
 
-[Barrel](https://roll20.net/compendium/dnd5e/Barrel)
-Adventuring Gear
 
-[Basic poison](https://roll20.net/compendium/dnd5e/Basic%20poison)
-Adventuring Gear (Consumable)
 
-[Basket](https://roll20.net/compendium/dnd5e/Basket)
-Adventuring Gear (Container)
 
-[Battleaxe](https://roll20.net/compendium/dnd5e/Battleaxe)
-Melee Weapon (Martial, Axe)
 
-[Battleaxe +1](https://roll20.net/compendium/dnd5e/Battleaxe%20%2B1)
-Melee Weapon
 
-[Battleaxe +2](https://roll20.net/compendium/dnd5e/Battleaxe%20%2B2)
-Melee Weapon
 
-[Battleaxe +3](https://roll20.net/compendium/dnd5e/Battleaxe%20%2B3)
-Melee Weapon
 
-[Bead of Force](https://roll20.net/compendium/dnd5e/Bead%20of%20Force)
-Adventuring Gear (Wondrous Item)
 
-[Bedroll](https://roll20.net/compendium/dnd5e/Bedroll)
-Adventuring Gear
 
-[Bell](https://roll20.net/compendium/dnd5e/Bell)
-Adventuring Gear
 
-[Belt of Dwarvenkind](https://roll20.net/compendium/dnd5e/Belt%20of%20Dwarvenkind)
-Adventuring Gear (Wondrous Item, Belt)
 
-[Belt of Giant Strength](https://roll20.net/compendium/dnd5e/Belt%20of%20Giant%20Strength)
-Adventuring Gear (Wondrous Item, Belt)
+
 
 [Berserker Axe](https://roll20.net/compendium/dnd5e/Berserker%20Axe)
 Weapon (any axe)

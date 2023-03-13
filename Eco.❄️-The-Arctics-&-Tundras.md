@@ -50,23 +50,23 @@ Arctic Goblins are the variety of Goblins you can find in Arctic and Tundra ecos
 Mostly hunters and fishers, Goblins and Hobgoblins keep bases underground where it is warmer, and are well armed. They will protect their kind to the last breath, and venerate a mixture of ancient ghosts, local winter deities, 𝒯𝒽𝑒 𝐿𝒶𝒹𝓎 𝒪𝒻 𝐼𝒸𝑒, and ancient creatures such as White Dragons.
 
 
-# White Dragons and Servitude (Dragonborns, Kobolds, and Lizardfolk)
+# 𝔚𝔥𝔦𝔱𝔢 𝔇𝔯𝔞𝔤𝔬𝔫𝔰 and Servitude (Dragonborns, Kobolds, and Lizardfolk)
 <img src="https://static.wikia.nocookie.net/forgottenrealms/images/3/38/Adult_White_Dragon.png/revision/latest?cb=20230111211157"
 width= 500 align="right">
 
 > Yeah, Lizards and snow usually don't mix, but these are MAGIC LIZARDS 😎.
 
-White Dragons and their cohorts usually find bases near Volcanos and peaks of great mountains. From there they fly away easily and the elements provide a natural protection for their hoard.   
-White dragons have a natural tuning to cold, as their breath weapon and intrinsic magic is ice-themed.  
+𝔚𝔥𝔦𝔱𝔢 𝔇𝔯𝔞𝔤𝔬𝔫𝔰 and their cohorts usually find bases near Volcanos and peaks of great mountains. From there they fly away easily and the elements provide a natural protection for their hoard.   
+𝔚𝔥𝔦𝔱𝔢 𝔇𝔯𝔞𝔤𝔬𝔫𝔰 have a natural tuning to cold, as their breath weapon and intrinsic magic is ice-themed.  
 Their diet is basically whales, sharks, adventurers, and other great creatures they can find in the cold. Hunting is a laborious process in the arctic, so a white dragon may let you die naturally to then scavenge your remains. They also scavenge for treasures, in giant's fortresses or ice castles. Acclimated to a hard land, they see most creatures as prey.  
 Great swimmers, and lovers of the cold, they usually keep an entrance to the layer underwater. Also as a scape way. The main entrance is usually vertical:  a caldera of ice that descends like a bottleneck, like an empty volcano, or an active one. They make these by piling icebergs and using their breath weapons to fuse them together. They also keep frozen creatures there, as a snack for later and a warning to adventurers. In the middle, a great room keeps treasures and artifacts.
 
-Silver Dragons, while benign in nature, function in a similar way in the ecology. The greatest difference is in their underlings.
+𝔖𝔦𝔩𝔳𝔢𝔯 𝔇𝔯𝔞𝔤𝔬𝔫𝔰, while benign in nature, function in a similar way in the ecology. The greatest difference is in their underlings.
 
 Speaking of:  
-- White Dragons usually keep a society of white Kobolds, snow Goblins, or other _lesser_ creatures that follow their wills. 
-- Silver Dragons lead, through wisdom, societies of white snow Lizardfolk.
-- Dragonborn may work for either kind of entity. Their color is independent of alignment, but most are white and silvery.
+- 𝔚𝔥𝔦𝔱𝔢 𝔇𝔯𝔞𝔤𝔬𝔫𝔰 usually keep a society of white Kobolds, snow Goblins, or other _lesser_ creatures that follow their wills. 
+- 𝔖𝔦𝔩𝔳𝔢𝔯 𝔇𝔯𝔞𝔤𝔬𝔫𝔰 lead, through wisdom, societies of white snow Lizardfolk.
+- 𝕯𝖗𝖆𝖌𝖔𝖓𝖇𝖔𝖗𝖓𝖘 may work for either kind of entity. Their color is independent of alignment, but most are white and silvery.
 
 
 Draconic societies, as well as lizardfolk, have used their great adaptative powers to keep themselves not just alive, but a threat. Isolated communities, and a bit sneaky by camouflaging in the snow, these white draconics can dominate vast areas of fishing and hunting, and even (maybe magically) grow some trees for syrup. Hard, but very nice when you get to know them, these societies work for the well-being of their kinds and the accomplishment of the goals of their Dragon Lords.

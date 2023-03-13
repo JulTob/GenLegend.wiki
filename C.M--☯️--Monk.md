@@ -1,5 +1,5 @@
 <img src="https://cards.scryfall.io/art_crop/front/f/9/f93870f9-343f-43e7-8ae8-e7aaa56aacca.jpg?1562766083"
-width= 300 align="right">
+width= 300 align="left">
 
 # ☯︎ Monk
 

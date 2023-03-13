@@ -48,3 +48,14 @@ Giants do live in the Tundra. Oddly enough, sometimes above the clouds of Storms
 Arctic Goblins are the variety of Goblins you can find in Arctic and Tundra ecosystems. They are small, monkish creatures with flat faces and a tale, mostly covered by white fur. They are skillful as well as dangerous. Like little Bigfoots, they are hard to spot, and also furious to encounter. Hobgoblins are bigger and with longer arms, as well as having long beards with lots of decorations. Fully white and with long fangs, they are usually confused with Bigfoots. 
 
 Mostly hunters and fishers, Goblins and Hobgoblins keep bases underground where it is warmer, and are well armed. They will protect their kind to the last breath, and venerate a mixture of ancient ghosts, local winter deities, 𝒯𝒽𝑒 𝐿𝒶𝒹𝓎 𝒪𝒻 𝐼𝒸𝑒, and ancient creatures such as White Dragons.
+
+
+# White Dragons and Servitude (Dragonborns, Kobolds, and Lizardfolk)
+> Yeah, Lizards and snow usually don't mix, but these are MAGIC LIZARDS 😎.
+White Dragons and their cohorts usually find bases near Volcanos and peaks of great mountains. From there they fly away easily and the elements provide a natural protection for their hoard.   
+White dragons have a natural tuning to cold, as their breath weapon and intrinsic magic is ice-themed.  
+Their diet is basically whales, sharks, adventurers, and other great creatures they can find in the cold. Hunting is a laborious process in the arctic, so a white dragon may let you die naturally to then scavenge your remains. They also scavenge for treasures, in giant's fortresses or ice castles. Acclimated to a hard land, they see most creatures as prey.  
+Great swimmers, and lovers of the cold, they usually keep an entrance to the layer underwater. Also as a scape way. The main entrance is usually vertical:  a caldera of ice that descends like a bottleneck, like an empty volcano, or an active one. They make these by piling icebergs and using their breath weapons to fuse them together. They also keep frozen creatures there, as a snack for later and warning to adventurers. In the middle, a great room keeps treasure and artifacts.
+
+
+

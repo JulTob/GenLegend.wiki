@@ -79,7 +79,7 @@ The existence of monsters in your world implies a huge number of possible curses
 
 
 # The Weres
-Were comes from an old English word meaning men, or people.
+$Were$ comes from an old English word meaning men, or people.
 
 Take a second to think about what humanoids are the base for a lycan curse.
 

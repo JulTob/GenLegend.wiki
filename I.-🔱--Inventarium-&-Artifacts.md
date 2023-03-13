@@ -7,49 +7,41 @@ width= 500
 align="right">
 
 
-[Abacus](https://roll20.net/compendium/dnd5e/Abacus)
-Adventuring Gear
+# Alchemy
 
-[Acid](https://roll20.net/compendium/dnd5e/Acid)
+[Acid](https://roll20.net/compendium/dnd5e/Acid)  
 Adventuring Gear (Consumable)
 
-[Adamantine Armor](https://roll20.net/compendium/dnd5e/Adamantine%20Armor)
-Armor (medium or heavy, but not hide)
 
-[Alchemist's Fire](https://roll20.net/compendium/dnd5e/Alchemist's%20Fire)
+[Alchemist's Fire](https://roll20.net/compendium/dnd5e/Alchemist's%20Fire)  
 Adventuring Gear (Consumable)
 
-[Alchemist's Supplies](https://roll20.net/compendium/dnd5e/Alchemist's%20Supplies)
+[Alchemist's Supplies](https://roll20.net/compendium/dnd5e/Alchemist's%20Supplies)  
 Adventuring Gear (Artisan's Tools)
 
-[Amulet](https://roll20.net/compendium/dnd5e/Amulet)
-Adventuring Gear (Neck)
 
-[Amulet of Health](https://roll20.net/compendium/dnd5e/Amulet%20of%20Health)
-Adventuring Gear (Wondrous Item, Neck)
 
-[Amulet of Proof against Detection and Location](https://roll20.net/compendium/dnd5e/Amulet%20of%20Proof%20against%20Detection%20and%20Location)
-Adventuring Gear (Wondrous Item, Neck)
-
-[Amulet of the Planes](https://roll20.net/compendium/dnd5e/Amulet%20of%20the%20Planes)
-Adventuring Gear (Wondrous Item, Neck)
-
-[Animated Shield](https://roll20.net/compendium/dnd5e/Animated%20Shield)
-Shield (Shield)
-
-[Antitoxin](https://roll20.net/compendium/dnd5e/Antitoxin)
+[Antitoxin](https://roll20.net/compendium/dnd5e/Antitoxin)  
 Adventuring Gear (Consumable)
 
-[Apparatus of the Crab](https://roll20.net/compendium/dnd5e/Apparatus%20of%20the%20Crab)
-Adventuring Gear (Wondrous Item)
+# Armor
 
-[Armor of Invulnerability](https://roll20.net/compendium/dnd5e/Armor%20of%20Invulnerability)
+[Adamantine Armor](https://roll20.net/compendium/dnd5e/Adamantine%20Armor)  
+Armor (medium or heavy, but not hide)
+
+[Animated Shield](https://roll20.net/compendium/dnd5e/Animated%20Shield)  
+Shield (Shield)
+
+[Armor of Invulnerability](https://roll20.net/compendium/dnd5e/Armor%20of%20Invulnerability)  
 Heavy Armor (Armor)
 
-[Armor of Vulnerability](https://roll20.net/compendium/dnd5e/Armor%20of%20Vulnerability)
+[Armor of Vulnerability](https://roll20.net/compendium/dnd5e/Armor%20of%20Vulnerability)  
 Heavy Armor (Cursed Item, Armor)
 
-[Arrow of Slaying](https://roll20.net/compendium/dnd5e/Arrow%20of%20Slaying)
+
+# Arrows and Ammunition
+
+[Arrow of Slaying](https://roll20.net/compendium/dnd5e/Arrow%20of%20Slaying)  
 Ammunition (Ammunition)
 
 [Arrow-Catching Shield](https://roll20.net/compendium/dnd5e/Arrow-Catching%20Shield)
@@ -67,7 +59,41 @@ Ammunition
 [Arrows +3](https://roll20.net/compendium/dnd5e/Arrows%20%2B3)
 Ammunition
 
-[Backpack](https://roll20.net/compendium/dnd5e/Backpack)
+# Jewelry
+
+[Amulet](https://roll20.net/compendium/dnd5e/Amulet)  
+Adventuring Gear (Neck)
+
+
+[Amulet of Health](https://roll20.net/compendium/dnd5e/Amulet%20of%20Health)  
+Adventuring Gear (Wondrous Item, Neck)
+
+
+
+[Amulet of Proof against Detection and Location](https://roll20.net/compendium/dnd5e/Amulet%20of%20Proof%20against%20Detection%20and%20Location)  
+Adventuring Gear (Wondrous Item, Neck)
+
+
+
+[Amulet of the Planes](https://roll20.net/compendium/dnd5e/Amulet%20of%20the%20Planes)   
+Adventuring Gear (Wondrous Item, Neck)
+
+
+# Musical Instruments
+
+[Bagpipes](https://roll20.net/compendium/dnd5e/Bagpipes)  
+Adventuring Gear (Musical Instrument)
+
+
+# Utilities
+
+[Abacus](https://roll20.net/compendium/dnd5e/Abacus)  
+Adventuring Gear
+
+[Apparatus of the Crab](https://roll20.net/compendium/dnd5e/Apparatus%20of%20the%20Crab)  
+Adventuring Gear (Wondrous Item)
+
+[Backpack](https://roll20.net/compendium/dnd5e/Backpack)  
 Adventuring Gear (Container)
 
 [Bag of Beans](https://roll20.net/compendium/dnd5e/Bag%20of%20Beans)
@@ -82,8 +108,21 @@ Adventuring Gear (Wondrous Item)
 [Bag of Tricks](https://roll20.net/compendium/dnd5e/Bag%20of%20Tricks)
 Adventuring Gear (Wondrous Item)
 
-[Bagpipes](https://roll20.net/compendium/dnd5e/Bagpipes)
-Adventuring Gear (Musical Instrument)
+________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 [Ball bearings](https://roll20.net/compendium/dnd5e/Ball%20bearings)
 Adventuring Gear

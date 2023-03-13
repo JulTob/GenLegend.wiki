@@ -1,5 +1,5 @@
 <img src="https://cards.scryfall.io/art_crop/front/b/4/b47e2781-544f-442c-98d0-43b9d91bab03.jpg?1562621099"
-width= 300 align="right">
+width= 550 align="right">
 
 > _Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm._
 

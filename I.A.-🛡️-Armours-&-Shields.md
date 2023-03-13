@@ -426,3 +426,19 @@ While you're wearing this armor, you can speak its command word as an action to 
 ## [Shield of the Hidden Lord](http://dnd5e.wikidot.com/wondrous-items:shield-of-the-hidden-lord)
 
 ---
+
+
+[Adamantine Armor](https://roll20.net/compendium/dnd5e/Adamantine%20Armor)  
+Armor (medium or heavy, but not hide)
+
+[Animated Shield](https://roll20.net/compendium/dnd5e/Animated%20Shield)  
+Shield (Shield)
+
+[Armor of Invulnerability](https://roll20.net/compendium/dnd5e/Armor%20of%20Invulnerability)  
+Heavy Armor (Armor)
+
+[Armor of Vulnerability](https://roll20.net/compendium/dnd5e/Armor%20of%20Vulnerability)  
+Heavy Armor (Cursed Item, Armor)
+
+[Arrow-Catching Shield](https://roll20.net/compendium/dnd5e/Arrow-Catching%20Shield)  
+Shield (Shield)

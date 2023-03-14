@@ -1,3 +1,17 @@
+<img 
+src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/06ddd1a6-53a5-47c2-9347-8026855b87c9/dard1kv-ffec0bc6-b791-47ae-ba39-a2a594d1903c.jpg/v1/fill/w_1024,h_665,q_75,strp/oberon_and_titania_by_bobgreyvenstein_dard1kv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjY1IiwicGF0aCI6IlwvZlwvMDZkZGQxYTYtNTNhNS00N2MyLTkzNDctODAyNjg1NWI4N2M5XC9kYXJkMWt2LWZmZWMwYmM2LWI3OTEtNDdhZS1iYTM5LWEyYTU5NGQxOTAzYy5qcGciLCJ3aWR0aCI6Ijw9MTAyNCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.2MU3W1tatHIZzH8YeRfYyClIfbISiSbSP8BoHsE84NU"
+alt="Warlock" 
+width= 500
+align="left">
+
+# $Patrons$
+$Nimue$ - The Lady Of The Lake  
+$Titania$ - Queen of Light, Fae Queen, Lady Of Summer  
+$Jadis$ - Lady Of Winter, White Witch   
+$Oberon$ - Beasts' King, Green Lord  
+
+
+
 # The Archfey
 
 <img 

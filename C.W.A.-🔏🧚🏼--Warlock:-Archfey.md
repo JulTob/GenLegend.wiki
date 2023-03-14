@@ -19,7 +19,7 @@ Beings of this sort include the Prince of Frost; the Queen of Air and Darkness, 
 src="https://media2.giphy.com/media/84Tf198TNCrBu/200w.webp?cid=ecf05e475bs86f2rupovdt8bibp4qdj2x2102aeq2va3zmav&rid=200w.webp&ct=g"
 alt="Warlock" 
 width= 300
-align="right">
+align="left">
 
 The Archfey lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.
 
@@ -55,7 +55,7 @@ Once you use this feature, you can’t use it again until you finish a short or 
 src="https://media4.giphy.com/media/26gJAb32poF4VDJWE/giphy.gif?cid=ecf05e478fqqierscpaqw1usr2nrrurz3v7hso7tai8cees7&rid=giphy.gif&ct=g"
 alt="Warlock" 
 width= 300
-align="right">
+align="left">
 
 Starting at 6th level, you can vanish in a puff of mistin response to harm. When you take damage, you can use your reaction to turn invisible and teleport up to 60 feet to an unoccupied space you can see.
 

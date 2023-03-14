@@ -18,13 +18,24 @@ With their penchant for migration and conquest, humans are more physically diver
 
 # Variety in All Things
 
-Humans are the most adaptable and ambitious people among the common races. They have widely varying tastes, morals, and customs in the many different lands where they have settled. When they settle, though, they stay: they build cities to last for the ages, and great kingdoms that can persist for long centuries. An individual human might have a relatively short life span, but a human nation or culture preserves traditions with origins far beyond the reach of any single human’s memory. They live fully in the present—making them well suited to the adventuring life—but also plan for the future, striving to leave a lasting legacy. Individually and as a group, humans are adaptable opportunists, and they stay alert to changing political and social dynamics.
+Humans are the most adaptable and ambitious people among the common races. 
+
+They have widely varying tastes, morals, and customs in the many different lands where they have settled. When they settle, though, they stay: they build cities to last for the ages, and great kingdoms that can persist for long centuries. An individual human might have a relatively short life span, but a human nation or culture preserves traditions with origins far beyond the reach of any single human’s memory. They live fully in the present—making them well suited to the adventuring life—but also plan for the future, striving to leave a lasting legacy. Individually and as a group, humans are adaptable opportunists, and they stay alert to changing political and social dynamics.
+
+
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/799d1f36-a3f9-43ab-9c4f-0971fca982c1/dfrqe3e-09584a58-9833-4504-8cdd-f68fea903141.png/v1/fill/w_1280,h_683,q_80,strp/the_starlight_legion_squad_by_catdoesprompart_dfrqe3e-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjgzIiwicGF0aCI6IlwvZlwvNzk5ZDFmMzYtYTNmOS00M2FiLTljNGYtMDk3MWZjYTk4MmMxXC9kZnJxZTNlLTA5NTg0YTU4LTk4MzMtNDUwNC04Y2RkLWY2OGZlYTkwMzE0MS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.F81MK_VT_jniwNuPjrj5eHb0_efxiEGqPNLhjvJM0M0"
+width= 500 align="right">
 
 # Lasting Institutions
 
 Where a single elf or dwarf might take on the responsibility of guarding a special location or a powerful secret, humans found sacred orders and institutions for such purposes. While dwarf clans and halfling elders pass on the ancient traditions to each new generation, human temples, governments, libraries, and codes of law fix their traditions in the bedrock of history. Humans dream of immortality, but (except for those few who seek undeath or divine ascension to escape death’s clutches) they achieve it by ensuring that they will be remembered when they are gone.
 
 Although some humans can be xenophobic, in general their societies are inclusive. Human lands welcome large numbers of nonhumans compared to the proportion of humans who live in nonhuman lands.
+
+
+
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/57c3bc07-f83a-428a-b470-1afc3ddc08b5/dfrq9tr-0cbf2050-b414-4d11-afc0-8580e6e5170e.png/v1/fill/w_894,h_894,q_70,strp/your_a_warrior_by_uggernaut_dfrq9tr-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTAyNCIsInBhdGgiOiJcL2ZcLzU3YzNiYzA3LWY4M2EtNDI4YS1iNDcwLTFhZmMzZGRjMDhiNVwvZGZycTl0ci0wY2JmMjA1MC1iNDE0LTRkMTEtYWZjMC04NTgwZTZlNTE3MGUucG5nIiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.7csVzlxBwy2YOebGVtnPC_0lbJXgeUz7jaUQfO4L2m0"
+width= 500 align="left">
 
 # Exemplars of Ambition
 
@@ -34,7 +45,7 @@ Humans who seek adventure are the most daring and ambitious members of a daring 
 
 # VARIETY IN ALL THINGS
 
-Humans are the most adaptable and ambitious people among the common races. 
+
 
 # EVERYONE'S SECOND BEST FRIENDS
 

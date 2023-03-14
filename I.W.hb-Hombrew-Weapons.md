@@ -10,4 +10,6 @@ align="right">
 
 The Sword is inhabited by the spirit of _Halvar, God of Battle_ (Lawful Neutral).
 
-+2, when the creature wielding this weapon dies it can choose to fall to 1 hit point instead.
+- +2
+
+- When the creature wielding this weapon dies it can choose to fall to 1 hit point instead. One charge. Recharges at Dawn.

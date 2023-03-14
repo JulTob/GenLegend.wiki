@@ -251,9 +251,14 @@ Hardy and resilient, you gain the following benefits:
 
 
 
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bbbd40ac-09e1-4234-bda4-a6c8da93bac6/dfrhven-d10ce350-7ce8-4559-885f-6fce814ea7fa.png/v1/fill/w_1182,h_676,q_70,strp/lightning_troll_shaman_by_mathiasjudias_dfrhven-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzMyIiwicGF0aCI6IlwvZlwvYmJiZDQwYWMtMDllMS00MjM0LWJkYTQtYTZjOGRhOTNiYWM2XC9kZnJodmVuLWQxMGNlMzUwLTdjZTgtNDU1OS04ODVmLTZmY2U4MTRlYTdmYS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.QBSARH4qdaasT8jGnG93sxH3FR9DTBY-kxUKIdV5eWU"
+width= 300 align="left">
 
 # Dwarf Fortitude
-> Prerequisite: Dwarf     
+
+
+> Prerequisite: Dwarf   
+  
 +1 in Con., and you can spend one Hit Die to heal yourself taking the Dodge action.
 
 ***
@@ -390,6 +395,9 @@ following benefits:
 
 
 # Heavily Armored
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bbbd40ac-09e1-4234-bda4-a6c8da93bac6/dfrl96f-990590a7-c581-4a6b-aa3f-99981aab8c15.png/v1/fill/w_1182,h_676,q_70,strp/knights_of_hyrule_by_mathiasjudias_dfrl96f-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzMyIiwicGF0aCI6IlwvZlwvYmJiZDQwYWMtMDllMS00MjM0LWJkYTQtYTZjOGRhOTNiYWM2XC9kZnJsOTZmLTk5MDU5MGE3LWM1ODEtNGE2Yi1hYTNmLTk5OTgxYWFiOGMxNS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.3WCUZg_YfuYQOuwxSC7m7ORV39pr-dryaTJjeVch3hI"
+width= 400 align="right">
+
 _Prerequisite: Proficiency with medium armor_   
 +1 in Str. and you gain proficiency with heavy armor.
 

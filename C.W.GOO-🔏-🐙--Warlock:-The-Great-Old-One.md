@@ -1,7 +1,7 @@
 # Patrons
-$Chutchulu$ 
-$Hadar$ 
-
+$Chutchulu$ - The Deep One  
+$Hadar$ - The Great Hunger  
+$Emrakul$ - The Promised End  
 
 
 ## The Great Old One

@@ -1,8 +1,5 @@
-<img 
-src="https://cards.scryfall.io/art_crop/front/8/d/8d74a469-c71d-4773-99d3-5456b31df424.jpg?1576383727"
-alt="Warlock" 
-width= 500
-align="left">
+<img src="https://cards.scryfall.io/art_crop/front/8/d/8d74a469-c71d-4773-99d3-5456b31df424.jpg?1576383727"
+width= 500 align="left">
 
 # Patrons
 $Chutchulu$ - The Deep One  

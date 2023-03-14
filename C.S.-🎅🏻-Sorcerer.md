@@ -71,7 +71,7 @@ You start with the following equipment, in addition to the equipment granted by 
 <img src="https://cards.scryfall.io/art_crop/front/6/7/67bda65b-2e26-4531-9f6a-952df314c8f7.jpg?1562915932"
 width= 300 align="right">
 
-Spellcasting
+# Spellcasting
 
 An event in your past, or in the life of a parent or ancestor, left an indelible mark on you, infusing you with arcane magic. This font of magic, whatever its origin, fuels your spells.
 Cantrips
@@ -101,6 +101,7 @@ Spellcasting Focus
 You can use an arcane focus as a spellcasting focus for your sorcerer spells.
 
 
+
 # Sorcerous Origin
 
 Choose a sorcerous origin, which describes the source of your innate magical power. Your choice grants you features when you choose it at 1st level and again at 6th, 14th, and 18th level.
@@ -121,6 +122,8 @@ Wild Magic | Player's Handbook
 Pyromancy | Plane Shift: Kaladesh
 
 
+<img src="https://cards.scryfall.io/art_crop/front/9/1/91b448f4-aa0c-42c7-a771-e8dd20e0520c.jpg?1604192922"
+width= 300 align="left">
 
 # Font of Magic
 

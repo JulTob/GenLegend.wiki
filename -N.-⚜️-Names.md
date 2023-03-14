@@ -198,7 +198,7 @@ The Wind -
 
 # Generally Cool Names
 ```Ada
-Caspian Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia Anakin Draven Furiosa Goku Jareth Maleficent Kratos Xena Zorro Forajido
+Caspian Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia Anakin Draven Furiosa Goku Jareth Maleficent Kratos Xena Zorro Forajido Parangon
 ```
 
 

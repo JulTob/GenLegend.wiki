@@ -88,8 +88,6 @@ You start with the following equipment, in addition to the equipment granted by 
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/b/7/b723d9cd-05f5-4894-9f2b-52a434a3019c.jpg?1627705067"
-width= 300 align="right">
 
 # Expertise
 
@@ -98,6 +96,9 @@ At 1st level, choose two of your skill proficiencies, or one of your skill profi
 At 6th level, you can choose two more of your proficiencies (in skills or with thieves' tools) to gain this benefit.
 
 
+<img src="https://cards.scryfall.io/art_crop/front/b/7/b723d9cd-05f5-4894-9f2b-52a434a3019c.jpg?1627705067"
+width= 300 align="right">
+
 # Sneak Attack
 
 Beginning at 1st level, you know how to strike subtly and exploit a foe's distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack if you have advantage on the attack roll. The attack must use a finesse or a ranged weapon.
@@ -105,6 +106,10 @@ Beginning at 1st level, you know how to strike subtly and exploit a foe's distra
 You don't need advantage on the attack roll if another enemy of the target is within 5 feet of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll.
 
 The amount of the extra damage increases as you gain levels in this class, as shown in the Sneak Attack column of the Rogue table.
+
+
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2b111d18-a9e5-4dfc-8be3-bb520c8889af/dfrqc2k-d60b8878-29b4-42d8-9c93-7f019b2355ec.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzJiMTExZDE4LWE5ZTUtNGRmYy04YmUzLWJiNTIwYzg4ODlhZlwvZGZycWMyay1kNjBiODg3OC0yOWI0LTQyZDgtOWM5My03ZjAxOWIyMzU1ZWMuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.SkfcZTwHV0mmwiDKrn_c4v5GU2KPrcKJs2mVoEPvrDM"
+width= 300 align="left">
 
 # Thieves' Cant
 
@@ -116,6 +121,8 @@ In addition, you understand a set of secret signs and symbols used to convey sho
 
 Starting at 2nd level, your quick thinking and agility allow you to move and act quickly. You can take a bonus action on each of your turns in combat. This action can be used only to take the Dash, Disengage, or Hide action.
 
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/6172a409-6788-498e-8f99-891525ef0a37/dfrps5s-c76da863-8a56-4a1f-b262-ce735f0238cd.jpg/v1/fill/w_894,h_894,q_70,strp/silhouette2_by_eaglehaast_dfrps5s-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiJcL2ZcLzYxNzJhNDA5LTY3ODgtNDk4ZS04Zjk5LTg5MTUyNWVmMGEzN1wvZGZycHM1cy1jNzZkYTg2My04YTU2LTRhMWYtYjI2Mi1jZTczNWYwMjM4Y2QuanBnIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.cEr8nxGmshm6QT2DanlkWMMgpwx4WD8ogXUjTJQZrww"
+width= 300 align="right">
 
 # Roguish Archetype
 
@@ -135,6 +142,9 @@ Soulknife | Tasha's Cauldron of Everything
 Swashbuckler | Xanathar's Guide to Everything
 Thief | Player's Handbook
 
+
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/6172a409-6788-498e-8f99-891525ef0a37/dfrps5s-c76da863-8a56-4a1f-b262-ce735f0238cd.jpg/v1/fill/w_894,h_894,q_70,strp/silhouette2_by_eaglehaast_dfrps5s-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiJcL2ZcLzYxNzJhNDA5LTY3ODgtNDk4ZS04Zjk5LTg5MTUyNWVmMGEzN1wvZGZycHM1cy1jNzZkYTg2My04YTU2LTRhMWYtYjI2Mi1jZTczNWYwMjM4Y2QuanBnIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.cEr8nxGmshm6QT2DanlkWMMgpwx4WD8ogXUjTJQZrww"
+width= 300 align="right">
 
 # Steady Aim (Optional)
 

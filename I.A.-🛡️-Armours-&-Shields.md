@@ -1,5 +1,9 @@
 [![Multiclass Video](https://img.youtube.com/vi/V36iOTmG6-c/maxresdefault.jpg)](https://youtu.be/V36iOTmG6-c)
 
+   <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/46d43159-8a71-497c-9b11-358340d5b698/dfrnwu0-04e699a3-9128-4b74-aeda-5a9654533ecc.png/v1/fill/w_1095,h_730,q_70,strp/untitled_by_santaijin_dfrnwu0-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODU0IiwicGF0aCI6IlwvZlwvNDZkNDMxNTktOGE3MS00OTdjLTliMTEtMzU4MzQwZDViNjk4XC9kZnJud3UwLTA0ZTY5OWEzLTkxMjgtNGI3NC1hZWRhLTVhOTY1NDUzM2VjYy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.VSNfs_4L-iRZnOd6f6l1dG1oxpH2IOcKM783ta66y5I"
+width= 400 align="right">
+
+
 # $Common$
 
 ---
@@ -24,6 +28,10 @@ You can doff this armor as an action.
 The front of this shield is shaped in the likeness of a face. While bearing the shield, you can use a bonus action to alter the face's expression.
 
 ---
+
+   <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/46d43159-8a71-497c-9b11-358340d5b698/dfrjst3-914c10ff-5c75-47f1-81e1-3083f0e72245.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzQ2ZDQzMTU5LThhNzEtNDk3Yy05YjExLTM1ODM0MGQ1YjY5OFwvZGZyanN0My05MTRjMTBmZi01Yzc1LTQ3ZjEtODFlMS0zMDgzZjBlNzIyNDUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.d8cZezM4OK4dca3czz6RvvK8JGdefD15AMcOUIpp2Ns"
+width= 400 align="right">
+
 
 ## Smoldering Armor
 > _Armor, common_

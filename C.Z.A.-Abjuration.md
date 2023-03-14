@@ -1,3 +1,7 @@
+   <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/005d288f-d9f8-4fdc-a6c0-1737bf5aa495/dfrq314-b81acdc9-4aa5-45b0-9097-e1a768bc72f4.png/v1/fill/w_894,h_894,q_70,strp/parenting_by_in_the_mind_of_ai_dfrq314-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTAyNCIsInBhdGgiOiJcL2ZcLzAwNWQyODhmLWQ5ZjgtNGZkYy1hNmMwLTE3MzdiZjVhYTQ5NVwvZGZycTMxNC1iODFhY2RjOS00YWE1LTQ1YjAtOTA5Ny1lMWE3NjhiYzcyZjQucG5nIiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.Mhkg99bjMPzNyy7OIK_QWibzhZek2VZEQy2alpeQWLc"
+width= 400 align="right">
+
+
 # School of Abjuration
 The School of Abjuration emphasizes magic that blocks, banishes, or protects. Detractors of this school say that its tradition is about denial, negation rather than positive assertion. You understand, however, that ending harmful effects, protecting the weak, and banishing evil influences is anything but a philosophical void. It is a proud and respected vocation. Called abjurers, members of this school are sought
 when baleful spirits require exorcism , when important locations must be guarded against magical spying, and when portals to other planes of existence must be closed.

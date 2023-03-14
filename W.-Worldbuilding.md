@@ -1,4 +1,9 @@
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cc73cb80-dc54-4f91-8872-637a7b01d2ef/dfqcaz5-faeed0c3-32b0-40bc-9166-a23ffa1d9c9c.png/v1/fill/w_1095,h_730,q_70,strp/map_preparation_by_fantasiarium_dfqcaz5-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODU0IiwicGF0aCI6IlwvZlwvY2M3M2NiODAtZGM1NC00ZjkxLTg4NzItNjM3YTdiMDFkMmVmXC9kZnFjYXo1LWZhZWVkMGMzLTMyYjAtNDBiYy05MTY2LWEyM2ZmYTFkOWM5Yy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.Mf2uzblPoW7Gl_dgjplD3WhXRXgWApJ1NYzZ9vKmj1w"
+ align="right">
+
+
 [![Worldbuilding Mistakes Video](https://img.youtube.com/vi/R_QoK-Yp4Lw/maxresdefault.jpg)](https://youtu.be/R_QoK-Yp4Lw)
+
 
 # [Random Fantasy GENERATOR](https://donjon.bin.sh/fantasy/random/)
 

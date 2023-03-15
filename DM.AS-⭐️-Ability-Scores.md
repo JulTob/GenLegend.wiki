@@ -30,7 +30,7 @@ width= 300 align="right">
 
 
 ## Constitution
-Measures: Health, stamina, vital force
+Measures: Health, stamina, vital force, endurance
 
 ________
 

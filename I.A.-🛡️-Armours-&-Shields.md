@@ -42,6 +42,16 @@ Name | Armor Class (AC) | Strength | Stealth | Weight | Cost
 Shield | +2 | - | - | 6 lb. | 10 gp
 
 
+# Don/Doff Time
+
+Category | Don | Doff
+-- | -- | --
+Light Armor | 1 minute | 1 minute
+Medium Armor | 5 minutes | 1 minute
+Heavy Armor | 10 minutes | 5 minutes
+Shield | 1 action | 1 action
+
+
 - ### Armor Proficiency: 
   - Anyone can put on a suit of armor or strap a Shield to an arm. Only those proficient in the armor’s use know how to wear it effectively, however. Your class gives you proficiency with certain types of armor. If you wear armor that you lack proficiency with, you have disadvantage on any ability check, saving throw, or Attack roll that involves Strength or Dexterity, and you can’t cast Spells.
 

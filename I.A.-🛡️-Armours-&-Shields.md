@@ -1,3 +1,54 @@
+# Light Armor
+
+
+Name | Armor Class (AC) | Strength | Stealth | Weight | Cost
+-- | -- | -- | -- | -- | --
+Padded | 11 + Dex modifier | - | Disadvantage | 8 lb. | 5 gp
+Leather | 11 + Dex modifier | - | - | 10 lb. | 10 gp
+Studded Leather | 12 + Dex Modifier | - | - | 13 lb. | 45 gp
+
+
+# Medium Armor
+
+
+Name | Armor Class (AC) | Strength | Stealth | Weight | Cost
+-- | -- | -- | -- | -- | --
+Hide | 12 + Dex modifier(max 2) | - | - | 12 lb. | 10 gp
+Chain Shirt | 13 + Dex modifier(max 2) | - | - | 20 lb. | 50 gp
+Scale Mail | 14 + Dex modifier(max 2) | - | Disadvantage | 45 lb. | 50 gp
+Spiked Armor | 14 + Dex modifier(max 2) | - | Disadvantage | 45 lb. | 75 gp
+Breastplate | 14 + Dex modifier(max 2) | - | - | 20 lb. | 400 gp
+Halfplate | 15 + Dex modifier(max 2) | - | Disadvantage | 40 lb. | 750 gp
+
+
+
+# Heavy Armor
+
+
+Name | Armor Class (AC) | Strength | Stealth | Weight | Cost
+-- | -- | -- | -- | -- | --
+Ring Mail | 14 | - | Disadvantage | 40 lb. | 30 gp
+Chain Mail | 16 | Str 13 | Disadvantage | 55 lb. | 75 gp
+Splint | 17 | Str 15 | Disadvantage | 60 lb. | 200 gp
+Plate | 18 | Str 15 | Disadvantage | 65 lb. | 1,500 gp
+
+
+
+# Shield
+
+
+Name | Armor Class (AC) | Strength | Stealth | Weight | Cost
+-- | -- | -- | -- | -- | --
+Shield | +2 | - | - | 6 lb. | 10 gp
+
+
+- ### Armor Proficiency: 
+  - Anyone can put on a suit of armor or strap a Shield to an arm. Only those proficient in the armor’s use know how to wear it effectively, however. Your class gives you proficiency with certain types of armor. If you wear armor that you lack proficiency with, you have disadvantage on any ability check, saving throw, or Attack roll that involves Strength or Dexterity, and you can’t cast Spells.
+
+- ### Strength Requirement: 
+  - If the Armor table shows “Str 13” or “Str 15” in the Strength column for an armor type, the armor reduces the wearer’s speed by 10 feet unless the wearer has a Strength score equal to or higher than the listed score.
+
+
 [![Multiclass Video](https://img.youtube.com/vi/V36iOTmG6-c/maxresdefault.jpg)](https://youtu.be/V36iOTmG6-c)
 
    <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/46d43159-8a71-497c-9b11-358340d5b698/dfrnwu0-04e699a3-9128-4b74-aeda-5a9654533ecc.png/v1/fill/w_1095,h_730,q_70,strp/untitled_by_santaijin_dfrnwu0-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODU0IiwicGF0aCI6IlwvZlwvNDZkNDMxNTktOGE3MS00OTdjLTliMTEtMzU4MzQwZDViNjk4XC9kZnJud3UwLTA0ZTY5OWEzLTkxMjgtNGI3NC1hZWRhLTVhOTY1NDUzM2VjYy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.VSNfs_4L-iRZnOd6f6l1dG1oxpH2IOcKM783ta66y5I"

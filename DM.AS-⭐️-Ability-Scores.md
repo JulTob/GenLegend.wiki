@@ -83,8 +83,10 @@ If a character needs to do an Ability Check without proficiency:
 - `D20 + %MOD`
 If he's proficient in the skill you add your proficiency bonus
 - `D20 + %MOD + PB`
+
 > Example: At level 1, you perform a sports event so you check with Athletics, which you are proficient from your Athlete Background. Your strength being 16:
 > - D20 + %STR + PB = D20 + 3 + 2
+
 With _Expertise_ you double the bonus
 - `D20 + %MOD + 2·PB`
 

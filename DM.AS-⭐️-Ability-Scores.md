@@ -78,6 +78,16 @@ Confidence, eloquence, leadership, force of personality
 Generally `% = round_down( (Score-10) :2 )`
 
 
+# Skill Checks
+If a character needs to do an Ability Check without proficiency:
+- `D20 + %MOD`
+If he's proficient in the skill you add your proficiency bonus
+- `D20 + %MOD + PB`
+> Example: At level 1, you perform a sports event so you check with Athletics, which you are proficient from your Athlete Background. Your strength being 16:
+> - D20 + %STR + PB = D20 + 3 + 2
+With _Expertise_ you double the bonus
+- `D20 + %MOD + 2·PB`
+
 
 <img 
 src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/810a1c0d-6325-42d4-8a49-31df8aed013e/d8fd3m4-75a42274-a1e5-4192-8f03-6424aa60ec4d.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzgxMGExYzBkLTYzMjUtNDJkNC04YTQ5LTMxZGY4YWVkMDEzZVwvZDhmZDNtNC03NWE0MjI3NC1hMWU1LTQxOTItOGYwMy02NDI0YWE2MGVjNGQuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.JXsQG1btP4YBHmgQw5-xuNOT6TzmhGBkwz-CgKpZzb4"

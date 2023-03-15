@@ -38,7 +38,7 @@ ________
 width= 300 align="left">
 
 ## Intelligence
-Measures: Mental acuity, information recall, analytical skill
+Measures: Mental acuity, information recall, analytical skill, reasoning, memory
 
 - ### Arcana 
 - ### History
@@ -52,7 +52,7 @@ ________
 width= 300 align="right">
 
 ## Wisdom
-Measures: Awareness, intuition, insight
+Measures: Awareness, intuition, insight, perception, insight
 
 - ### Animal Handling
 - ### Insight
@@ -66,7 +66,7 @@ ________
 width= 300 align="left">
 
 ## Charisma
-Confidence, eloquence, leadership
+Confidence, eloquence, leadership, force of personality
 
 - ### Deception
 - ### Intimidation

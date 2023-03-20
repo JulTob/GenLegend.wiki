@@ -1,0 +1,50 @@
+```mermaid
+flowchart TB
+
+ M[Material Plane]
+ S[Shadowfell]
+ F[Feywild]
+ E{Ethereal}
+ A{Astral}
+ W(Watter)
+ FR(Fire)
+ EA(Earth)
+ WI(Wind)
+ CHA{CHAOS}
+ CEL(Celestial)
+ ELY(Elysium)
+ ARB(Arboreal)
+ LMB(Limbo)
+ ABS(Abyss)
+ HAD(Hades)
+ HEL(Hell)
+ MEC(Mechanus)
+
+ M-.->F
+ M-.->S
+ M-..->|Inner Planes|E
+ M-......->|Outer Planes, the spirit realms|A
+ E--->|Elemental Planes| W
+ E--->|Elemental Planes| FR
+ E--->|Elemental Planes| EA 
+ E--->|Elemental Planes| WI
+ WI<-->CHA
+ FR<-->CHA
+ W<-->CHA
+ EA<-->CHA
+ A-->|LG|CEL
+ A-->|NG|ELY
+ A-->|CG|ARB
+ A--->|LN|MEC
+ A--->|CN|LMB
+ A---->|CE|ABS
+ A---->|NE|HAD
+ A---->|LE|HEL
+
+```
+
+
+
+# ♁ The Material Plane
+
+# 

@@ -19,6 +19,8 @@ flowchart TB
  HAD(Hades)
  HEL(Hell)
  MEC(Mechanus)
+ DEEP(The Deep Beyonds)
+
 
  M-.->F
  M-.->S
@@ -40,6 +42,7 @@ flowchart TB
  A---->|CE|ABS
  A---->|NE|HAD
  A---->|LE|HEL
+ M-............->DEEP 
 
 ```
 

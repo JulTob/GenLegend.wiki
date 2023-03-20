@@ -124,8 +124,9 @@ A [Spellcaster](https://roll20.net/compendium/dnd5e/Spellcaster#h-Spellcaster) m
 
 # [Duration](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Duration)
 A spell’s [Duration](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Duration) is the length of time the spell persists. A [Duration](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Duration) can be expressed in rounds, minutes, hours, or even years. Some [Spells](https://roll20.net/compendium/dnd5e/Midgard%20Heroes%20Handbook#h-Spells) specify that their [Effects](https://roll20.net/compendium/dnd5e/Designing%20Simple%20Traps#h-Effects) last until the [Spells](https://roll20.net/compendium/dnd5e/Midgard%20Heroes%20Handbook#h-Spells) are dispelled or destroyed.
-[Instantaneous](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Instantaneous)
-Many [Spells](https://roll20.net/compendium/dnd5e/Midgard%20Heroes%20Handbook#h-Spells) are [Instantaneous](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Instantaneous). The spell harms, heals, creates, or alters a creature or an object in a way that can’t be dispelled, because its magic exists only for an instant.
+
+# [Instantaneous](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Instantaneous)
+Many [Spells](https://roll20.net/compendium/dnd5e/Midgard%20Heroes%20Handbook#h-Spells) are [Instantaneous](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Instantaneous). The spell harms, heals, creates, or alters a creature or an object in a way that __can’t be dispelled__, because its magic exists only for an instant.
 
 # [Concentration](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Concentration)
 Some [Spells](https://roll20.net/compendium/dnd5e/Midgard%20Heroes%20Handbook#h-Spells) require you to maintain [Concentration](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Concentration) in order to keep their magic active. If you lose [Concentration](https://roll20.net/compendium/dnd5e/Casting%20a%20Spell#h-Concentration), such a spell ends.

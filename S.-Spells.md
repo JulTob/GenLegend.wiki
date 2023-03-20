@@ -227,3 +227,21 @@ Academies of magic group [Spells](https://roll20.net/compendium/dnd5e/Midgard%20
 The [Effects](https://roll20.net/compendium/dnd5e/Designing%20Simple%20Traps#h-Effects) of different [Spells](https://roll20.net/compendium/dnd5e/Midgard%20Heroes%20Handbook#h-Spells) add together while the durations of those [Spells](https://roll20.net/compendium/dnd5e/Midgard%20Heroes%20Handbook#h-Spells) overlap. The [Effects](https://roll20.net/compendium/dnd5e/Designing%20Simple%20Traps#h-Effects) of the same spell cast multiple times don’t combine, however. Instead, the most potent effect—such as the highest bonus—from those castings applies while their durations overlap.
 
 For example, if two clerics cast bless on the same target, that character gains the spell’s benefit only once; he or she doesn’t get to roll two bonus dice.
+
+
+# SAVING THROWS
+Many spells specify that a target can make a saving throw to avoid some or ali of a spell's effects. The spell specifies the ability that the target uses for the save and what happens on a success or failure.
+The De to resist one of your spells equals 8 + your spellcasting ability modifier +your proficiency bonus + any special modifiers.
+
+
+# ATTACK ROLLS
+Some spells require the caster to make an attack roll
+to determine whether the spell effect hits the intended target. Your attack bonus with a spell attack equals your spellcasting ability modifier +your proficiency bonus.
+Most spells that require attack rolls involve ranged attacks. Remember that you have disadvantage on a ranged attack roll if you are within 5 feet of a hostile creature that can see you and that isn't incapacitated (see chapter 9).
+
+
+# COMBINING MAGICAL EFFECTS
+The effects of different spells add together while
+the durations of those spells overlap. The effects of
+the same spell cast multi pie times don't combine, however. lnstead, the most potent effect-such as the highest bonus-from those castings applies while their durations overlap.
+For example, if two clerics cast bless on the same target, that character gains the spell's benefit only once; he or she doesn't get to roll two bonus dice.

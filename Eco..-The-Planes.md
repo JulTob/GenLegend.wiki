@@ -47,4 +47,30 @@ flowchart TB
 
 # ♁ The Material Plane
 
-# 
+# ☘ Feywild
+
+# ⚝ Shadowfell
+
+
+# ☯ Ethereal
+
+## 🜄 Watter
+## 🜂 Fire
+## 🜃 Earth
+## 🜁 Wind
+## ♆ CHAOS 🜹
+
+# 𐦝 Astral
+
+## ⚻ Upper Planes
+### ⧝ Celestial
+### 𖤍 Elysium
+### 𑁍 Arboreal
+## ⚀ Medium Planes
+### ✧ Limbo
+### ⚙ Mechanus
+## ⚺ Lower Planes
+### ☣ Abyss
+### ☠ Hades
+### 🜏 Hell
+

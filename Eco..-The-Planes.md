@@ -46,7 +46,11 @@ flowchart TB
 
 ```
 
-https://images.squarespace-cdn.com/content/v1/5bd88db093a6320f071b1a50/1566176650812-3YT3YYQYZQYJQRMG4IDK/GreatWheelCosmology.png?format=1000w
+
+
+<img src="https://images.squarespace-cdn.com/content/v1/5bd88db093a6320f071b1a50/1566176650812-3YT3YYQYZQYJQRMG4IDK/GreatWheelCosmology.png?format=1000w"
+ align="char">
+
 
 # ♁ The Material Plane
 

@@ -92,6 +92,11 @@ Sobek, god of water and crocodiles | LE | Nature, Tempest | Crocodile head with 
 Thoth, god of knowledge and Wisdom | N | Knowledge | Ibis
 
 
+The Egyptian pantheon is unusual in having three gods with the Dealh domain of different alignments. Anubis is the lawful neutral god of the afterlife, who judges the souls of the dead. Set is a chaotic evil god of murder, perhaps best known for killing his brother Osiris. And Nephlhys is a chaotic good goddess of mourning. Thus, although most clerics of the Dealh domain (found in the Dungeon Master's Guide) are villainous characters, clerics who serve Anubis or Nephlhys need not be.
+
+
+
+
 
 
 <img src="https://cards.scryfall.io/art_crop/front/5/d/5d131784-c1a3-463e-a37b-b720af67ab62.jpg?1665157358"

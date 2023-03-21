@@ -34,6 +34,9 @@ width= 300 align="right">
 >- **Challenge** 9 (5,000 XP)
 >- **Proficiency Bonus** +3
 >___
+> ___Magic Resistance.___
+> The mind flayer has advantage on saving throws against spells and other magical effects.
+>
 >***Flourish.*** The captain adds its Charisma modifier to the damage roll for its longsword attacks (included in the attack).  
 >
 >***Sea Legs.*** The captain has advantage on ability checks and saving throws to resist being knocked prone.  
@@ -83,3 +86,13 @@ width= 300 align="right">
 > As a reaction to receiving damage the Captain can quickly counterattack.
 >***Longsword.*** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 9 (1d8 + 5) slashing damage, or 10 (1d10 + 5) slashing damage if used with two hands.  
 >
+
+He commands a group formed of 
+[already transformed Illithid](https://5e.tools/bestiary.html#mind%20flayer_mm) 
+and
+[humanoid pirates](https://5e.tools/bestiary.html#pirate%20first%20mate_gos),
+some of them 
+[crazy cultist](https://5e.tools/bestiary.html#cult%20fanatic_mm),  
+[creatures of the deep](https://5e.tools/bestiary.html#kuo-toa%20monitor_mm)
+and 
+[floating brains](https://5e.tools/bestiary.html#intellect%20devourer_mm) that float around as terrifying jellyfish. 

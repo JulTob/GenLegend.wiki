@@ -93,7 +93,10 @@ He commands a group formed of
 and
 [humanoid pirates](https://5e.tools/bestiary.html#pirate%20first%20mate_gos),
 some of them 
-[crazy cultist](https://5e.tools/bestiary.html#cult%20fanatic_mm),  
-[creatures of the deep](https://5e.tools/bestiary.html#kuo-toa%20monitor_mm)
+[crazy cultist](https://5e.tools/bestiary.html#cult%20fanatic_mm), 
+[warlock-like humanoids](https://5e.tools/bestiary.html#markos%20delphi_kftgv),
+[creatures of the deep](https://5e.tools/bestiary.html#kuo-toa%20monitor_mm),
+[deep one followers](https://5e.tools/bestiary.html#sahuagin%20warlock%20of%20uk'otoa_egw), 
+[horrors from the seas](https://5e.tools/bestiary.html#yuan-ti%20mind%20whisperer_mpmm)
 and 
 [floating brains](https://5e.tools/bestiary.html#intellect%20devourer_mm) that float around as terrifying jellyfish. 

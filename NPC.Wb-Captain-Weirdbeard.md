@@ -5,7 +5,8 @@ width= 500 align="right">
 
 Captain $Weirdbeard$ is an extraordinary Illithid. 
 
-Commanding a crew of fearsome pirates, he sails the seas with a steady tentacle. He captures slaves for the colony of Illithids he comes from, making many of them minions brainwashed to serve him and the Elder Brain he keeps hidden on an Island. Legend says he was a normal Illithid from a starving colony once.  
+Commanding a crew of fearsome pirates, he sails the seas with a steady tentacle. He captures slaves for the colony of Illithids he comes from, making many of them minions brainwashed to serve him and the Elder Brain he keeps hidden on an Island.   
+Legend says he was a normal Illithid colony, until psionic hunger came.   
 When the Illithid empire fell, and after years of hunger and isolation from any psionic sustain, the Elder Brain turned mad and made a desperate pact with an Old One: $Chuthullu$, The Deep One. In exchange, $He$ _provided_ the Elder Brain with a pirate ship full of buccaneers, that found themselves on the island after a storm. Slowly turned mad even before they could repair the ship, as the forces of The Deep One and an Elder Brain in coalition were too much resist.   
 They serve the Elder Brain now, accumulating enough arcane power to one day set Chuthullu free. That Day the Elder Brain and Chuthullu will become one, and reach over this land, and all Illithids will feel the awakening of a new master, worse than any Elder Brain ever before.
 

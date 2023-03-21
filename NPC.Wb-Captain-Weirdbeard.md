@@ -99,4 +99,4 @@ some of them
 [deep one followers](https://5e.tools/bestiary.html#sahuagin%20warlock%20of%20uk'otoa_egw), 
 [horrors from the seas](https://5e.tools/bestiary.html#yuan-ti%20mind%20whisperer_mpmm)
 and 
-[floating brains](https://5e.tools/bestiary.html#intellect%20devourer_mm) that float around as terrifying jellyfish. 
+[floating brains](https://5e.tools/bestiary.html#intellect%20devourer_mm) that move around like terrifying jellyfish. 

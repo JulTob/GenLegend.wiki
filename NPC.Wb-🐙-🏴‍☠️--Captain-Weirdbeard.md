@@ -58,7 +58,7 @@ width= 300 align="right">
 >
 >***Spellcasting.*** The Captain is a 10th-level spellcaster. Its spellcasting ability is Intelligence (save DC 15, +7 to hit with spell attacks). The Captain has the following wizard spells prepared:  
 >
->Cantrips (at will): *blade ward*, *dancing lights*, *mage hand*, *shocking grasp*  
+>Cantrips (at will): _Eldritch blast_, *blade ward*, *dancing lights*, *mage hand*, *shocking grasp*  
 >1st level (4 slots): *detect magic*, *disguise self*, *shield*, *sleep*  
 >2nd level (3 slots): *blur*, *invisibility*, *ray of enfeeblement*  
 >3rd level (3 slots): *clairvoyance*, *lightning bolt*, *sending*  
@@ -86,6 +86,8 @@ width= 300 align="right">
 >### Legendary Actions
 > As a reaction to receiving damage the Captain can quickly counterattack.
 >***Longsword.*** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 9 (1d8 + 5) slashing damage, or 10 (1d10 + 5) slashing damage if used with two hands.  
+>
+> __Eldritch blast__ _Ranged Magic Attack_ +3 to hit, 120 feet, one target. _Hit_ : (1d10 +3) force damage. 
 >
 
 He commands a group formed of 

@@ -45,8 +45,8 @@ width= 300 align="right">
 >***Spellcasting.*** The Captain is a 4th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). It has the following warlock spells prepared:  
 >
 > Cantrips (at will): *friends*, *mage hand*, *prestidigitation*, *ray of frost*  
-> 1st level (4 slots): *disguise self*, *fog cloud*, *Arms of Hadar*, *witch bolt*  
-> 2nd level (3 slots): *gust of wind*, *Melf's acid arrow*, *misty step*  
+> 1st level (4 slots): *Hex*, *fog cloud*, *Arms of Hadar*, *witch bolt*  
+> 2nd level (3 slots): *gust of wind*, *Crown Of Madness*, *misty step*  
 >
 >***Innate Spellcasting (Psionics).*** The Captain's innate spellcasting ability is Intelligence (spell save DC 15). It can innately cast the following spells, requiring no components:  
 >

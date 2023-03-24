@@ -22,3 +22,6 @@ The Demons' King is a cute but funny and violent inspiration for any familiar. C
 
 # The Lord of The Rings
 Any list of inspiration would be fatherless without the great Tolkien. 
+
+# Frankenstein
+You may think it's an old tale that you already know, but trust me. Worth a reading. 

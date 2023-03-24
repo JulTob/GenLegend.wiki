@@ -23,5 +23,13 @@ Language is, then, a form of Magic. When you read you are turning symbols chaine
 
 But language is not just ours to make, it should be interpreted too. A word is not a command if it is not received. In the case of glyphs, it is the forces beyond this world that listen and obey. It is a channel, an antenna, that transmits from the cacophony of chaos beyond our realms to the frequency of magic that you desire. The shapes of glyphs are then transcendent of humans, elves, dwarfs, or any creatures out there. They are built into the shapes of reality as light, electricity, or gravity are built into the shapes of our own world. And as electricity is an opening to awesome systems, gravity can be harnessed for its great power, and light itself is the ultimate source of all life on earth, these forces of elemental chaos can be directed, commanded, and subtly harnessed by magic users from these realms of fantasy.  
 
+Glyph magic is, or should be, an homage to the power of the written word and of symbols. 
+
+
+# Runes
+Runes are a subset in this semiotics world. They are the symbols used by a specific culture, may it be Dwarven, Elven, Human, or any other. 
+
+Runes are, by their nature, tied to a culture, a history, and a people. They always carry a vision shared, and a common understatement. They may express an individual's will, but in the context of its culture. They can be understood and added to the proper context. Someone should not just translate runes, but interpret them. 
+
 
 

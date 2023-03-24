@@ -25,3 +25,7 @@ Any list of inspiration would be fatherless without the great Tolkien.
 
 # Frankenstein
 You may think it's an old tale that you already know, but trust me. Worth a reading. 
+
+# Lovecraft
+Racist as they get, and scared of absolutely everyone different. But being so full of phobias works well for scary stories. 
+

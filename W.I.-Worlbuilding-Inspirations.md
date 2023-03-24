@@ -29,3 +29,7 @@ You may think it's an old tale that you already know, but trust me. Worth a read
 # Lovecraft
 Racist as they get, and scared of absolutely everyone different. But being so full of phobias works well for scary stories. 
 
+# Vox Machina
+And many other Critical Role media. It is especially good for Game Masters. 
+
+# Critical 20 

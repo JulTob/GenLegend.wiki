@@ -12,3 +12,4 @@ Vudú practitioners are called _Houngans_ for the priests, and _Zobops_ for the 
 
 Some Vudú Zobops can transform into _Loup-Garou_, a life-stealing beast spirit. 
 
+This power over spirits and Loas can provide great powers to Houngans and Zobops, and may lead communities, sometimes gathering powers from the living too. Some ceremonies are beautiful dances surrounding a great bonfire, led by drums. 

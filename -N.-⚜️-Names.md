@@ -891,7 +891,7 @@ Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabet
 
 # Witches, Warlocks, Hags
 ```Ada
-  Petrovna Tasha Wednesday Morgana Budapest Roma Damascus Damasco Lefay Merlin Galileo Galilea Alexandra Faust Dante Nicolas Flamel Abramelin Hermes Simon Magus Abel Cain Bane King Reaper Morgana Lefay Ada Babayaga Edalyn Lilith Bump Terra Yama Uba
+  Petrovna Tasha Wednesday Morgana Budapest Roma Damascus Damasco Lefay Merlin Galileo Galilea Alexandra Faust Dante Nicolas Flamel Abramelin Hermes Simon Magus Abel Cain Bane King Reaper Morgana Lefay Ada Babayaga Edalyn Lilith Bump Terra Yama Uba Walpurgis
 ```
 
 

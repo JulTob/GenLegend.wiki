@@ -200,7 +200,7 @@ The Wind -
 
 # Generally Cool Names
 ```Ada
-Caspian Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia Anakin Draven Furiosa Goku Jareth Maleficent Kratos Xena Zorro Forajido Parangon
+Caspian Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia Anakin Draven Furiosa Goku Jareth Maleficent Kratos Xena Zorro Forajido Parangon Amelia
 ```
 
 
@@ -647,7 +647,7 @@ Python Cobra Snape Serpentes Ophidia Viper Acanzofis Acanthophis Akalinus Achali
 [2](https://www.fantasynamegenerators.com/hellenic-names.php)
 Add `-ia` at the end.
 ```Ada
-Numia Nustia Talria Dalia Naussia Jussia Ejamia Elyria Venusia Artemisia Aidenia Rihannia Calliopia Tallia Talia Artemia Nusia Nalia Vemia Alia Nusia Nalia Venia Artenia Elisia Venia Sinia Rosia Celestia Titania 
+Numia Nustia Talria Dalia Naussia Jussia Ejamia Elyria Venusia Artemisia Aidenia Rihannia Calliopia Tallia Talia Artemia Nusia Nalia Vemia Alia Nusia Nalia Venia Artenia Elisia Venia Sinia Rosia Celestia Titania Amelia 
 ```
 
 
@@ -763,7 +763,7 @@ Captain Davy Jones Barnacle Ocean Seagull Interceptor Lightning Shadow Cruel Sea
 # Shifter
 > Shifters have multiple identities. Their _use_ names are focused around a common feature they always have, usually a poetic or important core characteristic. They go by $"The ..."$
 ```Ada
- Doctor Pirate Buccaneer Corsair Explorer Navegator Nomad Friend Loner Biliotecarian Librarian Cosmologist Taleteller Cuentacuentos Singer Inventor Stargazer Sivarist Thief Whisperer Watcher Master Samurai Clockmaker Collector Archeologist Shaman Burglar Electrificer Captain Monitor Engineer Door Scientist Rage Silencer Builder Politician Priest Professor Chancellor Inquisitor Necromancer Commander Elder Warlord Citylord Underlord Apothecary Archivist Booklord Curator Artlord Songlord Swordlord Shield Firelord Icelord Shadowlord Flylord Scumlord 
+ Doctor Pirate Buccaneer Corsair Explorer Navegator Nomad Friend Loner Biliotecarian Librarian Cosmologist Taleteller Cuentacuentos Singer Inventor Stargazer Sivarist Thief Whisperer Watcher Master Samurai Clockmaker Collector Archeologist Shaman Burglar Electrificer Captain Monitor Engineer Door Scientist Rage Silencer Builder Politician Priest Professor Chancellor Inquisitor Necromancer Commander Elder Warlord Citylord Underlord Apothecary Archivist Booklord Curator Artlord Songlord Swordlord Shield Firelord Icelord Shadowlord Flylord Scumlord Slumlord
 ```
 
 
@@ -847,7 +847,7 @@ Charming Gramola Scroll Green Wise Monkey Warrior Club Frog Fox Blue Red Pink Ne
 [3](https://www.fantasynamegenerators.com/elizabethan-names.php)
 [4](https://www.seventhsanctum.com/generate.php?Genname=vampnamer)
 ```Ada
-Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia Eslavor Ansiare Lestrat Estesia Nosferatu Barnabas Count Lestat Louis Claudia Blade Lux Xado Selene Eli Stefan Salvatore Morbius Katherine Marceline Akasha Alexander Baltazar Caius Caelan Cain Casanova Claudia Demian Darius Dorian Alucard Tepes Vladracul Vlad Tepes Eudoxia Gabrielle Laurent Lilith Magnus Maladict Neferata Neferet Nicodemus Pandora Sauron Socrates Xander Zafrina Alexander Lucard Tesla Caleb Daedalus Eramus Incongitus Judas Iscariot Kraven Marcus Seras Victoria Siddharth Vladimir Valentine Hellsing Dumas Kain Lazarus Orpheus Drarian Lesaricus Orinus Kasandre Lorian Sidarta Selena Elektra Edipo Alazane Lefair Samael Benedict Barnard Solomon Rose Hanibal Beatrice Alice Bastavar Melkor Gaspar Baltasar Aerik Siamak Astaroz Roxana Helena Agripa Cornelius Magnus Belladona Jerico Albion Bane Claw Lance Valentine Valentina Krauss Casandra Pompadour Moriarty Delacroix Kurt Lucrecia Romulus Solomon Salizar Salazar Andromeda Xavier Xosefus Isabella Mortensen Vondrak Jezebell Barlow Crowley Josephine Kristopher Luther Vincent Ambrose Cornelius Diego Devon Lucius Luna Samuel Sirius Zane Demetrius Orlando Fausto Ofelia Ulises Nemo Dante Leonor Rouge Remus Victor Virgil Virginia Samaras Sorin Markov Felisa Fang Valentin Crovax Kazarov Florian Voldaren Henrika Odric Olivia Estrefan Elenda Vona Vito Maurer Kinzu Vraan Anhelo Cormela Evelyn Xander Zoltan Baron Sergin Sangre Sanguineo Drana Licia Monoxa Nocturno Astarion Sorin Markov Damon Darius Nemus Karius Andara Alana Sasamus Vicesar Sariam Nemion Kabel Kaibel Draven Maleficent Morticia Akenaton Keops Imhotep Neferkare Nefertiti Akhenaton Ramses Rameses Seti Cleopatra Imhotep 
+Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabeth Anesthesia Eslavor Ansiare Lestrat Estesia Nosferatu Barnabas Count Lestat Louis Claudia Blade Lux Xado Selene Eli Stefan Salvatore Morbius Katherine Marceline Akasha Alexander Baltazar Caius Caelan Cain Casanova Claudia Demian Darius Dorian Alucard Tepes Vladracul Vlad Tepes Eudoxia Gabrielle Laurent Lilith Magnus Maladict Neferata Neferet Nicodemus Pandora Sauron Socrates Xander Zafrina Alexander Lucard Tesla Caleb Daedalus Eramus Incongitus Judas Iscariot Kraven Marcus Seras Victoria Siddharth Vladimir Valentine Hellsing Dumas Kain Lazarus Orpheus Drarian Lesaricus Orinus Kasandre Lorian Sidarta Selena Elektra Edipo Alazane Lefair Samael Benedict Barnard Solomon Rose Hanibal Beatrice Alice Bastavar Melkor Gaspar Baltasar Aerik Siamak Astaroz Roxana Helena Agripa Cornelius Magnus Belladona Jerico Albion Bane Claw Lance Valentine Valentina Krauss Casandra Pompadour Moriarty Delacroix Kurt Lucrecia Romulus Solomon Salizar Salazar Andromeda Xavier Xosefus Isabella Mortensen Vondrak Jezebell Barlow Crowley Josephine Kristopher Luther Vincent Ambrose Cornelius Diego Devon Lucius Luna Samuel Sirius Zane Demetrius Orlando Fausto Ofelia Ulises Nemo Dante Leonor Rouge Remus Victor Virgil Virginia Samaras Sorin Markov Felisa Fang Valentin Crovax Kazarov Florian Voldaren Henrika Odric Olivia Estrefan Elenda Vona Vito Maurer Kinzu Vraan Anhelo Cormela Evelyn Xander Zoltan Baron Sergin Sangre Sanguineo Drana Licia Monoxa Nocturno Astarion Sorin Markov Damon Darius Nemus Karius Andara Alana Sasamus Vicesar Sariam Nemion Kabel Kaibel Draven Maleficent Morticia Akenaton Keops Imhotep Neferkare Nefertiti Akhenaton Ramses Rameses Seti Cleopatra Imhotep Amelia
 ``` 
 
 
@@ -891,7 +891,7 @@ Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabet
 
 # Witches, Warlocks, Hags
 ```Ada
-  Petrovna Tasha Wednesday Morgana Budapest Roma Damascus Damasco Lefay Merlin Galileo Galilea Alexandra Faust Dante Nicolas Flamel Abramelin Hermes Simon Magus Abel Cain Bane King Reaper Morgana Lefay Ada Babayaga Edalyn Lilith Bump Terra Yama Uba Walpurgis
+  Petrovna Tasha Wednesday Morgana Budapest Roma Damascus Damasco Lefay Merlin Galileo Galilea Alexandra Faust Dante Nicolas Flamel Abramelin Hermes Simon Magus Abel Cain Bane King Reaper Morgana Lefay Ada Babayaga Edalyn Lilith Bump Terra Yama Uba Walpurgis Dangermina Amelie Bazoo Gangan Ogoun Wangol Erzilie 
 ```
 
 

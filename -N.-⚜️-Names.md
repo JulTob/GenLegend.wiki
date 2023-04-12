@@ -928,6 +928,6 @@ Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabet
 [2](https://www.fantasynamegenerators.com/ghoul-names.php)
 [3](https://www.seventhsanctum.com/generate.php?Genname=kaijuname)
 ```Ada
-Zombie Skeleton Wolf Direwolf Dragon Drake Vampire Koron Kod Vik Ghoul Grifo Hipogrifo Hipopotamo Lebiatan Basilisk Diablo Kopon Zog Basilisk Amrukal Hagar Xuzullu Kikimora Abominable 
+Zombie Skeleton Wolf Direwolf Dragon Drake Vampire Koron Kod Vik Ghoul Grifo Hipogrifo Hipopotamo Lebiatan Basilisk Diablo Kopon Zog Basilisk Amrukal Hagar Xuzullu Kikimora Abominable Taxim
 ```
 

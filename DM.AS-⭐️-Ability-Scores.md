@@ -29,7 +29,7 @@ Measures: Physical agility, reflexes, balance, poise
 width= 300 align="right">
 
 
-## Constitution
+## $\color{Aqua} Constitution$
 Measures: Health, stamina, vital force, endurance
 
 ________
@@ -37,41 +37,41 @@ ________
 <img src="https://cards.scryfall.io/art_crop/front/5/5/554c0b9b-3c92-44b3-90b4-a725c7b68a73.jpg?1675648462"
 width= 300 align="left">
 
-## Intelligence
+## $\color{Cyan} Intelligence$
 Measures: Mental acuity, information recall, analytical skill, reasoning, memory
 
-- ### Arcana 
-- ### History
-- ### Investigation
-- ### Nature
-- ### Religion
-- Technology
+- ### $\color{Cyan} Arcana$
+- ### $\color{Cyan} History$
+- ### $\color{Cyan} Investigation$
+- ### $\color{Cyan} Nature$
+- ### $\color{Cyan} Religion$
+- $\color{Cyan} Technology$
 
 ________
 <img src="https://cards.scryfall.io/art_crop/front/0/6/06f9f54d-b8c7-407d-bc25-dad4db833208.jpg?1562628483"
 width= 300 align="right">
 
-## Wisdom
+## $\color{MediumPurple} Wisdom$
 Measures: Awareness, intuition, insight, perception, insight
 
-- ### Animal Handling
-- ### Insight
-- ### Medicine 
-- ### Perception
-- ### Survival
+- ### $\color{MediumPurple} Animal ⠀Handling$
+- ### $\color{MediumPurple} Insight$
+- ### $\color{MediumPurple} Medicine$
+- ### $\color{MediumPurple} Perception$
+- ### $\color{MediumPurple} Survival$
 
 ________
 
 <img src="https://cards.scryfall.io/art_crop/front/7/1/712c64bc-ba0c-4bab-9329-54805f4efa8a.jpg?1562705286"
 width= 300 align="left">
 
-## Charisma
+## $\color{Red} Charisma$
 Confidence, eloquence, leadership, force of personality
 
-- ### Deception
-- ### Intimidation
-- ### Performance
-- ### Persuasion
+- ### $\color{Red} Deception$
+- ### $\color{Red} Intimidation$
+- ### $\color{Red} Performance$
+- ### $\color{Red} Persuasion$
 
 
 # Ability Modifiers

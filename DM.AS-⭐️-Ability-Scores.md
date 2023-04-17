@@ -5,10 +5,10 @@
 <img src="https://cards.scryfall.io/art_crop/front/a/c/ac0987b8-755e-42f1-bd6d-1401fecd4171.jpg?1562471381"
 width= 300 align="right">
 
-## Strength
+## $\color{Gold}Strength$
 Measures: Natural athleticism, bodily power
 
-- ### Athletics
+- ### $\color{Gold}SAthletics$
 
 
 ***

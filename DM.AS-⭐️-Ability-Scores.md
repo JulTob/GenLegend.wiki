@@ -5,10 +5,10 @@
 <img src="https://cards.scryfall.io/art_crop/front/a/c/ac0987b8-755e-42f1-bd6d-1401fecd4171.jpg?1562471381"
 width= 300 align="right">
 
-## $\color{Gold}Strength$
+## $\color{Gold} Strength$
 Measures: Natural athleticism, bodily power
 
-- ### $\color{Gold}SAthletics$
+- ### $\color{Gold} Athletics$
 
 
 ***
@@ -16,12 +16,12 @@ Measures: Natural athleticism, bodily power
 <img src="https://cards.scryfall.io/art_crop/front/4/0/4091a3cf-8a7d-4104-bd41-f0d893188730.jpg?1646016122"
 width= 300 align="left">
 
-## Dexterity
+## $\color{Lime} Dexterity$
 Measures: Physical agility, reflexes, balance, poise
 
-- ### Acrobatics
-- ### Sleight of Hand 
-- ### Stealth
+- ### $\color{Lime} Acrobatics$
+- ### $\color{Lime} Sleight⠀ of⠀ Hand$
+- ### $\color{Lime} Stealth$
 
 ***
 

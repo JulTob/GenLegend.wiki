@@ -2,391 +2,176 @@
 align="left">
 
 ***
-[Awakened Shrub](https://roll20.net/compendium/dnd5e/Awakened%20Shrub)
+# [Awakened Shrub](https://roll20.net/compendium/dnd5e/Awakened%20Shrub)
 Small plant, Unaligned
-
-    Hit Points:
-    10 (3d6) Armor Class:
-    9 Speed:
-    20 ft. Challenge Rating:
     0 (10 XP) 
 
-[Baboon](https://roll20.net/compendium/dnd5e/Baboon)
+# [Baboon](https://roll20.net/compendium/dnd5e/Baboon)
 Small beast, Unaligned
-
-    Hit Points:
-    3 (1d6) Armor Class:
-    12 Speed:
-    30 ft., climb 30 ft. Challenge Rating:
     0 (10 XP) 
 
-[Badger](https://roll20.net/compendium/dnd5e/Badger)
+# [Badger](https://roll20.net/compendium/dnd5e/Badger)
 Tiny beast, Unaligned
-
-    Hit Points:
-    3 (1d4+1) Armor Class:
-    10 Speed:
-    20 ft., burrow 5 ft. Challenge Rating:
     0 (10 XP) 
 
-[Bat](https://roll20.net/compendium/dnd5e/Bat)
+# [Bat](https://roll20.net/compendium/dnd5e/Bat)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    12 Speed:
-    5 ft., fly 30 ft. Challenge Rating:
     0 (10 XP) 
 
-[Cat](https://roll20.net/compendium/dnd5e/Cat)
+# [Cat](https://roll20.net/compendium/dnd5e/Cat)
 Tiny beast, Unaligned
-
-    Hit Points:
-    2 (1d4) Armor Class:
-    12 Speed:
-    40 ft., climb 30 ft. Challenge Rating:
     0 (10 XP) 
 
-[Commoner](https://roll20.net/compendium/dnd5e/Commoner)
+# [Commoner](https://roll20.net/compendium/dnd5e/Commoner)
 Medium humanoid (any race), Any Alignment
-
-    Hit Points:
-    4 (1d8) Armor Class:
-    10 Speed:
-    30 ft. Challenge Rating:
     0 (10 XP) 
 
-[Crab](https://roll20.net/compendium/dnd5e/Crab)
+# [Crab](https://roll20.net/compendium/dnd5e/Crab)
 Tiny beast, Unaligned
-
-    Hit Points:
-    2 (1d4) Armor Class:
-    11 (Natural Armor) Speed:
-    20 ft., swim 20 ft. Challenge Rating:
     0 (10 XP) 
 
-[Deer](https://roll20.net/compendium/dnd5e/Deer)
+# [Deer](https://roll20.net/compendium/dnd5e/Deer)
 Medium beast, Unaligned
-
-    Hit Points:
-    4 (1d8) Armor Class:
-    13 Speed:
-    50 ft. Challenge Rating:
     0 (10 XP) 
 
-[Eagle](https://roll20.net/compendium/dnd5e/Eagle)
+# [Eagle](https://roll20.net/compendium/dnd5e/Eagle)
 Small beast, Unaligned
-
-    Hit Points:
-    3 (1d6) Armor Class:
-    12 Speed:
-    10 ft., fly 60 ft. Challenge Rating:
     0 (10 XP) 
 
-[Frog](https://roll20.net/compendium/dnd5e/Frog)
+# [Frog](https://roll20.net/compendium/dnd5e/Frog)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    11 Speed:
-    20 ft., swim 20 ft. Challenge Rating:
     0 (10 XP) 
 
-[Giant Fire Beetle](https://roll20.net/compendium/dnd5e/Giant%20Fire%20Beetle)
+# [Giant Fire Beetle](https://roll20.net/compendium/dnd5e/Giant%20Fire%20Beetle)
 Small beast, Unaligned
-
-    Hit Points:
-    4 (1d6+1) Armor Class:
-    13 (Natural Armor) Speed:
-    30 ft. Challenge Rating:
     0 (10 XP) 
 
-[Goat](https://roll20.net/compendium/dnd5e/Goat)
+# [Goat](https://roll20.net/compendium/dnd5e/Goat)
 Medium beast, Unaligned
-
-    Hit Points:
-    4 (1d8) Armor Class:
-    10 Speed:
-    40 ft. Challenge Rating:
     0 (10 XP) 
 
-[Hawk](https://roll20.net/compendium/dnd5e/Hawk)
+# [Hawk](https://roll20.net/compendium/dnd5e/Hawk)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    13 Speed:
-    10 ft., fly 60 ft. Challenge Rating:
     0 (10 XP) 
 
-[Homunculus](https://roll20.net/compendium/dnd5e/Homunculus)
+# [Homunculus](https://roll20.net/compendium/dnd5e/Homunculus)
 Tiny construct, Neutral
-
-    Hit Points:
-    5 (2d4) Armor Class:
-    13 (Natural Armor) Speed:
-    20 ft., fly 40 ft. Challenge Rating:
     0 (10 XP) 
 
-[Hyena](https://roll20.net/compendium/dnd5e/Hyena)
+# [Hyena](https://roll20.net/compendium/dnd5e/Hyena)
 Medium beast, Unaligned
-
-    Hit Points:
-    5 (1d8+1) Armor Class:
-    11 Speed:
-    50 ft. Challenge Rating:
     0 (10 XP) 
 
-[Jackal](https://roll20.net/compendium/dnd5e/Jackal)
+# [Jackal](https://roll20.net/compendium/dnd5e/Jackal)
 Small beast, Unaligned
-
-    Hit Points:
-    3 (1d6) Armor Class:
-    12 Speed:
-    40 ft. Challenge Rating:
     0 (10 XP) 
 
-[Lemure](https://roll20.net/compendium/dnd5e/Lemure)
+# [Lemure](https://roll20.net/compendium/dnd5e/Lemure)
 Medium fiend (devil), Lawful Evil
-
-    Hit Points:
-    13 (3d8) Armor Class:
-    7 Speed:
-    15 ft. Challenge Rating:
     0 (10 XP) 
 
-[Lizard](https://roll20.net/compendium/dnd5e/Lizard)
+# [Lizard](https://roll20.net/compendium/dnd5e/Lizard)
 Tiny beast, Unaligned
-
-    Hit Points:
-    2 (1d4) Armor Class:
-    10 Speed:
-    20 ft., climb 20 ft. Challenge Rating:
     0 (10 XP) 
 
-[Octopus](https://roll20.net/compendium/dnd5e/Octopus)
+# [Octopus](https://roll20.net/compendium/dnd5e/Octopus)
 Small beast, Unaligned
-
-    Hit Points:
-    3 (1d6) Armor Class:
-    12 Speed:
-    5 ft., swim 30 ft. Challenge Rating:
     0 (10 XP) 
 
-[Owl](https://roll20.net/compendium/dnd5e/Owl)
+# [Owl](https://roll20.net/compendium/dnd5e/Owl)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    11 Speed:
-    5 ft., fly 60 ft. Challenge Rating:
     0 (10 XP) 
 
-[Quipper](https://roll20.net/compendium/dnd5e/Quipper)
+# [Quipper](https://roll20.net/compendium/dnd5e/Quipper)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    13 Speed:
-    Swim 40 ft. Challenge Rating:
     0 (10 XP) 
 
-[Rat](https://roll20.net/compendium/dnd5e/Rat)
+# [Rat](https://roll20.net/compendium/dnd5e/Rat)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    10 Speed:
-    20 ft. Challenge Rating:
     0 (10 XP) 
 
-[Raven](https://roll20.net/compendium/dnd5e/Raven)
+# [Raven](https://roll20.net/compendium/dnd5e/Raven)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    12 Speed:
-    10 ft., fly 50 ft. Challenge Rating:
     0 (10 XP) 
 
-[Scorpion](https://roll20.net/compendium/dnd5e/Scorpion)
+# [Scorpion](https://roll20.net/compendium/dnd5e/Scorpion)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    11 (Natural Armor) Speed:
-    10 ft. Challenge Rating:
     0 (10 XP) 
 
-[Sea Horse](https://roll20.net/compendium/dnd5e/Sea%20Horse)
+# [Sea Horse](https://roll20.net/compendium/dnd5e/Sea%20Horse)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    11 Speed:
-    Swim 20 ft. Challenge Rating:
     0 (10 XP) 
 
-[Shrieker](https://roll20.net/compendium/dnd5e/Shrieker)
+# [Shrieker](https://roll20.net/compendium/dnd5e/Shrieker)
 Medium plant, Unaligned
-
-    Hit Points:
-    13 (3d8) Armor Class:
-    5 Speed:
-    0 ft. Challenge Rating:
     0 (10 XP) 
 
-[Spider](https://roll20.net/compendium/dnd5e/Spider)
+# [Spider](https://roll20.net/compendium/dnd5e/Spider)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    12 Speed:
-    20 ft., climb 20 ft. Challenge Rating:
     0 (10 XP) 
 
-[Vulture](https://roll20.net/compendium/dnd5e/Vulture)
+# [Vulture](https://roll20.net/compendium/dnd5e/Vulture)
 Medium beast, Unaligned
-
-    Hit Points:
-    5 (1d8+1) Armor Class:
-    10 Speed:
-    10 ft., fly 50 ft. Challenge Rating:
     0 (10 XP) 
 
-[Weasel](https://roll20.net/compendium/dnd5e/Weasel)
+# [Weasel](https://roll20.net/compendium/dnd5e/Weasel)
 Tiny beast, Unaligned
-
-    Hit Points:
-    1 (1d4-1) Armor Class:
-    13 Speed:
-    30 ft. Challenge Rating:
     0 (10 XP) 
 
-[Bandit](https://roll20.net/compendium/dnd5e/Bandit)
+# [Bandit](https://roll20.net/compendium/dnd5e/Bandit)
 Medium humanoid (any race), Any Non-lawful Alignment
-
-    Hit Points:
-    11 (2d8+2) Armor Class:
-    12 (Leather Armor) Speed:
-    30 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Blood Hawk](https://roll20.net/compendium/dnd5e/Blood%20Hawk)
+# [Blood Hawk](https://roll20.net/compendium/dnd5e/Blood%20Hawk)
 Small beast, Unaligned
-
-    Hit Points:
-    7 (2d6) Armor Class:
-    12 Speed:
-    10 ft., fly 60 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Camel](https://roll20.net/compendium/dnd5e/Camel)
+# [Camel](https://roll20.net/compendium/dnd5e/Camel)
 Large beast, Unaligned
-
-    Hit Points:
-    15 (2d10+4) Armor Class:
-    9 Speed:
-    50 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Cultist](https://roll20.net/compendium/dnd5e/Cultist)
+# [Cultist](https://roll20.net/compendium/dnd5e/Cultist)
 Medium humanoid (any race), Any Non-good Alignment
-
-    Hit Points:
-    9 (2d8) Armor Class:
-    12 (Leather Armor) Speed:
-    30 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Diseased Giant Rat](https://roll20.net/compendium/dnd5e/Diseased%20Giant%20Rat)
+# [Diseased Giant Rat](https://roll20.net/compendium/dnd5e/Diseased%20Giant%20Rat)
 Small beast, Unaligned
-
-    Hit Points:
-    7 Armor Class:
-    12 Speed:
-    30 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Flying Snake](https://roll20.net/compendium/dnd5e/Flying%20Snake)
+# [Flying Snake](https://roll20.net/compendium/dnd5e/Flying%20Snake)
 Tiny beast, Unaligned
-
-    Hit Points:
-    5 (2d4) Armor Class:
-    14 Speed:
-    30 ft., fly 60 ft., swim 30 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Giant Crab](https://roll20.net/compendium/dnd5e/Giant%20Crab)
+# [Giant Crab](https://roll20.net/compendium/dnd5e/Giant%20Crab)
 Medium beast, Unaligned
-
-    Hit Points:
-    13 (3d8) Armor Class:
-    15 (Natural Armor) Speed:
-    30 ft., swim 30 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Giant Rat](https://roll20.net/compendium/dnd5e/Giant%20Rat)
+# [Giant Rat](https://roll20.net/compendium/dnd5e/Giant%20Rat)
 Small beast, Unaligned
-
-    Hit Points:
-    7 (2d6) Armor Class:
-    12 Speed:
-    30 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Giant Weasel](https://roll20.net/compendium/dnd5e/Giant%20Weasel)
+# [Giant Weasel](https://roll20.net/compendium/dnd5e/Giant%20Weasel)
 Medium beast, Unaligned
-
-    Hit Points:
-    9 (2d8) Armor Class:
-    13 Speed:
-    40 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Guard](https://roll20.net/compendium/dnd5e/Guard)
+# [Guard](https://roll20.net/compendium/dnd5e/Guard)
 Medium humanoid (any race), Any Alignment
-
-    Hit Points:
-    11 (2d8+2) Armor Class:
-    16 (Chain Shirt, Shield) Speed:
-    30 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Kobold](https://roll20.net/compendium/dnd5e/Kobold)
+# [Kobold](https://roll20.net/compendium/dnd5e/Kobold)
 Small humanoid (kobold), Lawful Evil
-
-    Hit Points:
-    5 (2d6-2) Armor Class:
-    12 Speed:
-    30 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Mastiff](https://roll20.net/compendium/dnd5e/Mastiff)
+# [Mastiff](https://roll20.net/compendium/dnd5e/Mastiff)
 Medium beast, Unaligned
-
-    Hit Points:
-    5 (1d8+1) Armor Class:
-    12 Speed:
-    40 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Merfolk](https://roll20.net/compendium/dnd5e/Merfolk)
+# [Merfolk](https://roll20.net/compendium/dnd5e/Merfolk)
 Medium humanoid (merfolk), Neutral
-
-    Hit Points:
-    11 (2d8+2) Armor Class:
-    11 Speed:
-    10 ft., swim 40 ft. Challenge Rating:
     1/8 (25 XP) 
 
-[Mule](https://roll20.net/compendium/dnd5e/Mule)
+# [Mule](https://roll20.net/compendium/dnd5e/Mule)
 Medium beast, Unaligned
-
-    Hit Points:
-    11 (2d8+2) Armor Class:
-    10 Speed:
-    40 ft. Challenge Rating:
     1/8 (25 XP) 
 
 [Noble](https://roll20.net/compendium/dnd5e/Noble)

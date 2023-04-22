@@ -38,7 +38,7 @@ ________
 width= 300 align="left">
 
 ## $\color{Cyan} Intelligence$
-Measures: Mental acuity, information recall, analytical skill, reasoning, memory
+Measures: Mental acuity, information recall, analytical skill, reasoning, memory, Logical Arguments
 
 - ### $\color{Cyan} Arcana$
 - ### $\color{Cyan} History$
@@ -52,7 +52,7 @@ ________
 width= 300 align="right">
 
 ## $\color{MediumPurple} Wisdom$
-Measures: Awareness, intuition, insight, perception, insight
+Measures: Awareness, intuition, insight, perception, insight, Moral Arguments
 
 - ### $\color{MediumPurple} Animal ⠀Handling$
 - ### $\color{MediumPurple} Insight$
@@ -66,7 +66,7 @@ ________
 width= 300 align="left">
 
 ## $\color{Red} Charisma$
-Confidence, eloquence, leadership, force of personality
+Confidence, eloquence, leadership, force of personality, Emotionality, Emotional Arguments
 
 - ### $\color{Red} Deception$
 - ### $\color{Red} Intimidation$

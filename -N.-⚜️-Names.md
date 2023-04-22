@@ -30,6 +30,7 @@ The Air -
 The Alcoholic -
 The Alpha - 
 The Aberrant -
+The Baron of -
 The Brass -
 The Bursting -
 The Blending -
@@ -109,6 +110,7 @@ The Wind -
 - Ash
 - Assassin
 - Bard 
+- Baron
 - Battle 
 - Benefactor
 - Berserker

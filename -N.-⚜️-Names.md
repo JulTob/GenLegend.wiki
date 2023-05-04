@@ -935,5 +935,6 @@ Zombie Skeleton Wolf Direwolf Dragon Drake Vampire Koron Kod Vik Ghoul Grifo Hip
 ```Ada
 The Errant Horror
 The Jewel Golem
+The Fleshwork Alchemist
 ```
 

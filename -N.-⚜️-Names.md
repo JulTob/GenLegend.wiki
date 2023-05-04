@@ -932,4 +932,8 @@ Dracula Vonrichter Siverdt Narten Faredun Armun Farkhan Blanche Hunston Elizabet
 ```Ada
 Zombie Skeleton Wolf Direwolf Dragon Drake Vampire Koron Kod Vik Ghoul Grifo Hipogrifo Hipopotamo Lebiatan Basilisk Diablo Kopon Zog Basilisk Amrukal Hagar Xuzullu Kikimora Abominable Taxim
 ```
+```Ada
+The Errant Horror
+The Jewel Golem
+```
 

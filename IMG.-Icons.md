@@ -11,3 +11,9 @@
 
 ![AbbertonRuffianFemale](https://github.com/JulTob/DnD/assets/25106693/f6730c30-3f1d-4711-bc54-32e16f64c9d0)
 
+![AbbertonRuffianMale](https://github.com/JulTob/DnD/assets/25106693/50008275-662f-4795-b3a9-76fd11e1c7a7)
+
+
+
+
+

@@ -23,6 +23,9 @@
 ![Adept2](https://github.com/JulTob/DnD/assets/25106693/4be72969-f067-445c-89c1-b92558e1afdd)
 
 
+![AntaroBoldblade](https://github.com/JulTob/DnD/assets/25106693/439b1e96-a8e4-4edd-92c6-2d972609b35e)
+
+
 
 
 # Animals

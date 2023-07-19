@@ -61,3 +61,11 @@
 # City
 
 ![City](https://i0.wp.com/www.fantasticmaps.com/wp-content/uploads/2010/06/redwallwebres1.jpg?w=850)
+
+
+# City Views
+<img width="1280" alt="Screenshot 2023-02-03 at 16 09 10" src="https://github.com/JulTob/DnD/assets/25106693/f14fe5d2-fddb-42b4-b602-710ea74aabf8">
+
+<img width="1280" alt="Screenshot 2023-02-03 at 16 06 48" src="https://github.com/JulTob/DnD/assets/25106693/a43c2641-3dde-4702-88cc-30c9742c129a">
+
+

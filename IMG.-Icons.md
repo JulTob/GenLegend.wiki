@@ -16,4 +16,19 @@
 
 
 
+![Adept](https://github.com/JulTob/DnD/assets/25106693/89d30f89-59f3-4e09-9e0b-a9afc431ee80)
+
+
+
+![Adept2](https://github.com/JulTob/DnD/assets/25106693/4be72969-f067-445c-89c1-b92558e1afdd)
+
+
+
+
+# Animals
+
+![AngryFox](https://github.com/JulTob/DnD/assets/25106693/847b5944-db44-46b7-be04-c68c21caea07)
+
+
+
 

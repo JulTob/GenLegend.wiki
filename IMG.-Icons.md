@@ -51,17 +51,26 @@
 ![KoboldRedSword](https://github.com/JulTob/DnD/assets/25106693/c95ad71b-1e33-48a2-9845-0943c0686b03)
 ![KoboldWhiteBow](https://github.com/JulTob/DnD/assets/25106693/ba570988-04ea-4518-97c7-321bd727e818)
 ![KoboldWhiteDagger](https://github.com/JulTob/DnD/assets/25106693/b97e37b2-94d4-4c19-9b4d-1b334051f09d)
+
+
 ![KoboldWhiteSpear](https://github.com/JulTob/DnD/assets/25106693/c448ee51-48fc-46ff-8242-dfe09b025c50)
 ![KoboldWhiteTrowl](https://github.com/JulTob/DnD/assets/25106693/ee11a303-963e-438d-ab69-06cc8b6f99aa)
 
 
 
+
+
+
 # Animals
+
+![PhaseSpider](https://github.com/JulTob/DnD/assets/25106693/ede20196-73e0-4fe2-bc25-57be1d3b12ca)
+
 ![Crab](https://github.com/JulTob/DnD/assets/25106693/28028243-11b3-4356-9aa3-bc14f1e2002f)
 
 ![AngryFox](https://github.com/JulTob/DnD/assets/25106693/847b5944-db44-46b7-be04-c68c21caea07)
 
 ![Bat](https://github.com/JulTob/DnD/assets/25106693/de80d936-9e5a-40f6-adfc-711c4f5dd76b)
+
 ![BlinkDog](https://github.com/JulTob/DnD/assets/25106693/44426c44-2e2d-42f5-9950-3bed0d64ce6e)
 
 ![Boar](https://github.com/JulTob/DnD/assets/25106693/cd529b51-4916-4085-a62a-50662230227f)
@@ -94,12 +103,75 @@
 
 ![Octopus](https://github.com/JulTob/DnD/assets/25106693/a8a3c3a6-4c18-4fc6-b634-521f98b501d1)
 
+![PandaShadow](https://github.com/JulTob/DnD/assets/25106693/84895972-5b53-4439-bf8f-40d1b72ea85f)
+
+![Spider](https://github.com/JulTob/DnD/assets/25106693/5c6829b3-cb6b-49e8-a522-74bffcb5d79d)
+
+![Squirrel-Shadow](https://github.com/JulTob/DnD/assets/25106693/e6518cff-2708-4afd-9720-0d70c154cb3d)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 # Objects
 
 
+![AnimatedKnickknack1](https://github.com/JulTob/DnD/assets/25106693/58ef4f03-93c0-4519-8d42-338240abf28a)
+
+![AnimatedKnickknack2](https://github.com/JulTob/DnD/assets/25106693/14d4f13e-8b68-47c3-b2fe-caef6e1db61d)
+
+
+
+![AnimatedKnickknack1](https://github.com/JulTob/DnD/assets/25106693/df08a482-1fbe-4fcc-8516-d59e393a61eb)
+
+![AwakenedShrub](https://github.com/JulTob/DnD/assets/25106693/d75b681b-aee7-4126-864d-a1bf62162fd1)
+
+
+
+![AnimatedBlade](https://github.com/JulTob/DnD/assets/25106693/4ba531d1-53de-4e9a-91ea-4763101df6f6)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Monsters
+
+![Quipper](https://github.com/JulTob/DnD/assets/25106693/a6fa1774-d303-47f4-8056-581a68d85f0f)
+
+
+![Quaggoth](https://github.com/JulTob/DnD/assets/25106693/5ef8c656-01d0-4bb0-b3af-7c095094a3e2)
+
+
 
 ![KingGobling](https://github.com/JulTob/DnD/assets/25106693/6c6fb88a-833f-4b19-bc4d-33ac1964f351)
 
@@ -140,4 +212,26 @@
 ![Imp](https://github.com/JulTob/DnD/assets/25106693/a7f87b7c-7da9-4675-8d82-ff7b208e09c4)
 
 ![Incubus](https://github.com/JulTob/DnD/assets/25106693/696d6791-a7a9-4323-addc-bfd25989fd3d)
+
+
+
+![Sucubus](https://github.com/JulTob/DnD/assets/25106693/c2ad84a9-f380-4fda-b456-0766105b807e)
+
+![Troll](https://github.com/JulTob/DnD/assets/25106693/f071a958-9993-4032-bd95-9f12d2ddfdb9)
+
+![TrollBruteCave](https://github.com/JulTob/DnD/assets/25106693/17b2f1e9-9644-4b4b-bab2-3858ee9d28ef)
+
+
+![TrollCave](https://github.com/JulTob/DnD/assets/25106693/09dc0aed-683e-4b26-ac52-17668d6447ba)
+
+
+
+
+
+
+
+
+
+
+
 

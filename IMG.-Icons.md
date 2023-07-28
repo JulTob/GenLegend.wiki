@@ -61,7 +61,12 @@
 
 
 
+
 # Animals
+
+![Owl](https://github.com/JulTob/DnD/assets/25106693/d03061aa-86f8-41c0-a627-063df867d99b)
+
+![Rat](https://github.com/JulTob/DnD/assets/25106693/5f88945b-ad65-4962-816d-2acd62e27a0e)
 
 ![PhaseSpider](https://github.com/JulTob/DnD/assets/25106693/ede20196-73e0-4fe2-bc25-57be1d3b12ca)
 
@@ -113,6 +118,9 @@
 
 
 ![Squirrel-Shadow](https://github.com/JulTob/DnD/assets/25106693/e6518cff-2708-4afd-9720-0d70c154cb3d)
+
+
+![Octopus](https://github.com/JulTob/DnD/assets/25106693/8757a2c4-4645-4671-af41-df6461ee2382)
 
 
 
@@ -169,7 +177,11 @@
 
 
 
+
 # Monsters
+
+![Skeleton](https://github.com/JulTob/DnD/assets/25106693/4dbde158-7ed5-416d-ac30-ff00b41f83d7)
+
 
 ![Quipper](https://github.com/JulTob/DnD/assets/25106693/a6fa1774-d303-47f4-8056-581a68d85f0f)
 
@@ -234,11 +246,17 @@
 
 
 
+![RedDragonWyrmling](https://github.com/JulTob/DnD/assets/25106693/6913712d-8d98-4425-ba6d-c3934238bb01)
+
+
+
 ![Will-o-wisp](https://github.com/JulTob/DnD/assets/25106693/272ba635-4f03-4ace-8721-be2c935c8125)
 
 
+![Nothic](https://github.com/JulTob/DnD/assets/25106693/d398de02-400f-4ed9-b7fe-22688844a527)
 
 
+![MyconidSprout](https://github.com/JulTob/DnD/assets/25106693/76312803-20fa-4afe-9811-7c4ea2a2a13a)
 
 
 

@@ -107,6 +107,11 @@
 
 ![Spider](https://github.com/JulTob/DnD/assets/25106693/5c6829b3-cb6b-49e8-a522-74bffcb5d79d)
 
+![WolfratSaddleShadow](https://github.com/JulTob/DnD/assets/25106693/464ccd8a-10fb-445e-8b44-69a3a7cc0972)
+
+![WolfratShadow](https://github.com/JulTob/DnD/assets/25106693/02593305-108b-433e-98d3-3c94f06feeff)
+
+
 ![Squirrel-Shadow](https://github.com/JulTob/DnD/assets/25106693/e6518cff-2708-4afd-9720-0d70c154cb3d)
 
 
@@ -224,9 +229,12 @@
 
 ![TrollCave](https://github.com/JulTob/DnD/assets/25106693/09dc0aed-683e-4b26-ac52-17668d6447ba)
 
+![WhiteDragonWyrmling](https://github.com/JulTob/DnD/assets/25106693/13cc7b8d-8e36-4225-9749-7a6b935ff3a7)
 
 
 
+
+![Will-o-wisp](https://github.com/JulTob/DnD/assets/25106693/272ba635-4f03-4ace-8721-be2c935c8125)
 
 
 

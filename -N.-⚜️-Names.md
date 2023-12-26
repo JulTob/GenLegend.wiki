@@ -730,9 +730,7 @@ Captain Davy Jones Barnacle Ocean Seagull Interceptor Lightning Shadow Cruel Sea
 [2](https://es.fantasynamegenerators.com/narnia-nombres-de-faunos.php)
 [3](https://www.fantasynamegenerators.com/ancient-greek-names.php)
 [4](https://www.fantasynamegenerators.com/hellenic-names.php)
-```Ada
- Aras Feoros Channadi Gotae  Antoniopoulos Lamtus Fannus Faunnus Fauno Erxidor Herald Hector Augustus Agosto Callipe Pantao Canadi Famtos Famtoros Toros Faustou Fladora Minos Pamtus Faeral Fauna Minos Kratos Pan Nicolaos
-```
+
 
 
 

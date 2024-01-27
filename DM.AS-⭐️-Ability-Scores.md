@@ -66,7 +66,7 @@ ________
 width= 300 align="left">
 
 ## $\color{Red} Charisma$
-Confidence, eloquence, leadership, force of personality, Emotionality, Emotional Arguments
+Confidence, eloquence, leadership, force of personality, Emotionality, Emotional Arguments, Will, Conviction
 
 - ### $\color{Red} Deception$
 - ### $\color{Red} Intimidation$

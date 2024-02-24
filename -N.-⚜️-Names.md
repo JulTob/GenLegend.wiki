@@ -19,10 +19,10 @@
 [Cool Generator](https://www.seventhsanctum.com/index-name.php)
 
 [Behind the Name](https://www.behindthename.com/)
-[BtNG](https://www.behindthename.com/random/)
+- [BtNG](https://www.behindthename.com/random/)
 
 # Titles
-[1](https://www.fantasynamegenerators.com/title-names.php)
+[fantasynamegenerators](https://www.fantasynamegenerators.com/title-names.php)
 
 [Picker](https://www.randomlists.com/list-randomizer)
 ```Ada

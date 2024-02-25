@@ -26,53 +26,6 @@
 
 [Picker](https://www.randomlists.com/list-randomizer)
 
-```Ada
-- Of The East
-- Of The Forest
-- Of The Hills
-- Of The North
-- Of The Mountain
-- Of The Sands
-- Of The Sea
-- Of The South
-- Of The West
-- Oni
-- Outlaw
-- Pathologist
-- Paw
-- Poet
-- Prophet
-- Ranger
-- Reptile 
-- Ruby
-- Rune
-- Scientist
-- Shadow
-- Sorcerer
-- Skull
-- Surgeon
-- Spirit
-- Terror
-- Void
-- Warlock
-- Wizard
-- Witch
-- Witchhunter
-- Wolf
-- Writter 
-```
-
-
-
-
-
-
-
-
-
-
-
-
 
 # Generally Cool Names
 ```Ada

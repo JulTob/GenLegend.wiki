@@ -49,21 +49,6 @@ Caspian Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia Anaki
 [4](https://www.fantasynamegenerators.com/roman-names.php)
 [5](https://www.fantasynamegenerators.com/latin-names.php)
 [6](https://www.seventhsanctum.com/generate.php?Genname=adname)
-```Ada
-         Abel Septimus Sextus Secundus Armenia  Suria  Camelia Luperca   Decimus  Labenius Lartius              Sertorius Tacitus Oranius Ulixes Manius Flavius Arpagia Assania Orientalis              Brunhilde Hilda                      Electra Elektra Electrum Elaine    Hestia      Oriane  Savita Seraphina Solana Selena Soleil     Vesta Arpina    Kalinda Mehri Nomalanga Nuria Oriane Salana Savita Solana Sunniva Soleil Stella Estela Udia Vesta  Anatole      Conley Elio Finlo Ishaan Langa Loki Ra Sulien Vulcan Kiran Mirri Idalia Seraphina Apolo  Adramelech Adramalej Agneya Amaterasu Anshul Anwar Aod Arpina Aprina Arinna Arinit Arpina Aster Astral Astro Baskara Brenna Cymbeline Damini Helio Helios Elios Emberleigh Endellion Esfir Estella Estela Estel Estell Ester Esther Hester Gabieta Gabika Halo Hestia Horus Iansa Idalia Ila Ishaan Joash Jowansin Kamar Kresnik Langa Mariel Mehri Mirri Nantosuelta Neyanki Nomalanga Nuri Nuria Oriane Oya Paratyl Roksana Rosana Sachmis Salana Sekhmet Serafina Solveig Sulien Tanwen Thor Theor Odin Freya Turgmam Tana Udia Uri Uto Vatroslav Vesta Xol Gabriel Yansa Zurong Damini Luz Sabrina Lucerne Aphrodite  Elita Atlas Elin Arana  Raphael Raguel Michael Saraquel Gabriel Sususs Galileo Kepler Knighheart Lionheart Elohim Lord Ragnarok Dawn    Griffon Comet Urano Pluton  Pluto Leo Aries Leo Scorpius Taurus Andrómeda Aquarius Aquila Ara Aries  Bootes Cáncer   Canis Minor Capricornus  Centaurus Cefeo Cetus Corona      Cygnus Delphinus Draco Equuleus Eridanus Gemini Hércules Hydra Lepus  Lupus     Perseo   Austrinus Sagitta  Serpens  Osa Mayor Ursa Virgo Crux Triangulum Australe Coma Berenices Columba Apus Chamaeleon Dorado Grus Hydrus Indus Musca Pavo Phoenix Tucana Volans Camelopardalis Monoceros Canes Venatici Lacerta Leo Minor Lynx Scutum Sextans Vulpecula Antlia Caelum Carina Circinus Fornax Horologium Mensa Microscopium Norma Octans Pictor Puppis Pyxis Reticulum Sculptor Telescopium Vela Aerol Raptael Ahasael Omenar Saturn Shiva Olimpia Olimpion Titan Adhara Altair Aludra Antares Arcturus Aries Arista Bellatrix Betelgeuse Deneb Gemini Hydra Lyra Ophiuchus Ofiucus Regulus Rigel Scorpio Scorpius Sirius Sirio Taurus Vega Virgo Amadeus Brunhildr Victricia Kara Postumus Herja Cispius Rota Maximinus Cain Sangriz Auril Bane Deneir Kelemvor Lazander Selune Silvanus Tempus Zarya Zanges 
-```
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

@@ -22,33 +22,18 @@
 - [BtNG](https://www.behindthename.com/random/)
 
 # Titles
-[fantasynamegenerators](https://www.fantasynamegenerators.com/title-names.php)
+[Fantasy Name Generators](https://www.fantasynamegenerators.com/title-names.php)
 
 [Picker](https://www.randomlists.com/list-randomizer)
 
-
-# Generally Cool Names
-```Ada
-Caspian Nemo Ada Pascal Byron Arthurius Neo AbErrant Dorian Narkia Anarkia Anakin Draven Furiosa Goku Jareth Maleficent Kratos Xena Zorro Forajido Parangon Amelia
-```
-
-
-
-
-
-
-
-
-
-
-
 # Aasimar (HALF ANGEL)(Angels, gods, divines, olimpians...)
-[1](https://www.fantasynamegenerators.com/tibetan-names.php)
-[2](https://www.fantasynamegenerators.com/hellenic-names.php)
-[3](https://www.fantasynamegenerators.com/sanskrit-names.php)
-[4](https://www.fantasynamegenerators.com/roman-names.php)
-[5](https://www.fantasynamegenerators.com/latin-names.php)
-[6](https://www.seventhsanctum.com/generate.php?Genname=adname)
+Inspiration:
+- [Tibetan](https://www.fantasynamegenerators.com/tibetan-names.php)
+- [Hellenic](https://www.fantasynamegenerators.com/hellenic-names.php)
+- [Sanskrit](https://www.fantasynamegenerators.com/sanskrit-names.php)
+- [Roman](https://www.fantasynamegenerators.com/roman-names.php)
+- [Latin](https://www.fantasynamegenerators.com/latin-names.php)
+- [Seventh Sanctum](https://www.seventhsanctum.com/generate.php?Genname=adname)
 
 
 

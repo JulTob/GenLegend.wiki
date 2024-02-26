@@ -40,10 +40,8 @@ Inspiration:
 
 
 # Catfolk (Tabaxi, Leonin)
-[1](https://www.seventhsanctum.com/generate.php?Genname=catbeingnamer)
-```Ada
- Panthera Feline Felidae Felis Felix Catus Garfield Kitty Salem Boots Simba Nala Tigger Domesticus Catus Miau  Kat Katze Gato Gat Mao Kato Katua Chatte Muur Neko Pusi Gata Pisica Maew Kedi Ikati Kiniun Lev Aslan Kedi Singto Lejon Libaax Paka Shumba Lav Leona Lev Leu Leo Lew Sera Love Sinha Arslan Sinha Raiona Iljun Singa Sang Aristan Raion Leone Leonessa Oroszlan Sher Liontari Lion Lionne Leono Saja Shizi Tao Sinha Birala Lowin Lowe Leu Felina Caracal Puma Catopuma Cato Silvestris Leopardus Braccatus Pardalis Tigrinus Lynx Rufus Pantherina Leo Nubica Persica Pardus Tigris Uncia Atilax Mordax Galerella Helogale Herpestes Fuscus Javanicus Urva Mungos Suricata Crocuta Pantherina Neofelis Smilodon Lynx Tiger Tigre Tereon Smilodon Lurus Leopard Jaguar Pardofelis Caracal Serval Kodkod Ocelot Margay Leopardus Iberian Bob Cougar Cheetah Jubatus Felidae Felinae Bengalensis Chaus Nigripes Margarita Bieti Lybica Silvestris Caracal Serval Margay Ocelot Oncilla Pampas Jaguarundi Sunda Sibala Sice Chelac Singa Santu Helisa Sisto Catin Miau Mew Niut Nala Simba Mufasa Scar Sicacu Karaus Done Sionx Sinae Nubi Chal Chatala Sicava Lobax Panthura Silvestris
-```
+[Cat](https://www.seventhsanctum.com/generate.php?Genname=catbeingnamer)
+
 
 
 

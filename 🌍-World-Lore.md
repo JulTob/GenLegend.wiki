@@ -4,7 +4,7 @@ The Basis for any world you build is The Real World (the world you and I can inh
 
 This is the basis. 
 
-From there, we can look to the past, and form a basis for the fantasy genre. We can also look at the present as a basis of urban fantasy, punk, or scifi.
+We can look to the past, and form a basis for the fantasy genre. We can also look at the present as a basis of urban fantasy, punk, or scifi.
 
 From this basis we can imagine changes, interpolating these to form different structures that are not of this world.
 

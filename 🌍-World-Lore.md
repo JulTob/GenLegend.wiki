@@ -60,7 +60,7 @@ A Great Power is releasing a great catastrophe, to cause great destruction. Some
 - You may want to scape the location of the catastrophe
 
 # Spartacus / Neo
-The slave that defied an empire. A low-born, reveling against the system.
+The slave that defied an empire. A low-born, reveling against the system that opressed them.
 - They may want to free as many as possible
 - They may try to bring forth change to the system, such as a revolt or revolution.
 - They may want revenge

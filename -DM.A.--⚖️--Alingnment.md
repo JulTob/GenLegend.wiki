@@ -83,24 +83,32 @@ Han Solo, Batman, Robin Hood, Toph (Avatar), Anarchism, Captain America, V for V
 
 ### 🧑🏼‍🌾 Neutral Good Archetypes
 Socialism, Captain Kirk, Captain Marvel, 
+>-  I'm Doing What's Right, and rules should be changed for the better. 
 
 ### 👮🏻 Lawful Good Archetypes
 Superman, Communism, Robocop I, Hermione, Ned Stark, Green Lantern, Aang
+>-  Rules should be what is always right. I must always follow them.
 
 ### 🧗🏼 Chaotic Neutral Archetypes
 Republicanism, Libertarianism, Ryandism, Jack Sparrow, Deadpool
+>- Freedom is more important than good and evil. I cannot be moral if I'm not free to choose. 
 
 ### 👨🏻‍💼 True Neutral Archetypes
 Ecologism, Lara Croft, The Oracle (Matrix)
+>- We should strive for Valance.
 
 ### 👨🏻‍⚖️ Lawful Neutral
 Beurocracy, Sherlock Holmes, Javert, The Men in Black,
+>- Order and society is more important than my morals.
 
 ### 🧑🏻‍🔬 Chaotic Evil Archetypes
 The Joker, Capitalism, Bellatrix
+>- I should take care of myself and what I want first.
 
 ### 🥷🏼 Neutral Evil Archetypes
 Monarchy, Magneto, Voldemort,
+>- We should make our own society. With hookers and booze.
 
 ### 🤴🏼 Lawful Evil Archetypes
 Darth Vader, The Emperor, Lex Luthor, Fascism, Dolores Umbridge, Stalin, Big Brother, Thanos, 
+>- Power is the rule. My power.

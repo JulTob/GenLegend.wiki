@@ -67,9 +67,9 @@ width= 300 align="left">
 
 Bad \ Good   | Good To Self | Good to Tribe | Good to All
 ------------ | ------------ | ------------- | ------------
-Bad To Self  | Chaotic Any  | Lawful Good   | Any Good 
-Bad To Tribe | Chaotic Evil | Lawful Any    | Chaotic Good
-Bad To All   | Any Evil     | Lawful Evil   | Neutral 
+Bad To Self  | x            | Lawful Good   | Any Good 
+Bad To Tribe | Chaotic Evil | x             | Chaotic Good
+Bad To All   | Any Evil     | Lawful Evil   | x 
 
 
 <img src="https://cards.scryfall.io/art_crop/front/9/0/90459f69-ec0a-4d81-a71b-0ad40a96e856.jpg?1562546492"

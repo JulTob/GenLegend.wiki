@@ -2,6 +2,7 @@
 <img width="305" alt="Captura de pantalla 2024-05-31 a las 22 03 46" src="https://github.com/JulTob/DnD/assets/25106693/100083fe-8a17-4e00-b22c-9ed202da6e65" align="right" width=250>
 
 > Requiere sintonización por un brujo.
+
 Este brazalete permite alterar el daño de los rayos de Golpe Aberrante. Puedes elegir el tipo de daño entre:
 * Ácido: 1D6. Fragilidad: En una TS DEX fallida,  la AC del objetivo se reduce en 1 hasta el comienzo de su próximo turno. 
 * Frío: 1D6. Congelación: En una TS CON fallida,  la velocidad del objetivo se reduce 10 píes. 

@@ -1,5 +1,5 @@
 # Brazalete del Pacto
-<img width="305" alt="Captura de pantalla 2024-05-31 a las 22 03 46" src="https://github.com/JulTob/DnD/assets/25106693/100083fe-8a17-4e00-b22c-9ed202da6e65" align="right">
+<img width="305" alt="Captura de pantalla 2024-05-31 a las 22 03 46" src="https://github.com/JulTob/DnD/assets/25106693/100083fe-8a17-4e00-b22c-9ed202da6e65" align="right" width=250>
 
 > Requiere sintonización por un brujo.
 Este brazalete permite alterar el daño de los rayos de Golpe Aberrante. Puedes elegir el tipo de daño entre:

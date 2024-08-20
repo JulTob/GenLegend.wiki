@@ -1,6 +1,13 @@
+<img src="https://cards.scryfall.io/art_crop/front/d/2/d2f60c02-55f7-4584-b68c-f23e466b3b0b.jpg?1677763670"
+width= 300 align="right">
+
 > Filled with a rage that channels the primal magic ofthe storm
 
 Typical barbarians harbor a fury that dwells within. Their rage grants them superior strength, durability, and speed. Barbarians who follow the Path of the Storm Herald learn instead to transform their rage into a mantle of primal magic that swirls around them. When in a fury, a barbarian of this path taps into nature to create powerful, magical effects.
+
+<img src="https://cards.scryfall.io/art_crop/front/4/3/43c6db4e-cc37-4473-b0f5-48d8a0b82f33.jpg?1592517542"
+width= 200 align="left">
+
 
 Storm heralds are typically elite champions who train alongside druids, rangers, and others sworn to protect the natural realm. Other storm heralds hone their craft in elite lodges founded in regions wracked by storms, in the frozen reaches at the world’s end, or deep in the hottest deserts.
 

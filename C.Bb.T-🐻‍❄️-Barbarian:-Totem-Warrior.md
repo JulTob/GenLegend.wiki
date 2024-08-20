@@ -1,4 +1,9 @@
+>  “For the strength of the Pack is the Wolf, and the strength of the Wolf is the Pack.”    
+> — $Rudyard$ $Kipling$, $The$ $Jungle$ $Book$.
+
+
 # Barbarian: Path of the Totem Warrior  $3$
+
 
 <img src="https://cards.scryfall.io/art_crop/front/2/f/2f4122e5-4c40-4598-b666-aeebf22d57b6.jpg?1573512219"
 width= 300 align="right">

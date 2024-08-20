@@ -36,7 +36,7 @@ By 3rd level, your soul is branded with the mark of endless warfare. Your connec
 
 
 <img src="https://cards.scryfall.io/art_crop/front/f/6/f699f8d9-8708-44ca-8d14-1ca93aa68c9e.jpg?1723434804"
-width= 300 align="right">
+width= 200 align="left">
 
 
 At 6th level, the divine power that fuels your rage can also shield you from harm. When the odds are stacked against you and you falter, the divine might within you allows you to try again.
@@ -45,6 +45,9 @@ At 6th level, the divine power that fuels your rage can also shield you from har
 
 
 # 🔥 Zealous Presence 🔥
+
+<img src="https://cards.scryfall.io/art_crop/front/8/8/882c1e15-b508-4885-9626-4c8d2598a006.jpg?1562922528"
+width= 300 align="right">
 
 At 10th level, your presence on the battlefield becomes a rallying cry to your allies. With a powerful shout, you can infuse others with the same divine fervor that drives you, turning the tide of battle.
 
@@ -55,7 +58,14 @@ At 10th level, your presence on the battlefield becomes a rallying cry to your a
 
 # ⚔️ Rage Beyond Death ⚔️
 
+
+
+
+
 At 14th level, you become a true avatar of divine fury. Even mortal wounds cannot stop you while you are consumed by rage. Your body continues to fight on, driven by the divine energy coursing through your veins.
+
+<img src="https://cards.scryfall.io/art_crop/front/5/c/5c82a0d6-6b74-48b8-8f6a-d3ccf4e4daef.jpg?1568004213"
+width= 300 align="right">
 
 * Feature: While raging, being reduced to 0 hit points does not cause you to fall unconscious. You must still make death saving throws, and you suffer the usual effects of taking damage while at 0 hit points. However, if you would die due to failing death saving throws, you don’t die and remain standing until your rage ends, only dying if you still have 0 hit points when your rage subsides.
 

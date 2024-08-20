@@ -265,6 +265,15 @@ Oathbreaker | Dungeon Master’s Guide
 
 ##  Oath Spells
 
+
+
+
+<img 
+src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmJwamlrMTdnaTE2Mm5uYmZjc25sMDljc3Rrd21zbmZnNG5oaHJpZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/K3kwhR7mPSDQdFFhwh/giphy.webp"
+alt="DD" 
+width= 300
+align="right">
+
 Each oath has a list of associated spells. You gain access to these spells at the levels specified in the oath description. Once you gain access to an oath spell, you always have it prepared. Oath spells don't count against the number of spells you can prepare each day.
 
 If you gain an oath spell that doesn't appear on the paladin spell list, the spell is nonetheless a paladin spell for you.

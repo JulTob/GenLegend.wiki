@@ -1,4 +1,4 @@
-
+> Fueled by a religious zeal that visits destruction on foes
 
 # Barbarian: Path of the Zealot
 

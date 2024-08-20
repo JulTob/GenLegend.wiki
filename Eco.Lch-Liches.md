@@ -1,4 +1,4 @@
-<img src="https://5e.tools/img/bestiary/CM/Lichen%20Lich.jpg"
+<img src="https://cards.scryfall.io/art_crop/front/e/b/eb363654-2004-4db8-bbd2-5b121da4f2a0.jpg?1681158256"
 width= 300 align="right">
 
 # Liches

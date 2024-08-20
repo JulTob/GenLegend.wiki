@@ -1,7 +1,7 @@
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-004.holga.png"
 alt="DD" 
-width= 500
+width= 400
 align="right">
 
 

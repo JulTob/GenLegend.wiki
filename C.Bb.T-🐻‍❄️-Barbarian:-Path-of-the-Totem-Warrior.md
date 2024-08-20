@@ -110,7 +110,7 @@ You gain the keen hunting instincts of a wolf. You can track other creatures whi
 <img src="https://cards.scryfall.io/art_crop/front/c/1/c11f5d27-37f3-430a-833c-84e249b5e744.jpg?1673147782"
 width= 200 align="left">
 
-> $10th level$
+> $10th$ $level$
 
 At 10th level, you gain the ability to cast the 
 [Commune with Nature](http://dnd5e.wikidot.com/spell:commune-with-nature)

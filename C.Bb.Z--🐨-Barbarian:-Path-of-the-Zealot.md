@@ -16,6 +16,11 @@ Driven by a divine fervor, these warriors become living vessels of their deities
 
 # ⚡ Divine Fury ⚡
 
+
+
+<img src="https://cards.scryfall.io/art_crop/front/4/7/479f56c2-8256-4325-909a-bf460505dbc5.jpg?1562703421"
+width= 200 align="left">
+
 At 3rd level, when you embrace the Path of the Zealot, you become a conduit for your deity’s wrath. While you’re in the midst of your rage, your weapon strikes crackle with divine power, delivering an extra jolt of damage to your foes.
 
 - Feature: While raging, the first creature you hit on each of your turns with a weapon attack takes an additional 1d6 + half your Barbarian level in damage.

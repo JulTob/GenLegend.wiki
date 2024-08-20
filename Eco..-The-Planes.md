@@ -89,19 +89,19 @@ The Plane of Water is not simply an endless ocean, but the very embodiment of fl
 
 
 ## 🜂 Fire
-The Eternal Inferno
+The Never Ending Inferno
 
 The Plane of Fire is the heart of the universe’s fury and passion, a realm where flame is not merely a destructive force, but the very essence of transformation, desire, and willpower. Here, fire burns with the intensity of creation and destruction, representing the primal forces of ambition, anger, and love. It is a place where souls are tempered in the heat of trials, and where the flames of passion fuel the magic of the heart. The Plane of Fire is the crucible of change, where raw energy is shaped by the spirit’s intent.
 
 
 ## 🜃 Earth
-The Endless Mountain
+The Eternal Mountain
 
 The Plane of Earth is the cornerstone of the universe’s strength and endurance, where the solidity of the earth represents the unyielding resolve and steadfastness of the soul. This realm is not just stone and soil, but the very embodiment of stability, patience, and the deep, grounding forces that give life form and structure. It is a place where mountains are the bones of the world, and where the spirit finds its foundation in the unshakeable truths of existence. Here, the earth is not just a substance, but the essence of persistence and the will to endure.
 
 
 ## 🜁 Wind
-The Endless Sky
+The Infinite Sky
 
 The Plane of Air is the source of inspiration and freedom, where the wind is not just a current of air, but the embodiment of thought, creativity, and the boundless possibilities of the mind. In this realm, air represents the spirit’s flight, the pursuit of knowledge, and the ever-changing winds of fortune. It is a place where ideas take flight on the breeze, where the whisper of the wind carries the secrets of the cosmos, and where the soul is uplifted by the freedom to dream. The Plane of Air is the breath of life, the spark of innovation, and the essence of all that is ethereal and light.
 

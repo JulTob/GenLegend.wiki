@@ -199,6 +199,9 @@ While raging, you gain the following benefits if you aren't wearing heavy armor:
 - When you make a melee weapon attack using Strength, you gain a bonus to the damage roll that increases as you gain levels as a barbarian, as shown in the Rage Damage column of the Barbarian table.
 - You have resistance to bludgeoning, piercing, and slashing damage.
 
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmlyeWlsOGJjcnZldXlpc2NqeWUyZXFzdDB4cnNqem9kejJncnZ1OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/sPn1DK4tfW0rHqEudn/giphy.webp"
+width= 200 align="left">
+
 However, your connection to the arcane is severed; you cannot cast or concentrate on spells while raging, if you are able to cast spells.
 
 Your rage lasts for 1 minute. It ends early if you are knocked unconscious or if your turn ends and you haven't attacked a hostile creature since your last turn or taken damage since then. You can also end your rage on your turn as a bonus action.
@@ -208,7 +211,7 @@ Once you have raged the number of times shown for your barbarian level in the Ra
 
 
 <img src="https://cards.scryfall.io/art_crop/front/6/8/683ca7f0-e9df-459b-a8e3-cf80b39c732d.jpg?1632335388"
-width= 300 align="left">
+width= 200 align="left">
 
 # Unarmored Defense 	 $1$ 
 
@@ -229,7 +232,7 @@ At 2nd level, you gain an uncanny sense of when things nearby aren't as they sho
 
 
 <img src="https://cards.scryfall.io/art_crop/front/f/7/f7c0aa86-fd3b-4e0f-9d37-ce1ea8922243.jpg?1627706385"
-width= 300 align="left">
+width= 200 align="left">
 
 # Reckless Attack 	$2$
 Starting at 2nd level, you can throw aside all concern for defense to attack with fierce desperation. When you make your first attack on your turn, you can decide to attack recklessly. Doing so gives you advantage on melee weapon attack rolls using Strength during this turn, but attack rolls against you have advantage until your next turn.
@@ -269,7 +272,7 @@ When you reach 3rd level and again at 10th level, you gain proficiency in one sk
 
 
 <img src="https://cards.scryfall.io/art_crop/front/e/4/e4b73092-0b65-4f59-b171-e5649b75a125.jpg?1638533712"
-width= 300 align="left">
+width= 200 align="left">
 
 # Ability Score Improvement	$4$	$8$	$12$	$16$	$19$
 
@@ -289,7 +292,7 @@ Beginning at 5th level, you can attack twice, instead of once, whenever you take
 
 
 <img src="https://cards.scryfall.io/art_crop/front/3/e/3eeea9e5-3041-4439-bc52-fd00ec83c7a1.jpg?1592516987"
-width= 300 align="left">
+width= 200 align="left">
 
 # Fast Movement 	$5$
 
@@ -308,7 +311,7 @@ Additionally, if you are surprised at the beginning of combat and aren't incapac
 
 
 <img src="https://cards.scryfall.io/art_crop/front/b/d/bd35667d-ac93-4d04-a45f-59a74b6d0925.jpg?1569004372"
-width= 300 align="left">
+width= 200 align="left">
 
 # Instinctive Pounce _(Optional)_ 	$7$
 
@@ -326,7 +329,7 @@ This increases to two additional dice at 13th level and three additional dice at
 
 
 <img src="https://cards.scryfall.io/art_crop/front/5/c/5c4fcde3-03c9-43e6-a34b-29f6ce44e7c4.jpg?1562800279"
-width= 300 align="left">
+width= 200 align="left">
 
 # Relentless Rage	$11$
 
@@ -345,7 +348,7 @@ Beginning at 15th level, your rage is so fierce that it ends early only if you f
 
 
 <img src="https://cards.scryfall.io/art_crop/front/4/3/436ce901-6ac6-4f8c-8ff0-18103f2642b8.jpg?1576382229"
-width= 300 align="left">
+width= 200 align="left">
 
 # Indomitable Might	$18$
 

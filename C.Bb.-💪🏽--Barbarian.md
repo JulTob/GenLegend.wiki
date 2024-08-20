@@ -1,7 +1,7 @@
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-004.holga.png"
 alt="DD" 
-width= 400
+width= 300
 align="right">
 
 
@@ -15,40 +15,108 @@ align="right">
 # Barbarian
 
 
-<img 
-src="https://media0.giphy.com/media/nkbHJf196TV7y/200w.webp?cid=ecf05e47pgrqj1bvvjg4ylxrl6ga83u5pya3dbo5dc9cwzak&rid=200w.webp&ct=g"
-alt="Barbarian" 
-width= 300
-align="right">
 
 
 > For some, their rage springs from a communion with fierce animal spirits. Others draw from a roiling reservoir of anger at a world full of pain. For every barbarian, rage is a power that fuels not just a battle frenzy but also uncanny reflexes, resilience, and feats of strength.
 
-> People of towns and cities take pride in how their civilized ways set them apart from animaIs, as if denying one's own nature was a mark of superiority. To a barbarian, though, civilization is no virtue, but a sign of weakness. The strong embrace their animal nature- keen instincts, primaI physicality, and ferocious rage. Barbarians are uncomfortable when hedged in by walls and crowds. They thrive in the wilds of their homelands: the tundra, jungle, or grasslands where their tribes
+> People of towns and cities take pride in how their civilized ways set them apart from animals, as if denying one's own nature was a mark of superiority. To a barbarian, though, civilization is no virtue, but a sign of weakness. The strong embrace their animal nature- keen instincts, primaI physicality, and ferocious rage. Barbarians are uncomfortable when hedged in by walls and crowds. They thrive in the wilds of their homelands: the tundra, jungle, or grasslands where their tribes
 live and hunt.
 
 
+<img 
+src="https://media0.giphy.com/media/nkbHJf196TV7y/200w.webp?cid=ecf05e47pgrqj1bvvjg4ylxrl6ga83u5pya3dbo5dc9cwzak&rid=200w.webp&ct=g"
+alt="Barbarian" 
+width= 200
+align="left">
+
+Barbarians are the raw, unshackled force of nature, a tempest of muscle, rage, and primal instinct. When you take up the mantle of a barbarian, you are not just wielding power—you are becoming power. The source of a barbarian’s fury may vary, but the result is always the same: an unstoppable force capable of supernatural feats of strength and endurance. Their rage is more than mere anger; it is a transformative force that takes over body and mind, driving them forward even as their bodies break and bleed.
+
+Whether this rage is a gift from animal spirits or born from a deep well of personal trauma, it pushes the barbarian into a state where pain and injury are mere afterthoughts, and only the final victory matters. This primal fury is a double-edged sword, both a blessing and a curse, granting unimaginable power at the cost of losing oneself to the beast within.
+
+
+<img src="https://cards.scryfall.io/art_crop/front/8/b/8baf28ee-22d3-4bfe-84ee-ec3d2ad34179.jpg?1656629687"
+width= 300 align="right">
 
 
 When creating a barbarian character, think about where your character comes from and his or her place in the world. Talk with your DM about an appropriate origin for your barbarian. Did you come from a distant land, making you a stranger in the area of the campaign?
 
-<img src="https://cards.scryfall.io/art_crop/front/8/b/8baf28ee-22d3-4bfe-84ee-ec3d2ad34179.jpg?1656629687"
-width= 300 align="left">
-
 Or is the campaign set in a rough-and-tumble frontier where barbarians are common? What led you to take up the adventuring life? Were you lured to settled lands by the promise of riches? Did you join forces with soldiers of those lands to face a shared threat? Did monsters or an invading horde drive you out of your homeland, making you a rootless refugee? Perhaps you were a prisoner of war, brought in chains to "civilized" lands and only now able to win your freedom. Or you might have been cast out from your people because of a crime you committed, a taboo you violated, or a coup that removed you from a position of authority.
 
+# Personal Totems: Relics of Power
 
-[![Multiclass Video](https://img.youtube.com/vi/TRUuhZxWxEk/maxresdefault.jpg)](https://youtu.be/TRUuhZxWxEk)
+
+
+<img 
+src="https://cards.scryfall.io/art_crop/front/0/d/0d8097eb-518a-4b8e-8d6a-a139d4ddcc8f.jpg?1562550594"
+alt="Barbarian" 
+width= 300
+align="right">
+
+Barbarians are not ones to burden themselves with unnecessary possessions, yet the few items they carry are often steeped in meaning and power. These personal totems are relics of mystical origins, tied to pivotal moments in their past or ominous harbingers of what lies ahead. These objects, whether they are remnants of a spirit animal or artifacts of another nature, are more than mere trinkets—they are symbols of the barbarian’s connection to the ancient forces that guide them.
+
+Consider what personal totems your barbarian might carry. These objects could influence their decisions, whispering to them in moments of doubt, or reminding them of oaths long sworn.
+
+| Examples of Personal Totems| 
+| -----------------------------| 
+| A tuft of fur from a solitary wolf you befriended during a hunt. The wolf’s spirit lingers, guiding your steps through the wild.
+| Three eagle feathers gifted by a wise shaman, said to play a crucial role in your destiny. Do they foretell triumph or tragedy?
+| A necklace of young cave bear claws, taken after you slew the beast as a child. The beast’s spirit watches over you, demanding more blood.
+| A small leather pouch holding three stones, representing your ancestors. Their spirits speak to you in the dead of night, offering guidance or curses.
+| A few small bones from the first beast you killed, tied together with colored wool. These bones rattle in the presence of danger, warning you of what lies unseen.
+| An egg-sized stone in the shape of your spirit animal that mysteriously appeared in your belt pouch one day. It hums with an unsettling energy, its purpose yet unknown.
+
+# Tattoos
+> Marks of the Beast
+
+In many barbarian clans, the body is a canvas upon which the stories of battle and survival are etched. Tattoos, whether related to an animal spirit or not, represent significant moments in a barbarian’s life or their ancestors’. These marks are not mere decoration; they are symbols of power, identity, and a connection to the primeval forces that shape their world.
+
+If your barbarian bears tattoos, consider their design and meaning. Are they warnings, reminders of past victories, or signs of something darker?
+
+| Examples of Tattoos |
+|---------------------|
+| Wings of an eagle spread wide across your upper back, symbolizing freedom or a deadly descent upon your enemies.
+| The paws of a cave bear etched on the backs of your hands, granting you the beast’s strength in battle.
+| Viny patterns displaying the symbols of your clan winding along your arms, a reminder of your heritage and the blood ties that bind.
+| The antlers of an elk inked across your back, representing speed and the relentless pursuit of prey.
+| Images of your spirit animal tattooed along your weapon arm, guiding each strike with supernatural precision.
+| The eyes of a wolf marked on your back, to help you see the unseen and ward off the evil spirits that stalk the night.
+
+# Superstitions: Beliefs Carved in Blood
+
+Barbarians walk the line between the world of men and the world of spirits. Their understanding of life is often shaped by deeply held superstitions, passed down through generations or born from personal encounters with the unknown. Some barbarians trust in the gods and the spirits of nature, while others rely solely on their own strength and the steel in their hands. These beliefs can protect them from harm—or doom them to a fate worse than death.
+
+If your barbarian harbors any superstitions, think about their origin. Were they instilled by family, or are they the result of a personal encounter with the supernatural?
+
+| Examples of Superstitions | 
+| --------------------------| 
+| Disturbing the bones of the dead will curse you with their burdens. The restless spirits will haunt you until you make amends.
+| Never trust a wizard—they are devils in disguise, especially the friendly ones. Their promises are but traps laid in the dark.
+| Dwarves have lost their spirits, making them akin to the undead. They dwell underground to hide from the light of truth.
+| Magical objects bring trouble. Never sleep with one within ten feet of you, lest it draws something dark to your side.
+| Wear silver when you walk through a graveyard, or a ghost may enter your body, using you as a vessel for its unfinished business.
+| An elf who looks you in the eyes is trying to read your thoughts. Beware, for they may steal them and leave you empty.
+
+
+
+
+
+
+
+[![Class Video](https://img.youtube.com/vi/TRUuhZxWxEk/maxresdefault.jpg)](https://youtu.be/TRUuhZxWxEk)
 
 <p><em>You must have a Strength score of 13 or higher in order to multiclass in or out of this class.</em></p>
+
+
+
 
 
 The Barbarian
 --
 
 
-> ### QUICK BUILD
-> You can make a barbarian quickly by following these suggestions. First, put your highest ability score in Strength, followed by Constitution. Second, choose the outlander background.
+> | QUICK BUILD |
+> | ----------- |
+> | You can make a barbarian quickly by following these suggestions. First, put your highest ability score in Strength, followed by Constitution. Second, choose the outlander background.
 
 Level | Proficiency Bonus | Features | Rages | Rage Damage
 --- | -- | -- | -- | --
@@ -116,9 +184,12 @@ alt="Barbarian"
 width= 300
 align="right">
 
-# Rage 	$1$
+# Rage 	
+> $Lvl$ $1$
 
-In battle, you fight with primal ferocity. On your turn, you can enter a rage as a bonus action.
+In battle, a barbarian’s rage is not merely an emotion; it is a primal force that consumes them, turning them into a juggernaut of fury. As the rage takes hold, their muscles swell, and their skin flushes with a deep crimson, veins bulging as the blood within surges with unnatural vitality. Their eyes burn with an inner fire, and their mind narrows to a singular focus: the destruction of their enemies. This transformation is as much a curse as it is a blessing, for in the throes of rage, the barbarian teeters on the edge of losing themselves entirely to the beast within.
+
+On your turn, you can enter a rage as a bonus action.
 
 While raging, you gain the following benefits if you aren't wearing heavy armor:
 
@@ -128,7 +199,7 @@ While raging, you gain the following benefits if you aren't wearing heavy armor:
 - When you make a melee weapon attack using Strength, you gain a bonus to the damage roll that increases as you gain levels as a barbarian, as shown in the Rage Damage column of the Barbarian table.
 - You have resistance to bludgeoning, piercing, and slashing damage.
 
-If you are able to cast spells, you can't cast them or concentrate on them while raging.
+However, your connection to the arcane is severed; you cannot cast or concentrate on spells while raging, if you are able to cast spells.
 
 Your rage lasts for 1 minute. It ends early if you are knocked unconscious or if your turn ends and you haven't attacked a hostile creature since your last turn or taken damage since then. You can also end your rage on your turn as a bonus action.
 
@@ -140,6 +211,8 @@ Once you have raged the number of times shown for your barbarian level in the Ra
 width= 300 align="left">
 
 # Unarmored Defense 	 $1$ 
+
+A barbarian’s body is a fortress, hardened by the rigors of survival. Even without armor, your body can absorb blows that would fell lesser warriors.
 
 While you are not wearing any armor, your armor class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield and still gain this benefit.
 
@@ -168,7 +241,11 @@ width= 300 align="right">
 
 # Primal Path 	$3$ 	$6$ 	$10$	 $14$
 
+> When I stand amidst the bodies of the fallen, with their blood and entrails staining the earth, I know I am no longer fully human. The spirit of the wild has claimed me, and in my rage, I become something else—something ancient and terrible.
+
 At 3rd level, you choose a path that shapes the nature of your rage. Your choice grants you features at 3rd level and again at 6th, 10th, and 14th levels.
+
+The Primal Path you choose will guide your rage, giving it form and purpose, whether it is the unyielding ferocity of the Berserker, the mystical connection of the Totem Warrior, or the divine fervor of the Zealot.
 
 [Ancestral Guardian](http://dnd5e.wikidot.com/barbarian:ancestral-guardian) 	Xanathar's Guide to Everything       
 [Battlerager](http://dnd5e.wikidot.com/barbarian:battlerager) 	Sword Coast Adventurer's Guide        

@@ -34,7 +34,7 @@ width= 200 align="left">
 The most important aspect of a paladin character is the nature of his or her holy quest. Although the class features related to your oath don’t appear until you reach 3rd level, plan ahead for that choice by reading the oath descriptions at the end of the class. Are you a devoted servant of good, loyal to the gods of justice and honor, a holy knight in shining armor venturing forth to smite evil? Are you a glorious champion of the light, cherishing everything beautiful that stands against the shadow, a knight whose oath descends from traditions older than many of the gods? Or are you an embittered loner sworn to take vengeance on those who have done great evil, sent as an angel of death by the gods or driven by your need for revenge? The [Gods of the Multiverse](https://www.dndbeyond.com/compendium/rules/basic-rules/appendix-b-gods-of-the-multiverse) section lists many deities worshiped by paladins throughout the multiverse, such as Torm, Tyr, Heironeous, Paladine, Kiri-Jolith, Dol Arrah, the Silver Flame, Bahamut, Athena, Re-Horakhty, and Heimdall.
 
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHRwemFkbmdocWVvZW83dmM2OWY5c2NyZmp0ZjIzbmF1ZTU5bW13ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5gI99RUvnueAlqdCxu/giphy.webp"
-width= 300 align="right">
+width= 200 align="left">
 
 
 How did you experience your call to serve as a paladin? Did you hear a whisper from an unseen god or angel while you were at prayer? Did another paladin sense the potential within you and decide to train you as a squire? Or did some terrible event—the destruction of your home, perhaps—drive you to your quests? Perhaps you stumbled into a sacred grove or a hidden elven enclave and found yourself called to protect all such refuges of goodness and beauty. Or you might have known from your earliest memories that the paladin’s life was your calling, almost as if you had been sent into the world with that purpose stamped on your soul.
@@ -95,7 +95,7 @@ Becoming a paladin involves taking vows that commit the paladin to the cause of 
 
 
 <img src="https://i.pinimg.com/564x/7e/12/fb/7e12fb4cf1e3846134d50aa5862ecf41--superhero-poster-post-man.jpg"
-width= 300 align="left">
+width= 200 align="left">
 
 # BREAKING YOUR OATH
 

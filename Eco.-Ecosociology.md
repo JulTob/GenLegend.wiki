@@ -14,7 +14,7 @@ This concept delves into the dual aspects of species existence:
 - [x] Sociological Role: Beyond mere survival, species also engage in complex social structures. Ecosociology explores how different species contribute to and fit into the political, economic, and cultural frameworks of the world. This includes their roles in trade, diplomacy, warfare, and governance, as well as how they are perceived and treated by other species.
 
 <img 
-src="https://i.giphy.com/i7LkbpUvrju1NX4bKm.webp"
+src="https://cards.scryfall.io/art_crop/front/b/9/b96a5b3a-ee54-4864-a84c-385a97b8cb7b.jpg?1591322503"
 width = 300
 align ="right">
 

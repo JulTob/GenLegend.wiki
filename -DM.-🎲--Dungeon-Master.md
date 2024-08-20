@@ -110,7 +110,7 @@ width= 300 align="right">
 <img 
 src="https://media1.giphy.com/media/ELWEWWhuecFmHQw4Qs/giphy.gif?cid=ecf05e479cpxhx8gvybb4ahkh284w27i2m5l9zqv3ov9kzz9&rid=giphy.gif&ct=g"
 alt="DD" 
-width= 300
+width= 200
 align="left">
 
 # ☝🏻 DM Tips

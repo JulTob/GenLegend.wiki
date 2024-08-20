@@ -34,6 +34,11 @@ By 3rd level, your soul is branded with the mark of endless warfare. Your connec
 
 # 🛡️ Fanatical Focus 🛡️
 
+
+<img src="https://cards.scryfall.io/art_crop/front/f/6/f699f8d9-8708-44ca-8d14-1ca93aa68c9e.jpg?1723434804"
+width= 300 align="right">
+
+
 At 6th level, the divine power that fuels your rage can also shield you from harm. When the odds are stacked against you and you falter, the divine might within you allows you to try again.
 
 * Feature: If you fail a saving throw while raging, you can reroll it. You must use the new roll, and you can only use this feature once per rage.

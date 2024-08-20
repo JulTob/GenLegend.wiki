@@ -1,4 +1,6 @@
-# Barbarian: Path of the Ancestral Guardian
+# Path of the Ancestral Guardian
+
+> Calls on the spirits of honored ancestors to protect others
 
 <img 
 src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/styles/hc_1440x810/public/media/image/2021/06/shaman-king-netflix-2369535.jpg?itok=mWZtEAn3"

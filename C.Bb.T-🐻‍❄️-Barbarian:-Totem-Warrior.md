@@ -18,7 +18,7 @@ Most barbarian tribes consider a totem animal to be kin to a particular clan. In
 # Spirit Seeker   $3$
 
 <img src="https://cards.scryfall.io/art_crop/front/c/3/c334e6f3-1378-4429-b4f1-fa8ed7ab7123.jpg?1562563501"
-width= 300 align="left">
+width= 200 align="left">
 
 Yours is a path that seeks attunement with the natural world, giving you a kinship with beasts. At 3rd level when you adopt this path, you gain the ability to cast the [Beast Sense](http://dnd5e.wikidot.com/spell:beast-sense) and [Speak with Animals](http://dnd5e.wikidot.com/spell:speak-with-animals) spells, but only as rituals.
 
@@ -86,7 +86,7 @@ You gain the hunting sensibilities of a wolf. You can track other creatures whil
 # Spirit Walker   $10$
 
 <img src="https://cards.scryfall.io/art_crop/front/c/1/c11f5d27-37f3-430a-833c-84e249b5e744.jpg?1673147782"
-width= 300 align="left">
+width= 200 align="left">
 
 At 10th level, you can cast the [Commune with Nature](http://dnd5e.wikidot.com/spell:commune-with-nature) spell, but only as a ritual. When you do so, a spiritual version of one of the animals you chose for Totem Spirit or Aspect of the Beast appears to you to convey the information you seek.
 

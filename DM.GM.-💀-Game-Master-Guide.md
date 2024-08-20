@@ -4,6 +4,11 @@ align="char" >
 # Encounter building:
 
 ## Location Matters!
+
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXM4aHEyc3Y5Y3Zwem03cDE2NzdxdWdkZmhvYmZmeWVxMTF1N2Z6cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/twP1qG0VfSxzILOdz7/giphy.webp" 
+align="right" 
+width = 300 >
+
 Theme your encounter focused in a geography or region.  
 
 Consider Terrain or Region for Creatures and Challenges
@@ -20,6 +25,11 @@ Consider Terrain or Region for Creatures and Challenges
 - Disgusting Sewers
 
 # Battlefields
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWE2eWVmZnpka3M2OW8yeDk2b2xldTBwNDhrYzVxYjFkZDZxb3h5biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/CeMEmDRp0KFfGx0YZc/giphy.webp" 
+align="right" 
+width = 300 >
+
+
 Creative Use of the Environment
 - Creative Terrain 
 

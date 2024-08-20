@@ -1,7 +1,7 @@
 > # Ocultista
 
 <img src="https://www.dndbeyond.com/avatars/thumbnails/6/375/420/618/636272708661726603.png"
-alt="Warlock" width= 300 align="left">
+alt="Warlock" width= 200 align="left">
 
 # 🔏📜 Warlock Class
 
@@ -9,6 +9,9 @@ alt="Warlock" width= 300 align="left">
 $⠀magical⠀effects⠀both⠀subtle⠀and⠀spectacular.$
 
 Warlocks are seekers of the knowledge that lies hidden in the fabric of the multiverse. Through pacts made with mysterious beings of supernatural power, warlocks unlock magical effects both subtle and spectacular. Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
+
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXlza3c4cGNxcWMzbDF2dHF4MXFpZjZxbGM3aTllOWJxdXFkZDRqNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/yxp0rJWBvd3WdhQScr/giphy.webp"
+alt="Warlock" width= 200 align="right">
 
 A warlock is defined by a pact with an otherworldly being. Sometimes the relationship between warlock and patron is like that of a cleric and a deity, though the beings that serve as patrons for warlocks are not gods.
 

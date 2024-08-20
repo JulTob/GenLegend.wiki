@@ -1,4 +1,6 @@
-> Fueled by a religious zeal that visits destruction on foes
+> “The true warrior fights not because he hates what is in front of him, but because he loves what is behind him.”   
+> — $G.K.$ $Chesterton$
+
 
 # Barbarian: Path of the Zealot
 

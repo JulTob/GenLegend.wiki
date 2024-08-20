@@ -77,6 +77,7 @@ While raging, your allies benefit from your presence. They gain advantage on mel
 width= 300 align="right">
 
 > $6th$ $level$
+
 At 6th level, your connection to the totem spirit deepens, granting you further abilities tied to your chosen animal. You may choose the same animal you selected at 3rd level, or you may choose a different one, expanding the aspects of the wild that you embody.
 
 

@@ -5,36 +5,50 @@
 <img src="https://cards.scryfall.io/art_crop/front/7/7/77f4c9cb-f364-4556-8673-4b19d52a2cff.jpg?1562738043"
 width= 300 align="right">
 
-Some deities inspire their followers to pitch themselves into a ferocious battle fury. These barbarians are zealots – warriors who channel their rage into powerful displays of divine power.
+> ⚔️ $Unleash$ $the$ $Fury$ $of$ $the$ $Gods$ ⚔️
 
-A variety of gods across the worlds of D&D inspire their followers to embrace this path. Tempus from the Forgotten Realms and Hextor and Erythnul of Greyhawk are all prime examples. In general, the gods who inspire zealots are deities of combat, destruction, and violence. Not all are evil, but few are good.
+Some deities do more than inspire worship—they ignite a firestorm of divine rage within their most fervent followers. These fierce warriors are known as Zealots, barbarians who harness their rage into an unstoppable force, empowered by the raw might of the gods themselves.
 
-Source: Xanathar's Guide to Everything
+Driven by a divine fervor, these warriors become living vessels of their deities’ wrath, their battle cries echoing with the power of the gods themselves.
 
-# Divine Fury
 
-Starting when you choose this path at 3rd level, you can channel divine fury into your weapon strikes. While you're raging, the first creature you hit on each of your turns with a weapon attack takes extra damage equal to 1d6 + half your Barbarian level. The extra damage is necrotic or radiant; you choose the type of damage when you gain this feature.
+# ⚡ Divine Fury ⚡
 
-# Warrior of the Gods
+At 3rd level, when you embrace the Path of the Zealot, you become a conduit for your deity’s wrath. While you’re in the midst of your rage, your weapon strikes crackle with divine power, delivering an extra jolt of damage to your foes.
+
+- Feature: While raging, the first creature you hit on each of your turns with a weapon attack takes an additional 1d6 + half your Barbarian level in damage.
+
+- Damage Type: You choose whether this bonus damage is radiant, searing your enemies with holy light, or necrotic, draining their life force with shadowy energy. You choose the type of damage when you gain this feature.
+
+# ✨ Warrior of the Gods ✨
 
 <img src="https://cards.scryfall.io/art_crop/front/3/f/3fcfc2d3-8719-4ba1-b4c5-b2f8f6bab634.jpg?1543674752"
 width= 300 align="right">
 
-At 3rd level, your soul is marked for endless battle. If a spell, such as [Raise Dead](http://dnd5e.wikidot.com/spell:raise-dead), has the sole effect of restoring you to life (but not undeath), the caster doesn't need material components to cast the spell on you.
 
 
-# Fanatical Focus
+By 3rd level, your soul is branded with the mark of endless warfare. Your connection to the divine is so strong that not even death can easily sever it. If a spell like [Raise Dead](http://dnd5e.wikidot.com/spell:raise-dead) is cast to bring you back to life, the caster can forgo the usual material components, saving you from death without costly rituals.
 
-Starting at 6th level, the divine power that fuels your rage can protect you. If you fail a saving throw while raging, you can reroll it, and you must use the new roll. You can use this ability only once per rage.
 
-# Zealous Presence
+# 🛡️ Fanatical Focus 🛡️
 
-At 10th level, you learn to channel divine power to inspire zealotry in others. As a bonus action, you unleash a battle cry infused with divine energy. Up to ten other creatures of your choice within 60 feet of you that can hear you gain advantage on attack rolls and saving throws until the start of your next turn.
+At 6th level, the divine power that fuels your rage can also shield you from harm. When the odds are stacked against you and you falter, the divine might within you allows you to try again.
 
-Once you use this feature, you can’t use it again until you finish a long rest.
+* Feature: If you fail a saving throw while raging, you can reroll it. You must use the new roll, and you can only use this feature once per rage.
 
-# Rage Beyond Death
 
-Beginning at 14th level, the divine power that fuels your rage allows you to shrug off fatal blows.
+# 🔥 Zealous Presence 🔥
 
-While you're raging, having 0 hit points doesn’t knock you unconscious. You still must make death saving throws, and you suffer the normal effects of taking damage while at 0 hit points. However, if you would die due to failing death saving throws, you don’t die until your rage ends, and you die then only if you still have 0 hit points.
+At 10th level, your presence on the battlefield becomes a rallying cry to your allies. With a powerful shout, you can infuse others with the same divine fervor that drives you, turning the tide of battle.
+
+* Feature: As a bonus action, you can unleash a battle cry infused with divine energy. Up to ten creatures of your choice within 60 feet of you who can hear you gain advantage on attack rolls and saving throws until the start of your next turn.
+
+* Limit: Once you use this feature, you can’t use it again until you finish a long rest.
+
+
+# ⚔️ Rage Beyond Death ⚔️
+
+At 14th level, you become a true avatar of divine fury. Even mortal wounds cannot stop you while you are consumed by rage. Your body continues to fight on, driven by the divine energy coursing through your veins.
+
+* Feature: While raging, being reduced to 0 hit points does not cause you to fall unconscious. You must still make death saving throws, and you suffer the usual effects of taking damage while at 0 hit points. However, if you would die due to failing death saving throws, you don’t die and remain standing until your rage ends, only dying if you still have 0 hit points when your rage subsides.
+

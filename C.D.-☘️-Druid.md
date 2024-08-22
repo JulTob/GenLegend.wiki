@@ -77,19 +77,20 @@ Every druid feels a strong affinity with a particular aspect of the natural worl
 * The Wolf:
    - Demonstrates that the power of the pack far exceeds that of the individual.
 
-Mentor
+# Mentor
 
 Druids often begin their training under the guidance of a mentor—a wise elder, a mystical creature, or a being deeply connected to nature. The mentor not only teaches the druid the ways of nature and magic but also shapes their worldview, instilling beliefs and attitudes that will guide them on their path.
 
-	•	Examples of Mentors:
-	•	A Wise Treant: Taught you to think in terms of years and decades, not days or months.
-	•	A Dryad: Guarded a slumbering portal to the Abyss and taught you to watch for hidden threats.
-	•	A Mysterious Tutor: Appeared to you only as a falcon, never revealing their humanoid form.
-	•	An Old Druid: Trained you and others until one pupil betrayed and killed them.
-	•	A Visionary Mentor: Appeared only in visions, leaving you uncertain if they exist in mortal form.
-	•	A Werebear: Taught you to treat all living things with equal regard.
 
-Role of the Druid
+### Examples of Mentors:
+- A Wise Treant: Taught you to think in terms of years and decades, not days or months.
+- A Dryad: Guarded a slumbering portal to the Abyss and taught you to watch for hidden threats.
+- A Mysterious Tutor: Appeared to you only as a falcon, never revealing their humanoid form.
+- An Old Druid: Trained you and others until one pupil betrayed and killed them.
+- A Visionary Mentor: Appeared only in visions, leaving you uncertain if they exist in mortal form.
+- A Werebear: Taught you to treat all living things with equal regard.
+
+# Role of the Druid
 
 Druids play a vital role in the world, often misunderstood or feared for their mysterious powers. They embody the natural forces they revere, producing magical phenomena that link them to the spirit of nature and the flow of life. Whether your druid character is a devout worshiper of nature, who scorns civilization and finds solace in the wild, or a city dweller striving to harmonize the civilized world with nature, these aspects can help flesh out their backstory and personality.
 

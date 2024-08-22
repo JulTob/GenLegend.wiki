@@ -1,7 +1,7 @@
 # 🔆 $Cleric$
 
 <img src="https://cards.scryfall.io/art_crop/front/c/6/c6a4a15d-9f16-4aa1-adc0-5d4c85991062.jpg?1562741476"
-width= 400 align="right">                        
+width= 300 align="right">                        
 
 > 🔅 _Clerics are intermediaries between the mortal world and the distant planes of the gods. As varied as the gods they serve, clerics strive to embody the handiwork of their deities. No ordinary priest, a cleric is imbued with divine magic._
 
@@ -65,6 +65,33 @@ For all the power and grace bestowed upon a cleric, no soul is without doubt or 
 * ### The Resentful Servant: 
     - In moments of despair, you feel like a mere pawn of the gods, resenting their distant and uncaring nature.
 
+
+# The Divine Domain: A Sacred Path
+
+At the moment of their calling, every cleric is bestowed with a Divine Domain, a sacred path that aligns their soul with the divine aspect they are destined to serve. Whether it be the Forge, where the fires of creation burn, or the Grave, where the veil between life and death is thinnest, the cleric’s domain is a reflection of the divine will they channel.
+
+# Serving the Divine: Gods, Pantheons, Philosophies, and Forces
+
+The divine is manifold, and the paths to serve it are many.
+The cleric is typically seen as a chosen vessel of a particular god, a bearer of their will, and a conduit of their power. But not all clerics serve a singular deity; some are devoted to a pantheon, a collective of gods whose combined might governs the cosmos. Others find their calling in a cosmic force, an abstract yet powerful essence such as life, death, or the principles of love and peace.
+
+- ### The Singular Deity: 
+  * Most clerics are bound to a specific god, and their magic flows from the divine realm of that deity. They carry a holy symbol, the emblem of their god’s power, through which they channel their sacred spells.
+- ### The Pantheon: 
+  * Some clerics serve not one god but many. In places like Eberron, clerics may be the ordained of a pantheon, their allegiance spread across several gods, each representing a different aspect of the world.
+- ### The Cosmic Force: 
+   * Beyond gods and pantheons, there are clerics who serve forces beyond mortal comprehension. Life and death, peace and war, these are cosmic truths that transcend the gods themselves, and a cleric devoted to such a force channels the very essence of the cosmos.
+- ### The Philosophy: 
+   * In some worlds, clerics devote themselves not to a god or force, but to a philosophy, a guiding principle that shapes their view of the world. Whether it be the pursuit of balance, the spread of justice, or the propagation of chaos, these clerics embody the ideals they serve.
+
+# Holy Symbols and Sacred Relics
+
+To wield divine power is to be marked by it.
+Whether you serve a god, a pantheon, or a cosmic force, the symbol of your devotion is an extension of your power. It may be a traditional holy symbol, a relic of your god, or an emblem of your philosophy or force. Work with your Dungeon Master to create a symbol that reflects the sacred path you walk.
+
+# The Divine Connection: Interpreting the Will of the Divine
+
+Regardless of the specific deity or force you serve, your cleric features represent the divine connection that empowers you. When the texts speak of a god, think instead of the divine source you serve—whether it is a single deity, a pantheon, a cosmic force, or a philosophy, it is this sacred connection that grants you the power to perform miracles and uphold the will of the divine in the mortal realm.
 
 
 # ☀️ QUICK BUILD

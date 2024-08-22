@@ -5,6 +5,68 @@ width= 400 align="right">
 
 > 🔅 _Clerics are intermediaries between the mortal world and the distant planes of the gods. As varied as the gods they serve, clerics strive to embody the handiwork of their deities. No ordinary priest, a cleric is imbued with divine magic._
 
+# The Path of the Cleric: A Divine Covenant
+
+## The Calling
+
+In the hearts of mortals, the gods place a sacred spark, and in a chosen few, this spark ignites into a burning flame. These are the clerics, those whose souls are touched by the divine, whose every action becomes a testament to the will of their deity. Whether the cleric is chosen for their unwavering devotion or is themselves the seeker of divine truth, their existence becomes a living prayer, a bridge between the mortal world and the eternal.
+
+# The Temple: Sanctuaries of the Divine
+
+Temples are the crucibles where the faithful are forged into vessels of divine power.
+Many who are destined to become clerics begin their service within these holy walls. Whether secluded in solitude or open to the masses, the temple shapes the soul and readies it for the weighty task ahead. Consider the temple from which you hail:
+
+* ### The Ancient Sanctuary: 
+  - Your temple is said to be the oldest surviving structure devoted to your god, its stones steeped in history and divine reverence.
+* ### The Shared Shrine: 
+   - A place where acolytes of like-minded deities gather, learning in unity and harmony.
+* ### The Holy Brewery: 
+   - Famous not just for its faith, but for the ale it brews, its scent ever clinging to you.
+* ### The Fortress of Faith: 
+   - A temple that is both a sanctuary and a proving ground, training warrior-priests in both prayer and battle.
+* ### The Humble Abode:
+   - A peaceful place of simple priests and vegetable gardens, where humility is as revered as divinity.
+* ### The Outer Plane Chapel: 
+   - You served in a temple located in the celestial or infernal realms, ever on the cusp of otherworldly wonders.
+
+# The Keepsake: Symbols of Faith
+
+Even the strongest cleric carries a token, a keepsake that anchors their faith, a reminder of the sacred vows they have sworn.
+These relics, though devoid of inherent power, are potent symbols that sustain the spirit in times of doubt:
+
+* ### The Saint’s Finger Bone: 
+   - A relic of the holy, a constant reminder of the divine’s touch.
+* ### The Book of the Infernal Hunt: 
+   - Bound in iron, it details the rites and prayers to banish the wicked and the unholy.
+* ### The Humble Whistle: 
+   - A pig’s whistle, simple and unadorned, it recalls the teachings of a beloved mentor.
+* ### The Unicorn’s Tail Braid: 
+   - A rare and precious relic, a symbol of purity and grace.
+* ### The Scroll of Cleansing: 
+   - A document that guides the righteous in their quest to rid the world of necromancy.
+* ### The Blessed Runestone: 
+   - Said to be imbued with the blessing of your god, its touch is a source of comfort and strength.
+
+# The Secret: Shadows in the Soul
+
+Even the most devout must confront the shadows that dwell within.
+For all the power and grace bestowed upon a cleric, no soul is without doubt or fear. What is the secret that haunts you, that gnaws at your heart even as you wield the power of the divine?
+
+* ### The Imp’s Counsel: 
+   - An imp whispers in your ear, its voice insidious. Though you strive to ignore it, at times, its words are difficult to dismiss.
+* ### The Skeptic’s Doubt: 
+   - Deep within, you believe that the gods are but powerful mortals who have ascended beyond their kin. This belief troubles your faith.
+* ### The Gambler’s Creed: 
+    - You acknowledge the might of the divine, yet in your heart, you believe that most things are governed by chance rather than the will of the gods.
+* ### The Hollow Faith: 
+   - Though you channel divine magic, you have never truly felt the presence of the divine within you, leaving you hollow and uncertain.
+* ### The Punishing Nightmares: 
+   - Night after night, your sleep is tormented by visions you believe are sent by your god as punishment for an unknown sin.
+* ### The Resentful Servant: 
+    - In moments of despair, you feel like a mere pawn of the gods, resenting their distant and uncaring nature.
+
+
+
 # ☀️ QUICK BUILD
 ⭐️ You can make a cleric quickly by following these suggestions. 
 - ⭐️ First, Wisdom should be your highest ability score, followed by Strength or Constitution.

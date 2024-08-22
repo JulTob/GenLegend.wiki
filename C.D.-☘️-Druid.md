@@ -1,7 +1,7 @@
 # 🍀 Druid
 
 <img src="https://media4.giphy.com/media/7NkyOb0hraA6Y/giphy.gif?cid=790b7611e5b212e60d5ec61a45e0792d87e5aaf3a151ad7e&rid=giphy.gif&ct=g"
-alt="Druid"  width= 300 align="left">
+alt="Druid"  width= 300 align="right">
 
 > 🌱 Holding high a gnarled staff wreathed with holly, an elf summons the fury of the storm and calls down explosive bolts of lightning to smite the torch-carrying orcs who threaten her forest.  
 > 🌱 Crouching out of sight on a high tree branch in the form of a leopard, a human peers out of the jungle at the strange construction of a temple of Evil Elemental Air, keeping a close eye on the cultists’ activities.  

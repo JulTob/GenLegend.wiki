@@ -417,7 +417,7 @@ alt="Druid" width= 200 align="left">
 # 🦬 Archdruid
 
 <img src="https://cards.scryfall.io/art_crop/front/1/0/1056ab38-416c-450b-9e99-1a3eefc39f32.jpg?1562271911"
-alt="Druid" width= 500 align="right">
+alt="Druid" width= 300 align="right">
 
 🦌 At 20th level, you can use your Wild Shape an unlimited number of times.  
 🐕 Additionally, you can ignore the verbal and somatic components of your druid spells, as well as any material components that lack a cost and aren’t consumed by a spell.  

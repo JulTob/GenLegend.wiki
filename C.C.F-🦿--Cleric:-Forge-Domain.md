@@ -2,13 +2,16 @@
 <img src="https://cards.scryfall.io/art_crop/front/7/a/7ad55575-6053-43b1-9496-bcb1ea25e2a1.jpg?1674420131"
 width= 400 align="right">
 
-> _The gods of the forge are patrons of artisans who work with metal, from a humble blacksmith who keeps a village in horseshoes and plow blades to the mighty elf artisan whose diamond-tipped arrows of mithral have felled demon lords. The gods of the forge teach that, with patience and hard work, even the most intractable metal can be transformed from a lump of ore to a beautifully wrought object. Clerics of these deities search for objects lost to the forces of darkness, liberate mines overrun by orcs, and uncover rare and wondrous materials necessary to create potent magic items. Followers of these gods take great pride in their work, and they are willing to craft and use heavy armor and powerful weapons to protect them. Deities of this domain include Gond, Reorx, Onatar, Moradin, Hephaestus, and Goibhniu._
+> _The gods of the Forge Domain are revered by artisans who work with metal, from humble blacksmiths to master craftsmen. These deities teach that with patience and hard work, even the most stubborn metal can be transformed into something beautiful. Followers of these gods take pride in their craft and are ready to wield powerful weapons and armor to protect their creations. Notable deities include Gond, Reorx, Onatar, Moradin, Hephaestus, and Goibhniu._
+
+The Forge Domain represents the divine aspect of creation and transformation, where the gods of the forge preside over the art of crafting and metallurgy. These deities teach that through patience and perseverance, the rawest of materials can be transformed into objects of power and beauty. Clerics who follow this domain are not just artisans but protectors of the sacred process of creation. They venture into dangerous territories to reclaim lost relics, clear mines overrun by malevolent forces, and seek out rare materials essential for crafting magical items. These clerics embody the resilience and strength of the forge, often donning heavy armor and wielding formidable weapons crafted by their own hands.
+
 
 # Forge Domain Spells
 
 
 Cleric Level | Spells
--- | --
+--- | --
 1st | Identify, Searing Smite
 3rd | Heat Metal, Magic Weapon
 5th | Elemental Weapon, Protection from Energy
@@ -58,7 +61,7 @@ Starting at 6th level, your mastery of the forge grants you special abilities:
 
 # Divine Strike $8$ $14$
 
-At 8th level, you gain the ability to infuse your weapon strikes with the fiery power of the forge. Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an extra 1d8 fire damage to the target. When you reach 14th level, the extra damage increases to 2d8.
+At 8th level, you gain the ability to infuse your weapon strikes with the fiery power of the forge. Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an extra $1d8$ fire damage to the target. When you reach 14th level, the extra damage increases to $2d8$.
 
 <img src="https://cards.scryfall.io/art_crop/front/b/4/b4c4f694-618a-43ed-8781-2a51a234ba8e.jpg?1592765335"
 width= 300 align="right">

@@ -8,6 +8,8 @@ alt="Druid"  width= 300 align="right">
 > 🌱 Swinging a blade formed of pure fire, a half-elf charges into a mass of skeletal soldiers, sundering the unnatural magic that gives the foul creatures the mocking semblance of life.  
 > 🌱 Whether calling on the elemental forces of nature or emulating the creatures of the animal world, druids are an embodiment of nature’s resilience, cunning, and fury. They claim no mastery over nature. Instead, they see themselves as extensions of nature’s indomitable will.  
 
+🎍 Druids are the stewards of the natural world, protectors of the delicate balance that sustains all life. As the archdruid Safhran said, “Even in death, each creature plays its part in maintaining the Great Balance.” Druids understand that this balance is constantly threatened, especially by the destructive behaviors of mortal races, who often stray far from the harmony of nature. Though they are generally peaceful and dedicated to teaching and preservation, druids know that there are times when they must rise up and act decisively to eradicate threats to the natural order.
+
 [![Multiclass Video](https://img.youtube.com/vi/aFWAxkl1Ms8/maxresdefault.jpg)](https://youtu.be/aFWAxkl1Ms8)
 
 
@@ -45,6 +47,51 @@ alt="Druid" width= 300 align="left">
 🌵 Druids are often found guarding sacred sites or watching over regions of unspoiled nature.  
 🌵 But when a significant danger arises, threatening nature’s balance or the lands they protect, druids take on a more active role in combating the threat, as adventurers.
 
+# Treasured Item
+
+For many druids, their connection to nature is symbolized by a treasured item—something sacred or personally significant. These items may not be magical, but they hold deep meaning, connecting the druid’s mind and spirit to the forces of nature.
+
+### Examples of Treasured Items:
+* A twig from the meeting tree in the center of your village.
+* A vial of water from the source of a sacred river.
+* Special herbs tied together in a bundle.
+* A small bronze bowl engraved with animal images.
+* A rattle made from a dried gourd and holly berries.
+* A miniature golden sickle handed down by a mentor.
+
+# Guiding Aspect
+
+Every druid feels a strong affinity with a particular aspect of the natural world, whether it’s a body of water, a type of tree, or an animal. This aspect serves as a guiding force, an example to emulate in their own life and actions.
+
+### Examples of Guiding Aspects:
+* Yew Trees: 
+   - Represent renewal—letting the old die so the new can flourish.
+* Oak Trees: 
+   - Symbolize strength and vitality, inspiring resolve and fortitude.
+* The River: 
+   - Reflects the endless flow of time and the importance of long-term thinking.
+* The Sea:
+   - A constant cauldron of power and chaos, teaching the necessity of change.
+* Birds in the Sky:
+   - Even the smallest can survive if they stay above the fray.
+* The Wolf:
+   - Demonstrates that the power of the pack far exceeds that of the individual.
+
+Mentor
+
+Druids often begin their training under the guidance of a mentor—a wise elder, a mystical creature, or a being deeply connected to nature. The mentor not only teaches the druid the ways of nature and magic but also shapes their worldview, instilling beliefs and attitudes that will guide them on their path.
+
+	•	Examples of Mentors:
+	•	A Wise Treant: Taught you to think in terms of years and decades, not days or months.
+	•	A Dryad: Guarded a slumbering portal to the Abyss and taught you to watch for hidden threats.
+	•	A Mysterious Tutor: Appeared to you only as a falcon, never revealing their humanoid form.
+	•	An Old Druid: Trained you and others until one pupil betrayed and killed them.
+	•	A Visionary Mentor: Appeared only in visions, leaving you uncertain if they exist in mortal form.
+	•	A Werebear: Taught you to treat all living things with equal regard.
+
+Role of the Druid
+
+Druids play a vital role in the world, often misunderstood or feared for their mysterious powers. They embody the natural forces they revere, producing magical phenomena that link them to the spirit of nature and the flow of life. Whether your druid character is a devout worshiper of nature, who scorns civilization and finds solace in the wild, or a city dweller striving to harmonize the civilized world with nature, these aspects can help flesh out their backstory and personality.
 
 
 

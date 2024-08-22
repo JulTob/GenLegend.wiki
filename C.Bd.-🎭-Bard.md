@@ -1,7 +1,7 @@
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-002.edgin.png"
 alt="DD" 
-width= 500
+width= 400
 align="right">
 
 
@@ -13,11 +13,7 @@ align="right">
 
 > The Weavers of Story and Harmony
 
-<img 
-src="https://cards.scryfall.io/art_crop/front/4/9/49215be1-88ed-4302-a708-99496d90d175.jpg?1645415483"
-alt="DD" 
-width= 300
-align="right">
+
 
 ## MUSIC AND MAGIC
 
@@ -34,6 +30,11 @@ Bards are the historians, the entertainers, and the storytellers of the world. T
 
 But being a bard is more than just having a glib tongue and a melodious voice. What sets a bard apart is their unique ability to captivate an audience, blending style and substance in a way that leaves a lasting impact. When playing a bard, consider modeling your character after your favorite musician or performer, and think about what makes them unforgettable.
 
+<img 
+src="https://cards.scryfall.io/art_crop/front/4/9/49215be1-88ed-4302-a708-99496d90d175.jpg?1645415483"
+alt="DD" 
+width= 300
+align="right">
 
 ## Learning from Experience
 Every adventure a bard undertakes is a new chapter in their ever-growing repertoire. Whether they are deciphering ancient tomes, discovering lost works of magic, or encountering exotic creatures, each experience adds depth to their performances. Bards are driven by a thirst for knowledge and a desire to perfect their craft, constantly seeking out new experiences to enrich their songs and stories.
@@ -382,7 +383,7 @@ You learn two additional [Spells](https://roll20.net/compendium/dnd5e/Spells#h-S
 
 
 <img src="https://www.dndbeyond.com/attachments/thumbnails/0/684/400/406/c3bardintro.png"
-width= 500 align="right">
+width= 400 align="right">
 
 # Superior [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) $20$
 At 20th level, when you roll [Initiative](https://roll20.net/compendium/dnd5e/Designing%20Complex%20Traps#h-Initiative) and have no uses of Bardic [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) left, you regain one use.

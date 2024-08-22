@@ -11,6 +11,8 @@ align="right">
 
 # BARD
 
+> The Weavers of Story and Harmony
+
 <img 
 src="https://cards.scryfall.io/art_crop/front/4/9/49215be1-88ed-4302-a708-99496d90d175.jpg?1645415483"
 alt="DD" 
@@ -19,15 +21,35 @@ align="right">
 
 ## MUSIC AND MAGIC
 
-The bard is a master of song, speech, and the magic they contain. 
+Bards are not just performers; they are the living vessels of the world’s lore, the keepers of ancient and contemporary stories, and the voices that echo through history. Their mastery of song, speech, and magic allows them to manipulate the essence of reality itself, making them indispensable in both battle and peacetime. They bring levity during grave moments, impart wisdom to offset ignorance, and transform the mundane into the extraordinary through their art.
+
 
 
 <img src="https://cards.scryfall.io/art_crop/front/1/a/1a2f4abd-089e-4015-a207-8a62616668b1.jpg?1673912986"
 width= 300 align="left">
 
-## LEARNING FROM EXPERIENCE
-Every adventure is an opportunity to learn, practice a variety of skills, enter long-forgotten tombs, discover lost works of magic, decipher old tomes, travel to strange places, or encounter exotic creatures. 
+## The Bard’s Role in the World
 
+Bards are the historians, the entertainers, and the storytellers of the world. They preserve ancient history through their songs and tales, ensuring that great events and heroic deeds are remembered long after they have passed from living memory. But their role doesn’t stop at chronicling the past. Bards are also the heralds of the present, capturing the essence of today’s heroes in their performances, making them the pop stars of the D&D world.
+
+But being a bard is more than just having a glib tongue and a melodious voice. What sets a bard apart is their unique ability to captivate an audience, blending style and substance in a way that leaves a lasting impact. When playing a bard, consider modeling your character after your favorite musician or performer, and think about what makes them unforgettable.
+
+
+## Learning from Experience
+Every adventure a bard undertakes is a new chapter in their ever-growing repertoire. Whether they are deciphering ancient tomes, discovering lost works of magic, or encountering exotic creatures, each experience adds depth to their performances. Bards are driven by a thirst for knowledge and a desire to perfect their craft, constantly seeking out new experiences to enrich their songs and stories.
+
+
+## Defining Work
+Every bard dreams of creating a piece of art so powerful that it defines their legacy: a song, poem, or performance that becomes synonymous with their name. This Defining Work is what makes a bard truly unforgettable. Even if your bard is just starting out, they likely have a few pieces that have already begun to make a mark on their audience.
+
+| (d6) | Examples of Defining Works |
+| ---- | -------------------------- |
+| 1.   | “The Three Flambinis”: A ribald song about mistaken identities and unfettered desire, a guaranteed crowd-pleaser. |
+| 2.   | “Waltz of the Myconids”: An upbeat tune beloved by children, inspiring them to dance along. | 
+| 3.   | “Asmodeus’s Golden Arse”: A dramatic poem inspired by a personal visit to Avernus, recounting devilish grandeur. |
+| 4.   | “The Pirates of Luskan”: A thrilling firsthand account of your childhood kidnapping by sea reavers. | 
+| 5.   | “A Hoop, Two Pigeons, and a Hell Hound”: A biting parody that lampoons an incompetent noble. |
+| 6.   | “A Fool in the Abyss”: A comedic poem about a jester’s misadventures in the demonic realms. |
 
 
 
@@ -35,17 +57,66 @@ Every adventure is an opportunity to learn, practice a variety of skills, enter 
 <img src="https://cards.scryfall.io/art_crop/front/7/3/73255900-11ac-4a82-bd30-2dc24addd8e6.jpg?1674136545"
 width= 300 align="right">
 
-# QUICK BUILD
+# Quick Build
 
-You can make a bard quickly by
-following these suggestions. First,
-Charisma should be your highest
-ability score, followed by Dexterity.
-Second, choose the _entertainer_
-background. Third, choose the __dancing lights__ and __vicious mockery__ cantrips, along with the following
-1st-leveI spells: ___charm person___, ___detect magic___, ___healing word___, and ___thunderwave___.
+You can make a bard quickly by following these suggestions:
+
+* First, Charisma should be your highest ability score, followed by Dexterity.
+* Second, choose the entertainer background.
+* Third, choose the dancing lights and vicious mockery cantrips, along with the following 1st-level spells: charm person, detect magic, healing word, and thunderwave.
 
 
+## Spellcasting and Inspiration
+
+Bards wield magic that flows from their very soul, shaped by the music and oratory they perform. This magic allows them to bend reality to their will, whether they’re casting spells to inspire allies or to lay low their enemies. With every note, a bard weaves the strands of magic that surround them, creating harmony out of chaos.
+
+with rich, evocative details:
+
+## The Bard’s Instrument: The Heart of Performance
+
+> “In a bard’s quest for the ultimate performance and the highest acclaim, one’s instrument is as vital as the soul itself.”
+
+In a bard’s journey, the instrument is more than just a tool—it’s a symbol of their craft and identity. The quality, uniqueness, and even the story behind an instrument can leave a lasting impression on an audience. Whether it’s a simple lute or an exotic creation, your instrument is a key part of your performance.
+
+Consider the instrument your bard wields—whether it’s an heirloom, a gift, or a humble piece purchased with meager coin. Are you content with it, or do you dream of finding something truly extraordinary, an instrument that will not only play music but tell a story of its own?
+
+
+
+| (d6) | Some Instrument Options | . |
+| ---- | ----------------------- | - |
+| 1.   | Halfling Fiddle | Masterfully crafted, it plays with a joyful lilt. |
+| 2.   | Mithral Horn | Elven-made, it produces clear, haunting notes. |
+| 3.   | Spider Silk Zither | Woven from drow silk, it hums with dark resonance. |
+| 4.   | Orcish Drum | Its deep, powerful beat stirs the heart. |
+| 5.   | Bullywug Croak Box | A curious, croaking instrument of amphibian origin. |
+| 6.   | Tinker’s Harp | A gnomish contraption, complex and melodious. |
+
+
+## Embarrassment: The Humbling Moments
+
+
+Even the greatest bards have faced their share of onstage disasters. These moments, though embarrassing, are rites of passage that shape a bard’s career. Whether it’s a performance gone wrong or an unexpected mishap, what matters is how a bard rebounds.
+
+
+| (d6) | Notable Embarrassments | 
+| ---- | ---------------------- | 
+| 1.   | The time when your comedic song, “Big Tom’s Hijinks,” fell flat: Especially with Big Tom himself, who was not amused. |
+| 2.   | The matinee when a circus’s owlbear escaped: It terrorized the crowd, leaving your performance in chaos. |
+| 3.   | Your enthusiastic but universally hated rendition of “Song of the Froghemoth”: The audience’s groans still haunt your dreams. |
+| 4.   | The disastrous debut of “Mirt, Man about Town”: It was the first and last time anyone heard that tune. |
+| 5.   | The night your wig caught fire on stage: In your panic, you threw it down and set the stage ablaze. | 
+| 6.   | When you accidentally sat on your lute during “Starlight Serenade”: The final stanza ended with a loud, discordant crack. |
+
+## A Bard’s Muse: The Inspiration Behind the Art
+
+Every bard draws inspiration from a muse—a source that fuels their creativity and shapes their performances. Whether it’s the beauty of nature, the emotion of love, or the drama of conflict, a bard’s muse is central to their art.
+
+
+Common Muses
+
+	•	Nature: You feel a profound connection to the natural world, finding inspiration in its beauty and mystery. To you, a tree is not just a tree—it is a symbol of life’s cycles, with roots delving into the earth’s depths and branches reaching toward the heavens. Nature has witnessed the rise and fall of countless kingdoms, and its ancient wisdom infuses your work with a timeless quality.
+	•	Love: You are on an eternal quest to understand true love, the kind that transcends physical attraction and touches the soul. This deeper form of love, which can inspire entire nations or bring peace to a troubled heart, is the focus of your art. You see love’s presence in everything—from the sparkle of a gem to the song of a fisherman—and your work is suffused with the passion and vitality of this most precious emotion.
+	•	Conflict: For you, the heart of every great story lies in conflict. Whether it’s the tale of a lover’s quarrel, a tavern brawl, or an epic battle between dynasties, conflict drives the drama that captivates audiences. You seek out experiences of conflict, great and small, to understand its role in the human experience and to immortalize these struggles in your music and tales.
 
 Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | {1}Spell | {2}Spell | {3}Spell | {4}Spell | {5}Spell | {6}Spell | {7}Spell | {8}Spell | {9}Spell       
 --- | -- | ------------------------------------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --

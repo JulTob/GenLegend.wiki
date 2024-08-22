@@ -297,7 +297,13 @@ The extra [Hit Points](https://roll20.net/compendium/dnd5e/Monsters#h-Hit%20Poin
 <img src="https://cards.scryfall.io/art_crop/front/d/0/d06d9d83-d1e6-4499-a1ac-6f865159f6b6.jpg?1674136737"
 width= 300 align="right">
 
+
 # [Bard](https://roll20.net/compendium/dnd5e/Classes%20by%20Guild#h-Bard) College $3$ $6$ $14$
+
+### Bard Colleges: Pathways to Legendary Power
+
+At 3rd level, a bard’s journey takes a definitive turn as they choose a Bard College—a specialization that shapes their magic and performance. 
+
 At [3rd Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-3rd%20Level), you delve into the advanced [Techniques](https://roll20.net/compendium/dnd5e/Duelist#h-Techniques) of a [Bard College](https://roll20.net/compendium/dnd5e/College%20of%20Entropy#h-Bard%20College) of your choice, such as the College of [Lore](https://roll20.net/compendium/dnd5e/Volo%27s%20Guide%20to%20Monsters#h-Lore). Your choice grants you [Features](https://roll20.net/compendium/dnd5e/Grim%20Accord%20NPC%20Realm#h-Features) at [3rd Level](https://roll20.net/compendium/dnd5e/Artificer%20Spell%20List#h-3rd%20Level) and again at 6th and 14th level.
 
 

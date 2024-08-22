@@ -66,7 +66,7 @@ For many druids, their connection to nature is symbolized by a treasured item—
 # Guiding Aspect
 
 <img src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-001.doric.png"
-alt="Druid" width= 400 align="left">
+alt="Druid" width= 400 align="right">
 
 Every druid feels a strong affinity with a particular aspect of the natural world, whether it’s a body of water, a type of tree, or an animal. This aspect serves as a guiding force, an example to emulate in their own life and actions.
 

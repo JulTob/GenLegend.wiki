@@ -65,6 +65,9 @@ For many druids, their connection to nature is symbolized by a treasured item—
 
 # Guiding Aspect
 
+<img src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-001.doric.png"
+alt="Druid" width= 400 align="left">
+
 Every druid feels a strong affinity with a particular aspect of the natural world, whether it’s a body of water, a type of tree, or an animal. This aspect serves as a guiding force, an example to emulate in their own life and actions.
 
 ### Examples of Guiding Aspects:
@@ -125,10 +128,11 @@ Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/f/2/f235060a-eb49-4a73-bb5f-01228c3c4070.jpg?1624592751"
-width= 300 align="left">
-
 # 🌿 Creating a Druid
+
+<img src="https://cards.scryfall.io/art_crop/front/f/2/f235060a-eb49-4a73-bb5f-01228c3c4070.jpg?1624592751"
+width= 200 align="left">
+
 🎍 When making a druid, consider why your character has such a close bond with nature.  
 🎍 Perhaps your character lives in a society where the Old Faith still thrives, or was raised by a druid after being abandoned in the depths of a forest.  
 🎍 Perhaps your character had a dramatic encounter with the spirits of nature, coming face to face with a giant eagle or dire wolf and surviving the experience.  
@@ -136,32 +140,39 @@ width= 300 align="left">
 🎍 Have you always been an adventurer as part of your druidic calling, or did you first spend time as a caretaker of a sacred grove or spring?  
 🎍 Perhaps your homeland was befouled by evil, and you took up an adventuring life in hopes of finding a new home or purpose.
 
+
+
+# 🍁 Quick Build
+
 <img src="https://cards.scryfall.io/art_crop/front/c/b/cb1d08ad-0375-4170-86d9-959f60183a79.jpg?1675619698"
 width= 300 align="right">
 
-# 🍁 Quick Build
 🌾 You can make a druid quickly by following these suggestions.  
 - 🌾 First, Wisdom should be your highest ability score, followed by Constitution.
 - 🌾 Second, choose the hermit background.
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/c/3/c332dc82-7664-44d0-b92a-a3d867399884.jpg?1562742431"
-alt="Druid" width= 300 align="left">
+
 
 # 🪷 Class Features
 
 ## 🌺 Hit Points
+
+<img src="https://cards.scryfall.io/art_crop/front/c/3/c332dc82-7664-44d0-b92a-a3d867399884.jpg?1562742431"
+alt="Druid" width=200 align="left">
 
 - 🐺 ___Hit Dice:___ `1d8 per druid level`
 - 🐺 ___Hit Points at 1st Level:___ `8+ your Constitution modifier`
 - 🐺 ___Hit Points at Higher Levels:___ `1d8 (or 5) + your Constitution modifier per druid level after 1st`
 
 
-<img src="https://cards.scryfall.io/art_crop/front/0/9/09278e95-eaae-4cd4-a0d8-a2d15b0abb58.jpg?1665822447"
-alt="Druid" width= 300 align="left">
+
 
 ## 🦅 Proficiencies
+
+<img src="https://cards.scryfall.io/art_crop/front/0/9/09278e95-eaae-4cd4-a0d8-a2d15b0abb58.jpg?1665822447"
+alt="Druid" width= 200 align="left">
 
 - 🪲 Armor: 
   - Light armor
@@ -188,10 +199,13 @@ alt="Druid" width= 300 align="left">
   - Choose two from Arcana, Animal Handling, Insight, Medicine, Nature, Perception, Religion, and Survival
 
 
+
+
+## 🦎 Equipment
+
 <img src="https://cards.scryfall.io/art_crop/front/9/4/94ccb098-f016-454b-a8ba-8f429eb77632.jpg?1562922647"
 alt="Druid" width= 300 align="right">
 
-## 🦎 Equipment
 You start with the following equipment, in addition to the equipment granted by your background:
 
 - (a) a wooden shield or (b) any simple weapon
@@ -203,20 +217,25 @@ You start with the following equipment, in addition to the equipment granted by 
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/4/b/4b0f478c-54f8-4087-ad52-d089e2049dda.jpg?1557576985"
-alt="Druid" width= 300 align="left">
+
 
 # 🐻 Druidic
+
+<img src="https://cards.scryfall.io/art_crop/front/4/b/4b0f478c-54f8-4087-ad52-d089e2049dda.jpg?1557576985"
+alt="Druid" width= 200 align="left">
+
 🐻‍❄️ You know Druidic, the secret language of druids.  
 🐻‍❄️ You can speak the language and use it to leave hidden messages.  
 🐻‍❄️ You and others who know this language automatically spot such a message.  
 🐻‍❄️ Others spot the message’s presence with a successful DC 15 Wisdom (Perception) check but can’t decipher it without magic
 
 
+
+> # 🪴 Sacred Plants and Wood
+
 <img src="https://cards.scryfall.io/art_crop/front/e/9/e928f694-c53b-46c5-8390-fa24b53f559c.jpg?1576384851"
 alt="Druid" width= 300 align="right">
 
-> # 🪴 Sacred Plants and Wood
 > 🍂 A druid holds certain plants to be sacred, particularly alder, ash, birch, elder, hazel, holly, juniper, mistletoe, oak, rowan, willow, and yew.   
 > 🍂 Druids often use such plants as part of a spellcasting focus, incorporating lengths of oak or yew or sprigs of mistletoe.  
 > 🍂 Similarly, a druid uses such woods to make other objects, such as weapons and shields.  
@@ -230,10 +249,13 @@ alt="Druid" width= 300 align="right">
 
 
 
+
+
+# 🦋  Spellcasting
+
 <img src="https://cards.scryfall.io/art_crop/front/9/8/987e0ffe-ea75-4985-b6a3-b874bef78719.jpg?1608910870"
 alt="Druid" width= 300 align="right">
 
-# 🦋  Spellcasting
 🦚 Drawing on the divine essence of nature itself, you can cast spells to shape that essence to your will.
 
 - 🕊️ **Cantrips**. 
@@ -283,10 +305,12 @@ alt="Druid" width= 300 align="left">
 
 
 
+
+# 🍀 Wild Shape
+
 <img src="https://cards.scryfall.io/art_crop/front/4/d/4d3fffa5-50ec-4502-9f03-bd9618f1771e.jpg?1631234798"
 alt="Druid" width= 300 align="right">
 
-# 🍀 Wild Shape
 🦅 Starting at 2nd level, you can use your action to magically assume the shape of a beast that you have seen before.  
 🦉 You can use this feature twice.  
 🦇 You regain expended uses when you finish a short or long rest.  
@@ -317,7 +341,7 @@ alt="Druid" width= 300 align="left">
 <img src="https://cards.scryfall.io/art_crop/front/a/2/a2b767ec-3e0f-473b-b81d-e3f912c464e0.jpg?1656829210"
 alt="Druid" width= 300 align="right">
 
-- ### 🦂 When you transform, you assume the beast’s hit points and Hit Dice. 
+- ####  🦂 When you transform, you assume the beast’s hit points and Hit Dice. 
 - 🐢 When you revert to your normal form, you return to the number of hit points you had before you transformed. 
 - 🐍 However, if you revert as a result of dropping to 0 hit points, any excess damage carries over to your normal form. 
   - 🦎 For example, if you take 10 damage in animal form and have only 1 hit point left, you revert and take 9 damage. 
@@ -331,16 +355,19 @@ alt="Druid" width= 300 align="right">
 <img src="https://cards.scryfall.io/art_crop/front/5/e/5e185e5c-b6f9-4d36-a6b1-d7315de38fca.jpg?1674137127"
 alt="Druid" width= 300 align="left">
 
-- ### 🐬 You choose whether your equipment falls to the ground in your space, merges into your new form, or is worn by it. 
+- ####  🐬 You choose whether your equipment falls to the ground in your space, merges into your new form, or is worn by it. 
 - 🐋 Worn equipment functions as normal, but the DM decides whether it is practical for the new form to wear a piece of equipment, based on the creature’s shape and size. 
 - 🦈 Your equipment doesn’t change size or shape to match the new form, and any equipment that the new form can’t wear must either fall to the ground or merge with it. 
 - 🦭 Equipment that merges with the form has no effect until you leave the form.
 
 
+
+
+# 🐊 Druid Circle
+
 <img src="https://cards.scryfall.io/art_crop/front/6/3/6351adc8-2e44-4e5c-ae58-975b7332155e.jpg?1674137545"
 alt="Druid" width= 300 align="right">
 
-# 🐊 Druid Circle
 🦜 Though their organization is invisible to most outsiders, druids are part of a society that spans the land, ignoring political borders.  
 🦢 All druids are nominally members of this druidic society, though some individuals are so isolated that they have never seen any high-ranking members of the society or participated in druidic gatherings. 
 🕊️ Druids recognize each other as brothers and sisters.  
@@ -354,38 +381,47 @@ alt="Druid" width= 300 align="right">
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/7/6/76ceff1d-9e83-41cc-b54b-8bf90d985da9.jpg?1562302734"
-alt="Druid" width= 300 align="left">
 
 # 🦍 Ability Score Improvement
+
+<img src="https://cards.scryfall.io/art_crop/front/7/6/76ceff1d-9e83-41cc-b54b-8bf90d985da9.jpg?1562302734"
+alt="Druid" width= 200 align="left">
+
 🦧 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1.  
 🐘 As normal, you can’t increase an ability score above 20 using this feature.
 
 
+
+
+# 🦣 Timeless Body
+
 <img src="https://cards.scryfall.io/art_crop/front/4/7/473d3633-6dc7-4026-a50e-3ea76b9e8c20.jpg?1593275370"
 alt="Druid" width= 300 align="right">
 
-# 🦣 Timeless Body
 🦛 Starting at 18th level, the primal magic that you wield causes you to age more slowly.  
 🦏 For every 10 years that pass, your body ages only 1 year.
 
 
-<img src="https://cards.scryfall.io/art_crop/front/7/d/7de98df4-9552-4ba6-a324-1669dc077d4c.jpg?1601082122"
-alt="Druid" width= 300 align="left">
+
 
 # 🐪 Beast Spells
+<img src="https://cards.scryfall.io/art_crop/front/7/d/7de98df4-9552-4ba6-a324-1669dc077d4c.jpg?1601082122"
+alt="Druid" width= 200 align="left">
+
 🐫 Beginning at 18th level, you can cast many of your druid spells in any shape you assume using Wild Shape.  
 🦒 You can perform the somatic and verbal components of a druid spell while in a beast shape, but you aren’t able to provide material components.
 
 
+
+
+# 🦬 Archdruid
+
 <img src="https://cards.scryfall.io/art_crop/front/1/0/1056ab38-416c-450b-9e99-1a3eefc39f32.jpg?1562271911"
 alt="Druid" width= 500 align="right">
 
-# 🦬 Archdruid
 🦌 At 20th level, you can use your Wild Shape an unlimited number of times.  
 🐕 Additionally, you can ignore the verbal and somatic components of your druid spells, as well as any material components that lack a cost and aren’t consumed by a spell.  
 🦤 You gain this benefit in both your normal shape and your beast shape from Wild Shape.
 
 
-<img src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-001.doric.png"
-alt="Druid" width= 500 align="left">
+

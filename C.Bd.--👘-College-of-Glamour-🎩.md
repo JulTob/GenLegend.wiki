@@ -22,7 +22,10 @@
 
 * Unbreakable Majesty (14th Level): 
    * Your appearance takes on a permanent, otherworldly quality. You can assume a magically majestic presence, causing attackers to falter in their attempts to harm you.
-   * Level 14: Permanently gain an otherworldly aspect. As a bonus action, assume a majestic presence for 1 minute, forcing attackers to make a Charisma saving throw. On a failed save, they must choose a new target or waste the attack.
+   * Level 14: Permanently gain an otherworldly aspect. As a bonus action, assume a majestic presence for 1 minute, forcing attackers to make a Charisma saving throw. 
+       - On a failed save, they must choose a new target or waste the attack.
+       - On a successful save, it can attack you on this turn, but it has disadvantage on any saving throw it makes against your spells on your next turn.
+       - Once you assume this majestic presence,you can't do so again until you finish a short or long rest. 
 
 
 

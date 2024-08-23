@@ -58,6 +58,8 @@ For all the power and grace bestowed upon a cleric, no soul is without doubt or 
    - Deep within, you believe that the gods are but powerful mortals who have ascended beyond their kin. This belief troubles your faith.
 * ### The Gambler’s Creed: 
     - You acknowledge the might of the divine, yet in your heart, you believe that most things are governed by chance rather than the will of the gods.
+
+
 * ### The Hollow Faith: 
    - Though you channel divine magic, you have never truly felt the presence of the divine within you, leaving you hollow and uncertain.
 * ### The Punishing Nightmares: 
@@ -77,6 +79,7 @@ The cleric is typically seen as a chosen vessel of a particular god, a bearer of
 
 - ### The Singular Deity: 
   * Most clerics are bound to a specific god, and their magic flows from the divine realm of that deity. They carry a holy symbol, the emblem of their god’s power, through which they channel their sacred spells.
+
 - ### The Pantheon: 
   * Some clerics serve not one god but many. In places like Eberron, clerics may be the ordained of a pantheon, their allegiance spread across several gods, each representing a different aspect of the world.
 - ### The Cosmic Force: 
@@ -92,6 +95,17 @@ Whether you serve a god, a pantheon, or a cosmic force, the symbol of your devot
 # The Divine Connection: Interpreting the Will of the Divine
 
 Regardless of the specific deity or force you serve, your cleric features represent the divine connection that empowers you. When the texts speak of a god, think instead of the divine source you serve—whether it is a single deity, a pantheon, a cosmic force, or a philosophy, it is this sacred connection that grants you the power to perform miracles and uphold the will of the divine in the mortal realm.
+
+### Cleric: What Drew You to the Divine?
+
+| d6  | I became a cleric because... |
+|-----|-----------------------------|
+| 1   | A supernatural being in service to the gods called me to become a divine agent in the world. |
+| 2   | I saw the injustice and horrors of the world and felt moved to take a stand for the light. |
+| 3   | My god gave me an unmistakable sign. I left everything behind to serve the divine. |
+| 4   | Although I was always devout, it wasn’t until I completed a pilgrimage that I knew my true calling. |
+| 5   | I used to serve in another way. The gods took me from that life to be their servant. |
+| 6   | I was always moved by the example of heroes of the faith, and I felt compelled to follow their path. |
 
 
 # ☀️ QUICK BUILD

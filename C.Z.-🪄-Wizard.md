@@ -151,9 +151,16 @@ Endless hours of solitary study and research can leave their mark on a wizard. T
 | 5   | When you want people to leave you alone, you start talking to yourself. That usually does the trick. |
 | 6   | Your fashion sense and grooming—or more accurately, lack thereof—sometimes cause others to assume you are a beggar. |
 
----
+### Wizard: How Did You Begin Your Arcane Studies?
 
-These notes capture the essence of the Wizard—a figure who is as much a part of the world as they are a master of it, driven by ambitions that reach beyond the stars and marked by the eccentricities that come with such profound knowledge.
+| d6  | I became a wizard because... |
+|-----|------------------------------|
+| 1   | I was always curious and had a deep desire to understand the workings of the universe. |
+| 2   | My mentor recognized my talent and took me under their wing. |
+| 3   | I found an old spellbook and became obsessed with uncovering its secrets. |
+| 4   | I was born with a gift for magic, and I pursued it as a lifelong study. |
+| 5   | I discovered that I had a knack for casting spells and decided to formalize my training. |
+| 6   | I wanted to learn the secrets of the multiverse, so I dedicated myself to the study of magic. |
 
 
 # Class Features

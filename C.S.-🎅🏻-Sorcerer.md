@@ -1,10 +1,76 @@
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-005.simon.png"
 alt="DD" 
-width= 500
+width= 400
 align="right">
 
 > Sorcerers carry a magical birthright conferred upon them by an exotic bloodline, some otherworldly influence, or exposure to unknown cosmic forces. No one chooses sorcery; the power chooses the sorcerer.
+
+In a world where power is seized through cunning or earned through years of study, the Sorcerer stands apart. Their magic is not learned or bargained for; it is a birthright, a force woven into their very blood, often as wild and untamable as the storm-tossed seas or the flames of a dragon’s breath. Sorcerers are marked from birth by powers they did not ask for but must learn to control, lest they be consumed by them.
+
+A Sorcerer’s abilities come from an ancient lineage, a pact forgotten by time, or an event that shattered the veil between worlds and left them forever changed. As they grow in power, their connection to this primal force deepens, shaping not only their magic but also the world around them.
+
+## Arcane Origin: The Source of Power
+
+Every Sorcerer’s power has a beginning—a moment or event that unlocked the arcane force within them. Whether they understand the nature of this power or remain in the dark, the origins of a Sorcerer’s abilities are as varied as the Sorcerers themselves.
+
+### Arcane Origins
+
+| d6  | Origin |
+|-----|--------|
+| 1   | Your power arises from your family's bloodline. You are related to some powerful creature, or you inherited a blessing or a curse. |
+| 2   | You are the reincarnation of a being from another plane of existence. |
+| 3   | A powerful entity entered the world. Its magic changed you. |
+| 4   | Your birth was prophesied in an ancient text, and you are foretold to use your power for terrible ends. |
+| 5   | You are the product of generations of careful, selective breeding. |
+| 6   | You were made in a vat by an alchemist. |
+
+## Reaction: The World’s Response
+
+The manifestation of a Sorcerer’s power can evoke a myriad of reactions from those around them. Whether seen as a blessing or a curse, the appearance of such raw power rarely goes unnoticed. The world’s reaction can shape the Sorcerer’s path as much as the origin of their abilities.
+
+### Reactions
+
+| d6  | Reaction |
+|-----|----------|
+| 1   | Your powers are seen as a great blessing by those around you, and you are expected to use them in service to your community. |
+| 2   | Your powers caused destruction and even a death when they became evident, and you were treated as a criminal. |
+| 3   | Your neighbors hate and fear your power, causing them to shun you. |
+| 4   | You came to the attention of a sinister cult that plans on exploiting your abilities. |
+| 5   | People around you believe that your powers are a curse levied on your family for a past transgression. |
+| 6   | Your powers are believed to be tied to an ancient line of mad kings that supposedly ended in a bloody revolt over a century ago. |
+
+## Supernatural Mark: The Sorcerer’s Curse
+
+A Sorcerer’s power is rarely hidden, and often, it leaves a mark—a physical trait or a quirk that sets them apart from other mortals. These marks, whether subtle or glaringly obvious, are a constant reminder of the arcane forces that course through their veins.
+
+### Supernatural Marks
+
+| d6  | Mark |
+|-----|------|
+| 1   | Your eyes are an unusual color, such as red. |
+| 2   | You have an extra toe on one foot. |
+| 3   | One of your ears is noticeably larger than the other. |
+| 4   | Your hair grows at a prodigious rate. |
+| 5   | You wrinkle your nose repeatedly while you are chewing. |
+| 6   | A red splotch appears on your neck once a day, then vanishes after an hour. |
+
+## Signs of Sorcery: The Manifestation of Power
+
+When a Sorcerer calls upon their power, the very air around them changes. The act of casting a spell often leaves behind a sign—a fleeting but unmistakable mark of the arcane. These signs can be as varied as the Sorcerers themselves, and they often reveal much about the nature of the Sorcerer’s power.
+
+### Signs of Sorcery
+
+| d6  | Sign |
+|-----|------|
+| 1   | You deliver the verbal components of your spells in the booming voice of a titan. |
+| 2   | For a moment after you cast a spell, the area around you grows dark and gloomy. |
+| 3   | You sweat profusely while casting a spell and for a few seconds thereafter. |
+| 4   | Your hair and garments are briefly buffeted about, as if by a breeze, whenever you call forth a spell. |
+| 5   | If you are standing when you cast a spell, you rise six inches into the air and gently float back down. |
+| 6   | Illusory blue flames wreathe your head as you begin your casting, then abruptly disappear. |
+
+---
 
 
 _You must have a Charisma score of 13 or higher in order to multiclass in or out of this class._

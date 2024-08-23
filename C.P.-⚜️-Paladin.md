@@ -1,4 +1,4 @@
-
+# Paladin
 
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-007.xenk.png"
@@ -9,6 +9,14 @@ align="right">
 > ###  _Whether sworn before a god's altar and the witness of a priest, in a sacred glade before nature spirits and fey beings, or in a moment of desperation and grief with the dead as the only witness, a paladin's oath is a powerful bond._
 
 > A Paladin is a Paragon for a cause, ideal, or virtue.
+
+In the grand tapestry of Dungeons & Dragons, the Paladin stands as a paragon of righteousness, embodying the very essence of a sacred oath. These holy warriors are not just soldiers; they are the living, breathing manifestation of a promise made to the cosmos itself—a vow to protect the innocent, vanquish evil, and uphold justice no matter the cost.
+
+When a Paladin swears their sacred oath, they bind themselves to a cause greater than any mortal ambition. Some are driven by a burning desire to right ancient wrongs, while others are compelled by a divine vision, becoming the sword and shield of their deity on the material plane. Each Paladin’s journey is marked by the struggles they face, the enemies they vanquish, and the allies they protect. Their worth is not measured in the number of foes they lay low, but in the lives they save and the hearts they turn toward mercy and justice.
+
+As they progress, Paladins grow in both power and purpose, with their divine abilities reflecting their unwavering commitment to their oath. Whether they choose the path of conquest, redemption, or another sacred duty, each Paladin shapes the world around them, leaving a legacy that echoes through the ages. Their symbols, often displayed proudly on their armor or carried as tokens, are a testament to their unyielding faith and their eternal vigilance against the encroaching darkness.
+
+In the end, a Paladin’s life is one of eternal struggle, not just against the forces of evil, but against their own temptations and flaws. They are heroes forged in the fires of their convictions, ever striving to live up to the lofty ideals they have sworn to uphold. And when they finally lay down their arms, it is with the knowledge that they have done all they could to bring light into a world that so desperately needs it.
 
 # The Cause of Righteousness
 
@@ -44,6 +52,63 @@ As guardians against the forces of wickedness, paladins are rarely of any evil a
 
 
 [![Multiclass Video](https://img.youtube.com/vi/GMsg3QskvtU/maxresdefault.jpg)](https://youtu.be/GMsg3QskvtU)
+
+# Paladin: The Eternal Crusader
+
+The path of the Paladin is one of unwavering resolve and sacred duty, a journey where every decision echoes through the realms of gods and men. A Paladin’s life is marked by trials of both the flesh and spirit, where temptation and righteousness are forever at odds. To walk this path is to carry the weight of a divine oath upon one’s shoulders, an oath that shapes their very essence. Below are the tools and challenges that define the eternal crusader.
+
+## Temptations: The Shadows of the Soul
+
+Even the most devout Paladins are not immune to the seductive whispers of the world. These temptations are the shadows that trail behind them, threatening to pull them from the righteous path.
+
+| d6  | Temptation                                                                 |
+|-----|----------------------------------------------------------------------------|
+| 1   | **Fury**: When your anger is roused, you have trouble thinking straight. You fear you might do something you'll regret. |
+| 2   | **Pride**: Your deeds are noteworthy, and no one takes note of them more often than you. |
+| 3   | **Lust**: You can't resist an attractive face and a pleasant smile.        |
+| 4   | **Envy**: You are mindful of what some famous folk have accomplished, and you feel inadequate when your deeds don't compare to theirs. |
+| 5   | **Despair**: You consider the great strength of the enemies you must defeat, and at times you see no way to achieve final victory. |
+| 6   | **Greed**: Regardless of how much glory and treasure you amass, it's never enough for you. |
+
+## Nemeses: The Eternal Foe
+
+Every Paladin has an adversary, a dark mirror that opposes their every action. These nemeses are not just enemies; they are the embodiment of the obstacles that challenge a Paladin's resolve and test their commitment to their oath.
+
+| d6  | Nemesis                                                                 |
+|-----|------------------------------------------------------------------------|
+| 1   | A mighty orc war chief who threatens to overrun and destroy everything you hold sacred. |
+| 2   | A fiend or a celestial, the agent of a power of the Outer Planes, who has been charged with corrupting or redeeming you, as appropriate. |
+| 3   | A dragon whose servants dog your steps.                                 |
+| 4   | A high priest who sees you as a misguided fool and wants you to abandon your religion. |
+| 5   | A rival Paladin who trained with you but became an oath-breaker and holds you responsible. |
+| 6   | A vampire who has sworn revenge against all Paladins after being defeated by one. |
+
+## Goals: The Paladin’s Quest
+
+A Paladin's journey is often driven by a profound goal that transcends mere survival or conquest. This goal is the beacon that guides their actions and decisions, shaping their destiny.
+
+| d6  | Goal                                                                     |
+|-----|--------------------------------------------------------------------------|
+| 1   | **Peace**: You fight so that future generations will not have to.        |
+| 2   | **Revenge**: Your oath is the vehicle through which you will right an ancient wrong. |
+| 3   | **Duty**: You will live up to what you have sworn to do, or die trying.  |
+| 4   | **Leadership**: You will win a great battle that bards will sing about, and in so doing, you will become an example to inspire others. |
+| 5   | **Faith**: You know your path is righteous, or else the gods would not have set you upon it. |
+| 6   | **Glory**: You will lead the world into a grand new era, one that will be branded with your name. |
+
+## Symbols: The Banner of Faith
+
+A Paladin’s symbol is not just a mark of their faith; it is a rallying cry, a beacon of hope, and a reminder of the oath they have sworn. These symbols are often worn proudly, guiding the Paladin and those who follow them.
+
+| d6  | Symbol                                                                   |
+|-----|--------------------------------------------------------------------------|
+| 1   | A dragon, emblematic of your nobility in peace and your ferocity in combat. |
+| 2   | A clenched fist, because you are always ready to fight for your beliefs.  |
+| 3   | An upraised open hand, indicating your preference for diplomacy over combat. |
+| 4   | A red heart, showing the world your commitment to justice.               |
+| 5   | A black heart, signifying that emotions such as pity do not sway your dedication to your oath. |
+| 6   | An unblinking eye, meaning that you are ever alert to all threats against your cause. |
+
 
 _You must have a Charisma score and a Strength score of 13 or higher in order to multiclass in or out of this class._
 

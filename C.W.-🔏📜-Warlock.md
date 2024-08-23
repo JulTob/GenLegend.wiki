@@ -19,7 +19,114 @@ More often, though, the arrangement is similar to that between a master and an a
 
 Some warlocks find messages from their patrons etched on trees, mingled among tea leaves, or adrift in the clouds—messages that only the warlock can see. Other warlocks converse with their patrons in dreams or waking visions, or deal only with intermediaries.
 
+# The Warlock: Bargains in the Dark
 
+In the shadowy corners of the world, where the lines between reality and nightmare blur, the Warlock treads a perilous path. Unlike wizards who gain their power through study or sorcerers who are born with it, a Warlock’s magic comes from a pact—a deal struck with a being of unimaginable power. This pact is a bond that can grant immense power but at a price, often one that is not fully understood until it is too late. A Warlock’s patron could be a demon lord, an archfey, or something far older and more alien, and this relationship shapes the Warlock’s fate.
+
+The power granted to a Warlock is a double-edged sword, and every invocation of that power draws them deeper into the web of their patron's influence. Some Warlocks embrace their dark gifts, while others struggle against the weight of the pact, knowing that their soul hangs in the balance.
+
+## The Patron: The Source of Power
+
+Every Warlock is defined by the patron they serve. This being is not a god, but something perhaps just as powerful—or even more so. The nature of the patron influences the Warlock’s abilities, motivations, and even their personality. Whether the patron is a fey lord, a fiend, or an entity from beyond the stars, this relationship is central to the Warlock’s identity.
+
+
+## The Pact: The Warlock’s Bond
+
+A Warlock’s pact is more than just a source of power; it is a binding contract that defines the terms of their relationship with their patron. These pacts vary in nature, ranging from formal contracts to strange, whimsical demands that must be met to maintain the patron’s favor. The nature of the pact often reflects the personality of the patron and can significantly impact the Warlock's life.
+
+### Pacts
+
+| d6  | Pact |
+|-----|------|
+| 1   | You must carve or inscribe your patron's symbol on the wall of a building at least once a day. |
+| 2   | You are required to abstain from alcohol and other intoxicants as a test of your willpower. |
+| 3   | Your patron demands that you perform bizarre rituals at random intervals to maintain the pact. |
+| 4   | You can never wear the same outfit twice, as your patron finds such predictability boring. |
+| 5   | When you use an eldritch invocation, you must speak your patron's name aloud or risk incurring its displeasure. |
+| 6   | You must take immediate action against a specific enemy of your patron whenever directed. |
+
+## Signs of Patronage: The Mark of Power
+
+The bond between a Warlock and their patron often leaves a physical or supernatural mark, a sign that they are touched by something far beyond the mortal realm. These signs can be subtle, manifesting only when magic is used, or they can be a constant reminder of the pact that has been made.
+
+### Signs of Patronage
+
+| d6  | Sign |
+|-----|------|
+| 1   | One of your eyes looks the same as one of your patron's eyes. |
+| 2   | Each time you wake up, a small blemish appears on your face in a different place. |
+| 3   | You display outward symptoms of a disease but suffer no ill effects from it. |
+| 4   | Your tongue is an unnatural color, hinting at your otherworldly connection. |
+| 5   | You have a vestigial tail, a remnant of your patron's influence on your form. |
+| 6   | Your nose glows faintly in the dark, a subtle but undeniable mark of your pact. |
+
+## The Warlock’s Burden: The Cost of Power
+
+Power never comes without a price, and for Warlocks, the cost of their pact can take many forms. Whether it is a demand for service, a requirement to spread the patron's influence, or something more sinister, the Warlock must constantly weigh the benefits of their powers against the price they must pay.
+
+### The Patron’s Demands
+
+| d6  | Demand |
+|-----|--------|
+| 1   | Your patron requires you to convert others to its cause, spreading its influence wherever you go. |
+| 2   | You must perform regular sacrifices, offering up a portion of your own vitality or the life force of others. |
+| 3   | Your patron demands that you seek out and destroy its enemies, no matter the cost. |
+| 4   | You are required to carry a specific item or relic that is tied to your patron, never allowing it to leave your possession. |
+| 5   | Your patron occasionally takes control of your body, using you as a vessel to accomplish its own goals. |
+| 6   | You must avoid speaking your patron's true name aloud, for doing so might invoke its presence. |
+
+## Patron's Attitude: The Overlooked Power Dynamic
+
+Every relationship is a two-way street, but in the case of Warlocks and their patrons, it's not necessarily true that both sides of the street are of equal width or paved with the same stones. The feelings a Warlock holds for their patron—whether they are feelings of reverence, fear, or disdain—might be mirrored by the patron, or the two may view each other with vastly differing emotions.
+
+When determining the attitude your Warlock character holds toward their patron, also consider how things look from the patron's perspective. Is your patron a friend and ally, or an enemy that grants you power only because you forced a pact upon it?
+
+### Patron Attitudes
+
+| d6  | Attitude |
+|-----|----------|
+| 1   | Your patron has grand visions for you, but they are indifferent to your personal desires. |
+| 2   | Your patron harbors a deep, personal interest in you, perhaps seeing you as a favored servant or a piece in a grand game. |
+| 3   | The patron is cold and distant, granting power but never acknowledging your existence directly. |
+| 4   | Your patron has a malevolent streak, delighting in your suffering or testing your limits with cruel demands. |
+| 5   | Your relationship is one of mutual respect, with your patron recognizing your value and treating you as an equal. |
+| 6   | Your patron actively despises you but is bound by some ancient rule or agreement to grant you power. |
+
+## Special Terms of the Pact: The Fine Print
+
+A Warlock's pact can range from a loose agreement to a formal contract with lengthy, detailed clauses and lists of requirements. The terms of a pact—what a Warlock must do to receive a patron's favor—are always dictated by the patron. Occasionally, these terms include a special proviso that might seem odd or whimsical, but Warlocks take these dictates as seriously as they do the other requirements of their pacts.
+
+### Special Terms
+
+| d6  | Term |
+|-----|------|
+| 1   | When directed, you must take immediate action against a specific enemy of your patron. |
+| 2   | Your pact tests your willpower; you are required to abstain from alcohol and other intoxicants. |
+| 3   | At least once a day, you must inscribe or carve your patron's name or symbol on the wall of a building. |
+| 4   | You must occasionally conduct bizarre rituals to maintain your pact. |
+| 5   | You can never wear the same outfit twice, as your patron finds such predictability boring. |
+| 6   | When you use an eldritch invocation, you must speak your patron's name aloud or risk incurring its displeasure. |
+
+## Binding Mark: The Visible Price of Power
+
+Some patrons make a habit of—and often enjoy—marking the Warlocks under their sway in some fashion. A binding mark makes it clear—to those who know about such things—that the individual in question is bound to the patron's service. A Warlock might take advantage of such a mark, claiming it as proof of their pact, or they might want to keep it under wraps (if possible) to avoid the difficulties it might bring.
+
+### Binding Marks
+
+| d6  | Mark |
+|-----|------|
+| 1   | One of your eyes looks the same as one of your patron's eyes. |
+| 2   | Each time you wake up, a small blemish appears on your face in a different place. |
+| 3   | You display outward symptoms of a disease but suffer no ill effects from it. |
+| 4   | Your tongue is an unnatural color, hinting at your otherworldly connection. |
+| 5   | You have a vestigial tail, a remnant of your patron's influence on your form. |
+| 6   | Your nose glows faintly in the dark, a subtle but undeniable mark of your pact. |
+
+---
+
+---
+
+These notes capture the essence of the Warlock, a figure who dances on the edge of darkness, bound by a pact that offers both power and peril. The tables provide a way to add depth and complexity to your Warlock character, reflecting the intricate and often dangerous nature of their bond with their patron.
 [![Multiclass Video](https://img.youtube.com/vi/fPIkwvAiwQ8/maxresdefault.jpg)](https://youtu.be/fPIkwvAiwQ8)
 
 The Warlock |   |   |   |   |   |   |  

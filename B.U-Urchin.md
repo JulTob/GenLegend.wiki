@@ -61,3 +61,15 @@ d6 | Flaw
 5 | It's not stealing if I need it more than someone else.
 6 | People who can't take care of themselves get what they deserve.
 
+
+### Urchin: What Made You an Urchin?
+
+| d6  | I became an urchin because... |
+|-----|------------------------------|
+| 1   | Wanderlust caused me to leave my family to see the world. I look after myself. |
+| 2   | I ran away from a bad situation at home and made my own way in the world. |
+| 3   | Monstrous creatures raided my village and destroyed everything I held dear. I had to find a way to survive. |
+| 4   | A parent or older sibling taught me how to survive on the streets. |
+| 5   | When I was born, my parents abandoned me. I was raised in an orphanage until I could live on my own. |
+| 6   | My family was poor, so I had to leave home and earn my own keep. |
+

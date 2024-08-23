@@ -79,6 +79,18 @@ S  | Your master was cold and distant. You suspect that the two of you might be 
 6  | Your master was kind and generous, never critical of your progress. Nevertheless, you feel you never fully lived up to the expectations placed on you.
 
 
+### Monk: Why Did You Pursue Perfection?
+
+| d6  | I became a monk because... |
+|-----|----------------------------|
+| 1   | I was chosen to study at a secluded monastery. There, I found the guidance I sought. |
+| 2   | I learned of the monastery’s teaching and saw it as a way to become something greater. |
+| 3   | I was lost and directionless. The monastery gave me a new purpose. |
+| 4   | I could not find peace in my life, so I sought out the wisdom of the monastery. |
+| 5   | I wanted to master my mind and body and saw the way of the monk as the best path. |
+| 6   | I desired more than just a warrior’s skill, and I turned to the discipline of the monastery to guide me. |
+
+
 _You must have a Dexterity score and a Wisdom score of_ 
 $13$ 
 _or higher in order to multiclass in or out of this class._

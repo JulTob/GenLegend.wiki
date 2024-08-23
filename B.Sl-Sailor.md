@@ -81,6 +81,16 @@ d6 | Flaw
 6 | My pride will probably lead to my destruction.
 
 
+### Sailor: What Made You Become a Sailor?
+
+| d6  | I became a sailor because... |
+|-----|------------------------------|
+| 1   | I was press-ganged by pirates and forced to serve on their ship until I finally escaped. |
+| 2   | I wanted to see the world, so I signed on as a deckhand for a merchant ship. |
+| 3   | One of my relatives was a sailor who took me to sea. |
+| 4   | I needed to escape my home life quickly, and the sea was the only way out. |
+| 5   | Reavers attacked my community, so I found refuge on a ship until I could seek revenge. |
+| 6   | I had few prospects where I was living, so I left to find my fortune elsewhere. |
 
 
 

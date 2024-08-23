@@ -101,6 +101,16 @@ Druids often begin their training under the guidance of a mentor—a wise elder,
 
 Druids play a vital role in the world, often misunderstood or feared for their mysterious powers. They embody the natural forces they revere, producing magical phenomena that link them to the spirit of nature and the flow of life. Whether your druid character is a devout worshiper of nature, who scorns civilization and finds solace in the wild, or a city dweller striving to harmonize the civilized world with nature, these aspects can help flesh out their backstory and personality.
 
+### Druid: What Made You Turn to Nature?
+
+| d6  | I became a druid because... |
+|-----|----------------------------|
+| 1   | I saw too much devastation in the world, so I became the guardian of a sacred glade. |
+| 2   | I found a place among a circle of druids after I fled civilization. |
+| 3   | I have always had an affinity for the natural world. It drew me away from my home and into the wilds. |
+| 4   | While I was growing up, I saw spirits all around me—entities no one else could perceive. I sought out the druids to learn more about these spirits. |
+| 5   | I was raised in a druidic circle and the lessons I learned as a youth came naturally to me. |
+| 6   | I spent a lot of time observing the animals of the forest and studying their ways. When I called out to the spirits of nature, they answered. |
 
 
 Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th

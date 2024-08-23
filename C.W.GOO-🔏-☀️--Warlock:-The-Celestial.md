@@ -2,7 +2,7 @@
 
   
 <img src="https://cards.scryfall.io/art_crop/front/d/8/d8b718d8-fca3-4b3e-9448-6067c8656a9a.jpg?1651951703"
-width= 500 align="right">
+width= 300 align="right">
 
     
 
@@ -21,7 +21,7 @@ pact binds you to bring light to the dark places of the world.</em></strong></p>
 
 
 <img src="https://cards.scryfall.io/art_crop/front/0/6/068c44b9-0ba8-4275-b73d-18ad366f4b45.jpg?1562782046"
-width= 300 align="left">
+width= 200 align="left">
 
 
 <h3 id="toc0"><span>Expanded Spell List</span></h3>
@@ -58,7 +58,7 @@ $1$
 
 
 <img src="https://cards.scryfall.io/art_crop/front/e/3/e3378fe8-3355-48aa-90d4-9cb739200160.jpg?1584830686"
-width= 300 align="left">
+width= 200 align="left">
 
 <h3 id="toc2"><span>Healing Light</span></h3>
 
@@ -95,7 +95,7 @@ against one of its targets.</p>
 
 
 <img src="https://cards.scryfall.io/art_crop/front/4/f/4f0582b4-d951-4450-b158-4a34109e48cd.jpg?1656453196"
-width= 300 align="left">
+width= 200 align="left">
 
 
 <h3 id="toc4"><span>Celestial Resistance</span></h3>

@@ -26,7 +26,7 @@ Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-006.sofina.png"
 alt="DD" 
-width= 400
+width= 300
 align="right">
 
 
@@ -197,10 +197,10 @@ width= 300 align="right">
   -Choose two from Arcana, History, Insight, Investigation, Medicine, and Religion
 
 
-<img src="https://cards.scryfall.io/art_crop/front/3/1/31f1b2bd-fe06-45ec-99dc-ff357a7a31d2.jpg?1664411388"
-width= 300 align="right">
+
 
 # Equipment
+
 You start with the following equipment, in addition to the equipment granted by your background:
 
 - (a) a quarterstaff or (b) a dagger

@@ -4,6 +4,17 @@
 
 > Choose a god, a pantheon of gods, or some other quasi-divine being, and work with your DM to detail the nature of your religious service. Were you a lesser functionary in a temple, raised from childhood to assist the priests in the sacred rites? Or were you a high priest who suddenly experienced a call to serve your god in a different way? Perhaps you were the leader of a small cult outside of any established temple structure, or even an occult group that served a fiendish master that you now deny.
 
+### Acolyte: Why Did You Become an Acolyte?
+
+| d6  | I became an acolyte because... |
+|-----|------------------------------|
+| 1   | I ran away from home at an early age and found refuge in a temple. |
+| 2   | My family gave me to a temple, since they were too poor to support me. |
+| 3   | I grew up in a household with strong religious convictions. Entering the service of one or more gods seemed natural. |
+| 4   | An impassioned sermon struck a chord deep in my soul and moved me to serve the faith. |
+| 5   | I followed a childhood friend, a respected acquaintance, or a loved one into religious service. |
+| 6   | After encountering a true servant of the gods, I was so inspired that I immediately entered the service of a religious group. |
+
 
 Skill Proficiencies: 
 - Insight, 

@@ -4,6 +4,18 @@
 
 > You know what people want and you deliver, or rather, you promise to deliver. Common sense should steer people away from things that sound too good to be true, but common sense seems to be in short supply when you're around. The bottle of pink colored liquid will surely cure that unseemly rash, this ointment – nothing more than a bit of fat with a sprinkle of silver dust can restore youth and vigor, and there's a bridge in the city that just happens to be for sale. These marvels sound implausible, but you make them sound like the real deal.
 
+### Charlatan: What Made You a Charlatan?
+
+| d6  | I became a charlatan because... |
+|-----|------------------------------|
+| 1   | I was left to my own devices, and my knack for trickery got me through many scrapes. |
+| 2   | I learned early on that people are gullible and easy to exploit. |
+| 3   | I often got in trouble, but I managed to talk my way out of it every time. |
+| 4   | I took up with a confidence artist, and I learned the trade from them. |
+| 5   | After a few successful swindles, I realized I was hooked on the thrill of trickery. |
+| 6   | I was poor or hungry, and I needed to provide for myself and my family, so I learned to lie, cheat, and steal. |
+
+
 
 Skill Proficiencies: 
 - Deception, 

@@ -70,7 +70,19 @@ When a Sorcerer calls upon their power, the very air around them changes. The ac
 | 5   | If you are standing when you cast a spell, you rise six inches into the air and gently float back down. |
 | 6   | Illusory blue flames wreathe your head as you begin your casting, then abruptly disappear. |
 
----
+
+### Sorcerer: How Did You Discover Your Power?
+
+| d6  | I became a sorcerer because... |
+|-----|--------------------------------|
+| 1   | My magic manifested at a young age, and I have been honing my abilities ever since. |
+| 2   | I inherited my power from a parent or ancestor who was a powerful sorcerer. |
+| 3   | I survived an encounter with a magical creature, and its magic changed me. |
+| 4   | I was born under a strange star, and the cosmic energies have always been a part of me. |
+| 5   | I was a prodigy with innate magic, and I sought out a mentor to help me understand my power. |
+| 6   | I tapped into a well of magic within me and have been exploring its depths ever since. |
+
+
 
 
 _You must have a Charisma score of 13 or higher in order to multiclass in or out of this class._

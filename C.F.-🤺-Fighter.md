@@ -9,25 +9,125 @@
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/8/7/87b56584-8a61-40bc-99b5-7434a681fcdc.jpg?1674265487"
-width= 300 align="right">
 
-<div class="page-title page-header" bis_skin_checked="1"><span>Fighter</span></div>
+
+# Fighter
           
-          
+<img src="https://cards.scryfall.io/art_crop/front/8/7/87b56584-8a61-40bc-99b5-7434a681fcdc.jpg?1674265487"
+width= 300 align="right">      
         
             
-<div id="wad-dnd5e-above-content" class="wd-adunit wd-ad-np wd-adunit-above_content" data-request-id="" data-report="{&quot;enabled&quot;:true,&quot;wording&quot;:&quot;Report Ad&quot;,&quot;position&quot;:&quot;bottom-right&quot;,&quot;icon&quot;:true}" style="min-height: 90px; text-align: center; font-size: 0px;" bis_skin_checked="1" data-bidder="blank" data-creative-id=""></div>
+
+
 
         
     
+Fighters embody the essence of martial excellence. Masters of combat, they wield their weapons with an artistry that transcends mere skill, blending strength and strategy into a seamless dance of death. In every battlefield clash, the Fighter stands as a paragon of physical might, forging their destiny through iron, sweat, and relentless determination. Unlike those who rely on the fickle nature of magic, the Fighter’s power is born of discipline and the indomitable will to conquer.
 
-<div id="page-content" bis_skin_checked="1">
 
-<p><strong><em>Fighters share an unparalleled mastery with weapons and 
-armor, and a thorough knowledge of the skills of combat. They are well 
-acquainted with death, both meting it out and staring it defiantly in 
-the face.</em></strong></p>
+# Heraldry: The Banner You Bear
+
+Heraldry is more than a mere symbol; it is the heart of a fighter’s identity, a declaration of their lineage, ideals, and the battles they have fought. Each emblem tells a story of courage, honor, or tragedy, and serves as a beacon of hope or a warning to enemies. To carry a banner is to carry the weight of history, to fight not only for oneself but for the ideals it represents.
+
+| d6  | Heraldry Description                                                                                               |
+|-----|-------------------------------------------------------------------------------------------------------------------|
+| 1   | **The Rampant Griffin:** A majestic griffin, wings unfurled and claws bared, symbolizes the untamed spirit of freedom and the warrior’s fierce heart. |
+| 2   | **The Silver Crescent:** A moon partially veiled by clouds, evoking the mysteries of the night and the silent, deadly grace of a fighter who strikes unseen. |
+| 3   | **The Crimson Rose:** A delicate rose entwined with thorns, representing the bittersweet beauty of love and loss, and the fighter’s willingness to bleed for a cause. |
+| 4   | **The Iron Gauntlet:** A mailed fist raised in defiance, embodying unyielding strength, honor in battle, and the resolve to protect the innocent. |
+| 5   | **The Twin Swords:** Crossed blades gleaming under a starry sky, signifying the balance of might and mercy, and the eternal duel between light and darkness. |
+| 6   | **The Golden Phoenix:** A bird reborn from flames, embodying resurrection, hope in despair, and the relentless spirit that refuses to fall. |
+| 7   | **The Gold Dragon**: A rampant golden dragon on a green field, representing valor and a quest for wealth
+
+
+# Instructors: The Masters Who Molded You
+
+A Fighter’s path is shaped by those who came before them: the mentors who instilled in them the art of war and the principles that guide their blade. These masters of combat, whether fallen knights or enigmatic duelists, impart more than technique; they pass down a legacy, a way of life. The influence of a master is seen in every parry, every strike, and in the fighter’s unwavering resolve.
+
+| d12  | Instructor Description                                                                                            |
+|-----|-------------------------------------------------------------------------------------------------------------------|
+| 1   | **The Exiled Knight:** A once-noble warrior fallen from grace, who now roams the land, imparting wisdom through tales of honor lost and battles fought in the heart’s shadows. |
+| 2   | **The Enigmatic Duelist:** A mysterious swordsman who appears in the mists of dawn, teaching the art of the blade through riddles and the poetry of motion. |
+| 3   | **The Battle-Weary Veteran:** A soldier with eyes that have seen too much, who teaches you the harsh truths of war and the small, sacred joys worth fighting for. |
+| 4   | **The Hermit Sage:** A warrior-philosopher living in isolation, who reveals the secrets of inner peace and outer strength, where the sword becomes an extension of the soul. |
+| 5   | **The Wandering Gypsy:** A free spirit who dances with blades as they would with a lover, teaching you that combat is not just survival but also an art of passion and expression. |
+| 6   | **The Cursed Champion:** A hero bound by a tragic fate, who instructs you in the deadly techniques that have brought them both glory and sorrow, hoping to break the cycle through you. |
+| 7   | **Gladiator.** Your instructor was a slave who fought for freedom in the arena, or one who willingly chose the gladiator's life to earn money and fame.
+| 8   | **Military**. Your trainer served with a group of soldiers and knows much about working as a team. 
+| 9   | **City Watch**. Crowd control and peacekeeping are your instructor's specialties.
+| 10  | **Tribal Warrior**. Your instructor grew up in a tribe, where fighting for one's life was practically an everyday occurrence.
+| 11  | **Street Fighter**. Your trainer excels at urban combat, combining close-quarters work with silence and efficiency.
+| 12  | **Weapon Master**. Your mentor helped you to become one with your chosen weapon, by imparting highly specialized knowledge of how to wield it most effectively.
+
+
+# Signature Style
+
+Every Fighter cultivates a signature style, a unique approach to combat that becomes their hallmark. Whether it is a precise, calculated strike or a wild, furious onslaught, this style is a reflection of the Fighter’s soul. It is the embodiment of their training, experience, and the essence of who they are as warriors.
+
+| d6  | Signature Style Description                                                                                        |
+|-----|-------------------------------------------------------------------------------------------------------------------|
+| 1   | **The Dance of Shadows:** Your movements are a graceful ballet of light and dark, weaving between strikes like a wraith, leaving your enemies bewildered by your spectral grace. |
+| 2   | **The Thunderous Onslaught:** Every swing of your weapon is a tempest, each blow resonating with the raw power of the storm, shattering all defenses and heralding your unstoppable advance. |
+| 3   | **The Serene Tempest:** Your combat is a study in contrasts—calm yet violent, measured yet furious—striking with the precision of a poet penning his final, fatal verse. |
+| 4   | **The Whirling Dervish:** You spin through the battlefield like a cyclone, a flurry of steel and motion, embodying the chaos and beauty of a living storm. |
+| 5   | **The Iron Bastion:** Your style is one of immovable strength, each parry a mountain, each strike a landslide, standing as the unyielding guardian of all that is just. |
+| 6   | **The Eclipsing Moon:** You fight as if under the influence of a dark star, your strikes both mesmerizing and terrifying, a perfect blend of elegance and lethal intent. |
+
+# Combat Proficiencies
+
+A Fighter’s expertise is born from exhaustive training in a wide array of weapons and armor. Their proficiency with all forms of combat gear—be it a longsword, a bow, or a shield—makes them versatile and deadly in any battle. Whether engaging in close combat or striking from afar, the Fighter’s mastery is evident in every move.
+
+
+# Fighting Style
+
+At 1st level, Fighters select a Fighting Style, a reflection of their combat focus. Each style enhances specific aspects of battle, whether it be the precision of Archery or the resilience of Defense. This choice not only defines their combat effectiveness but also helps to shape their identity as warriors.
+
+- **Archery**: +2 bonus to attack rolls with ranged weapons.
+- **Blind Fighting**: Blindsight within 10 feet.
+- **Defense**: +1 bonus to AC while wearing armor.
+- Dueling: +2 bonus to damage rolls with a melee weapon in one hand.
+- Great Weapon Fighting: Reroll damage dice that land on 1 or 2.
+- Interception: Reduce damage to an ally within 5 feet.
+- Protection: Impose disadvantage on attacks against an ally within 5 feet.
+- Superior Technique: Gain a maneuver and a superiority die.
+- Thrown Weapon Fighting: +2 bonus to damage with thrown weapons.
+- Two-Weapon Fighting: Add ability modifier to the damage of the second attack.
+- Unarmed Fighting: Unarmed strikes deal 1d6 (or 1d8 if not wielding a weapon).
+
+
+# Second Wind
+
+At 1st level, the Fighter can draw upon deep reserves of stamina with Second Wind. As a bonus action, they regain hit points equal to 1d10 + their Fighter level, allowing them to fight on when others would fall.
+
+
+# Action Surge
+
+At 2nd level, the Fighter gains Action Surge, enabling them to push beyond their limits and take an additional action on their turn. This surge of effort can turn the tide of battle, making the Fighter a relentless force.
+
+
+# Martial Archetype
+
+At 3rd level, Fighters choose a Martial Archetype, defining their path as warriors. Whether mastering the strategic prowess of the Battle Master or the mystical abilities of the Eldritch Knight, this choice shapes their combat style and unlocks powerful abilities.
+
+
+# Extra Attack
+
+At 5th level, Fighters gain the ability to strike multiple times in a single turn with Extra Attack. This ability grows as they advance, making them unmatched in delivering sustained, overwhelming offense.
+
+
+# Indomitable
+
+Beginning at 9th level, Fighters gain Indomitable, reflecting their unyielding will. This ability allows them to reroll a failed saving throw, demonstrating their ability to defy even the direst of fates.
+
+
+# Survivor
+
+At 18th level, the Fighter attains Survivor, an embodiment of their unparalleled endurance. This ability allows them to regain hit points at the start of their turn when below half their hit point maximum, ensuring they can withstand even the most grueling battles.
+
+
+
+
+
 <p><em>You must have a Dexterity or Strength score of 13 or higher in order to multiclass in or out of this class.</em></p>
 
 

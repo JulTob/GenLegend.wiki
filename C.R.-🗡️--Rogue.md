@@ -57,6 +57,25 @@ In the Rogue's line of work, enemies are a given. Maybe it's a pirate captain yo
 | 5   | A fence who uses you as a messenger to set up illicit meetings. |
 | 6   | The proprietor of an illegal pit fighting arena where you once took bets—he wants you back, one way or another. |
 
+# Benefactors: The Hand That Feeds
+
+In the shadows of the city's underbelly, no rogue makes it far without a little help. Whether it's a favor from an old friend, a debt to be paid, or a mysterious figure pulling strings behind the scenes, a benefactor can be both a blessing and a curse. They might keep you out of jail or provide a timely tip-off, but in the end, every favor comes with strings attached. The question is, how long until they come to collect?
+
+### Who Holds Your Debt?
+
+| d6  | Benefactor |
+|-----|------------|
+| 1   | A smuggler kept you from getting caught but lost a valuable shipment in doing so. Now you owe that person an equally valuable favor. |
+| 2   | The Beggar King has hidden you from your pursuers many times, in return for future considerations. |
+| 3   | A magistrate once kept you out of jail in return for information on a powerful crime lord. |
+| 4   | Your parents used their savings to bail you out of trouble in your younger days and are now destitute. |
+| 5   | A dragon didn't eat you when it had the chance, and in return, you promised to set aside choice pieces of treasure for it. |
+| 6   | A druid once helped you out of a tight spot; now any random animal you see could be that benefactor, perhaps come to claim a return favor. |
+
+---
+
+These notes add a rich layer of depth to your Rogue character, underscoring the importance of those shadowy connections that might just save—or doom—you in the end.
+
 ## Roguish Archetypes: The Many Faces of Deception
 
 At the heart of every Rogue lies a choice—a path that defines how they ply their trade. Whether it’s the subtle art of manipulation, the thrill of the chase, or the allure of the high seas, a Rogue’s archetype is their signature, the calling card they leave behind.

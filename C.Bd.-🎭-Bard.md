@@ -53,6 +53,16 @@ Every bard dreams of creating a piece of art so powerful that it defines their l
 | 6.   | “A Fool in the Abyss”: A comedic poem about a jester’s misadventures in the demonic realms. |
 
 
+### Bard: What Drove You to Entertain?
+
+| d6  | I became a bard because... |
+|-----|----------------------------|
+| 1   | I awakened my latent talent by reading the right book at the right time. |
+| 2   | I was a gifted performer and attracted the attention of a master bard who schooled me in the old techniques. |
+| 3   | I joined a loose society of scholars and orators to learn new techniques of performance. |
+| 4   | I felt a deep calling to share the traditions and wisdom of my people. |
+| 5   | I saw a bard perform once, and the yearning to learn how to weave magic into words and music was unstoppable. |
+| 6   | I picked up a musical instrument one day and instantly discovered that I could play it. |
 
 
 <img src="https://cards.scryfall.io/art_crop/front/7/3/73255900-11ac-4a82-bd30-2dc24addd8e6.jpg?1674136545"

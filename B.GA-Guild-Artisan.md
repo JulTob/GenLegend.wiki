@@ -117,3 +117,13 @@ d6 | Flaw
 5 | I would kill to acquire a noble title.
 6 | I'm horribly jealous of anyone who can outshine my handiwork. Everywhere I go, I'm surrounded by rivals.
 
+### Guild Artisan: What Made You Join the Guild?
+
+| d6  | I became a guild artisan because... |
+|-----|------------------------------|
+| 1   | I was apprenticed to a master who taught me the guild’s business. |
+| 2   | I helped a guild artisan keep a secret, and in return I was taken on as an apprentice. |
+| 3   | One of my family members who belonged to the guild made a place for me. |
+| 4   | I was always good with my hands, so I took the opportunity to learn a trade. |
+| 5   | I wanted to get away from my home situation and start a new life. |
+| 6   | I learned the essentials of my craft from a mentor, but I had to join the guild to finish my training. |

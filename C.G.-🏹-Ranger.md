@@ -58,6 +58,18 @@ d6 | Sworn Enemies
 6 | You respect your chosen enemy, and you see your battles as a test of respective skills.
 
 
+### Ranger: What Drew You to the Wilderness?
+
+| d6  | I became a ranger because... |
+|-----|------------------------------|
+| 1   | I always loved the wilderness and spent much of my youth exploring its depths. |
+| 2   | My people lived on the edge of civilization, and I was trained in the ways of the wild. |
+| 3   | I saw the destruction wrought by monsters and vowed to hunt them down. |
+| 4   | I became a hunter to provide for my family, and the skills I gained turned me into a ranger. |
+| 5   | I found peace in the isolation of the wilds, away from the clamor of civilization. |
+| 6   | I always had an affinity for nature and animals, so I naturally gravitated toward the ranger’s path. |
+
+
 
 Level | Proficiency Bonus | Features | Spells Known | 1st | 2nd | 3rd | 4th | 5th
 -- | -- | -- | -- | -- | -- | -- | -- | --

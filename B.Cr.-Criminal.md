@@ -2,6 +2,18 @@
 
 > You are an experienced criminal with a history of breaking the law. You have spent a lot of time among other criminals and still have contacts within the criminal underworld. You're far closer than most people to the world of murder, theft, and violence that pervades the underbelly of civilization, and you have survived up to this point by flouting the rules and regulations of society.
 
+### Criminal: What Made You a Criminal?
+
+| d6  | I became a criminal because... |
+|-----|------------------------------|
+| 1   | I resented authority in my younger days and saw a life of crime as the best way to fight against tyranny and oppression. |
+| 2   | My family was poor, and I left home at an early age to make my own way. I learned that I could earn money by breaking the law. |
+| 3   | I fell in with a gang of reprobates and ne'er-do-wells, and I learned my specialty from them. |
+| 4   | A parent or relative taught me my criminal specialty to prepare me for the family business. |
+| 5   | I left home and found a place in a thieves' guild or some other criminal organization. |
+| 6   | I was always bored, so I turned to crime to pass the time and discovered I was quite good at it. |
+
+
 Skill Proficiencies: 
 - Deception, 
 - Stealth

@@ -169,3 +169,162 @@ What unusual or unique experiences has your character had? Perhaps they encounte
 ## Detailing Your Backstory
 
 Throughout your character’s life, they have crossed paths with countless other people, each potentially influencing their journey. The supplemental tables offer details about these figures, from their occupation and alignment to their race and class. These details can add richness to your character’s background and provide your Dungeon Master with additional material to draw upon during the campaign.
+
+
+### Life Events
+
+| d100 | Life Event |
+|------|------------|
+| 01-10 | You suffered a tragedy. Roll on the Tragedies table. |
+| 11-20 | You gained a bit of good fortune. Roll on the Boons table. |
+| 21-30 | You fell in love or got married. If you roll this result again, you experienced another romantic or familial connection. |
+| 31-40 | You made an enemy. Roll on the Enemies table. |
+| 41-50 | You made a friend. Roll on the Friends table. |
+| 51-70 | You spent time working in a job related to your background. Start the game with an extra 2d6 gp. |
+| 71-75 | You met someone important. Roll on the Important NPCs table. |
+| 76-80 | You went on an adventure. Roll on the Adventures table. |
+| 81-85 | You had a supernatural experience. Roll on the Supernatural Events table. |
+| 86-90 | You fought in a battle. Roll on the War table. |
+| 91-95 | You committed a crime or were wrongly accused of doing so. Roll on the Crime table, and then roll on the Punishment table. |
+| 96-99 | You encountered something magical. Roll on the Arcane Matters table. |
+| 00    | Something truly strange happened to you. Roll on the Weird Stuff table. |
+
+### Adventures
+
+| d100 | Outcome |
+|------|---------|
+| 01-10 | You nearly died. You have nasty scars to show for it, and you are missing an ear, 1d3 fingers, or 1d4 toes. |
+| 11-20 | You suffered a grievous injury. Although the wound healed, it still pains you from time to time. |
+| 21-30 | You were wounded, but in time you fully recovered. |
+| 31-40 | You contracted a disease while exploring a filthy warren. You recovered, but the disease might flare up again at the DM’s discretion. |
+| 41-50 | You were poisoned by a trap or a monster. You recovered, but the next time you must make a saving throw against poison, you do so with disadvantage. |
+| 51-60 | You lost something of sentimental value to you during your adventure. |
+| 61-70 | You were captured, and you spent 1d6 months as a prisoner before you escaped. |
+| 71-80 | You encountered a friendly creature that accompanied you for 1d4 weeks before heading off on its own. |
+| 81-90 | You found a considerable amount of treasure. You have 2d6 × 10 gp left from your share of it. |
+| 91-99 | You found a minor magical item (of the DM’s choice). |
+| 00    | You found a rare and wondrous item (of the DM’s choice). |
+
+### Boons
+
+| d10  | Boon |
+|------|------|
+| 1    | A friendly wizard gave you a spell scroll containing one cantrip (of the DM’s choice). |
+| 2    | You saved the life of a commoner who now owes you a life debt. This individual accompanies you on your travels and performs mundane tasks for you but will leave if neglected, abused, or imperiled. |
+| 3    | You found a riding horse. |
+| 4    | You found some money. You have 1d20 gp in addition to your regular starting funds. |
+| 5    | A relative bequeathed you a simple weapon of your choice. |
+| 6    | You found something interesting. You gain one additional trinket. |
+| 7    | You once performed a service for a local temple. The next time you visit the temple, you can receive healing up to your hit point maximum. |
+| 8    | A friendly alchemist gifted you with a potion of healing or a vial of acid, as you choose. |
+| 9    | A distant relative left you a stipend that enables you to live at the comfortable lifestyle for 1d20 years. |
+| 10   | A random wizard once enchanted you with a spell. Roll a d20. On a 1, you were cursed; on a 2-20, you gain a random beneficial effect. |
+
+### Crime
+
+| d8   | Crime |
+|------|-------|
+| 1    | Murder |
+| 2    | Theft |
+| 3    | Burglary |
+| 4    | Assault |
+| 5    | Smuggling |
+| 6    | Kidnapping |
+| 7    | Extortion |
+| 8    | Counterfeiting |
+
+### Punishment
+
+| d12  | Punishment |
+|------|------------|
+| 1-3  | You did not commit the crime and were exonerated after being accused. |
+| 4-6  | You committed the crime or helped do so, but nonetheless the authorities found you not guilty. |
+| 7-8  | You were caught and convicted. You spent time in jail, chained to an oar, or performing hard labor. |
+| 9-10 | You escaped conviction by fleeing the town or city to avoid the punishment. |
+| 11-12 | You were convicted, but instead of imprisonment, you were pressed into military service. |
+
+### Arcane Matters
+
+| d10  | Magical Event |
+|------|---------------|
+| 1    | You were charmed or frightened by a spell. |
+| 2    | You were injured by the effect of a spell. |
+| 3    | You witnessed a powerful spell being cast by a cleric, a druid, a sorcerer, a warlock, or a wizard. |
+| 4    | You drank a potion (of the DM’s choice). |
+| 5    | You found a spell scroll (of the DM’s choice) and succeeded in casting the spell it contained. |
+| 6    | You were affected by teleportation magic. |
+| 7    | You turned invisible for a time. |
+| 8    | You identified an illusion for what it was. |
+| 9    | You saw a creature being conjured by magic. |
+| 10   | Your fortune was read by a diviner. Roll twice on the Life Events table but don’t apply the results. Instead, the DM picks one event as a portent of your future (which might or might not come true). |
+
+### Supernatural Events
+
+| d100 | Supernatural Event |
+|------|---------------------|
+| 01-05 | You were ensorcelled by a fey and enslaved for 1d6 years before you escaped. |
+| 06-10 | You saw a demon and ran away before it could do anything to you. |
+| 11-15 | A devil tempted you. Make a DC 10 Wisdom saving throw. On a failure, your alignment shifts one step toward evil (if it’s not evil already), and you start the game with an additional 1d20+50 gp. |
+| 16-20 | You woke up one morning miles from your home, with no idea how you got there. |
+| 21-30 | You visited a holy site and felt the presence of the divine there. |
+| 31-40 | You witnessed a falling red star, a face appearing in the frost, or some other bizarre happening. You are certain that it was an omen of some sort. |
+| 41-50 | You escaped certain death and believe it was the intervention of a god that saved you. |
+| 51-60 | You witnessed a minor miracle. |
+| 61-70 | You explored an empty house and found it to be haunted. |
+| 71-80 | You were briefly possessed by an otherworldly entity. |
+| 81-90 | You saw a ghost. |
+| 91-95 | You were haunted by something for weeks. |
+| 96-00 | A celestial or fiend visited you in your dreams to give a warning of dangers to come. |
+
+### Tragedies
+
+| d12  | Tragedy |
+|------|---------|
+| 1    | A family member or a close friend died. Roll once on the Cause of Death supplemental table. |
+| 2    | A friendship ended bitterly, and the other person is now hostile to you. The cause might have been a misunderstanding or something you or the former friend did. |
+| 3    | You lost all your possessions in a disaster, and you had to rebuild your life. |
+| 4    | You were imprisoned for a crime you didn’t commit and spent 1d6 years at hard labor, in jail, or shackled to an oar in a slave galley. |
+| 5    | War ravaged your home community, reducing it to rubble and ruin. You lost everything, and you must make a new start. |
+| 6    | A lover disappeared without a trace. You have been looking for that person ever since. |
+| 7    | A terrible blight in your home region caused crops to fail, and many starved. You lost a sibling or some other family member. |
+| 8    | You did something that brought terrible shame to you in the eyes of your family. You might eventually be able to atone for it, but until then, you are persona non grata. |
+| 9    | For a reason you were never told, you were exiled from your community. You might have returned, if the reason for your banishment no longer exists. |
+| 10   | A romantic relationship ended, and you are still haunted by its end. |
+| 11   | A current or prospective romantic partner of yours died. Roll once on the Cause of Death supplemental table. |
+| 12   | Something you did—or failed to do—caused the death of a sibling or a child. |
+
+### War
+
+| d12  | War Event |
+|------|-----------|
+| 1    | You were knocked out and left for dead. You woke up hours later with no recollection of the battle. |
+| 2    | You were badly injured in the fight, and you still bear the awful scars of those wounds. |
+| 3    | You ran away from the battle to save your life, but you still feel shame for your cowardice. |
+| 4    | You suffered only minor injuries, and the wounds all healed without leaving scars. |
+| 5    | You were captured and spent 1d6 months as a prisoner of war. |
+| 6    | You were separated from your unit and had to find your way back to friendly lines on your own. |
+| 7    | You led a retreat from the battlefield, and still some people call you a hero. |
+| 8    | You led a charge on the battlefield, and you were later decorated for bravery. |
+| 9    | You were commended by your superiors for your bravery and given a medal. |
+| 10   | You made an enemy on the battlefield. Roll on the Enemies table to determine this foe’s identity and the danger this enemy poses to you. |
+| 11   | You made a friend on the battlefield. Roll on the Friends table to determine this friendly character’s identity. |
+| 12   | You were celebrated for a heroic act, and you were promoted by your superiors. |
+
+### Weird Stuff
+
+| d12  | Weird Event |
+|------|------------|
+| 1    | You were turned into a toad and remained in that form for 1d4 weeks. |
+| 2    | You were petrified and remained a stone statue for a time until someone freed you. |
+| 3    | You were enslaved by a hag, a satyr, or some other being and lived in that creature’s thrall for 1d6 years. |
+| 4    | A dragon held you as a prisoner for 1d4 months until adventurers killed it. |
+| 5    | You were taken captive by drow and lived as a slave in the Underdark until you escaped. |
+| 6    | You served a powerful adventurer as a hireling. You have only recently left that service. |
+| 7    | You were the victim of a vampire, which bit you but did not kill you. |
+| 8    | A genie granted you a wish. However, the effect was not as you intended. |
+| 9    | You once headed into the Feywild but returned after 1d4 months, with no memory of what had happened. |
+| 10   | You were captured by a cult and nearly sacrificed on an altar to the dark god. You escaped, but you fear they will find you. |
+| 11   | You met a demigod, an archdevil, an archfey, a demon lord, or a titan, and you lived to tell the tale. |
+| 12   | You were swallowed by a giant fish and spent a month in its gullet before you escaped. |
+
+

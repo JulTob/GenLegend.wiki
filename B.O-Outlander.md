@@ -82,4 +82,14 @@ d6 | Flaw
 5 | Violence is my answer to almost any challenge.
 6 | Don't expect me to save those who can't save themselves. It is nature's way that the strong thrive and the weak perish.
 
+### Outlander: What Made You an Outlander?
+
+| d6  | I became an outlander because... |
+|-----|------------------------------|
+| 1   | I spent a lot of time in the wilderness as a youngster, and I came to love that way of life. |
+| 2   | From a young age, I couldn’t abide the stink of the cities and preferred to spend my time in nature. |
+| 3   | I came to understand the darkness that lurks in the wilds, and I vowed to combat it. |
+| 4   | My people lived on the edges of civilization, and I learned the methods of survival from my family. |
+| 5   | After a tragedy I retreated to the wilderness, leaving my old life behind. |
+| 6   | My family moved away from civilization, and I learned to adapt to my new environment. |
 

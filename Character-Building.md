@@ -7,28 +7,28 @@ graph TD
 
     %% Magic-using branches
     C -->|Yes| E{Do you want to study ancient tomes or be born with magic?}
-    E -->|Study (Wizard)| F[Wizard: The classic spellcaster who learns magic from books and scrolls.]
-    E -->|Born with Magic (Sorcerer)| G[Sorcerer: You have magic in your blood, casting powerful spells naturally.]
+    E -->|Study| F[Wizard: The classic spellcaster who learns magic from books and scrolls.]
+    E -->|Born with Magic | G[Sorcerer: You have magic in your blood, casting powerful spells naturally.]
     
     C -->|No| H{Do you want to be a healer or a protector of nature?}
-    H -->|Healer (Cleric)| I[Cleric: A holy warrior who heals wounds and smites enemies with divine power.]
-    H -->|Nature Protector (Druid)| J[Druid: A mystical guardian of the forests who can transform into animals.]
+    H -->|Healer | I[Cleric: A holy warrior who heals wounds and smites enemies with divine power.]
+    H -->|Nature Protector | J[Druid: A mystical guardian of the forests who can transform into animals.]
 
     C -->|I want a dark and mysterious path| K[Warlock: You made a pact with a powerful being to gain magical powers.]
 
     %% Physical combat branches
     D -->|Yes| L{Do you want to be a strong warrior or a nimble rogue?}
-    L -->|Strong Warrior (Fighter)| M[Fighter: A master of weapons, armor, and battle tactics.]
+    L -->|Strong Warrior | M[Fighter: A master of weapons, armor, and battle tactics.]
     L -->|Nimble Rogue| N[Rogue: A sneaky, agile character who excels in stealth and cunning attacks.]
     
     D -->|No| O{Do you want to fight with brute force or with discipline?}
-    O -->|Brute Force (Barbarian)| P[Barbarian: A fierce warrior who uses raw strength and rage to defeat foes.]
-    O -->|Discipline (Monk)| Q[Monk: A martial artist who channels inner energy to perform extraordinary feats.]
+    O -->|Brute Force | P[Barbarian: A fierce warrior who uses raw strength and rage to defeat foes.]
+    O -->|Discipline| Q[Monk: A martial artist who channels inner energy to perform extraordinary feats.]
 
     %% Other roles
     D -->|I want to mix magic and combat| R{Do you want to be a noble knight or a wilderness tracker?}
-    R -->|Noble Knight (Paladin)| S[Paladin: A holy warrior sworn to protect the innocent and vanquish evil.]
-    R -->|Wilderness Tracker (Ranger)| T[Ranger: A skilled hunter and tracker who is at home in the wilds.]
+    R -->|Noble Knight | S[Paladin: A holy warrior sworn to protect the innocent and vanquish evil.]
+    R -->|Wilderness Tracker | T[Ranger: A skilled hunter and tracker who is at home in the wilds.]
 
     D -->|I want to inspire others and be a jack-of-all-trades| U[Bard: A charming storyteller and musician who can cast spells and fight.]
 

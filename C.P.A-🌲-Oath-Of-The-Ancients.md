@@ -1,5 +1,9 @@
 > The Oath of the Ancients is as old as the race of elves and the rituals of the druids. Sometimes called fey knights, green knights, or horned knights, paladins who swear this oath cast their lot with the side of the light in the cosmic struggle against darkness because they love the beautiful and life-giving things of the world, not necessarily because they believe in principles of honor, courage, and justice. They adorn their armor and clothing with images of growing things-leaves, antlers, or flowers-to reflect their commitment to preserving life and light in the world.
 
+The Oath of the Ancients is as old as the first seedling that sprouted in the primordial forests. These Paladins, sometimes called fey knights, green knights, or horned knights, swear to uphold the Light in the face of encroaching darkness, cherishing all that is beautiful and life-giving in the world.
+
+### Tenets of the Ancients
+
 # Tenets of the Ancients
 
 The tenets of the Oath of the Ancients have been preserved for uncounted centuries. This oath emphasizes the principles of good above any concerns of law or chaos. Its four central principles are simple.
@@ -11,6 +15,15 @@ The tenets of the Oath of the Ancients have been preserved for uncounted centuri
 - ___Preserve Your Own Light.___ Delight in song and laughter, in beauty and art. If you allow the light to die in your own heart, you can't preserve it in the world.
 
 - ___Be the Light.___ Be a glorious beacon for all who live in despair. Let the light of your joy and courage shine forth in all your deeds.
+
+| Tenet      | Description |
+|------------|-------------|
+| $\color{#D0F1BF}Kindle⠀the⠀Light$  | Through your acts of mercy, kindness, and forgiveness, kindle the light of hope in the world, beating back despair. |
+| $\color{#B6D7B9}Shelter⠀the⠀Light$ | Where there is good, beauty, love, and laughter in the world, stand against the wickedness that would swallow it. Where life flourishes, stand against the forces that would render it barren. |
+| $\color{#9ABD97}Preserve⠀Your⠀Own⠀Light$ | Delight in song and laughter, in beauty and art. If you allow the light to die in your own heart, you can’t preserve it in the world. |
+| $\color{#646536}Be⠀the⠀Light$    | Be a glorious beacon for all who live in despair. Let the light of your joy and courage shine forth in all your deeds. |
+
+
 
 # Oath Spells
 

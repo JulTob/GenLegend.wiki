@@ -7,7 +7,7 @@ Inspiration Tables
 
 ### Cause of Death 
 
-For friends, parents, and lovers
+For friends, parents, masters, lovers...
 
 | d12 | Cause of Death |
 |-----|----------------|

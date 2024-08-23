@@ -122,9 +122,17 @@ Some patrons make a habit of—and often enjoy—marking the Warlocks under thei
 | 5   | You have a vestigial tail, a remnant of your patron's influence on your form. |
 | 6   | Your nose glows faintly in the dark, a subtle but undeniable mark of your pact. |
 
----
+### Warlock: What Pact Did You Make?
 
----
+| d6  | I became a warlock because... |
+|-----|-------------------------------|
+| 1   | I was driven by a thirst for power, and I sought out a patron to grant it to me. |
+| 2   | I was contacted by an otherworldly being who offered me power in exchange for my service. |
+| 3   | I made a desperate bargain to save my life or the life of someone I love. |
+| 4   | I stumbled upon a forbidden tome that connected me to my patron. |
+| 5   | I have always felt a connection to otherworldly forces, and I sought out a patron to guide me. |
+| 6   | I was born with a mark that connected me to my patron, and I could not ignore the call. |
+
 
 These notes capture the essence of the Warlock, a figure who dances on the edge of darkness, bound by a pact that offers both power and peril. The tables provide a way to add depth and complexity to your Warlock character, reflecting the intricate and often dangerous nature of their bond with their patron.
 [![Multiclass Video](https://img.youtube.com/vi/fPIkwvAiwQ8/maxresdefault.jpg)](https://youtu.be/fPIkwvAiwQ8)

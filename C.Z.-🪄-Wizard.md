@@ -1,34 +1,3 @@
-<img 
-src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-006.sofina.png"
-alt="DD" 
-width= 500
-align="left">
-
-
-
-
-
-
-> Clad in the silver robes that denote her station, an elf closes her eyes to shut out the distractions of the battlefield and begins her quiet chant. Fingers weaving in front of her, she completes her spell and launches a tiny bead of fire toward the enemy ranks, where it erupts into a conflagration that engulfs the soldiers. Checking and rechecking his work, a human scribes an intricate magic circle in chalk on the bare stone floor, then sprinkles powdered iron along every line and graceful curve. When the circle is complete, he drones a long incantation. A hole opens in space inside the circle, bringing a whiff of brim stone from the otherworldly plane beyond. Crouching on the floor in a dungeon intersection, a gnome tosses a handful of small bones inscribed with mystic symbols, muttering a few words of power over them. Closing his eyes to see the visions more clearly, he nods slowly, then opens his eyes and points down the passage to his left. Wizards are supreme magic-users, defined and united as a class by the spells they cast. Drawing on the subtle weave of magic that permeates the cosmos, wizards cast spells of explosive fire, arcing lightning, subtle deception, and brute-force mind control. Their magic conjures monsters from other planes of existence, glimpses the future, or turns slain foes into zombies. Their mightiest spells change one substance into another, call meteors down from the sky, or open portals to other worlds.
-
-
-<img 
-src="https://media1.giphy.com/media/mRwvEhDH8IIq4/giphy.gif?cid=790b7611c4428ba5ac99c0c94b7f860a97a49e1a348c2f96&rid=giphy.gif&ct=g"
-alt="DD" 
-width= 300
-align="right">
-
-# Scholars of the Arcane
-Wild and enigmatic, varied in form and function, the power of magic draws students who seek to master its mysteries. Some aspire to become like the gods, shaping reality itself. Though the casting of a typical spell requires merely the utterance of a few strange words, fleeting gestures, and sometimes a pinch or clump of exotic materials, these surface components barely hint at the expertise attained after years of apprenticeship and countless hours of study. Wizards live and die by their spells. Everything else is secondary. They learn new spells as they experiment and grow in experience. They can also learn them from other wizards, from ancient tomes or inscriptions, and from ancient creatures (such as the fey) that are steeped in magic.
-
-<img src="https://cards.scryfall.io/art_crop/front/b/4/b443504e-1b25-4565-bad7-2575826c7bb9.jpg?1657266320"
-width= 300 align="left">
-
-# Arcane Traditions
-The study of wizardry is ancient, stretching back to the earliest mortal discoveries of magic. It is firmly established in the worlds of D&D, with various traditions dedicated to its complex study. The m ost common arcane traditions in the multiverse revolve around the schools of magic. Wizards through the ages have cataloged thousands of spells, grouping them into eight categories called schools. In some places, these traditions are literally schools; a wizard might study at the School of Illusion while another studies across town at the School of Enchantment. In other institutions, the schools are more like academic departments, with rival faculties competing for students and funding. Even wizards who train apprentices in the solitude of their own towers use the division of magic into schools as a learning device, since the spells of each school require mastery of different techniques.
-
-
-[![Multiclass Video](https://img.youtube.com/vi/k04sCi_cwtY/maxresdefault.jpg)](https://youtu.be/k04sCi_cwtY)
 
 Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -53,6 +22,46 @@ Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 
 19th | +6 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1
 20th | +6 | Signature Spell | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1
 
+
+<img 
+src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-006.sofina.png"
+alt="DD" 
+width= 400
+align="right">
+
+
+
+
+
+
+> In a quiet glade, far from the noise of the world, an elf stands still as the morning mist. She breathes deeply, letting her mind settle into the rhythms of the earth beneath her feet. With a soft murmur, her fingers trace patterns in the air, weaving a delicate spell. A single spark leaps from her hands, dancing through the air before it blooms into a wave of fire, rolling over the horizon like a dawn.
+
+> In the shadowed corner of an ancient library, a human kneels on the cold stone floor. His hands move with careful precision, tracing lines of chalk that form a complex circle. Each stroke is a word in the language of creation, each curve a note in the symphony of the cosmos. As he completes the final arc, he whispers an incantation. The air within the circle shimmers and parts, revealing a void where reality thins, and the breath of another world mingles with our own.
+
+> Deep within the earth, where light never reaches, a gnome crouches at a crossroads. From a leather pouch, he draws bones etched with old runes, relics of forgotten stories. He casts them onto the ground, watching as they tumble and settle. His eyes close, and he listens—not with his ears, but with that inner sense that touches the currents of time and fate. When he opens his eyes, he knows the path he must take.
+
+> Wizards are the stewards of magic, not merely wielders of power, but weavers of the unseen threads that bind the universe. They draw from the deep wells of magic that flow through the fabric of existence, casting spells that can ignite the sky, shape the mind, or even bend the laws of nature. Their magic summons beings from other realms, peers into the yet-to-be, and reanimates the still. With their greatest spells, wizards can reshape the world, calling forth the stars themselves or tearing open the boundaries between realities.
+
+
+
+<img 
+src="https://media1.giphy.com/media/mRwvEhDH8IIq4/giphy.gif?cid=790b7611c4428ba5ac99c0c94b7f860a97a49e1a348c2f96&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
+# Scholars of the Arcane
+Wild and enigmatic, varied in form and function, the power of magic draws students who seek to master its mysteries. Some aspire to become like the gods, shaping reality itself. Though the casting of a typical spell requires merely the utterance of a few strange words, fleeting gestures, and sometimes a pinch or clump of exotic materials, these surface components barely hint at the expertise attained after years of apprenticeship and countless hours of study. Wizards live and die by their spells. Everything else is secondary. They learn new spells as they experiment and grow in experience. They can also learn them from other wizards, from ancient tomes or inscriptions, and from ancient creatures (such as the fey) that are steeped in magic.
+
+<img src="https://cards.scryfall.io/art_crop/front/b/4/b443504e-1b25-4565-bad7-2575826c7bb9.jpg?1657266320"
+width= 300 align="left">
+
+# Arcane Traditions
+The study of wizardry is ancient, stretching back to the earliest mortal discoveries of magic. It is firmly established in the worlds of D&D, with various traditions dedicated to its complex study. The m ost common arcane traditions in the multiverse revolve around the schools of magic. Wizards through the ages have cataloged thousands of spells, grouping them into eight categories called schools. In some places, these traditions are literally schools; a wizard might study at the School of Illusion while another studies across town at the School of Enchantment. In other institutions, the schools are more like academic departments, with rival faculties competing for students and funding. Even wizards who train apprentices in the solitude of their own towers use the division of magic into schools as a learning device, since the spells of each school require mastery of different techniques.
+
+
+[![Multiclass Video](https://img.youtube.com/vi/k04sCi_cwtY/maxresdefault.jpg)](https://youtu.be/k04sCi_cwtY)
+
 <img src="https://cards.scryfall.io/art_crop/front/6/e/6e7b0e29-09d9-4b3e-ab94-f1f4a61d9159.jpg?1675202675"
 width= 300 align="right">
 
@@ -74,7 +83,58 @@ width= 300 align="right">
 You can make a wizard quickly by following these suggestions. First, Intelligence should be your highest ability score, followed by Constitution or Dexterity. If you plan to join the School of Enchantment, make Charisma your next-best score. Second, choose the sage background. Third, choose the mage hand, light, and ray of frost cantrips, along with the following 1st-level spells for your spellbook: burning hands, charm person, feather fall, mage armor, magic missile, and sleep.
 
 
+# The Wizard: Weavers of the Arcane
 
+In the world of wizards, knowledge is power, and the pursuit of understanding is a journey that spans lifetimes. Wizards are scholars of the arcane, seekers of truths hidden in the very fabric of reality. Their spellbooks are more than just collections of spells; they are tomes of wisdom, repositories of secrets that could shape the world—or destroy it. To be a wizard is to stand on the precipice of the unknown, to peer into the void and pull forth the threads of magic that weave the universe together.
+
+## Spellbook: The Wizard’s Soul
+
+A wizard’s spellbook is their most prized possession, a symbol of their dedication to the arcane arts. It is a living document, constantly evolving as the wizard's understanding grows. Each spell recorded within its pages represents hours of study, practice, and, perhaps, a touch of inspiration from realms beyond mortal comprehension.
+
+### Spellbooks
+
+| d6  | Spellbook |
+|-----|-----------|
+| 1   | The tome is a gift from your master, an aged volume whose margins are filled with notes and observations from your early studies. |
+| 2   | You found this spellbook in an ancient library, its pages filled with strange, faded script that you have slowly deciphered. |
+| 3   | Your spellbook is a plain, functional volume, but its pages are treated to withstand fire, water, and time itself. |
+| 4   | The book is a finely bound, gilt-edged tome, a work of art as much as a tool of study, passed down through generations of wizards. |
+| 5   | You created this spellbook yourself, stitching together pages from various sources and filling it with your unique insights. |
+| 6   | Your spellbook is a loose collection of notes, scrounged together after you lost your previous tome in a magical mishap. |
+
+## Ambition: The Wizard’s Drive
+
+Few wizards embark on the study of magic without a personal goal—a vision of what they might achieve through mastery of the arcane. For some, magic is a means to an end; for others, it is an end in itself, a pursuit of knowledge for the sheer joy of discovery. Whatever the case, a wizard's ambition often defines their path, driving them to great heights—or to their doom.
+
+### Ambitions
+
+| d6  | Ambition |
+|-----|----------|
+| 1   | You will prove that the gods aren’t as powerful as folk believe. |
+| 2   | Immortality is the end goal of your studies. |
+| 3   | If you can fully understand magic, you can unlock its use for all and usher in an era of equality. |
+| 4   | Magic is a dangerous tool. You use it to protect what you treasure. |
+| 5   | Arcane power must be taken away from those who would abuse it. |
+| 6   | You will become the greatest wizard the world has seen in generations. |
+
+## Eccentricity: The Wizard’s Quirk
+
+Endless hours of solitary study and research can leave their mark on a wizard. These eccentricities are the outward signs of a mind that has wandered far beyond the borders of the mundane, delving into mysteries that most cannot fathom. While these quirks might seem odd to others, they are often the keys to a wizard's genius.
+
+### Eccentricities
+
+| d6  | Eccentricity |
+|-----|-------------|
+| 1   | You have the habit of tapping your foot incessantly, which often annoys those around you. |
+| 2   | Your memory is quite good, but you have no trouble pretending to be absentminded when it suits your purposes. |
+| 3   | You never enter a room without looking to see what's hanging from the ceiling. |
+| 4   | Your most prized possession is a dead worm that you keep inside a potion vial. |
+| 5   | When you want people to leave you alone, you start talking to yourself. That usually does the trick. |
+| 6   | Your fashion sense and grooming—or more accurately, lack thereof—sometimes cause others to assume you are a beggar. |
+
+---
+
+These notes capture the essence of the Wizard—a figure who is as much a part of the world as they are a master of it, driven by ambitions that reach beyond the stars and marked by the eccentricities that come with such profound knowledge.
 
 
 # Class Features

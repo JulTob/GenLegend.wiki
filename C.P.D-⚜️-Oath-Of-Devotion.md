@@ -1,6 +1,28 @@
 
 # Oath of Devotion
 
+### Tenets of Devotion
+
+| Tenet      | Description |
+|------------|-------------|
+| $Honesty$  | Don't lie or cheat. Let your word be your promise. |
+| $Courage$  | Never fear to act, though caution is wise. |
+| $Compassion$ | Aid others, protect the weak, and punish those who threaten them. Show mercy to your foes but temper it with wisdom. |
+| $Honor$   | Treat others with fairness and let your honorable deeds be an example to them. Do as much good as possible while causing the least amount of harm. |
+| $Duty$    | Be responsible for your actions and their consequences. Protect those entrusted to your care and obey those who have just authority over you. |
+
+### Oath Spells
+
+| Level | Spells |
+|-------|--------|
+| 3rd   | Protection from Evil and Good, Sanctuary |
+| 5th   | Lesser Restoration, Zone of Truth |
+| 9th   | Beacon of Hope, Dispel Magic |
+| 13th  | Freedom of Movement, Guardian of Faith |
+| 17th  | Commune, Flame Strike |
+
+The Oath of Devotion binds a Paladin to the loftiest ideals of justice, virtue, and order. Known as cavaliers, white knights, or holy warriors, these Paladins embody the archetype of the knight in shining armor, ever vigilant against the encroaching darkness.
+
 The Oath of Devotion binds a paladin to the loftiest ideals of justice, virtue, and order. Sometimes called cavaliers, white knights, or holy warriors, these paladins meet the ideal of the knight in shining armor, acting with honor in pursuit of justice and the greater good. They hold themselves to the highest standards of conduct, and some, for better or worse, hold the rest of the world to the same standards. Many who swear this oath are devoted to gods of law and good and use their gods’ tenets as the measure of their devotion. They hold angels—the perfect servants of good—as their ideals, and incorporate images of angelic wings into their helmets or coats of arms.
 
 

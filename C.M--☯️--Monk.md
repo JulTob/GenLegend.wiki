@@ -1,11 +1,51 @@
+# ☯︎ Monk
+
 <img src="https://cards.scryfall.io/art_crop/front/f/9/f93870f9-343f-43e7-8ae8-e7aaa56aacca.jpg?1562766083"
 width= 300 align="left">
 
-# ☯︎ Monk
+
 
 > _Monks are united in their ability to magically harness the energy that flows in their bodies. Whether channeled as a striking display of combat prowess or a subtler focus of defensive ability and speed, this energy infuses all that a monk does._
 
+Monks are martial artists who harness the energy within their bodies to achieve extraordinary physical and spiritual feats. They are masters of unarmed combat, agility, and self-discipline. Drawing on their inner energy, known as ki, monks can perform supernatural abilities that transcend the limits of their physical form.
+
+
 [![Multiclass Video](https://img.youtube.com/vi/4ATXsErMpHQ/maxresdefault.jpg)](https://youtu.be/4ATXsErMpHQ)
+
+# Monastery
+
+Monasteries are the sacred grounds where monks dedicate their lives to the pursuit of inner mastery. These places, isolated from the mundane world, serve as both homes and sanctuaries for those who seek spiritual and physical perfection. The nature of the monastery where a monk trained often shapes their philosophy and approach to life. Each one is unique, steeped in ancient tradition, and imbued with the quiet power of discipline.
+
+d12 | Monastery  | Description
+-- | --------------------- | --
+1  | Mountain Monastery | Carved from the very rock of a mountain, this monastery stands sentinel over a treacherous pass, a fortress of solitude and strength.
+2 | Feywild Tree Monastery | Perched high in the branches of an immense tree within the Feywild, this monastery is a place of mystical tranquility.
+3 | Cloud Castle Monastery | Founded long ago by a cloud giant, this monastery floats within a castle made of clouds, accessible only by those who can fly.
+4 | Volcanic Hot Springs Monastery |  Nestled beside a volcanic system of hot springs and geysers, this monastery is often visited by azer traders who respect its seclusion.
+5 | Gnome Labyrinth Monastery | Built by gnomes, this underground labyrinth of tunnels and rooms is a haven of secrecy and cunning.
+6 | Gnome Labyrinth Monastery | Built by gnomes, this underground labyrinth of tunnels and rooms is a haven of secrecy and cunning.
+7 | Remote Temple | Built into the side of a cliff, where the monks train in the harshest conditions.
+8 | Hidden Sanctuary | In a forest the monks live in harmony with the creatures of the wild.
+9 | Bustling Urban Monastery | The monks interact with the people daily, offering wisdom and martial aid.
+10 | Grand Temple | A complex with towering spires and serene gardens, a center of learning and meditation.
+11 | Ancient Monastery | Tall with crumbling walls, where the monks protect forgotten secrets of martial arts.
+12 | Sacred Waterfall | A modest monastery near a sacred spring, where the monks are devoted to the spiritual purification of the body.
+
+# Monastic Icon
+
+Even within the ascetic lifestyle of monks, symbolism holds great significance. Many monastic orders revere certain creatures, seeing in them reflections of the virtues they strive to embody. These icons may be displayed subtly, such as a small token worn on the body, or through a posture or gesture that holds deep meaning within the order.
+
+
+d6 | Icon  | Description
+-- | --------------------- | --
+1 | Monkey | Admired for its agility and cleverness, the monkey represents quick reflexes and the ability to navigate the heights.
+2 | Dragon Turtle | Revered by the monks of coastal monasteries, the dragon turtle symbolizes strength, endurance, and the spirit of the sea.
+3 | Ki-rin | Embodying the nobility and duty of protecting the land, the ki-rin is a symbol of vigilance and righteousness.
+4 | Owlbear | Coexisting with a family of owlbears, the monks have learned the values of fierce protection and adaptability.
+5 | Hydra | A symbol of resilience and versatility, admired for its ability to strike from multiple angles simultaneously.
+6 | Dragon | A legendary creature whose ancient wisdom and power influence the teachings of the monastery long after its departure.
+
+
 
 _You must have a Dexterity score and a Wisdom score of_ 
 $13$ 
@@ -82,7 +122,8 @@ You start with the following equipment, in addition to the equipment granted by 
 
 # Unarmored Defense
 
-Beginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your Wisdom modifier.
+Monks rely on their agility and wisdom rather than armor for protection. 
+Beginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals `10 + your Dexterity modifier + your Wisdom` modifier.
 
 
 
@@ -95,6 +136,7 @@ Beginning at 1st level, while you are wearing no armor and not wielding a shield
 <img src="https://cards.scryfall.io/art_crop/front/e/4/e4991f81-3190-4d33-bf09-9d5387cbec11.jpg?1562830894"
 width= 300 align="right">
 
+Monks are unparalleled in unarmed combat.
 At 1st level, your practice of martial arts gives you mastery of combat styles that use unarmed strikes and monk weapons, which are shortswords and any simple melee weapons that don't have the two-handed or heavy property.
 
 You gain the following benefits while you are unarmed or wielding only monk weapons and you aren't wearing armor or wielding a shield:

@@ -72,9 +72,17 @@ In the shadows of the city's underbelly, no rogue makes it far without a little 
 | 5   | A dragon didn't eat you when it had the chance, and in return, you promised to set aside choice pieces of treasure for it. |
 | 6   | A druid once helped you out of a tight spot; now any random animal you see could be that benefactor, perhaps come to claim a return favor. |
 
----
+### Rogue: What Made You go Rogue?
 
-These notes add a rich layer of depth to your Rogue character, underscoring the importance of those shadowy connections that might just save—or doom—you in the end.
+| d6  | I became a rogue because... |
+|-----|-----------------------------|
+| 1   | I needed to escape a dire situation and quickly learned to survive by my wits. |
+| 2   | I sought to make my fortune, and I found that crime was a faster route than honest work. |
+| 3   | I discovered a talent for stealth and deception early in life, and I cultivated those skills. |
+| 4   | I joined a thieves’ guild and trained under a master rogue. |
+| 5   | I was a street urchin who learned to steal to survive. |
+| 6   | I found that I was good at slipping through the shadows and avoiding detection, so I turned those talents to good use. |
+
 
 ## Roguish Archetypes: The Many Faces of Deception
 

@@ -2,6 +2,16 @@
 
 > You come from a humble social rank, but you are destined for so much more. Already the people of your home village regard you as their champion, and your destiny calls you to stand against the tyrants and monsters that threaten the common folk everywhere.
 
+| d6  | I became a folk hero because... |
+|-----|------------------------------|
+| 1   | I learned what was right and wrong from my family. |
+| 2   | I was always enamored by tales of heroes and wished I could be something more than ordinary. |
+| 3   | I hated my mundane life, so when it was time for someone to step up and do the right thing, I took my chance. |
+| 4   | A parent or one of my relatives was an adventurer, and I was inspired by that person’s courage. |
+| 5   | A mad old hermit spoke a prophecy when I was born, claiming that I was destined for greatness. |
+| 6   | I have always stood up for those who are weaker than I am. |
+
+
 Skill Proficiencies: 
 - Animal Handling, 
 - Survival

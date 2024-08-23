@@ -13,10 +13,12 @@ Measures: Natural athleticism, bodily power
 
 ***
 
+
+## $\color{Lime} Dexterity$
+
 <img src="https://cards.scryfall.io/art_crop/front/4/0/4091a3cf-8a7d-4104-bd41-f0d893188730.jpg?1646016122"
 width= 200 align="left">
 
-## $\color{Lime} Dexterity$
 Measures: Physical agility, reflexes, balance, poise
 
 - ### $\color{Lime} Acrobatics$
@@ -25,19 +27,22 @@ Measures: Physical agility, reflexes, balance, poise
 
 ***
 
-<img src="https://cards.scryfall.io/art_crop/front/e/0/e086a062-d39b-4e2a-bde0-f4d6d1797a5f.jpg?1562836168"
-width= 300 align="right">
+
 
 
 ## $\color{Aqua} Constitution$
+<img src="https://cards.scryfall.io/art_crop/front/e/0/e086a062-d39b-4e2a-bde0-f4d6d1797a5f.jpg?1562836168"
+width= 300 align="right">
+
 Measures: Health, stamina, vital force, endurance
 
 ________
 
-<img src="https://cards.scryfall.io/art_crop/front/5/5/554c0b9b-3c92-44b3-90b4-a725c7b68a73.jpg?1675648462"
-width= 200 align="left">
+
 
 ## $\color{Cyan} Intelligence$
+<img src="https://cards.scryfall.io/art_crop/front/5/5/554c0b9b-3c92-44b3-90b4-a725c7b68a73.jpg?1675648462"
+width= 200 align="left">
 Measures: Mental acuity, information recall, analytical skill, reasoning, memory, Logical Arguments
 
 - ### $\color{Cyan} Arcana$
@@ -48,10 +53,12 @@ Measures: Mental acuity, information recall, analytical skill, reasoning, memory
 - $\color{Cyan} Technology$
 
 ________
+
+
+## $\color{MediumPurple} Wisdom$
 <img src="https://cards.scryfall.io/art_crop/front/0/6/06f9f54d-b8c7-407d-bc25-dad4db833208.jpg?1562628483"
 width= 300 align="right">
 
-## $\color{MediumPurple} Wisdom$
 Measures: Awareness, intuition, insight, perception, insight, Moral Arguments
 
 - ### $\color{MediumPurple} Animal ⠀Handling$
@@ -62,10 +69,13 @@ Measures: Awareness, intuition, insight, perception, insight, Moral Arguments
 
 ________
 
+
+
+## $\color{Red} Charisma$
+
 <img src="https://cards.scryfall.io/art_crop/front/7/1/712c64bc-ba0c-4bab-9329-54805f4efa8a.jpg?1562705286"
 width= 200 align="left">
 
-## $\color{Red} Charisma$
 Confidence, eloquence, leadership, force of personality, Emotionality, Emotional Arguments, Will, Conviction
 
 - ### $\color{Red} Deception$
@@ -91,11 +101,13 @@ With _Expertise_ you double the bonus
 - `D20 + %MOD + 2·PB`
 
 
+# PROFICIENCY BONUS
+
 <img 
 src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/810a1c0d-6325-42d4-8a49-31df8aed013e/d8fd3m4-75a42274-a1e5-4192-8f03-6424aa60ec4d.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzgxMGExYzBkLTYzMjUtNDJkNC04YTQ5LTMxZGY4YWVkMDEzZVwvZDhmZDNtNC03NWE0MjI3NC1hMWU1LTQxOTItOGYwMy02NDI0YWE2MGVjNGQuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.JXsQG1btP4YBHmgQw5-xuNOT6TzmhGBkwz-CgKpZzb4"
 width= 200 align="left">
 
-# PROFICIENCY BONUS
+
 Being generally cool.
 - Attack rolls using weapons you're proficient with 
 - Attack rolls with spells you cast

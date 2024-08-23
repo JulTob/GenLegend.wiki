@@ -1,7 +1,7 @@
 <img 
 src="https://media3.giphy.com/media/yUSLvx5GW5YgU/giphy.gif?cid=790b7611d24eb9051b82783415a03d5cb259a90350cfe2a0&rid=giphy.gif&ct=g"
 alt="Ranger" 
-width= 500
+width= 300
 align="right">
 
 > ###  Far from the bustle of cities and towns, past the hedges that shelter the most distant farms from the terrors of the wild, amid the dense-packed trees of trackless forests and across wide and empty plains, rangers keep their unending watch.
@@ -59,7 +59,13 @@ You start with the following equipment, in addition to the equipment granted by 
     (a) a dungeoneer's pack or (b) an explorer's pack
     A longbow and a quiver of 20 arrows
 
-Favored Enemy
+# Favored Enemy
+
+<img 
+src="https://cards.scryfall.io/art_crop/front/b/f/bf58b187-99c1-475f-a154-880047b1bb4f.jpg?1682207743"
+alt="Ranger" 
+width= 300
+align="right">
 
 Beginning at 1st level, you have significant experience studying, tracking, hunting, and even talking to a certain type of enemy.
 
@@ -69,10 +75,15 @@ You have advantage on Wisdom (Survival) checks to track your favored enemies, as
 
 When you gain this feature, you also learn one language of your choice that is spoken by your favored enemies, if they speak one at all.
 
+<img src="https://cards.scryfall.io/art_crop/front/9/a/9a8b1fea-3c5d-43d2-b4d2-e8938f3f7b9c.jpg?1572490675"
+alt="Ranger" width= 200 align="left">
+
 You choose one additional favored enemy, as well as an associated language, at 6th and 14th level. As you gain levels, your choices should reflect the types of monsters you have encountered on your adventures.
 Favored Foe (Optional)
 
 This 1st-level feature replaces the Favored Enemy feature and works with the Foe Slayer feature. You gain no benefit from the replaced feature and don't qualify for anything in the game that requires it.
+
+
 
 When you hit a creature with an attack roll, you can call on your mystical bond with nature to mark the target as your favored enemy for 1 minute or until you lose your concentration (as if you were concentrating on a spell).
 

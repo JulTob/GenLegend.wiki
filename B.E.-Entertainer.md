@@ -1,5 +1,17 @@
 > You thrive in front of an audience. You know how to entrance them, entertain them, and even inspire them. Your poetics can stir the hearts of those who hear you, awakening grief or joy, laughter or anger. Your music raises their spirits or captures their sorrow. Your dance steps captivate, your humor cuts to the quick. Whatever techniques you use, your art is your life.
 
+### Entertainer: Why Did You Become an Entertainer?
+
+| d6  | I became an entertainer because... |
+|-----|------------------------------|
+| 1   | Members of my family made ends meet by performing, so it was fitting for me to follow their example. |
+| 2   | I always had a keen insight into other people, enough so that I could make them laugh or cry with my stories or songs. |
+| 3   | I ran away from home to follow a minstrel troupe. |
+| 4   | I saw a bard perform once, and I knew from that moment on what I was born to do. |
+| 5   | I earned coin by performing on street corners and eventually made a name for myself. |
+| 6   | A traveling entertainer took me in and taught me the trade. |
+
+
 Skill Proficiencies: 
 - Acrobatics, 
 - Performance

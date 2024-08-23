@@ -73,6 +73,18 @@ Every Fighter cultivates a signature style, a unique approach to combat that bec
 | 5   | **The Iron Bastion:** Your style is one of immovable strength, each parry a mountain, each strike a landslide, standing as the unyielding guardian of all that is just. |
 | 6   | **The Eclipsing Moon:** You fight as if under the influence of a dark star, your strikes both mesmerizing and terrifying, a perfect blend of elegance and lethal intent. |
 
+### Fighter: What Made You a Fighter?
+
+| d6  | I became a fighter because... |
+|-----|------------------------------|
+| 1   | I wanted to hone my combat skills, and so I joined a war academy. |
+| 2   | I grew up in a harsh environment where I had to fight to survive. |
+| 3   | I lost everything in a war, and so I dedicated myself to mastering the art of combat. |
+| 4   | I joined a mercenary company and learned the ways of war from veterans. |
+| 5   | I was always a natural athlete, and I wanted to apply my talents to combat. |
+| 6   | I sought to escape a mundane life and found purpose in a life of combat. |
+
+
 # Combat Proficiencies
 
 A Fighter’s expertise is born from exhaustive training in a wide array of weapons and armor. Their proficiency with all forms of combat gear—be it a longsword, a bow, or a shield—makes them versatile and deadly in any battle. Whether engaging in close combat or striking from afar, the Fighter’s mastery is evident in every move.

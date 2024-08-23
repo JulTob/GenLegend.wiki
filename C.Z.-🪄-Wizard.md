@@ -43,6 +43,13 @@ align="right">
 > Wizards are the stewards of magic, not merely wielders of power, but weavers of the unseen threads that bind the universe. They draw from the deep wells of magic that flow through the fabric of existence, casting spells that can ignite the sky, shape the mind, or even bend the laws of nature. Their magic summons beings from other realms, peers into the yet-to-be, and reanimates the still. With their greatest spells, wizards can reshape the world, calling forth the stars themselves or tearing open the boundaries between realities.
 
 
+# The Wizard: Weavers of Reality
+
+To be a wizard is to walk a path steeped in mystery, where the pursuit of knowledge is both a privilege and a burden. Wizards are the architects of magic, shaping the world through their mastery of the arcane. They stand as scholars in a universe woven with threads of magic, each spell a stitch in the grand tapestry of existence. Their spellbooks are more than mere collections of incantations; they are living tomes, repositories of the ancient and the unknown, where each page turned brings them closer to understanding the hidden mechanics of the cosmos.
+
+
+
+# Scholars of the Arcane
 
 <img 
 src="https://media1.giphy.com/media/mRwvEhDH8IIq4/giphy.gif?cid=790b7611c4428ba5ac99c0c94b7f860a97a49e1a348c2f96&rid=giphy.gif&ct=g"
@@ -50,36 +57,48 @@ alt="DD"
 width= 300
 align="right">
 
-# Scholars of the Arcane
-Wild and enigmatic, varied in form and function, the power of magic draws students who seek to master its mysteries. Some aspire to become like the gods, shaping reality itself. Though the casting of a typical spell requires merely the utterance of a few strange words, fleeting gestures, and sometimes a pinch or clump of exotic materials, these surface components barely hint at the expertise attained after years of apprenticeship and countless hours of study. Wizards live and die by their spells. Everything else is secondary. They learn new spells as they experiment and grow in experience. They can also learn them from other wizards, from ancient tomes or inscriptions, and from ancient creatures (such as the fey) that are steeped in magic.
+Magic is a force that calls to those who yearn to understand the deeper truths of the world, those who seek not just knowledge, but mastery over the very essence of reality. To some, it is a path to godlike power, the means to shape the world with a word and a gesture. Yet, the true work of a wizard lies beneath the surface of these simple actions. A spell is more than an utterance or a flick of the hand; it is the culmination of years of study, the distillation of wisdom passed down through generations, and the personal insight gained from countless hours of practice and reflection.
 
-<img src="https://cards.scryfall.io/art_crop/front/b/4/b443504e-1b25-4565-bad7-2575826c7bb9.jpg?1657266320"
-width= 300 align="left">
+Wizards are defined by their spells, each one a thread in the tapestry of their life. All else fades in importance next to the pursuit of this arcane knowledge. They grow as they experiment, discovering new spells through their own efforts, or learning from the wisdom of others, whether through the whispered teachings of ancient wizards, the hidden knowledge of old tomes, or the mysteries shared by magical beings that dwell in the forgotten corners of the world. For a wizard, the journey of learning is endless, a path that winds ever deeper into the heart of magic itself.
+
 
 # Arcane Traditions
-The study of wizardry is ancient, stretching back to the earliest mortal discoveries of magic. It is firmly established in the worlds of D&D, with various traditions dedicated to its complex study. The m ost common arcane traditions in the multiverse revolve around the schools of magic. Wizards through the ages have cataloged thousands of spells, grouping them into eight categories called schools. In some places, these traditions are literally schools; a wizard might study at the School of Illusion while another studies across town at the School of Enchantment. In other institutions, the schools are more like academic departments, with rival faculties competing for students and funding. Even wizards who train apprentices in the solitude of their own towers use the division of magic into schools as a learning device, since the spells of each school require mastery of different techniques.
+
+<img src="https://cards.scryfall.io/art_crop/front/b/4/b443504e-1b25-4565-bad7-2575826c7bb9.jpg?1657266320"
+width= 200 align="left">
+
+The study of wizardry is as old as the first spark of fire, as ancient as the earliest whispers of magic. Across the worlds, wizards have shaped and refined their craft, creating traditions that reflect the many facets of the arcane. These traditions, known as schools of magic, are not just institutions but ways of understanding the world. Whether in grand academies where students compete for knowledge, or in the solitary towers of reclusive masters, these schools organize the vast array of spells into eight disciplines, each requiring its own unique mastery. Through these schools, the legacy of magic is passed down, one generation to the next, a timeless pursuit of the mysteries that lie beyond the veil.
 
 
 [![Multiclass Video](https://img.youtube.com/vi/k04sCi_cwtY/maxresdefault.jpg)](https://youtu.be/k04sCi_cwtY)
 
+
+
+# The Lure of Knowledge
+
 <img src="https://cards.scryfall.io/art_crop/front/6/e/6e7b0e29-09d9-4b3e-ab94-f1f4a61d9159.jpg?1675202675"
 width= 300 align="right">
 
-# The Lure of Knowledge
-Wizards’ lives are seldom mundane. The closest a wizard is likely to come to an ordinary life is working as a sage or lecturer in a library or university, teaching others the secrets of the multiverse. Other wizards sell their services as diviners, serve in military forces, or pursue lives of crime or domination. But the lure of knowledge and power calls even the most unadventurous wizards out of the safety of their libraries and laboratories and into crumbling ruins and lost cities. Most wizards believe that their counterparts in ancient civilizations knew secrets of magic that have been lost to the ages, and discovering those secrets could unlock the path to a power greater than any magic available in the present age.
+A wizard’s life is rarely ordinary. Some may find themselves teaching in libraries or universities, sharing the secrets of the cosmos with eager minds. Others might sell their skills as diviners, serve in armies, or even walk darker paths of crime and conquest. Yet, the call of the unknown is irresistible. Even the most cautious wizards are drawn from their studies into ancient ruins and forgotten cities, driven by the belief that lost secrets from ages past hold the key to powers beyond anything known today. It is this pursuit—of knowledge, of power—that pulls wizards from the safety of their books into the wilds of the world.
 
 
-<img src="https://cards.scryfall.io/art_crop/front/1/f/1f824caf-b32c-442a-8631-887831a57360.jpg?1624591811"
-width= 300 align="left">
+
 
 # Creating a Wizard
-Creating a wizard character demands a backstory dominated by at least one extraordinary event. How did your character first come into contact with magic? How did you discover you had an aptitude for it? Do you have a natural talent, or did you simply study hard and practice incessantly? Did you encounter a magical creature or an ancient tome that taught you the basics of magic? What drew you forth from your life of study? Did your first taste of magical knowledge leave you hungry for more? Have you received word of a secret repository of knowledge not yet plundered by any other wizard? Perhaps you’re simply eager to put your newfound magical skills to the test in the face of danger.
 
+<img src="https://cards.scryfall.io/art_crop/front/1/f/1f824caf-b32c-442a-8631-887831a57360.jpg?1624591811"
+width= 200 align="left">
+
+Creating a wizard begins with a story shaped by the extraordinary. What first led your character to the threshold of magic? Was it an innate talent that revealed itself, or the result of relentless study and practice? Perhaps it was an encounter with a mystical creature or the discovery of an ancient tome that opened the door to the arcane. What pulled you from the quiet pursuit of knowledge into the wider world? Was it the insatiable hunger for more after your first taste of magic? Or perhaps rumors of a hidden trove of secrets, untouched by others, lured you onward. Maybe, the thrill of testing your newfound power against the unknown drove you into the heart of danger. Each wizard’s journey begins with that moment: a spark that ignites a lifelong quest. What first led your character to the threshold of magic? Was it an innate talent that revealed itself, or the result of relentless study and practice? Perhaps it was an encounter with a mystical creature or the discovery of an ancient tome that opened the door to the arcane. What pulled you from the quiet pursuit of knowledge into the wider world? Was it the insatiable hunger for more after your first taste of magic? Or perhaps rumors of a hidden trove of secrets, untouched by others, lured you onward. Maybe, the thrill of testing your newfound power against the unknown drove you into the heart of danger. Each wizard’s journey begins with that moment—a spark that ignites a lifelong quest.
+
+
+
+
+# Quick Build
 
 <img src="https://cards.scryfall.io/art_crop/front/d/f/df2f81dc-2346-4bd9-aa3b-aaa2d3873415.jpg?1645415678"
 width= 300 align="right">
 
-# Quick Build
 You can make a wizard quickly by following these suggestions. First, Intelligence should be your highest ability score, followed by Constitution or Dexterity. If you plan to join the School of Enchantment, make Charisma your next-best score. Second, choose the sage background. Third, choose the mage hand, light, and ray of frost cantrips, along with the following 1st-level spells for your spellbook: burning hands, charm person, feather fall, mage armor, magic missile, and sleep.
 
 

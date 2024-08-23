@@ -1,12 +1,72 @@
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-003.forge.png"
 alt="DD" 
-width= 500
+width= 400
 align="right">
 
 > Rogues rely on skill, stealth, and their foes' vulnerabilities to get the upper hand in any situation. They have a knack for finding the solution to just about any problem, demonstrating a resourcefulness and versatility that is the cornerstone of any successful adventuring party.
 
 _You must have a Dexterity score of 13 or higher in order to multiclass in or out of this class._
+
+# The Rogue: The Shadow in the Alley
+
+The Rogue: sleek, cunning, and always one step ahead. In a world filled with danger, this is the person you want on your side when the shadows grow long and the stakes get high. The Rogue thrives where others falter, slipping through the cracks of society and emerging unscathed on the other side. Whether it's a heist gone wrong or a deal that needs to be made in a darkened alley, the Rogue is your ticket out. They walk the fine line between hero and villain, all while keeping their true intentions close to the chest.
+
+## The Code of the Streets
+
+Rogues don't live by the rules of polite society; they follow a different code, one written in the language of shadows and whispered deals. Every Rogue has a backstory filled with choices—some good, some bad—but all leading to one truth: out here, you survive by any means necessary. When the night gets cold and the city gets mean, you better believe the Rogue will have an ace up their sleeve.
+
+### Why Did You Become a Rogue?
+
+| d6  | Reason |
+|-----|--------|
+| 1   | I've always been nimble and quick of wit, so I decided to use those talents to help me make my way in the world. |
+| 2   | An assassin or a thief wronged me, so I focused my training on mastering the skills of my enemy to better combat foes of that sort. |
+| 3   | An experienced rogue saw something in me and taught me several useful tricks. |
+| 4   | I decided to turn my natural lucky streak into the basis of a career, though I still realize that improving my skills is essential. |
+| 5   | I took up with a group of ruffians who showed me how to get what I want through sneakiness rather than direct confrontation. |
+| 6   | I'm a sucker for a shiny bauble or a sack of coins, as long as I can get my hands on it without risking life and limb. |
+
+## Guilty Pleasures: The Rogue’s Secret Sin
+
+Every Rogue has a weakness, something that draws them like a moth to a flame. This guilty pleasure is often a secret, something that could compromise them if the wrong person found out. But in the end, it's what makes them human, and maybe, just maybe, it's what keeps them in the game.
+
+### What’s Your Weakness?
+
+| d6  | Pleasure |
+|-----|----------|
+| 1   | Large gems. The bigger, the better. |
+| 2   | A smile from a pretty face. You can’t resist a charming grin. |
+| 3   | A new ring for your finger, something flashy and expensive. |
+| 4   | The chance to deflate someone's ego, especially if they deserve it. |
+| 5   | The finest food and drink. Nothing but the best for you. |
+| 6   | Adding to your collection of exotic coins, rare and valuable. |
+
+## Adversaries: The Thorns in the Rogue’s Side
+
+In the Rogue's line of work, enemies are a given. Maybe it's a pirate captain you crossed on your last job, or a master spy who didn't appreciate your last report. Either way, these adversaries make life difficult, and in a city where everyone is looking for an edge, they could be your undoing.
+
+### Who’s After You?
+
+| d6  | Adversary |
+|-----|-----------|
+| 1   | The pirate captain on whose ship you once served; what you call moving on, the captain calls mutiny. |
+| 2   | A master spy to whom you unwittingly fed bad information, which led to the assassination of the wrong target. |
+| 3   | The master of the local thieves' guild, who wants you to join the organization or leave town. |
+| 4   | An art collector who uses illegal means to acquire masterpieces, and has his eye on you. |
+| 5   | A fence who uses you as a messenger to set up illicit meetings. |
+| 6   | The proprietor of an illegal pit fighting arena where you once took bets—he wants you back, one way or another. |
+
+## Roguish Archetypes: The Many Faces of Deception
+
+At the heart of every Rogue lies a choice—a path that defines how they ply their trade. Whether it’s the subtle art of manipulation, the thrill of the chase, or the allure of the high seas, a Rogue’s archetype is their signature, the calling card they leave behind.
+
+
+
+---
+
+These notes should help you get into the mindset of a Rogue, blending the grit of a detective noir novel with the cunning and skill of a D&D adventurer.
+
 
 [![Multiclass Video](https://img.youtube.com/vi/anybhrieUqg/maxresdefault.jpg)](https://youtu.be/anybhrieUqg)
 

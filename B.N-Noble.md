@@ -98,3 +98,14 @@ d6 | Flaw
 5 | In fact, the world does revolve around me.
 6 | By my words and actions, I often bring shame to my family.
 
+### Noble: Why Did You Become a Noble?
+
+| d6  | I became a noble because... |
+|-----|------------------------------|
+| 1   | I came from an old and storied family, and it fell to me to preserve the family name. |
+| 2   | My family has been disgraced, and I intend to clear our name. |
+| 3   | My family recently came by its title, and that elevation thrust us into a new and strange world. |
+| 4   | My family has a title, but none of my ancestors have distinguished themselves since we gained it. |
+| 5   | My family is filled with remarkable people. I hope to live up to their example. |
+| 6   | I hope to increase my family’s power and influence. |
+

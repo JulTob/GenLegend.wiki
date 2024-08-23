@@ -97,3 +97,15 @@ d6 | Flaw
 # Other Hermits
 
 This hermit background assumes a contemplative sort of seclusion that allows room for study and prayer. If you want to play a rugged wilderness recluse who lives off the land while shunning the company of other people, look at the [Outlander](http://dnd5e.wikidot.com/background:outlander) background. On the other hand, if you want to go in a more religious direction, the [Acolyte](http://dnd5e.wikidot.com/background:acolyte) might be what you're looking for. Or you could even be a [Charlatan](http://dnd5e.wikidot.com/background:charlatan), posing as a wise and holy person and letting pious fools support you.
+
+
+### Hermit: What Made You a Hermit?
+
+| d6  | I became a hermit because... |
+|-----|------------------------------|
+| 1   | My enemies ruined my reputation, and I fled to the wilds to avoid further disparagement. |
+| 2   | I am comfortable with being isolated, as I seek inner peace. |
+| 3   | I never liked the people I grew up with, so I left to be alone. |
+| 4   | I felt compelled to forsake my past, but did so with great reluctance, and sometimes I regret making that decision. |
+| 5   | I lost everything—my home, my family, my friends. Going it alone was all I could do. |
+| 6   | Society's decadence disgusted me, so I decided to leave it behind. |

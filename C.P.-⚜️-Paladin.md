@@ -125,6 +125,17 @@ A Paladin’s symbol is not just a mark of their faith; it is a rallying cry, a 
 | 5   | A black heart, signifying that emotions such as pity do not sway your dedication to your oath. |
 | 6   | An unblinking eye, meaning that you are ever alert to all threats against your cause. |
 
+### Paladin: What Called You to Serve?
+
+| d6  | I became a paladin because... |
+|-----|------------------------------|
+| 1   | I was raised in the church, and I devoted my life to the faith from an early age. |
+| 2   | I saw the wickedness of the world and vowed to stand against it. |
+| 3   | I felt a calling from a divine power to defend the innocent and the righteous. |
+| 4   | My family was slain by evil forces, and I swore an oath of vengeance. |
+| 5   | I took up arms to protect those who could not protect themselves. |
+| 6   | I was inspired by the example of a great paladin and resolved to follow in their footsteps. |
+
 
 _You must have a Charisma score and a Strength score of 13 or higher in order to multiclass in or out of this class._
 

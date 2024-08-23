@@ -14,11 +14,23 @@ In the grand tapestry of Dungeons & Dragons, the Paladin stands as a paragon of 
 
 When a Paladin swears their sacred oath, they bind themselves to a cause greater than any mortal ambition. Some are driven by a burning desire to right ancient wrongs, while others are compelled by a divine vision, becoming the sword and shield of their deity on the material plane. Each Paladin’s journey is marked by the struggles they face, the enemies they vanquish, and the allies they protect. Their worth is not measured in the number of foes they lay low, but in the lives they save and the hearts they turn toward mercy and justice.
 
+<img 
+src="https://cards.scryfall.io/art_crop/front/e/4/e45da7c2-d869-4b51-956c-287d0b0d2df4.jpg?1562276465"
+alt="DD" 
+width= 200
+align="left">
+
 As they progress, Paladins grow in both power and purpose, with their divine abilities reflecting their unwavering commitment to their oath. Whether they choose the path of conquest, redemption, or another sacred duty, each Paladin shapes the world around them, leaving a legacy that echoes through the ages. Their symbols, often displayed proudly on their armor or carried as tokens, are a testament to their unyielding faith and their eternal vigilance against the encroaching darkness.
 
 In the end, a Paladin’s life is one of eternal struggle, not just against the forces of evil, but against their own temptations and flaws. They are heroes forged in the fires of their convictions, ever striving to live up to the lofty ideals they have sworn to uphold. And when they finally lay down their arms, it is with the knowledge that they have done all they could to bring light into a world that so desperately needs it.
 
 # The Cause of Righteousness
+
+<img 
+src="https://cards.scryfall.io/art_crop/front/b/c/bc7eb2ba-346e-4269-9998-c1e692f86f63.jpg?1562708999"
+alt="DD" 
+width= 300
+align="right">
 
 A paladin swears to uphold justice and righteousness, to stand with the good things of the world against the encroaching darkness, and to hunt the forces of evil wherever they lurk. Different paladins focus on various aspects of the cause of righteousness, but all are bound by the oaths that grant them power to do their sacred work. Although many paladins are devoted to gods of good, a paladin’s power comes as much from a commitment to justice itself as it does from a god.
 

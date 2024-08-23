@@ -1,7 +1,7 @@
 # ☯︎ Monk
 
 <img src="https://cards.scryfall.io/art_crop/front/f/9/f93870f9-343f-43e7-8ae8-e7aaa56aacca.jpg?1562766083"
-width= 300 align="left">
+width= 200 align="left">
 
 
 
@@ -62,6 +62,10 @@ Monks often take vows as part of their monastic traditions. These vows can influ
 
 
 # MASTER
+
+<img src="https://cards.scryfall.io/art_crop/front/d/e/de27dfa8-5790-4b42-ae57-b68814d66e34.jpg?1615018972"
+width= 300 align="right">
+
 During your studies, you were likely under the tutelage of a master who imparted to you the precepts of the order. Your master was the one most responsible for shaping your understanding of the ma rtial arts and your attitude toward the world. What sort of person was your master, and how did your relationship with your master affect you?
 
 

@@ -25,19 +25,23 @@ A paladin swears to uphold justice and righteousness, to stand with the good thi
 Paladins train for years to learn the skills of combat, mastering a variety of weapons and armor. Even so, their martial skills are secondary to the magical power they wield: power to heal the sick and injured, to smite the wicked and the undead, and to protect the innocent and those who join them in the fight for justice.
 
 
+# Beyond the Mundane Life
+
+
 <img src="https://cdn.britannica.com/30/182830-050-96F2ED76/Chris-Evans-title-character-Joe-Johnston-Captain.jpg"
 width= 300 align="right">
-# Beyond the Mundane Life
 
 Almost by definition, the life of a paladin is an adventuring life. Unless a lasting injury has taken him or her away from adventuring for a time, every paladin lives on the front lines of the cosmic struggle against evil. Fighters are rare enough among the ranks of the militias and armies of the world, but even fewer people can claim the true calling of a paladin. When they do receive the call, these warriors turn from their former occupations and take up arms to fight evil. Sometimes their oaths lead them into the service of the crown as leaders of elite groups of knights, but even then their loyalty is first to the cause of righteousness, not to crown and country.
 
 Adventuring paladins take their work seriously. A delve into an ancient ruin or dusty crypt can be a quest driven by a higher purpose than the acquisition of treasure. Evil lurks in dungeons and primeval forests, and even the smallest victory against it can tilt the cosmic balance away from oblivion.
 
 
-<img src="https://www.dndbeyond.com/avatars/thumbnails/6/365/420/618/636272701937419552.png"
-width= 200 align="left">
+
 
 # Creating a Paladin
+
+<img src="https://www.dndbeyond.com/avatars/thumbnails/6/365/420/618/636272701937419552.png"
+width= 200 align="left">
 
 The most important aspect of a paladin character is the nature of his or her holy quest. Although the class features related to your oath don’t appear until you reach 3rd level, plan ahead for that choice by reading the oath descriptions at the end of the class. Are you a devoted servant of good, loyal to the gods of justice and honor, a holy knight in shining armor venturing forth to smite evil? Are you a glorious champion of the light, cherishing everything beautiful that stands against the shadow, a knight whose oath descends from traditions older than many of the gods? Or are you an embittered loner sworn to take vengeance on those who have done great evil, sent as an angel of death by the gods or driven by your need for revenge? The [Gods of the Multiverse](https://www.dndbeyond.com/compendium/rules/basic-rules/appendix-b-gods-of-the-multiverse) section lists many deities worshiped by paladins throughout the multiverse, such as Torm, Tyr, Heironeous, Paladine, Kiri-Jolith, Dol Arrah, the Silver Flame, Bahamut, Athena, Re-Horakhty, and Heimdall.
 
@@ -148,21 +152,25 @@ Level | Proficiency Bonus | Features | 1st | 2nd | 3rd | 4th | 5th
 20th | +6 | Sacred Oath feature | 4 | 3 | 3 | 3 | 2
 
 
+
+
+# Sacred Oaths
+
 <img 
 src="https://media0.giphy.com/media/12R5vxt66fJbqwDZy0/giphy.gif?cid=ecf05e47lqtbqoz4pi5bawn4cqu5v7fr2hl9a8tga4ilz88i&rid=giphy.gif&ct=g"
 alt="DD" 
 width= 300
 align="right">
 
-# Sacred Oaths
-
 Becoming a paladin involves taking vows that commit the paladin to the cause of righteousness, an active path of fighting wickedness. The final oath, taken when he or she reaches 3rd level, is the culmination of all the paladin’s training. Some characters with this class don’t consider themselves true paladins until they have reached 3rd level and made this oath. For others, the actual swearing of the oath is a formality, an official stamp on what has always been true in the paladin’s heart.
 
 
-<img src="https://i.pinimg.com/564x/7e/12/fb/7e12fb4cf1e3846134d50aa5862ecf41--superhero-poster-post-man.jpg"
-width= 200 align="left">
+
 
 # BREAKING YOUR OATH
+
+<img src="https://i.pinimg.com/564x/7e/12/fb/7e12fb4cf1e3846134d50aa5862ecf41--superhero-poster-post-man.jpg"
+width= 200 align="left">
 
 A paladin tries to hold to the highest standards of conduct, but even the most virtuous paladin is fallible. Sometimes the right path proves too demanding, sometimes a situation calls for the lesser of two evils, and sometimes the heat of emotion causes a paladin to transgress his or her oath.
 

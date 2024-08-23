@@ -98,6 +98,16 @@ If your barbarian harbors any superstitions, think about their origin. Were they
 
 
 
+### Barbarian: Who Taught You to Fight?
+
+| d6  | I became a barbarian because... |
+|-----|---------------------------------|
+| 1   | My devotion to my people lifted me in battle, making me powerful and dangerous. |
+| 2   | The spirits of my ancestors called on me to carry out a great task. |
+| 3   | I lost control in battle one day, and it terrified me. I went to a shaman to learn how to control my rage. |
+| 4   | I was struck by lightning and lived. Afterward, I found a new strength within me that let me push beyond my limits. |
+| 5   | My anger needed to be channeled into battle, or I risked becoming an indiscriminate killer. |
+| 6   | I’ve always been driven by a primal rage. My need for destruction never far from my mind. |
 
 
 

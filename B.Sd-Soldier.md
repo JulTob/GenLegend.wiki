@@ -88,3 +88,15 @@ d6 | Flaw
 5 | I obey the law, even if the law causes misery.
 6 | I'd rather eat my armor than admit when I'm wrong.
 
+
+### Soldier: Why Did You Become a Soldier?
+
+| d6| I became a soldier because... |
+|-----|------------------------------|
+| 1   | I joined the military to protect my home from monsters. |
+| 2   | I wanted fame and fortune, so I joined a mercenary company, selling my sword to the highest bidder. |
+| 3   | Invaders attacked my homeland. It was my duty to take up arms in defense of my people. |
+| 4   | I was always inspired by the great heroes of my youth, and I wanted to carry on their legacy. |
+| 5   | I wanted to gain some practical experience before attending a prestigious military academy. |
+| 6   | I was forced into the military by conscription or punishment for a crime. |
+

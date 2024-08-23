@@ -1,9 +1,9 @@
 
-<img src="https://media2.giphy.com/media/P4bLhbzfxDaM0/giphy.gif?cid=790b76118c713327181b392b000475728fb89c5ed0f02dd2&rid=giphy.gif&ct=g" alt="DD"  width= 300 align="left">
 
 # $ELDRITCH ⠀ INVOCATIONS$
 
 
+<img src="https://media2.giphy.com/media/P4bLhbzfxDaM0/giphy.gif?cid=790b76118c713327181b392b000475728fb89c5ed0f02dd2&rid=giphy.gif&ct=g" alt="DD"  width= 200 align="left">
 
 
 

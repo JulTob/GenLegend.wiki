@@ -16,6 +16,11 @@ Monks are martial artists who harness the energy within their bodies to achieve 
 
 Monasteries are the sacred grounds where monks dedicate their lives to the pursuit of inner mastery. These places, isolated from the mundane world, serve as both homes and sanctuaries for those who seek spiritual and physical perfection. The nature of the monastery where a monk trained often shapes their philosophy and approach to life. Each one is unique, steeped in ancient tradition, and imbued with the quiet power of discipline.
 
+* Monastic Life: 
+   - Each monastery has a distinct culture, history, and purpose. Monks might train under harsh, austere conditions, or they may study in a place of tranquility and beauty.
+* Location: 
+   - Monasteries can be located in remote mountains, hidden forests, or even deep within bustling cities.
+
 d12 | Monastery  | Description
 -- | --------------------- | --
 1  | Mountain Monastery | Carved from the very rock of a mountain, this monastery stands sentinel over a treacherous pass, a fortress of solitude and strength.
@@ -45,6 +50,29 @@ d6 | Icon  | Description
 5 | Hydra | A symbol of resilience and versatility, admired for its ability to strike from multiple angles simultaneously.
 6 | Dragon | A legendary creature whose ancient wisdom and power influence the teachings of the monastery long after its departure.
 
+
+# Monastic Vows
+
+Monks often take vows as part of their monastic traditions. These vows can influence their behavior and decision-making during their adventures.
+
+* Vow of Silence: 
+   - A monk may choose to take a vow of silence, communicating only through gestures or telepathy.
+* Vow of Poverty: 
+   - A monk who has taken a vow of poverty might refuse material wealth, focusing on spiritual and physical excellence instead.
+
+
+# MASTER
+During your studies, you were likely under the tutelage of a master who imparted to you the precepts of the order. Your master was the one most responsible for shaping your understanding of the ma rtial arts and your attitude toward the world. What sort of person was your master, and how did your relationship with your master affect you?
+
+
+d6 |  Master
+-- | -------
+1  | Your master was a tyrant whom you had to defeat in single combat to complete your instruction.
+2  | Your master was kindly and taught you to purs ue the cause of peace.
+3  | Your master was merciless in pushing you to your limits. You nearly lost an eye during one especially brutal practice session.
+4  | Your master seemed goodhearted while tutoring you, but betrayed your monastery in the end.
+S  | Your master was cold and distant. You suspect that the two of you might be related.
+6  | Your master was kind and generous, never critical of your progress. Nevertheless, you feel you never fully lived up to the expectations placed on you.
 
 
 _You must have a Dexterity score and a Wisdom score of_ 

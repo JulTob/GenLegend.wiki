@@ -11,7 +11,7 @@
 > If an eldritch invocation has prerequisites, you must meet them to learn it. You can learn the invocation at the same time that you meet its prerequisites.
 
 <img src="https://www.dndbeyond.com/attachments/thumbnails/0/769/300/668/c115.png"
-width= 300 align="right">
+width= 200 align="right">
 
 
 # $⠀Agonizing⠀ Blast⠀$     🌟🌟🌟🌟🌟
@@ -64,7 +64,7 @@ You have advantage on Constitution saving throws that you make to maintain your 
 You can cast ___𝔇etect ℳagic___ at will, without expending a spell slot.
 
 <img src="https://www.dndbeyond.com/attachments/thumbnails/0/758/300/795/c113.png"
-width= 300 align="right">
+width= 200 align="right">
 
 
 # $⠀𝐸ldritch⠀ 𝑆pear$     ⭐️⭐️⭐️
@@ -163,7 +163,7 @@ You can cast bane once using a warlock spell slot. You can’t do so again until
 
 
 <img src="https://www.dndbeyond.com/attachments/thumbnails/0/768/300/668/c117.png"
-width= 300 align="right">
+width= 200 align="right">
 
 # LEVEL $5$
 
@@ -325,7 +325,7 @@ You can cast jump on yourself at will, without expending a spell slot or materia
 
 
 <img src="https://www.dndbeyond.com/attachments/thumbnails/0/765/300/668/c1110.png"
-width= 300 align="right">
+width= 200 align="right">
 
 
 # LEVEL $15$
@@ -477,7 +477,7 @@ You can cast hold monster at will-targeting a celestial, fiend, or elemental—w
 
 
 <img src="https://www.dndbeyond.com/attachments/thumbnails/0/763/300/668/c118.png"
-width= 300 align="right">
+width= 200 align="right">
 
 
 

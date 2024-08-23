@@ -6,7 +6,56 @@ align="right">
 
 > ###  Far from the bustle of cities and towns, past the hedges that shelter the most distant farms from the terrors of the wild, amid the dense-packed trees of trackless forests and across wide and empty plains, rangers keep their unending watch.
 
+# The Ranger: Guardian of the Wilds
 
+The Ranger stands as a sentinel on the borders of the known world, a lone figure who ventures where others fear to tread. With the keen eyes of a hawk and the silent step of a stalking panther, the Ranger is both a hunter and protector. Their life is one of solitude, often spent far from the comforts of civilization, but it is a life of purpose, dedicated to preserving the fragile balance between nature and the encroaching tides of darkness.
+
+# The Wanderer’s View of the World
+
+A Ranger’s perspective is shaped by the wild places they call home. Some see the cities and towns as bastions of safety, but also as places that breed weakness, isolating their inhabitants from the harsh lessons of the wilderness. Others regard civilization as a necessary evil, a temporary refuge for those unable to survive on their own. But for every Ranger, the pull of the wild is irresistible—a call that must be answered, no matter how far they may stray.
+
+d6 | Views of the World
+-- | ------------------
+1 | Towns and cities are the best places for those who can’t survive on their own.
+2 | The advancement of civilization is the best way to thwart chaos, but its reach must be monitored.
+3 | Towns and cities are a necessary evil, but once the wilderness is purged of supernatural threats, we will need them no more.
+4 | Walls are for cowards, who huddle behind them while others do the work of making the world safe.
+5 | Visiting a town is not unpleasant, but after a few days, I feel the irresistible call to return to the wild.
+6 | Cities breed weakness by isolating folk from the harsh lessons of the wild.
+
+The Homeland: Cradle of the Ranger’s Spirit
+
+Every Ranger carries a deep connection to a particular terrain: a place that resonates with their soul, shaping their skills and outlook. Whether it be a mist-shrouded forest, the jagged peaks of a mountain range, or the frozen tundras of the far north, this homeland is where the Ranger’s journey begins. It is here that they learn to move unseen, to track their quarry with unerring precision, and to survive against all odds.
+
+
+d6 | Homeland
+-- | --------
+1 | You patrolled an ancient forest, darkened and corrupted by a lurking evil.
+2 | You guarded a secluded valley, where rare and mystical creatures dwell.
+3 | You roamed the vast desert, where only the hardiest survive.
+4 | You grew up in a swamp, where danger lurks in every shadow and beneath every pool.
+5 | The high mountains were your home, where the air is thin and the paths treacherous.
+6 | You wandered the frozen tundra, learning to endure the biting cold and relentless winds.
+7 | You patrolled an ancient forest, darkened and corrupted by several crossings to the Shadowfell.
+8 | As part of a group of nomads, you acquired the skills for surviving in the desert.
+9 | Your early life in the Underdark prepared you for the challenges of combating its denizens.
+10 | You dwelled on the edge ofa swamp, in an area imperiled by land creatures as well as aquatic ones.
+11 | Because you grew up among the peaks, finding the best path through the mountains is second nature to you.
+12 | You wandered the far north , learning how to protect yourselfand prosper in a realm overrun by ice.
+
+
+# Sworn Enemy: The Hunter’s Vow
+
+From the moment a Ranger takes up their bow or blade, they choose an enemy: a creature or a force that they will hunt until their last breath. This enmity is not born of hatred alone, but of a deep understanding of the threat their foe poses to the world. Whether driven by vengeance, duty, or fascination, the Ranger’s bond with their sworn enemy is one of the defining aspects of their path.
+
+d6 | Sworn Enemies
+-- | -------------
+1 | You seek revenge on nature’s behalf for the great transgressions your foe has committed.
+2 | Your forebears or predecessors fought these creatures, and so shall you.
+3 | You bear no enmity toward your foe. You stalk such creatures as a hunter tracks down a wild animal.
+4 | You find your foe fascinating, and you collect books of tales and history concerning it.
+5 | You collect tokens of your fallen enemies to remind you of each kill.
+6 | You respect your chosen enemy, and you see your battles as a test of respective skills.
 
 
 
@@ -76,7 +125,7 @@ You have advantage on Wisdom (Survival) checks to track your favored enemies, as
 When you gain this feature, you also learn one language of your choice that is spoken by your favored enemies, if they speak one at all.
 
 <img src="https://cards.scryfall.io/art_crop/front/9/a/9a8b1fea-3c5d-43d2-b4d2-e8938f3f7b9c.jpg?1572490675"
-alt="Ranger" width= 200 align="left">
+alt="Ranger" width= 300 align="right">
 
 You choose one additional favored enemy, as well as an associated language, at 6th and 14th level. As you gain levels, your choices should reflect the types of monsters you have encountered on your adventures.
 Favored Foe (Optional)
@@ -95,6 +144,12 @@ This feature's extra damage increases when you reach certain levels in this clas
 
 # Natural Explorer
 
+<img 
+src="https://cards.scryfall.io/art_crop/front/e/d/ed0c2c48-146d-49f6-bc10-2eed733184b4.jpg?1689996829"
+alt="Ranger" 
+width= 300
+align="right">
+
 Also at 1st level, you are particularly familiar with one type of natural environment and are adept at traveling and surviving in such regions. Choose one type of favored terrain: arctic, coast, desert, forest, grassland, mountain, swamp, or the Underdark. When you make an Intelligence or Wisdom check related to your favored terrain, your proficiency bonus is doubled if you are using a skill that you’re proficient in.
 
 While traveling for an hour or more in your favored terrain, you gain the following benefits:
@@ -109,6 +164,10 @@ While traveling for an hour or more in your favored terrain, you gain the follow
 You choose additional favored terrain types at 6th and 10th level.
 
 # Deft Explorer (Optional)
+
+<img src="https://cards.scryfall.io/art_crop/front/d/4/d45ec78e-6190-46af-8057-834f5ca41ec8.jpg?1673305435"
+alt="Ranger" width= 300 align="right">
+
 
 This 1st-level feature replaces the Natural Explorer feature. You gain no benefit from the replaced feature and don't qualify for anything in the game that requires it.
 
@@ -129,6 +188,7 @@ In addition, whenever you finish a short rest, your exhaustion level, if any, is
 
 # Fighting Style
 
+
 At 2nd level, you adopt a particular style of fighting as your specialty. Choose one of the following options. You can't take a Fighting Style option more than once, even if you later get to choose again.
 
     Archery. You gain a +2 bonus to attack rolls you make with ranged weapons.
@@ -147,6 +207,10 @@ At 2nd level, you adopt a particular style of fighting as your specialty. Choose
     Two-Weapon Fighting. When you engage in two-weapon fighting, you can add your ability modifier to the damage of the second attack.
 
 ## Spellcasting
+
+<img src="https://cards.scryfall.io/art_crop/front/2/0/200693d6-7164-4b24-8cff-c1f3e407fea9.jpg?1674097343"
+alt="Ranger" width= 300 align="right">
+
 
 By the time you reach 2nd level, you have learned to use the magical essence of nature to cast spells, much as a druid does.
 Spell Slots

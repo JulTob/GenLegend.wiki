@@ -8,7 +8,7 @@ alt="Warlock" width= 200 align="left">
 > $Through⠀pacts⠀made⠀with⠀mysterious⠀beings$ $⠀of⠀supernatural⠀power,⠀warlocks⠀unlock⠀$
 $⠀magical⠀effects⠀both⠀subtle⠀and⠀spectacular.$
 
-Warlocks are seekers of the knowledge that lies hidden in the fabric of the multiverse. Through pacts made with mysterious beings of supernatural power, warlocks unlock magical effects both subtle and spectacular. Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
+Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
 
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXlza3c4cGNxcWMzbDF2dHF4MXFpZjZxbGM3aTllOWJxdXFkZDRqNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/yxp0rJWBvd3WdhQScr/giphy.webp"
 alt="Warlock" width= 300 align="right">

@@ -13,7 +13,7 @@
 
 ***
 
-- # Bones of the Earth
+- ##  Bones of the Earth
   - **Level**: 6th-level
   - **School**: Transmutation
   - **Casting Time**: 1 action

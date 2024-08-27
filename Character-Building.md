@@ -1,39 +1,49 @@
 ```mermaid
-graph TD
-    A[Start: Choose Your Character's Role] --> B{Do you want to wield magic?}
-    
-    B -->|Yes| C{Do you want to be a wise and powerful spellcaster?}
-    B -->|No| D{Do you prefer to be a skilled fighter or a sneaky rogue?}
+graph TB
 
-    %% Magic-using branches
-    C -->|Yes| E{Do you want to study ancient tomes or be born with magic?}
-    E -->|Study (Wizard)| F[Wizard: The classic spellcaster who learns magic from books and scrolls.]
-    E -->|Born with Magic (Sorcerer)| G[Sorcerer: You have magic in your blood, casting powerful spells naturally.]
-    
-    C -->|No| H{Do you want to be a healer or a protector of nature?}
-    H -->|Healer (Cleric)| I[Cleric: A holy warrior who heals wounds and smites enemies with divine power.]
-    H -->|Nature Protector (Druid)| J[Druid: A mystical guardian of the forests who can transform into animals.]
 
-    C -->|I want a dark and mysterious path| K[Warlock: You made a pact with a powerful being to gain magical powers.]
+    A[You Want to play D&D and become a Hero?] -->|Sure!| B(You Want to use Weapons or Magic?)
+     B --> |Weapons!| C(You Want to Get Close to the Action?)
+     B --> |Magic!| D(With Magic Tech, Nature, or Arcana?)
+     B --> |Maybe both?| E(You want to assist, heal, or utility?)
 
-    %% Physical combat branches
-    D -->|Yes| L{Do you want to be a strong warrior or a nimble rogue?}
-    L -->|Strong Warrior (Fighter)| M[Fighter: A master of weapons, armor, and battle tactics.]
-    L -->|Nimble Rogue| N[Rogue: A sneaky, agile character who excels in stealth and cunning attacks.]
-    
-    D -->|No| O{Do you want to fight with brute force or with discipline?}
-    O -->|Brute Force (Barbarian)| P[Barbarian: A fierce warrior who uses raw strength and rage to defeat foes.]
-    O -->|Discipline (Monk)| Q[Monk: A martial artist who channels inner energy to perform extraordinary feats.]
 
-    %% Other roles
-    D -->|I want to mix magic and combat| R{Do you want to be a noble knight or a wilderness tracker?}
-    R -->|Noble Knight (Paladin)| S[Paladin: A holy warrior sworn to protect the innocent and vanquish evil.]
-    R -->|Wilderness Tracker (Ranger)| T[Ranger: A skilled hunter and tracker who is at home in the wilds.]
 
-    D -->|I want to inspire others and be a jack-of-all-trades| U[Bard: A charming storyteller and musician who can cast spells and fight.]
+  subgraph Martials
+    direction LR
+    C --> |First line!| F(Protect, Control, or Smash?)    
+    F --> |Protect| G(Paladin)
+    F --> |Control| H(Fighter)
+    F --> |Smash| I(Barbarian)
 
-    %% Crafting and Invention
-    D -->|I want to invent things and use gadgets| V[Artificer: A clever inventor who creates magical items and uses technology in battle.]
+    subgraph Skillful
+      direction TB
+ 
+      C --> |Second line| J(Hit-and-run, sneacky, or flexible?)    
+      J --> |H&R| K(Monk)    
+      J --> |Sneacky| L(Rogue)   
+      J --> |Flexible| M(Ranger)
+    end
+
+  end 
+
+
+  subgraph Magicians
+    direction TB
+    D --> |Tech!| N(Artificer)
+    D --> |Nature| O(Druid)
+    D --> |Arcana| R(Flexible magic or more magic?)
+    R --> |Flexible| S(Sorcerer)
+    R --> |Quantity| S(Wizard)
+  end
+
+  subgraph Spellswords
+    direction TB
+    E --> |Assist| P(Bard)
+    E --> |Heal| T(Cleric)
+    E --> |Utility| Q(Warlock)
+    R --> Q
+  end
 ```
 
 # Their Story

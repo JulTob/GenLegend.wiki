@@ -4,8 +4,47 @@
 
 
 
+# Earthbind
+
+- **Level**: 2nd-level
+- **School**: Transmutation
+- **Casting Time**: 1 action
+- **Range**: 300 feet
+- **Components**: V
+- **Duration**: Concentration, up to 1 minute
+
+## Description
+*Earthbind* is a 2nd-level transmutation spell that allows the caster to restrict the movement of flying creatures, forcing them to descend to the ground.
+
+### Effects:
+- **Target**: The spell targets one creature within range that the caster can see.
+- **Saving Throw**: The target must make a Strength saving throw. On a failed save, the target's flying speed (if any) is reduced to 0 feet for the spell's duration.
+- **Descent**: If the target is airborne when it fails the saving throw, it descends at a rate of 60 feet per round until it reaches the ground or the spell ends.
+- **Non-Flying Creatures**: The spell has no effect on creatures that are not currently flying or using flight to stay aloft.
+
+### Components:
+- **Verbal (V)**: The caster must speak an incantation that magically binds the target to the earth.
+
+## Strategic Applications:
+- **Anti-Flyer**: *Earthbind* is particularly effective against flying enemies, such as dragons or airborne spellcasters, grounding them and preventing them from using their flight to their advantage.
+- **Control**: By forcing a flying creature to the ground, the caster can deny it the ability to escape or attack from an elevated position, making it vulnerable to ground-based attacks.
+- **Tactical Positioning**: Grounding an enemy can change the dynamics of a battle, especially in environments where flight offers a significant advantage.
+
+### Limitations:
+- **Single Target**: The spell affects only one creature at a time, limiting its use in encounters with multiple flying enemies.
+- **Saving Throw**: The effectiveness of *Earthbind* relies on the target failing its Strength saving throw, making it less reliable against creatures with high Strength.
+- **Concentration**: The spell requires concentration, so the caster cannot maintain another concentration spell simultaneously.
+
+## Notes:
+- *Earthbind* is a valuable tool for parties that lack other means of dealing with flying enemies, especially at lower levels.
+- The spell's long range (300 feet) allows the caster to target enemies from a safe distance, often before they can close in on the party.
+- While the spell does not cause damage, its ability to force a flying creature to the ground can significantly alter the flow of combat, allowing melee-focused allies to engage the enemy directly.
 
 
+
+
+
+***
 
 # Dust Devil
 

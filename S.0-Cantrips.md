@@ -132,6 +132,63 @@ Cantrips are spells that can be used without spending a Spell Slot.
 
 
 
+*****
+
+
+
+
+
+
+
+# Create Bonfire
+
+- **Level**: Cantrip
+- **School**: Conjuration
+- **Casting Time**: 1 action
+- **Range**: 60 feet
+- **Components**: V, S
+- **Duration**: Concentration, up to 1 minute
+
+## Description
+*Create Bonfire* conjures a magical bonfire that fills a 5-foot cube within range. The bonfire appears on the ground or on a flammable object and burns for the duration. It sheds bright light in a 20-foot radius and dim light for an additional 20 feet.
+
+### Effects:
+- Any creature in the bonfire's space when you cast the spell must succeed on a Dexterity saving throw or take 1d8 fire damage.
+- A creature must also make the saving throw when it moves into the bonfire's space for the first time on a turn or ends its turn there.
+- The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).
+
+## Special Features
+- **Area of Effect**: A 5-foot cube where the bonfire is created.
+- **Ongoing Damage**: The bonfire continues to deal damage to creatures that enter or end their turn in its space.
+- **Concentration**: The bonfire remains active as long as the caster maintains concentration, up to 1 minute.
+
+## Components:
+- **Verbal (V)**: The caster must speak an incantation to create the bonfire.
+- **Somatic (S)**: The caster must perform a hand gesture to conjure the flames.
+
+## Practical Uses:
+- **Battlefield Control**: Create a hazardous area to block enemy movement or force them to take damage.
+- **Illumination**: The bonfire provides light in dark areas, functioning as a temporary light source.
+- **Area Denial**: Use the bonfire to control choke points or protect certain areas from enemy movement.
+
+### Limitations:
+- **Concentration**: The caster must maintain concentration to keep the bonfire burning.
+- **Small Area**: The bonfire affects only a 5-foot cube, making it effective for small areas but less so for larger groups of enemies.
+- **Dexterity Saving Throw**: Creatures can avoid damage by succeeding on a Dexterity saving throw.
+
+### Strategic Applications:
+- **Tactical Placement**: Place the bonfire in areas where enemies are likely to move or be forced into.
+- **Light Source**: Use in dark dungeons or caves to provide necessary illumination without needing a torch.
+- **Combine with Other Effects**: Pair with other area control spells to limit enemy movement options or force them into the bonfire's space.
+- **Chase Deterrent**: Place the bonfire behind your party to deter pursuit or slow down advancing enemies.
+
+
+
+
+
+
+
+
 
 *****
 #  **Gust**

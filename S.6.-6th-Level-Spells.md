@@ -1,6 +1,53 @@
 # 6th Level
 
 ***
+
+# Create Homunculus
+
+- **Level**: 6th-level
+- **School**: Transmutation
+- **Casting Time**: 1 hour
+- **Range**: Touch
+- **Components**: V, S, M (clay, ash, mandrake root, 500 gp worth of powdered ruby, which the spell consumes, and a drop of your blood)
+- **Duration**: Instantaneous
+
+## Description
+*Create Homunculus* allows the caster to create a magical servant known as a homunculus. This creature is a construct that serves the caster loyally. The spell involves an intricate process of combining various materials and infusing them with magic.
+
+### Effects:
+- The homunculus is created from the specified materials and serves as a companion to the caster.
+- The homunculus is friendly to the caster and obeys their commands.
+- The creature has its own statistics, detailed in the Monster Manual, and is linked telepathically to the caster.
+- As long as the homunculus is on the same plane of existence, the caster can communicate telepathically with it.
+- The caster can also perceive through the homunculus's senses as long as they are within 1 mile of each other, but doing so causes the caster to be blind and deaf to their own surroundings.
+- If the homunculus dies, the caster takes 1d10 psychic damage.
+
+### Components:
+- **Verbal (V)**: The caster must speak specific incantations during the creation process.
+- **Somatic (S)**: The caster must perform intricate hand gestures to weave the magic that animates the homunculus.
+- **Material (M)**: Specific materials are required, including clay, ash, mandrake root, 500 gp worth of powdered ruby, and a drop of the caster's blood.
+
+## Homunculus Features:
+- **Telepathic Bond**: The caster and the homunculus share a telepathic link, allowing communication and sensory perception.
+- **Loyal Servant**: The homunculus is utterly loyal to the caster and follows their commands without question.
+- **Construct Nature**: As a construct, the homunculus does not require food, drink, or sleep.
+
+## Strategic Applications:
+- **Scout**: Use the homunculus to scout dangerous areas while perceiving through its senses.
+- **Companion**: The homunculus can assist with tasks or serve as a companion during travels and adventures.
+- **Utility**: Employ the homunculus in various utility roles, such as carrying items, delivering messages, or triggering traps.
+- **Telepathic Communication**: The ability to communicate telepathically over long distances can be invaluable for coordination and planning.
+
+### Limitations:
+- **Creation Time**: The spell requires a full hour to cast, making it unsuitable for use in the heat of battle.
+- **Material Cost**: The required powdered ruby is consumed during the casting, representing a significant financial investment.
+- **Psychic Feedback**: The caster takes psychic damage if the homunculus is destroyed, reflecting the deep bond between them.
+
+## Notes:
+- The homunculus's utility depends on how creatively the caster uses it.
+- Consider the homunculus's small size and flight capabilities when planning its use in various scenarios.
+
+***
 - ## **Mental Prison**
   - **School**: Illusion
   - **Casting Time**: 1 action

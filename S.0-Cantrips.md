@@ -11,7 +11,9 @@ Cantrips are spells that can be used without spending a Spell Slot.
 > Great to fight Undead
 
 
-- **Toll the Dead**
+***
+
+#  **Toll the Dead**
   - **School**: Necromancy
   - **Casting Time**: 1 action
   - **Range**: 60 feet
@@ -19,7 +21,7 @@ Cantrips are spells that can be used without spending a Spell Slot.
   - **Duration**: Instantaneous
   - **Description**: Target must succeed on a Wisdom saving throw or take 1d8 necrotic damage. If the target is missing any of its hit points, it instead takes 1d12 necrotic damage. The damage increases by one die when you reach 5th level (2d8/2d12), 11th level (3d8/3d12), and 17th level (4d8/4d12).
 
-- **Control Flames**
+#  **Control Flames**
   - **School**: Transmutation
   - **Casting Time**: 1 action
   - **Range**: 60 feet
@@ -31,7 +33,7 @@ Cantrips are spells that can be used without spending a Spell Slot.
     - Cause simple shapes to appear within the flame.
     - Cause the flame to flicker, change color, or create shadows.
 
-- **Gust**
+#  **Gust**
   - **School**: Transmutation
   - **Casting Time**: 1 action
   - **Range**: 30 feet
@@ -39,7 +41,7 @@ Cantrips are spells that can be used without spending a Spell Slot.
   - **Duration**: Instantaneous
   - **Description**: You create a small blast of air capable of moving objects or creatures. One Medium or smaller creature that you choose must succeed on a Strength saving throw or be pushed 5 feet away from you. You can move an object that weighs no more than 5 pounds within range that isn’t being worn or carried.
 
-- **Shape Water**
+#  **Shape Water**
   - **School**: Transmutation
   - **Casting Time**: 1 action
   - **Range**: 30 feet

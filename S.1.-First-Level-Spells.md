@@ -44,12 +44,37 @@
 
 *****
 
-- **Catapult**
-  - **School**: Transmutation
-  - **Casting Time**: 1 action
-  - **Range**: 60 feet
-  - **Components**: S
-  - **Duration**: Instantaneous
-  - **Description**: Choose one object weighing 1 to 5 pounds within range that isn’t being worn or carried. The object flies in a straight line up to 90 feet in a direction you choose before falling to the ground, stopping early if it impacts a solid surface. If the object would strike a creature, that creature must make a Dexterity saving throw. On a failed save, the object strikes the target and stops moving. The object and the creature both take 3d8 bludgeoning damage.
+# Catapult
+
+- **Level**: 1st-level
+- **School**: Transmutation
+- **Casting Time**: 1 action
+- **Range**: 60 feet
+- **Components**: S
+- **Duration**: Instantaneous
+
+## Description
+You choose one object weighing 1 to 5 pounds within range that isn't being worn or carried. The object flies in a straight line up to 90 feet in a direction you choose before falling to the ground, stopping early if it impacts against a solid surface. If the object would strike a creature, that creature must make a Dexterity saving throw. On a failed save, the object strikes the target and stops moving. In either case, both the object and the creature or solid surface take 3d8 bludgeoning damage.
+
+### Effects:
+- **Object Selection**: Choose an object weighing 1 to 5 pounds within 60 feet.
+- **Trajectory**: The object flies in a straight line for up to 90 feet.
+- **Impact**: If the object hits a creature, that creature must make a Dexterity saving throw.
+- **Damage**: On a failed save, the target takes 3d8 bludgeoning damage. If the object hits a solid surface, both the object and the surface take the same damage.
+
+### Scaling:
+- **Higher Levels**: When you cast this spell using a spell slot of 2nd level or higher, the maximum weight of objects that you can target with this spell increases by 5 pounds, and the damage increases by 1d8 for each slot level above 1st.
+
+### Limitations:
+- The object must not be worn or carried by another creature.
+- The spell requires a clear line of flight for the object from its starting point to its final destination.
+- The spell stops early if the object impacts a solid surface or a creature.
+
+### Practical Uses:
+- **Combat**: Use this spell to hurl objects at enemies, dealing significant damage.
+- **Environmental Interaction**: You can use the spell to knock items off shelves, hit switches, or otherwise interact with the environment at a distance.
+
+
+***
 
 

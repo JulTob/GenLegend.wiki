@@ -5,7 +5,8 @@
   - **Range**: 30 feet
   - **Components**: V, S, M (a red dragon's scale)
   - **Duration**: Instantaneous
-  - **Description**: A line of roaring flame 30 feet long and 5 feet wide emanates from you in a direction you choose. Each creature in the line must make a Dexterity saving throw, taking 3d8 fire damage on a failed save, or half as much damage on a successful one.
+  - **Description**: 
+    - A line of roaring flame 30 feet long and 5 feet wide emanates from you in a direction you choose. Each creature in the line must make a Dexterity saving throw, taking 3d8 fire damage on a failed save, or half as much damage on a successful one.
 
 - **Dust Devil**
   - **School**: Conjuration

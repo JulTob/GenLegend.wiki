@@ -51,9 +51,9 @@ A character with the noble background can mingle with the upper class, but other
 
 Resolution: After a workweek of carousing, a character stands to make contacts within the selected social class. The character makes a Charisma (Persuasion) check using the Carousing table.
 
-	•	Lower-class contacts: These include criminals, laborers, mercenaries, the town guard, and any other folk who normally frequent the cheapest taverns in town.
-	•	Middle-class contacts: These include guild members, spellcasters, town officials, and other folk who frequent well-kept establishments.
-	•	Upper-class contacts: These are nobles and their personal servants. Carousing with such folk covers formal banquets, state dinners, and the like.
+- Lower-class contacts: These include criminals, laborers, mercenaries, the town guard, and any other folk who normally frequent the cheapest taverns in town.
+- Middle-class contacts: These include guild members, spellcasters, town officials, and other folk who frequent well-kept establishments.
+- Upper-class contacts: These are nobles and their personal servants. Carousing with such folk covers formal banquets, state dinners, and the like.
 
 Once a contact has helped or hindered a character, the character needs to carouse again to get back into the NPC’s good graces. A contact provides help once, not help for life. The contact remains friendly, which can influence roleplaying and how the characters interact with them, but doesn’t come with a guarantee of help.
 
@@ -108,5 +108,105 @@ A character needs to be proficient with the tools needed to craft an item and ha
 
 If all the above requirements are met, the result of the process is an item of the desired sort. A character can sell an item crafted in this way at its listed price.
 
-Crafting Magic Items: Creating a magic item requires more than just time, effort, and materials. It is a long-term process that involves one or more adventures to track down rare materials and the lore needed to create the item.
+# Crafting Magic Items
+Creating a magic item requires more than just time, effort, and materials. It is a long-term process that involves one or more adventures to track down rare materials and the lore needed to create the item.
+
+# Crafting Items in Downtime
+
+## Crafting Nonmagical Items
+- **Resources Needed**: 
+  - Appropriate tools.
+  - Raw materials worth half the item's selling cost.
+  
+- **Time Required**: 
+  - Time to craft = (Item's gold piece cost) / 50.
+  - Multiple items can be crafted within a single workweek if their combined cost is 50 gp or lower.
+
+- **Collaboration**: 
+  - Multiple characters can reduce crafting time by dividing the total time by the number of characters involved.
+
+- **Proficiency**: 
+  - Each character must be proficient with the necessary tools.
+
+- **Selling Items**: 
+  - Crafted items can be sold at their listed price.
+
+## Crafting Magic Items
+- **Special Requirements**:
+  - Requires a specific formula (like a recipe).
+  - Typically involves obtaining an exotic material, which may require a quest or adventure.
+
+- **Time and Cost**:
+  - **Common**: 1 workweek and 50 gp.
+  - **Uncommon**: 2 workweeks and 200 gp.
+  - **Rare**: 10 workweeks and 2,000 gp.
+  - **Very Rare**: 25 workweeks and 20,000 gp.
+  - **Legendary**: 50 workweeks and 100,000 gp.
+
+- **Tool Proficiency**: 
+  - Must have the appropriate tool proficiency or be proficient in the Arcana skill.
+
+- **Complications**:
+  - 10% chance of complications every five workweeks.
+  - Example complications:
+    - Rumors about the item's instability.
+    - Theft of tools.
+    - Interference from rival NPCs.
+
+## Example Complications
+- **For Nonmagical Crafting**:
+  - Theft of tools or materials.
+  - False rumors about the quality of work.
+  - Rivalry or accusations of using stolen techniques.
+
+- **For Magic Item Crafting**:
+  - Theft of rare ingredients.
+  - Interference from other magic users.
+  - Accusations of using stolen magical lore.
+
+## Additional Downtime Activities
+
+### Potion of Healing
+- **Time and Cost**:
+  - Basic Potion of Healing: 1 day and 25 gp.
+  
+### Crime
+- **Resources Needed**: 
+  - 1 week of time and at least 25 gp for gathering information.
+
+- **Resolution**: 
+  - Series of skill checks with chosen DC based on desired profit.
+  - Outcomes vary based on success level (none, partial, or full success).
+
+### Gambling
+- **Resources Needed**: 
+  - 1 workweek of effort and a stake (at least 10 gp).
+
+- **Resolution**:
+  - Series of three checks: Wisdom (Insight), Charisma (Deception), Charisma (Intimidation).
+  - DC is random based on competition.
+  - Outcomes range from losing the entire stake to doubling the bet.
+
+### Complications
+- **General Complications**:
+  - Unexpected events, rival interference, or mishaps specific to the activity.
+  - Each workweek spent increases the chance of a complication by 10%.
+
+- **Specific Examples**:
+  - **Crime**: Getting caught, bounty placed on your head, etc.
+  - **Gambling**: Accusations of cheating, run-ins with crime lords, etc.
+  - **Magic Item Crafting**: Stolen materials, interference by other spellcasters, etc.
+
+Steps for Distributing Magic Items
+
+	1.	Choose a Magic Item:
+	•	Select a magic item of any rarity for which the current tier allows (i.e., the entry in the current tier’s row for that rarity is not 0).
+	2.	Update Your Notes:
+	•	After the characters obtain the item, adjust your notes to reflect this. Subtract 1 from the corresponding entry in the table for the rarity of the item.
+	3.	Handling Rarity Tiers:
+	•	If the Desired Rarity Isn’t Available:
+	•	Lower Tiers: If the current tier has no items of the chosen rarity left (i.e., the entry is 0), but a lower tier still has available items, deduct the item from that lower tier.
+	•	Higher Tiers: If no items are available in the lower tiers either, then deduct the item from a higher tier’s count.
+	•	Example:
+	•	If you want to give out a “Rare” item in Tier 3 (levels 11-16), but the “Rare” entry for this tier is 0, you would check Tier 2 (levels 5-10). If Tier 2 still has “Rare” items available, you subtract from there. If not, move to Tier 4 (levels 17-20) and subtract from that.
 

@@ -1061,4 +1061,11 @@ You have practiced extensively with a variety of weapons, gaining the following 
 
 ***
 # Wood Elf Magic
-You learn one druid cantrip and can cast the longstrider and pass without trace spells (1/long rest).
+
+> **Prerequisite:** $\color{OliveDrab}Elf (Wood)$
+
+> You are attuned to the ancient magic of the primeval woods, granting the following benefits:
+
+- **Druidic Cantrip:** You learn one druid cantrip of your choice.
+- **Spells of the Forest:** You learn the *longstrider* and *pass without trace* spells, each of which you can cast once without expending a spell slot. You regain the ability to cast these spells in this way after a long rest.
+- **Spellcasting Ability:** Wisdom is your spellcasting ability for all three spells.

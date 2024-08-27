@@ -47,7 +47,7 @@ width= 300 align="right">
 
 You have practiced casting spells in the midst of combat, learning techniques that grant you the following benefits:
 
-- You have advantage on Constitution saving throws that you make to maintain your concentration on a spell when you take damage.
+- You have advantage on $\color{lime}Constitution$ saving throws that you make to maintain your concentration on a spell when you take damage.
 - You can perform the somatic components of spells even when you have weapons or a shield in one or both hands.
 - When a hostile creature's movement provokes an opportunity attack from you, you can use your reaction to cast a spell at the creature, rather than making an opportunity attack. The spell must have a casting time of 1 action and must target only that creature.
 
@@ -286,8 +286,8 @@ Alert to the hidden traps and secret doors found in many dungeons, you gain the 
 
 # Durable
 Hardy and resilient, you gain the following benefits:
-- Increase your Constitution score by 1, to a maximum of 20.
-- When you roll a Hit Die to regain hit points, the minimum number of hit points you regain from the roll equals twice your Constitution modifier (minimum of 2).
+- Increase your $\color{lime}Constitution$ score by 1, to a maximum of 20.
+- When you roll a Hit Die to regain hit points, the minimum number of hit points you regain from the roll equals twice your $\color{lime}Constitution$ modifier (minimum of 2).
 ***
 
 
@@ -311,8 +311,8 @@ width= 300 align="left">
 
 > The resilience of your ancestors flows within you, granting the following benefits:
 
-- **Ability Score Increase:** Increase your Constitution score by 1, to a maximum of 20.
-- **Resilient Recovery:** Whenever you take the Dodge action in combat, you can spend one Hit Die to heal yourself. Roll the die, add your Constitution modifier, and regain hit points equal to the total (minimum of 1).
+- **Ability Score Increase:** Increase your $\color{lime}Constitution$ score by 1, to a maximum of 20.
+- **Resilient Recovery:** Whenever you take the Dodge action in combat, you can spend one Hit Die to heal yourself. Roll the die, add your $\color{lime}Constitution$ modifier, and regain hit points equal to the total (minimum of 1).
 ***
 # Eldritch Adept
 > _Prerequisite: Spellcasting or Pact Magic feature_     
@@ -525,9 +525,28 @@ You can use your armor to deflect strikes that would kill others. You gain the f
 
 
 
+
+
+
+
+
+
+
+
+
+
 # Infernal Constitution
-_Prerequisite: Tiefling_    
-+1 in Con., resistance to cold and poison damage, and you have advantage on saving throws against being poisoned.
+
+<img src="https://cards.scryfall.io/art_crop/front/8/a/8af751fd-bfac-43cb-af3b-6116fd643703.jpg?1625977024"
+width= 300 align="right">
+
+> **Prerequisite:** $\color{RedOrange}Tiefling$
+
+> The fiendish blood in your veins grants you resilience akin to that of true fiends, providing the following benefits:
+
+- **Ability Score Increase:** Increase your $\color{lime}Constitution$ score by 1, to a maximum of 20.
+- **Damage Resistances:** You gain resistance to $\color{LightBlue}cold$ damage and $\color{LightGreen}poison$ damage.
+- **Poison Resilience:** You have $\color{gold}advantage$ on saving throws against being poisoned.
 
 ***
 
@@ -939,7 +958,7 @@ _Prerequisite: Dwarf or a Small race_
 
 # Tavern Brawler
 Accustomed to rough-and-tumble fighting using whatever weapons happen to be at hand, you gain the following benefits:
-- Increase your Strength or Constitution score by 1, to a maximum of 20.
+- Increase your Strength or $\color{lime}Constitution$ score by 1, to a maximum of 20.
 - You are proficient with improvised weapons and unarmed strikes.
 - Your unarmed strike uses a d4 for damage.
 - When you hit a creature with an unarmed strike or an improvised weapon on your turn, you can use a bonus action to attempt to grapple the target.
@@ -966,7 +985,7 @@ Your hit point maximum increases by an amount equal to twice your level when you
 # War Caster
 _Prerequisite: The ability to cast at least one spell_
 You have practiced casting spells in the midst of combat, learning techniques that grant you the following benefits:
-- You have advantage on Constitution saving throws that you make to maintain your concentration on a spell when you take damage.
+- You have advantage on $\color{lime}Constitution$ saving throws that you make to maintain your concentration on a spell when you take damage.
 - You can perform the somatic components of spells even when you have weapons or a shield in one or both hands.
 - When a hostile creature's movement provokes an opportunity attack from you, you can use your reaction to cast a spell at the creature, rather than making an opportunity attack. The spell must have a casting time of 1 action and must target only that creature.
 

@@ -47,10 +47,39 @@ You attempt to charm a creature you can see within range. It must make a Wisdom 
 *****
 
 
-- **Elemental Bane**
-  - **School**: Transmutation
-  - **Casting Time**: 1 action
-  - **Range**: 90 feet
-  - **Components**: V, S
-  - **Duration**: Concentration, up to 1 minute
-  - **Description**: Choose one creature you can see within range, and choose one of the following damage types: acid, cold, fire, lightning, or thunder. The target must succeed on a Constitution saving throw, or the next time it takes damage of the chosen type, the target takes an additional 2d6 damage of that type.
+# Elemental Bane
+
+- **Level**: 4th-level
+- **School**: Transmutation
+- **Casting Time**: 1 action
+- **Range**: 90 feet
+- **Components**: V, S
+- **Duration**: Concentration, up to 1 minute
+
+## Description
+*Elemental Bane* is a 4th-level transmutation spell that curses a creature to be more vulnerable to a specific type of elemental damage.
+
+### Effects:
+- **Target**: One creature within range.
+- **Elemental Vulnerability**: Choose one of the following damage types: acid, cold, fire, lightning, or thunder. The target must succeed on a Constitution saving throw or be cursed.
+- **Additional Damage**: The first time each turn that the affected target takes damage of the chosen type, the target takes an extra 2d6 damage of that type.
+- **Damage Immunity Negated**: If the target has resistance to the chosen damage type, the resistance is suppressed while the spell is active. If the target has immunity, it is treated as having resistance instead.
+
+### Components:
+- **Verbal (V)**: The caster must speak magical words to invoke the curse.
+- **Somatic (S)**: The caster must perform a specific gesture to channel the elemental bane.
+
+## Strategic Applications:
+- **Overcoming Resistances**: *Elemental Bane* is particularly effective against creatures that are resistant or immune to certain elemental damage types, allowing casters and their allies to deal more consistent damage.
+- **Maximizing Damage**: The extra 2d6 damage per turn can significantly increase the effectiveness of elemental spells or attacks, especially when used against high-value targets.
+- **Team Synergy**: This spell works well in coordination with allies who can deal the chosen type of elemental damage, amplifying their damage output against the cursed target.
+
+### Limitations:
+- **Constitution Saving Throw**: The target must fail a Constitution saving throw for the spell to take effect, which can be challenging against creatures with high Constitution scores.
+- **Concentration**: The spell requires concentration, meaning the caster must maintain focus and can only concentrate on one spell at a time.
+- **Single Target**: *Elemental Bane* only affects one creature, limiting its use in situations involving multiple enemies.
+
+## Notes:
+- *Elemental Bane* is a strong spell for battles against specific types of creatures known for their elemental resistances or immunities, such as dragons or elementals.
+- The spell's ability to negate elemental immunity is particularly valuable when facing creatures that are otherwise difficult to damage.
+- Given its concentration requirement, it's important for the caster to avoid taking damage or being distracted to maintain the spell's effect.

@@ -2,6 +2,51 @@
 
 ***
 
+
+
+# Erupting Earth
+
+- **Level**: 3rd-level
+- **School**: Transmutation
+- **Casting Time**: 1 action
+- **Range**: 120 feet
+- **Components**: V, S, M (a piece of obsidian)
+- **Duration**: Instantaneous
+
+## Description
+*Erupting Earth* is a 3rd-level transmutation spell that causes the ground in an area to explode in a violent burst, dealing damage and creating difficult terrain.
+
+### Effects:
+- **Area of Effect**: The spell affects a 20-foot cube centered on a point within range.
+- **Damage**: Each creature in the area must make a Dexterity saving throw. A creature takes 3d12 bludgeoning damage on a failed save, or half as much damage on a successful one.
+- **Difficult Terrain**: The ground in the affected area becomes difficult terrain until cleared. Each 5-foot-square portion of the area requires at least 1 minute to clear by hand.
+
+### Components:
+- **Verbal (V)**: The caster speaks words that command the earth to rise and shatter.
+- **Somatic (S)**: The caster gestures, directing the magic to the desired point on the ground.
+- **Material (M)**: A piece of obsidian, which focuses the spell's destructive power.
+
+### Higher Levels:
+- **Increased Damage**: When *Erupting Earth* is cast using a spell slot of 4th level or higher, the damage increases by 1d12 for each slot level above 3rd.
+
+## Strategic Applications:
+- **Area Denial**: The spell is effective for controlling the battlefield by creating difficult terrain, hindering enemy movement through the area.
+- **Damage Burst**: The 3d12 damage can be significant, especially against groups of enemies, making it a good option for area damage.
+- **Environment Interaction**: The spell can be used creatively to alter the environment, potentially collapsing tunnels, destroying structures, or uncovering buried objects.
+
+### Limitations:
+- **Dexterity Saving Throw**: The damage can be reduced or negated if enemies succeed on their Dexterity saving throws.
+- **Terrain Considerations**: The difficult terrain may affect allies as well as enemies, so placement should be considered carefully to avoid hindering your party.
+
+## Notes:
+- *Erupting Earth* is an excellent spell for spellcasters who want to both deal damage and control the battlefield.
+- The combination of damage and difficult terrain makes this spell useful in a variety of tactical situations, particularly in open areas where you can maximize the number of affected creatures.
+- The material component (a piece of obsidian) is thematic, symbolizing the volcanic energy being unleashed by the spell.
+- It's also worth noting the potential utility in environmental manipulation, allowing creative problem-solving beyond direct combat applications.
+
+
+***
+
 # Catnap
 
 - **Level**: 3rd-level

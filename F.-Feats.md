@@ -39,7 +39,7 @@ You have learned techniques to enhance your attacks with certain kinds of spells
 
 # War Caster
 <img src="https://media4.giphy.com/media/Q66JIkwDxxXXSEjdOc/giphy.gif?cid=ecf05e47qb478r9d4wmktwe82h9awsdb2an31if2fe9t2gcp&rid=giphy.gif&ct=g"
-width= 400 align="right">
+width= 300 align="right">
 
 [ [Mage de guerre](https://www.aidedd.org/dnd/dons.php?vf=mage-de-guerre) ]   
 
@@ -61,7 +61,7 @@ You have practiced casting spells in the midst of combat, learning techniques th
 # Actor
 
 <img src="https://media3.giphy.com/media/eFvtHXlaanAwD3VNyN/giphy.gif?cid=ecf05e47vzvsqplwpod1r2lrwwsy94736mxw81nax234ydw5&rid=giphy.gif&ct=g"
-width= 400 align="right">
+width= 300 align="right">
 
 Skilled at mimicry and dramatics, you gain the following benefits:
 
@@ -116,7 +116,17 @@ You have undergone extensive physical training to gain the following benefits:
 
 
 # Bountiful Luck
-You can let an ally within 30 ft of you to reroll a 1 on a d20.
+
+> Prerequisite: $Halfling$
+
+> You can let an ally within 30 ft of you to reroll a 1 on a d20.
+
+Your halfling heritage grants you an uncanny knack for turning misfortune into opportunity. When you see an ally about to stumble, you instinctively lend them a touch of your own luck, ensuring they don’t falter. Whether it’s a nudge from fate or just a blessing of your people, you’re not entirely sure—but it works.
+
+When an ally you can see within 30 feet rolls a 1 on a d20 for an attack roll, ability check, or saving throw, you can use your reaction to let them reroll the die. The ally must use the new roll. However, when you do this, you can’t use your Lucky racial trait until the start of your next turn.
+
+
+
 
 ***
 
@@ -182,8 +192,23 @@ When you are wielding a finesse weapon with which you are proficient and another
 
 
 # Dragon Fear
-_Prerequisite: Dragonborn_    
-+1 in Str., Con., or Cha. and your Breath Weapon can frighten instead of inflicting damages.
+
+> Prerequisite: $Dragonborn$
+
+> +1 in Str., Con., or Cha. and your Breath Weapon can frighten instead of inflicting damages.
+
+When your power surges, you can unleash a terrifying presence. You gain the following benefits:
+
+* Increase your $\color{crimson}Strength$, $\color{lime}Constitution$, or $\color{cyan}Charisma$ score by 1, to a maximum of 20.
+
+* Instead of releasing destructive energy, you can use your Breath Weapon trait to emit a fearsome roar. Each creature of your choice within 30 feet must make a Wisdom saving throw (`DC 8 + your proficiency bonus + your Charisma modifier`). 
+   * If a creature cannot see or hear you, it automatically succeeds on the save. 
+   * On a failed save, the target is frightened of you for 1 minute. 
+   * If the frightened target takes damage, it can repeat the saving throw, ending the effect on a success.
+
+
+
+
 ***
 # Dragon Hide
 _Prerequisite: Dragonborn_        

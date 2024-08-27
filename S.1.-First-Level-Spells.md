@@ -1,19 +1,46 @@
 # 1st Level
-- # Absorb Elements
-- **Level**: 1st-level
-- **School**: Abjuration
-- **Casting Time**: 1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage
-- **Range**: Self
-- **Components**: S
-- **Duration**: 1 round
-- ## Description
-  - The spell captures some of the incoming energy from a specific damage type—acid, cold, fire, lightning, or thunder—and stores it within you for your next melee attack.
-- ### Effects:
-  - **Resistance**: You have resistance to the triggering damage type until the start of your next turn.
-  - **Bonus Damage**: The first time you hit with a melee attack on your next turn, the target takes an extra **1d6** damage of the triggering type.
+
+
+- ##  Absorb Elements
+  - **Level**: 1st-level
+  - **School**: Abjuration
+  - **Casting Time**: 1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage
+  - **Range**: Self
+  - **Components**: S
+  - **Duration**: 1 round
+  - ## Description
+    - The spell captures some of the incoming energy from a specific damage type—acid, cold, fire, lightning, or thunder—and stores it within you for your next melee attack.
+  - ### Effects:
+    - **Resistance**: You have resistance to the triggering damage type until the start of your next turn.
+    - **Bonus Damage**: The first time you hit with a melee attack on your next turn, the target takes an extra **1d6** damage of the triggering type.
   
-- ### At Higher Levels:
-  - When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by **1d6** for each slot level above 1st.
+  - ### At Higher Levels:
+    - When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by **1d6** for each slot level above 1st.
+
+*****
+
+# Beast Bond
+
+- **Level**: 1st-level
+- **School**: Divination
+- **Casting Time**: 1 action
+- **Range**: Touch
+- **Components**: V, S, M (a bit of fur wrapped in a cloth)
+- **Duration**: Concentration, up to 10 minutes
+
+- ## Description
+  - You establish a telepathic link with one beast you touch that is friendly to you or charmed by you.
+
+- ### Effects:
+  - The spell creates a telepathic link between you and the beast for the duration.
+  - While the beast is within line of sight, the beast can understand your telepathic messages, and it can telepathically communicate simple emotions and concepts back to you.
+  - While the link is active, the beast has advantage on attack rolls against any creature within 5 feet of you that you can see.
+
+- ### Limitations:
+  - The spell only works on beasts that are friendly to you or are charmed by you.
+  - The beast must remain within line of sight to maintain the telepathic link.
+
+
 
 *****
 

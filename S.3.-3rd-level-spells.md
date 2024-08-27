@@ -35,10 +35,42 @@ You make a calming gesture, and up to three willing creatures of your choice tha
 
 ***
 
-- **Enemies Abound**
-  - **School**: Enchantment
-  - **Casting Time**: 1 action
-  - **Range**: 120 feet
-  - **Components**: V, S
-  - **Duration**: Concentration, up to 1 minute
-  - **Description**: You reach into the mind of one creature you can see and force it to make an Intelligence saving throw. A creature automatically succeeds if it’s immune to being frightened. On a failed save, the target loses the ability to distinguish friend from foe, regarding all creatures it can see as enemies until the spell ends.
+# Enemies Abound
+
+- **Level**: 3rd-level
+- **School**: Enchantment
+- **Casting Time**: 1 action
+- **Range**: 120 feet
+- **Components**: V, S
+- **Duration**: Concentration, up to 1 minute
+
+## Description
+*Enemies Abound* is a 3rd-level enchantment spell that causes a creature to become paranoid, unable to distinguish friend from foe.
+
+### Effects:
+- **Target**: One creature within range.
+- **Intelligence Saving Throw**: The target must succeed on an Intelligence saving throw or become paranoid for the duration.
+- **Target’s Behavior**:
+  - The target perceives all creatures it can see as enemies, including its allies.
+  - Whenever the target chooses another creature as a target for an attack, spell, or other harmful action, it must choose the target at random from among the creatures it can see within range of the attack, spell, or other ability it's using.
+  - If the target can't attack or otherwise affect a creature, it can act normally, but still considers all creatures to be enemies.
+- **Saving Throw at the End of Each Turn**: The target can make an Intelligence saving throw at the end of each of its turns. On a success, the spell ends.
+
+### Components:
+- **Verbal (V)**: The caster speaks words that twist the target's perception.
+- **Somatic (S)**: The caster makes a gesture that directs the magic toward the target.
+
+## Strategic Applications:
+- **Turning Allies Against Each Other**: *Enemies Abound* is particularly effective in groups of enemies, where the target may attack its own allies, causing confusion and potential damage within the enemy ranks.
+- **Disrupting Group Tactics**: By making the target view everyone as an enemy, the spell can disrupt coordinated attacks, spellcasting, and tactical maneuvers among enemies.
+- **Using Against Strong Opponents**: Targeting a powerful enemy with this spell can potentially turn that enemy's strength against its own allies.
+
+### Limitations:
+- **Intelligence Saving Throw**: Creatures with high Intelligence scores or proficiency in Intelligence saving throws are more likely to resist the spell.
+- **Concentration**: The spell requires concentration, so the caster must avoid taking damage to maintain the effect.
+- **Random Targeting**: The randomness of the targeting can sometimes result in the affected creature attacking a less desirable target, reducing the effectiveness of the spell.
+
+## Notes:
+- *Enemies Abound* is a versatile spell that can cause chaos in the midst of battle, especially when cast on a key enemy figure.
+- The spell’s effectiveness can be increased in situations where the target is surrounded by many allies, maximizing the chances of it causing significant disruption.
+- As with any concentration spell, the caster should be cautious of taking damage or being incapacitated, as it would end the spell's effect prematurely.

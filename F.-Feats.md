@@ -26,7 +26,7 @@ _Prerequisite: The ability to cast at least one spell_
 You have learned techniques to enhance your attacks with certain kinds of spells, gaining the following benefits:
 - When you cast a spell that requires you to make an attack roll, the spell's range is doubled.
 - Your ranged spell attacks ignore half cover and three-quarters cover.
-- You learn one cantrip that requires an attack roll. Choose the cantrip from the bard, cleric, druid, sorcerer, warlock, or wizard spell list. Your spellcasting ability for this cantrip depends on the spell list you chose from: Charisma for bard, sorcerer, and warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard.
+- You learn one cantrip that requires an attack roll. Choose the cantrip from the bard, cleric, druid, sorcerer, warlock, or wizard spell list. Your spellcasting ability for this cantrip depends on the spell list you chose from: $\color{Magenta}Charisma$ for bard, sorcerer, and warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard.
 
 
 ***
@@ -65,9 +65,9 @@ width= 300 align="right">
 
 Skilled at mimicry and dramatics, you gain the following benefits:
 
-  -  Increase your Charisma score by 1, to a maximum of 20.
-  -  You have advantage on Charisma (Deception) and Charisma (Performance) checks when trying to pass yourself off as a different person.
-  -  You can mimic the speech of another person or the sounds made by other creatures. You must have heard the person speaking, or heard the creature make the sound, for at least 1 minute. A successful Wisdom (Insight) check contested by your Charisma (Deception) check allows a listener to determine that the effect is faked.
+  -  Increase your $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
+  -  You have advantage on $\color{Magenta}Charisma (Deception)$ and $\color{Magenta}Charisma (Performance)$ checks when trying to pass yourself off as a different person.
+  -  You can mimic the speech of another person or the sounds made by other creatures. You must have heard the person speaking, or heard the creature make the sound, for at least 1 minute. A successful Wisdom (Insight) check contested by your $\color{Magenta}Charisma (Deception)$ check allows a listener to determine that the effect is faked.
 
 ***
 
@@ -242,7 +242,7 @@ width= 300 align="right">
 
 - **At-Will Magic:** You learn the *Detect Magic* spell and can cast it at will without expending a spell slot.
 - **Additional Spells:** You learn the *Levitate* and *Dispel Magic* spells. Each can be cast once without expending a spell slot. You regain the ability to cast these spells this way after a long rest.
-- **Spellcasting Ability:** Charisma is your spellcasting ability for all three spells.
+- **Spellcasting Ability:** $\color{Magenta}Charisma$ is your spellcasting ability for all three spells.
 ***
 
 
@@ -377,14 +377,14 @@ width= 300 align="right">
 
 > Your deep connection to fey magic allows you to traverse distances in the blink of an eye, granting the following benefits:
 
-- **Ability Score Increase:** Increase your $\color{Cyan}Intelligence$ or Charisma score by 1, to a maximum of 20.
+- **Ability Score Increase:** Increase your $\color{Cyan}Intelligence$ or $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
 - **Sylvan Language:** You learn to speak, read, and write Sylvan.
 - **Misty Step:** You learn the *misty step* spell and can cast it once without expending a spell slot. You regain the ability to cast it this way after a short or long rest. $\color{Cyan}Intelligence$ is your spellcasting ability for this spell.
 
 ***
 # Fey Touched
 Your exposure to the Feywild's magic has changed you, granting you the following benefits:
-- Increase your $\color{Cyan}Intelligence$, Wisdom, or Charisma score by 1, to a maximum of 20.
+- Increase your $\color{Cyan}Intelligence$, Wisdom, or $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
 - You learn the [misty step](https://www.aidedd.org/dnd/sorts.php?vo=misty-step) spell and one 1st-level spell of your choice. The 1st-level spell must be from the divination or enchantment school of magic. You can cast each of these spells without expending a spell slot. Once you cast either of these spells in this way, you can't cast that spell in this way again until you finish a long rest. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat.
 
 ***
@@ -419,7 +419,7 @@ Whenever you reach a level that grants the Ability Score Improvement feature, yo
 
 > You wield the infernal fire of Phlegethos, gaining the following benefits:
 
-- **Ability Score Increase:** Increase your $\color{Cyan}Intelligence$ or Charisma score by 1, to a maximum of 20.
+- **Ability Score Increase:** Increase your $\color{Cyan}Intelligence$ or $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
 - **Infernal Precision:** When you roll fire damage for a spell you cast, you can reroll any roll of 1 on the fire damage dice, but you must use the new roll, even if it is another 1.
 - **Wreathed in Flames:** Whenever you cast a spell that deals fire damage, you can cause flames to wreathe your body until the end of your next turn. These flames do not harm you or your possessions, and they shed bright light out to 30 feet and dim light for an additional 30 feet. While the flames are active, any creature within 5 feet of you that hits you with a melee attack takes 1d4 fire damage.
 
@@ -538,11 +538,11 @@ _Prerequisite: Tiefling_
 
 
 # Inspiring Leader
-_Prerequisite: Charisma 13 or higher_
+_Prerequisite: $\color{Magenta}Charisma$ 13 or higher_
 
 Up to 6 creatures within 30 ft of you can gain temporary hp equal to your level + your Cha. modifier.
 
-You can spend 10 minutes inspiring your companions, shoring up their resolve to fight. When you do so, choose up to six friendly creatures (which can include yourself) within 30 feet of you who can see or hear you and who can understand you. Each creature can gain temporary hit points equal to your level + your Charisma modifier. A creature can’t gain temporary hit points from this feat again until it has finished a short or long rest.
+You can spend 10 minutes inspiring your companions, shoring up their resolve to fight. When you do so, choose up to six friendly creatures (which can include yourself) within 30 feet of you who can see or hear you and who can understand you. Each creature can gain temporary hit points equal to your level + your $\color{Magenta}Charisma$ modifier. A creature can’t gain temporary hit points from this feat again until it has finished a short or long rest.
 ***
 
 
@@ -627,7 +627,7 @@ Choose a class: bard, cleric, druid, sorcerer, warlock, or wizard. You learn two
 
 In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.
 
-Your spellcasting ability for these spells depends on the class you chose: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. 
+Your spellcasting ability for these spells depends on the class you chose: $\color{Magenta}Charisma$ for bard, sorcerer, or warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. 
 
 
 ***
@@ -811,7 +811,7 @@ _Prerequisite: $\color{Cyan}Intelligence$ or Wisdom 13 or higher_
 
 You have a ritual book with two 1-st level ritual spells from one class and you can later on add other ritual spells you found.
 
-You have learned a number of spells that you can cast as rituals. These spells are written in a ritual book, which you must have in hand while casting one of them. When you choose this feat, you acquire a ritual book holding two 1st-level spells of your choice. Choose one of the following classes: bard, cleric, druid, sorcerer, warlock, or wizard. You must choose your spells from that class’s spell list, and the spells you choose must have the ritual tag. The class you choose also determines your spellcasting ability for these spells: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. If you come across a spell in written form, such as a magical spell scroll or a wizard’s spellbook, you might be able to add it to your ritual book. The spell must be on the spell list for the class you chose, the spell’s level can be no higher than half your level (rounded up), and it must have the ritual tag. The process of copying the spell into your ritual book takes 2 hours per level of the spell, and costs 50 gp per level. The cost represents material components you expend as you experiment with the spell to master it, as well as the fine inks you need to record it.
+You have learned a number of spells that you can cast as rituals. These spells are written in a ritual book, which you must have in hand while casting one of them. When you choose this feat, you acquire a ritual book holding two 1st-level spells of your choice. Choose one of the following classes: bard, cleric, druid, sorcerer, warlock, or wizard. You must choose your spells from that class’s spell list, and the spells you choose must have the ritual tag. The class you choose also determines your spellcasting ability for these spells: $\color{Magenta}Charisma$ for bard, sorcerer, or warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. If you come across a spell in written form, such as a magical spell scroll or a wizard’s spellbook, you might be able to add it to your ritual book. The spell must be on the spell list for the class you chose, the spell’s level can be no higher than half your level (rounded up), and it must have the ritual tag. The process of copying the spell into your ritual book takes 2 hours per level of the spell, and costs 50 gp per level. The cost represents material components you expend as you experiment with the spell to master it, as well as the fine inks you need to record it.
 
 ***
 
@@ -849,7 +849,7 @@ You have mastered techniques to take advantage of every drop in any enemy’s gu
 ***
 # Shadow Touched
 Your exposure to the Shadowfell's magic has changed you, granting you the following benefits:
-- Increase your $\color{Cyan}Intelligence$, Wisdom, or Charisma score by 1, to a maximum of 20.
+- Increase your $\color{Cyan}Intelligence$, Wisdom, or $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
 - You learn the [invisibility](https://www.aidedd.org/dnd/sorts.php?vo=invisibility) spell and one 1st-level spell of your choice. The 1st-level spell must be from the illusion or necromancy school of magic. You can cast each of these spells without expending a spell slot. Once you cast either of these spells in this way, you can't cast that spell in this way again until you finish a long rest. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat.
 
 ***

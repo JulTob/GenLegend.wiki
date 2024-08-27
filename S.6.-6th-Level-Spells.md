@@ -1,4 +1,52 @@
 # 6th Level
+****
+
+
+
+# Druid Grove
+
+- **Level**: 6th-level
+- **School**: Abjuration
+- **Casting Time**: 10 minutes
+- **Range**: Touch
+- **Components**: V, S, M (mistletoe, a sprig of spruce, and a vial of holy water)
+- **Duration**: Until dispelled
+
+## Description
+*Druid Grove* is a powerful abjuration spell that allows the caster to shape the environment around a natural location, creating a secure and sacred space protected by various natural defenses.
+
+### Effects:
+- **Area**: The spell affects an area up to 90 feet on each side, creating a zone that is imbued with natural magic.
+- **Customization**: The caster can create various effects within the area. The following effects are examples of what can be done, though the DM may allow other similar effects:
+  1. **Solid Fog**: The caster can fill any number of 10-foot cubes within the area with thick fog, heavily obscuring vision within these cubes. The fog can be dispersed by a strong wind.
+  2. **Grasping Undergrowth**: The caster can cause roots, vines, and undergrowth to sprout in any number of 10-foot square areas, turning the ground into difficult terrain. Creatures moving through these areas must succeed on a Strength saving throw or become restrained by the plants. Restrained creatures can use an action to make another Strength check to free themselves.
+  3. **Grove Guardians**: The caster can animate up to four trees in the area, transforming them into protectors that stand watch over the grove. These trees have statistics similar to the awakened trees from the *awaken* spell and attack intruders that enter the grove.
+  4. **Additional Effects**: The spell also allows the creation of other effects such as:
+     - Creating a wind that makes all areas within the grove difficult terrain for creatures other than the caster's allies.
+     - Filling the grove with magical fog that provides concealment.
+     - Creating areas that repel non-good creatures or hide the area from divination magic.
+
+### Components:
+- **Verbal (V)**: The caster must chant an incantation invoking the power of nature spirits.
+- **Somatic (S)**: The caster performs a series of ritualistic gestures to channel the magic into the land.
+- **Material (M)**: Mistletoe, a sprig of spruce, and a vial of holy water are consumed during the casting to infuse the area with sacred natural energy.
+
+## Strategic Applications:
+- **Defense**: *Druid Grove* is ideal for setting up a fortified position, protecting allies, or securing a retreat.
+- **Ambush**: The spell's effects can be used to set traps and ambushes for pursuing enemies, creating a dangerous environment for intruders.
+- **Area Control**: The variety of effects provided by the spell allows the caster to control a large area, restricting enemy movement and obscuring vision.
+
+### Limitations:
+- **Long Casting Time**: The spell takes 10 minutes to cast, making it unsuitable for use in immediate combat situations.
+- **Area Bound**: The effects of the spell are confined to the grove, meaning it is not mobile and is best used in situations where the caster can prepare the area in advance.
+- **Concentration-Free**: The spell does not require concentration, allowing the caster to maintain other concentration spells while the grove remains active.
+
+## Notes:
+- *Druid Grove* is particularly useful for druids and other nature-based spellcasters looking to create a home base, sacred site, or area of protection in the wilderness.
+- The spell is highly customizable, allowing the caster to tailor the grove's defenses to suit their specific needs or the threats they expect to face.
+- Because the spell's effects are long-lasting (until dispelled), it can be used to create permanent strongholds in natural areas.
+
+
 
 ***
 

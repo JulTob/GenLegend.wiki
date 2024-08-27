@@ -24,7 +24,7 @@ _Prerequisite: The ability to cast at least one spell_
 You have learned techniques to enhance your attacks with certain kinds of spells, gaining the following benefits:
 - When you cast a spell that requires you to make an attack roll, the spell's range is doubled.
 - Your ranged spell attacks ignore half cover and three-quarters cover.
-- You learn one cantrip that requires an attack roll. Choose the cantrip from the bard, cleric, druid, sorcerer, warlock, or wizard spell list. Your spellcasting ability for this cantrip depends on the spell list you chose from: $\color{Magenta}Charisma$ for bard, sorcerer, and warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard.
+- You learn one cantrip that requires an attack roll. Choose the cantrip from the bard, cleric, druid, sorcerer, warlock, or wizard spell list. Your spellcasting ability for this cantrip depends on the spell list you chose from: $\color{Magenta}Charisma$ for bard, sorcerer, and warlock; $\color{Emerald}Wisdom$ for cleric or druid; or $\color{Cyan}Intelligence$ for wizard.
 
 
 ***
@@ -65,7 +65,7 @@ Skilled at mimicry and dramatics, you gain the following benefits:
 
   -  Increase your $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
   -  You have advantage on $\color{Magenta}Charisma (Deception)$ and $\color{Magenta}Charisma (Performance)$ checks when trying to pass yourself off as a different person.
-  -  You can mimic the speech of another person or the sounds made by other creatures. You must have heard the person speaking, or heard the creature make the sound, for at least 1 minute. A successful Wisdom (Insight) check contested by your $\color{Magenta}Charisma (Deception)$ check allows a listener to determine that the effect is faked.
+  -  You can mimic the speech of another person or the sounds made by other creatures. You must have heard the person speaking, or heard the creature make the sound, for at least 1 minute. A successful $\color{Emerald}Wisdom (Insight)$ check contested by your $\color{Magenta}Charisma (Deception)$ check allows a listener to determine that the effect is faked.
 
 ***
 
@@ -199,7 +199,7 @@ When your power surges, you can unleash a terrifying presence. You gain the foll
 
 * Increase your $\color{crimson}Strength$, $\color{lime}Constitution$, or $\color{magenta}Charisma$ score by 1, to a maximum of 20.
 
-* Instead of releasing destructive energy, you can use your Breath Weapon trait to emit a fearsome roar. Each creature of your choice within 30 feet must make a Wisdom saving throw (`DC 8 + your proficiency bonus + your Charisma modifier`). 
+* Instead of releasing destructive energy, you can use your Breath Weapon trait to emit a fearsome roar. Each creature of your choice within 30 feet must make a $\color{Emerald}Wisdom$ saving throw (`DC 8 + your proficiency bonus + your Charisma modifier`). 
    * If a creature cannot see or hear you, it automatically succeeds on the save. 
    * On a failed save, the target is frightened of you for 1 minute. 
    * If the frightened target takes damage, it can repeat the saving throw, ending the effect on a success.
@@ -269,10 +269,10 @@ You master fighting with two weapons, gaining the following benefits:
 
 # Dungeon Delver
 Alert to the hidden traps and secret doors found in many dungeons, you gain the following benefits:
-- You have advantage on Wisdom (Perception) and $\color{Cyan}Intelligence (Investigation)$ checks made to detect the presence of secret doors.
+- You have advantage on $\color{Emerald}Wisdom (Perception)$ and $\color{Cyan}Intelligence (Investigation)$ checks made to detect the presence of secret doors.
 - You have advantage on saving throws made to avoid or resist traps.
 - You have resistance to the damage dealt by traps.
-- Traveling at a fast pace doesn't impose the normal −5 penalty on your passive Wisdom (Perception) score.
+- Traveling at a fast pace doesn't impose the normal −5 penalty on your passive $\color{Emerald}Wisdom (Perception)$ score.
 ***
 
 
@@ -382,7 +382,7 @@ width= 300 align="right">
 ***
 # Fey Touched
 Your exposure to the Feywild's magic has changed you, granting you the following benefits:
-- Increase your $\color{Cyan}Intelligence$, Wisdom, or $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
+- Increase your $\color{Cyan}Intelligence$, $\color{Emerald}Wisdom$, or $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
 - You learn the [misty step](https://www.aidedd.org/dnd/sorts.php?vo=misty-step) spell and one 1st-level spell of your choice. The 1st-level spell must be from the divination or enchantment school of magic. You can cast each of these spells without expending a spell slot. Once you cast either of these spells in this way, you can't cast that spell in this way again until you finish a long rest. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat.
 
 ***
@@ -644,7 +644,7 @@ Choose a class: bard, cleric, druid, sorcerer, warlock, or wizard. You learn two
 
 In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.
 
-Your spellcasting ability for these spells depends on the class you chose: $\color{Magenta}Charisma$ for bard, sorcerer, or warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. 
+Your spellcasting ability for these spells depends on the class you chose: $\color{Magenta}Charisma$ for bard, sorcerer, or warlock; $\color{Emerald}Wisdom$ for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. 
 
 
 ***
@@ -754,9 +754,9 @@ You are a dangerous foe to face while mounted. While you are mounted and aren’
 # Observant
 
 Quick to notice details of your environment, you gain the following benefits:
-- Increase your $\color{Cyan}Intelligence$ or Wisdom score by 1, to a maximum of 20.
+- Increase your $\color{Cyan}Intelligence$ or $\color{Emerald}Wisdom$ score by 1, to a maximum of 20.
 - If you can see a creature's mouth while it is speaking a language you understand, you can interpret what it's saying by reading its lips.
-- You have a +5 bonus to your passive Wisdom (Perception) and passive $\color{Cyan}Intelligence (Investigation)$ scores.
+- You have a +5 bonus to your passive $\color{Emerald}Wisdom (Perception)$ and passive $\color{Cyan}Intelligence (Investigation)$ scores.
 
 ***
 
@@ -851,11 +851,11 @@ Choose one ability score. You gain the following benefits:
 
 
 # Ritual Caster
-_Prerequisite: $\color{Cyan}Intelligence$ or Wisdom 13 or higher_
+_Prerequisite: $\color{Cyan}Intelligence$ or $\color{Emerald}Wisdom$ 13 or higher_
 
 You have a ritual book with two 1-st level ritual spells from one class and you can later on add other ritual spells you found.
 
-You have learned a number of spells that you can cast as rituals. These spells are written in a ritual book, which you must have in hand while casting one of them. When you choose this feat, you acquire a ritual book holding two 1st-level spells of your choice. Choose one of the following classes: bard, cleric, druid, sorcerer, warlock, or wizard. You must choose your spells from that class’s spell list, and the spells you choose must have the ritual tag. The class you choose also determines your spellcasting ability for these spells: $\color{Magenta}Charisma$ for bard, sorcerer, or warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. If you come across a spell in written form, such as a magical spell scroll or a wizard’s spellbook, you might be able to add it to your ritual book. The spell must be on the spell list for the class you chose, the spell’s level can be no higher than half your level (rounded up), and it must have the ritual tag. The process of copying the spell into your ritual book takes 2 hours per level of the spell, and costs 50 gp per level. The cost represents material components you expend as you experiment with the spell to master it, as well as the fine inks you need to record it.
+You have learned a number of spells that you can cast as rituals. These spells are written in a ritual book, which you must have in hand while casting one of them. When you choose this feat, you acquire a ritual book holding two 1st-level spells of your choice. Choose one of the following classes: bard, cleric, druid, sorcerer, warlock, or wizard. You must choose your spells from that class’s spell list, and the spells you choose must have the ritual tag. The class you choose also determines your spellcasting ability for these spells: $\color{Magenta}Charisma$ for bard, sorcerer, or warlock; $\color{Emerald}Wisdom$ for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. If you come across a spell in written form, such as a magical spell scroll or a wizard’s spellbook, you might be able to add it to your ritual book. The spell must be on the spell list for the class you chose, the spell’s level can be no higher than half your level (rounded up), and it must have the ritual tag. The process of copying the spell into your ritual book takes 2 hours per level of the spell, and costs 50 gp per level. The cost represents material components you expend as you experiment with the spell to master it, as well as the fine inks you need to record it.
 
 ***
 
@@ -893,7 +893,7 @@ You have mastered techniques to take advantage of every drop in any enemy’s gu
 ***
 # Shadow Touched
 Your exposure to the Shadowfell's magic has changed you, granting you the following benefits:
-- Increase your $\color{Cyan}Intelligence$, Wisdom, or $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
+- Increase your $\color{Cyan}Intelligence$, $\color{Emerald}Wisdom$, or $\color{Magenta}Charisma$ score by 1, to a maximum of 20.
 - You learn the [invisibility](https://www.aidedd.org/dnd/sorts.php?vo=invisibility) spell and one 1st-level spell of your choice. The 1st-level spell must be from the illusion or necromancy school of magic. You can cast each of these spells without expending a spell slot. Once you cast either of these spells in this way, you can't cast that spell in this way again until you finish a long rest. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat.
 
 ***
@@ -954,7 +954,7 @@ You are expert at slinking through shadows. You gain the following benefits:
 
    - You can try to hide when you are lightly obscured from the creature from which you are hiding.
    - When you are hidden from a creature and miss it with a ranged weapon attack, making the attack doesn't reveal your position.
-   - Dim light doesn’t impose disadvantage on your Wisdom (Perception) checks relying on sight.
+   - Dim light doesn’t impose disadvantage on your $\color{Emerald}Wisdom (Perception)$ checks relying on sight.
 
 ***
 
@@ -1068,4 +1068,4 @@ You have practiced extensively with a variety of weapons, gaining the following 
 
 - **Druidic Cantrip:** You learn one druid cantrip of your choice.
 - **Spells of the Forest:** You learn the *longstrider* and *pass without trace* spells, each of which you can cast once without expending a spell slot. You regain the ability to cast these spells in this way after a long rest.
-- **Spellcasting Ability:** Wisdom is your spellcasting ability for all three spells.
+- **Spellcasting Ability:** $\color{Emerald}Wisdom$ is your spellcasting ability for all three spells.

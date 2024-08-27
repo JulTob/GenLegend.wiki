@@ -26,7 +26,7 @@ _Prerequisite: The ability to cast at least one spell_
 You have learned techniques to enhance your attacks with certain kinds of spells, gaining the following benefits:
 - When you cast a spell that requires you to make an attack roll, the spell's range is doubled.
 - Your ranged spell attacks ignore half cover and three-quarters cover.
-- You learn one cantrip that requires an attack roll. Choose the cantrip from the bard, cleric, druid, sorcerer, warlock, or wizard spell list. Your spellcasting ability for this cantrip depends on the spell list you chose from: Charisma for bard, sorcerer, and warlock; Wisdom for cleric or druid; or Intelligence for wizard.
+- You learn one cantrip that requires an attack roll. Choose the cantrip from the bard, cleric, druid, sorcerer, warlock, or wizard spell list. Your spellcasting ability for this cantrip depends on the spell list you chose from: Charisma for bard, sorcerer, and warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard.
 
 
 ***
@@ -78,7 +78,7 @@ Skilled at mimicry and dramatics, you gain the following benefits:
 
 # Alert
 <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTdmZWMzYWFiYjA1NGVjZTNiMTMzZjNmNmM5YzNjNmQ0MDk4YThiMiZjdD1n/j2KFaRrqc8oc2yu79u/giphy.gif"
-width= 400 align="right">
+width= 300 align="right">
 
 Always on the lookout for danger, you gain the following benefits:
 
@@ -211,12 +211,38 @@ When your power surges, you can unleash a terrifying presence. You gain the foll
 
 ***
 # Dragon Hide
-_Prerequisite: Dragonborn_        
-+1 in Str., Con., or Cha., your AC becomes 13+Dex. modifier and your retractable claws deal 1d4+Str. modifier slashing damage.
+
+<img src="https://cards.scryfall.io/art_crop/front/e/6/e67a8288-05b2-4ec9-9712-17aa7f35332a.jpg?1708745157"
+width= 200 align="left">
+
+> _Prerequisite_: $Dragonborn$
+  
+You manifest the ancient power of your draconic lineage, gaining the following benefits:
+
+* *Ability Score Increase*: Increase your $\color{crimson}Strength$, $\color{lime}Constitution$, or $\color{cyan}Charisma$ by $\color{silver}+1$, to a maximum of 20.
+
+* __Hardened Scales__: While not wearing armor, your $\color{silver}AC$ equals `13 + your Dexterity modifier`. 
+
+* __Retractable Claws__: You grow natural weapons—retractable claws. These claws allow you to make unarmed strikes dealing `1d4 + your Strength modifier` in $\color{red}slashing$ damage.
+
+
 ***
+
+
 # Drow High Magic
-_Prerequisite: Elf (drow)_    
-You can cast the detect magic spell (at will) and the levitate and dispel magic spells (1/long rest).
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/f/6/f631762a-e833-40a5-a6e9-b6cde38f62f0.jpg?1674136381"
+width= 300 align="right">
+
+> **Prerequisite:** $\color{#6D6A75}Elf (Drow)$
+
+> You delve deeper into the arcane arts of the dark elves, gaining the following benefits:
+
+- **At-Will Magic:** You learn the *Detect Magic* spell and can cast it at will without expending a spell slot.
+- **Additional Spells:** You learn the *Levitate* and *Dispel Magic* spells. Each can be cast once without expending a spell slot. You regain the ability to cast these spells this way after a long rest.
+- **Spellcasting Ability:** Charisma is your spellcasting ability for all three spells.
 ***
 
 
@@ -245,7 +271,7 @@ You master fighting with two weapons, gaining the following benefits:
 
 # Dungeon Delver
 Alert to the hidden traps and secret doors found in many dungeons, you gain the following benefits:
-- You have advantage on Wisdom (Perception) and Intelligence (Investigation) checks made to detect the presence of secret doors.
+- You have advantage on Wisdom (Perception) and $\color{Cyan}Intelligence (Investigation)$ checks made to detect the presence of secret doors.
 - You have advantage on saving throws made to avoid or resist traps.
 - You have resistance to the damage dealt by traps.
 - Traveling at a fast pace doesn't impose the normal −5 penalty on your passive Wisdom (Perception) score.
@@ -274,16 +300,19 @@ Hardy and resilient, you gain the following benefits:
 
 
 
+
+
+# Dwarven Fortitude
+
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bbbd40ac-09e1-4234-bda4-a6c8da93bac6/dfrhven-d10ce350-7ce8-4559-885f-6fce814ea7fa.png/v1/fill/w_1182,h_676,q_70,strp/lightning_troll_shaman_by_mathiasjudias_dfrhven-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzMyIiwicGF0aCI6IlwvZlwvYmJiZDQwYWMtMDllMS00MjM0LWJkYTQtYTZjOGRhOTNiYWM2XC9kZnJodmVuLWQxMGNlMzUwLTdjZTgtNDU1OS04ODVmLTZmY2U4MTRlYTdmYS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.QBSARH4qdaasT8jGnG93sxH3FR9DTBY-kxUKIdV5eWU"
 width= 300 align="left">
 
-# Dwarf Fortitude
+> **Prerequisite:** $\color{NavyBlue}Dwarf$
 
+> The resilience of your ancestors flows within you, granting the following benefits:
 
-> Prerequisite: Dwarf   
-  
-+1 in Con., and you can spend one Hit Die to heal yourself taking the Dodge action.
-
+- **Ability Score Increase:** Increase your Constitution score by 1, to a maximum of 20.
+- **Resilient Recovery:** Whenever you take the Dodge action in combat, you can spend one Hit Die to heal yourself. Roll the die, add your Constitution modifier, and regain hit points equal to the total (minimum of 1).
 ***
 # Eldritch Adept
 > _Prerequisite: Spellcasting or Pact Magic feature_     
@@ -316,24 +345,46 @@ You can select this feat multiple times. Each time you do so, you must choose a 
 
 
  # Elven Accuracy
-> _Prerequisite: Elf or half-elf_     
+
+<img src="https://cards.scryfall.io/art_crop/front/c/f/cfcd60dc-9534-412d-af48-31fcd8ea0843.jpg?1674137294"
+width= 300 align="right">
+
+> __Prerequisite__: $\color{Aqua}Elf$ or $\color{Aquamarine}Half-Elf$    
 The accuracy of elves is legendary, especially that of elf archers and spellcasters. You have uncanny aim with attacks that rely on precision rather than brute force. You gain the following benefits:
-- Increase your Dexterity, Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.
-- Whenever you have advantage on an attack roll using Dexterity, Intelligence, Wisdom, or Charisma, you can reroll one of the dice once.
-***
-# Fade away
-> _Prerequisite: Gnome_     
-+1 in Dex. or Int., and you can use your reaction to become invisible if you take damage.
+
+- Increase your $\color{Gold}Dexterity$, $\color{Cyan}Intelligence$, $\color{Emerald}Wisdom$, or $\color{Magenta}Charisma$ score by $\color{Silver}+1$, to a maximum of 20.
+
+- Whenever you have advantage on an attack roll using $\color{Gold}Dexterity$, $\color{Cyan}Intelligence$, $\color{Emerald}Wisdom$, or $\color{Magenta}Charisma$, you can reroll one of the dice once.
+
 
 ***
+# Fade Away
+
+> **Prerequisite:** $\color{Mulberry}Gnome$
+
+> Your innate cunning and illusion magic allow you to vanish when threatened, granting the following benefits:
+
+- **Ability Score Increase:** Increase your $\color{Gold}Dexterity$ or $\color{Cyan}Intelligence$ score by $\color{Silver}1$, to a maximum of 20.
+- **Vanish Instinct:** Immediately after you take damage, you can use your reaction to magically become invisible until the end of your next turn, or until you attack, deal damage, or force someone to make a saving throw. Once you use this ability, you can’t do so again until you finish a short or long rest.
+***
+
 # Fey Teleportation
-> _Prerequisite: Elf (high)_   
-+1 in Int. or Cha., you speak Sylvan, and you can cast the misty step spell (1/short rest).
+
+<img src="https://cards.scryfall.io/art_crop/front/8/5/854c29a0-b7ea-433f-b342-a3228de0e092.jpg?1674422887"
+width= 300 align="right">
+
+> **Prerequisite:** $\color{Azure}Elf (High)$
+
+> Your deep connection to fey magic allows you to traverse distances in the blink of an eye, granting the following benefits:
+
+- **Ability Score Increase:** Increase your $\color{Cyan}Intelligence$ or Charisma score by 1, to a maximum of 20.
+- **Sylvan Language:** You learn to speak, read, and write Sylvan.
+- **Misty Step:** You learn the *misty step* spell and can cast it once without expending a spell slot. You regain the ability to cast it this way after a short or long rest. $\color{Cyan}Intelligence$ is your spellcasting ability for this spell.
 
 ***
 # Fey Touched
 Your exposure to the Feywild's magic has changed you, granting you the following benefits:
-- Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.
+- Increase your $\color{Cyan}Intelligence$, Wisdom, or Charisma score by 1, to a maximum of 20.
 - You learn the [misty step](https://www.aidedd.org/dnd/sorts.php?vo=misty-step) spell and one 1st-level spell of your choice. The 1st-level spell must be from the divination or enchantment school of magic. You can cast each of these spells without expending a spell slot. Once you cast either of these spells in this way, you can't cast that spell in this way again until you finish a long rest. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat.
 
 ***
@@ -345,9 +396,33 @@ Your martial training has helped you develop a particular style of fighting. As 
 Whenever you reach a level that grants the Ability Score Improvement feature, you can replace this feat's fighting style with another one from the fighter class that you don't have. 
 
 ***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Flames of Phlegethos
-> _Prerequisite: Tiefling_    
-+1 in Int. or Cha., reroll any 1 on fire spell damage, and cause flames to wreathe you if you cast a fire spell.
+
+> **Prerequisite:** $\color{RedOrange}Tiefling$
+
+> You wield the infernal fire of Phlegethos, gaining the following benefits:
+
+- **Ability Score Increase:** Increase your $\color{Cyan}Intelligence$ or Charisma score by 1, to a maximum of 20.
+- **Infernal Precision:** When you roll fire damage for a spell you cast, you can reroll any roll of 1 on the fire damage dice, but you must use the new roll, even if it is another 1.
+- **Wreathed in Flames:** Whenever you cast a spell that deals fire damage, you can cause flames to wreathe your body until the end of your next turn. These flames do not harm you or your possessions, and they shed bright light out to 30 feet and dim light for an additional 30 feet. While the flames are active, any creature within 5 feet of you that hits you with a melee attack takes 1d4 fire damage.
+
 ***
 
 
@@ -419,7 +494,7 @@ following benefits:
 
 # Heavily Armored
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bbbd40ac-09e1-4234-bda4-a6c8da93bac6/dfrl96f-990590a7-c581-4a6b-aa3f-99981aab8c15.png/v1/fill/w_1182,h_676,q_70,strp/knights_of_hyrule_by_mathiasjudias_dfrl96f-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzMyIiwicGF0aCI6IlwvZlwvYmJiZDQwYWMtMDllMS00MjM0LWJkYTQtYTZjOGRhOTNiYWM2XC9kZnJsOTZmLTk5MDU5MGE3LWM1ODEtNGE2Yi1hYTNmLTk5OTgxYWFiOGMxNS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.3WCUZg_YfuYQOuwxSC7m7ORV39pr-dryaTJjeVch3hI"
-width= 400 align="right">
+width= 300 align="right">
 
 _Prerequisite: Proficiency with medium armor_   
 +1 in Str. and you gain proficiency with heavy armor.
@@ -481,7 +556,7 @@ You can spend 10 minutes inspiring your companions, shoring up their resolve to 
 
 You have a mind that can track time, direction, and detail with uncanny precision. You gain the following benefits.
 
-   - Increase your Intelligence score by 1, to a maximum of 20.
+   - Increase your $\color{Cyan}Intelligence$ score by 1, to a maximum of 20.
    - You always know which way is north.
    - You always know the number of hours left before the next sunrise or sunset.
    - You can accurately recall anything you have seen or heard within the past month.
@@ -513,9 +588,9 @@ You have trained to master the use of light armor, gaining the following benefit
 
 You have studied languages and codes, gaining the following benefits:
 
-  -  Increase your Intelligence score by 1, to a maximum of 20.
+  -  Increase your $\color{Cyan}Intelligence$ score by 1, to a maximum of 20.
   -  You learn three languages of your choice.
-  -  You can ably create written ciphers. Others can’t decipher a code you create unless you teach them, they succeed on an Intelligence check (DC equal to your Intelligence score + your proficiency bonus), or they use magic to decipher it.
+  -  You can ably create written ciphers. Others can’t decipher a code you create unless you teach them, they succeed on an $\color{Cyan}Intelligence$ check (DC equal to your $\color{Cyan}Intelligence$ score + your proficiency bonus), or they use magic to decipher it.
 
 ***
 
@@ -552,7 +627,7 @@ Choose a class: bard, cleric, druid, sorcerer, warlock, or wizard. You learn two
 
 In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.
 
-Your spellcasting ability for these spells depends on the class you chose: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or Intelligence for wizard. 
+Your spellcasting ability for these spells depends on the class you chose: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. 
 
 
 ***
@@ -662,9 +737,9 @@ You are a dangerous foe to face while mounted. While you are mounted and aren’
 # Observant
 
 Quick to notice details of your environment, you gain the following benefits:
-- Increase your Intelligence or Wisdom score by 1, to a maximum of 20.
+- Increase your $\color{Cyan}Intelligence$ or Wisdom score by 1, to a maximum of 20.
 - If you can see a creature's mouth while it is speaking a language you understand, you can interpret what it's saying by reading its lips.
-- You have a +5 bonus to your passive Wisdom (Perception) and passive Intelligence (Investigation) scores.
+- You have a +5 bonus to your passive Wisdom (Perception) and passive $\color{Cyan}Intelligence (Investigation)$ scores.
 
 ***
 
@@ -732,11 +807,11 @@ Choose one ability score. You gain the following benefits:
 
 
 # Ritual Caster
-_Prerequisite: Intelligence or Wisdom 13 or higher_
+_Prerequisite: $\color{Cyan}Intelligence$ or Wisdom 13 or higher_
 
 You have a ritual book with two 1-st level ritual spells from one class and you can later on add other ritual spells you found.
 
-You have learned a number of spells that you can cast as rituals. These spells are written in a ritual book, which you must have in hand while casting one of them. When you choose this feat, you acquire a ritual book holding two 1st-level spells of your choice. Choose one of the following classes: bard, cleric, druid, sorcerer, warlock, or wizard. You must choose your spells from that class’s spell list, and the spells you choose must have the ritual tag. The class you choose also determines your spellcasting ability for these spells: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or Intelligence for wizard. If you come across a spell in written form, such as a magical spell scroll or a wizard’s spellbook, you might be able to add it to your ritual book. The spell must be on the spell list for the class you chose, the spell’s level can be no higher than half your level (rounded up), and it must have the ritual tag. The process of copying the spell into your ritual book takes 2 hours per level of the spell, and costs 50 gp per level. The cost represents material components you expend as you experiment with the spell to master it, as well as the fine inks you need to record it.
+You have learned a number of spells that you can cast as rituals. These spells are written in a ritual book, which you must have in hand while casting one of them. When you choose this feat, you acquire a ritual book holding two 1st-level spells of your choice. Choose one of the following classes: bard, cleric, druid, sorcerer, warlock, or wizard. You must choose your spells from that class’s spell list, and the spells you choose must have the ritual tag. The class you choose also determines your spellcasting ability for these spells: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or $\color{Cyan}Intelligence$ for wizard. If you come across a spell in written form, such as a magical spell scroll or a wizard’s spellbook, you might be able to add it to your ritual book. The spell must be on the spell list for the class you chose, the spell’s level can be no higher than half your level (rounded up), and it must have the ritual tag. The process of copying the spell into your ritual book takes 2 hours per level of the spell, and costs 50 gp per level. The cost represents material components you expend as you experiment with the spell to master it, as well as the fine inks you need to record it.
 
 ***
 
@@ -774,7 +849,7 @@ You have mastered techniques to take advantage of every drop in any enemy’s gu
 ***
 # Shadow Touched
 Your exposure to the Shadowfell's magic has changed you, granting you the following benefits:
-- Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.
+- Increase your $\color{Cyan}Intelligence$, Wisdom, or Charisma score by 1, to a maximum of 20.
 - You learn the [invisibility](https://www.aidedd.org/dnd/sorts.php?vo=invisibility) spell and one 1st-level spell of your choice. The 1st-level spell must be from the illusion or necromancy school of magic. You can cast each of these spells without expending a spell slot. Once you cast either of these spells in this way, you can't cast that spell in this way again until you finish a long rest. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat.
 
 ***

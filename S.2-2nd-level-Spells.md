@@ -1,6 +1,58 @@
 # 2nd Level
 ****
 
+
+
+
+
+
+
+# Dust Devil
+
+- **Level**: 2nd-level
+- **School**: Conjuration
+- **Casting Time**: 1 action
+- **Range**: 60 feet
+- **Components**: V, S, M (a pinch of dust)
+- **Duration**: Concentration, up to 1 minute
+
+## Description
+*Dust Devil* is a 2nd-level conjuration spell that allows the caster to create a swirling vortex of wind and dust, which can be used to hinder and damage enemies.
+
+### Effects:
+- **Creation**: The caster conjures a dust devil, a small whirlwind of air and dust, in an unoccupied 5-foot cube within range.
+- **Movement**: On each of the caster's turns, as a bonus action, they can move the dust devil up to 30 feet in any direction.
+- **Damage**: Any creature that ends its turn within 5 feet of the dust devil must make a Strength saving throw. On a failed save, the creature takes 1d8 bludgeoning damage and is pushed 10 feet away from the dust devil. On a successful save, the creature takes half as much damage and isn’t pushed.
+- **Difficult Terrain**: The area within 10 feet of the dust devil is considered difficult terrain due to the swirling debris.
+- **Size**: The dust devil is small, occupying a single 5-foot space.
+
+### Components:
+- **Verbal (V)**: The caster must speak an incantation to summon the elemental forces of wind and dust.
+- **Somatic (S)**: The caster uses gestures to direct the swirling winds.
+- **Material (M)**: A pinch of dust, symbolizing the material form of the whirlwind, is required.
+
+## Strategic Applications:
+- **Area Control**: *Dust Devil* can be used to control the battlefield by creating difficult terrain and pushing enemies away from key locations.
+- **Crowd Control**: The spell can disrupt groups of enemies, forcing them to make saving throws and potentially pushing them out of advantageous positions.
+- **Environmental Interaction**: The dust devil can interact with loose debris in the environment, creating visual obstructions or spreading flammable materials.
+
+### Limitations:
+- **Concentration**: The spell requires concentration, meaning the caster cannot maintain another concentration spell simultaneously.
+- **Limited Damage**: While the spell deals damage, its primary utility is in battlefield control rather than raw damage output.
+- **Small Area of Effect**: The dust devil only affects a 5-foot cube, so its impact is limited to a small area.
+
+## Notes:
+- *Dust Devil* is particularly useful for spellcasters who focus on controlling the battlefield and disrupting enemy formations.
+- The ability to move the dust devil each turn allows for flexibility in applying pressure to different areas of the battlefield.
+- The spell's interaction with difficult terrain makes it a good choice for slowing down pursuing enemies or controlling chokepoints.
+
+
+
+
+
+
+****
+
 # Dragon's Breath
 
 - **Level**: 2nd-level

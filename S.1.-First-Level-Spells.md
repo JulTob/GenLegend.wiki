@@ -1,11 +1,21 @@
-### 1st Level
-- **Absorb Elements**
-  - **School**: Abjuration
-  - **Casting Time**: 1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage
-  - **Range**: Self
-  - **Components**: S
-  - **Duration**: 1 round
-  - **Description**: The spell captures some of the incoming energy, lessening its effect on you and storing it for your next melee attack. You have resistance to the triggering damage type until the start of your next turn. Additionally, the first time you hit with a melee attack on your next turn, the target takes an extra 1d6 damage of the triggering type.
+# 1st Level
+- # Absorb Elements
+- **Level**: 1st-level
+- **School**: Abjuration
+- **Casting Time**: 1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage
+- **Range**: Self
+- **Components**: S
+- **Duration**: 1 round
+- ## Description
+  - The spell captures some of the incoming energy from a specific damage type—acid, cold, fire, lightning, or thunder—and stores it within you for your next melee attack.
+- ### Effects:
+  - **Resistance**: You have resistance to the triggering damage type until the start of your next turn.
+  - **Bonus Damage**: The first time you hit with a melee attack on your next turn, the target takes an extra **1d6** damage of the triggering type.
+  
+- ### At Higher Levels:
+  - When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by **1d6** for each slot level above 1st.
+
+*****
 
 - **Catapult**
   - **School**: Transmutation

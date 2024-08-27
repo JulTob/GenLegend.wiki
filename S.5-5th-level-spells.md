@@ -1,4 +1,92 @@
 ### 5th Level
+
+****
+
+# Danse Macabre
+
+- **Level**: 5th-level
+- **School**: Necromancy
+- **Casting Time**: 1 action
+- **Range**: 60 feet
+- **Components**: V, S
+- **Duration**: Concentration, up to 1 hour
+
+## Description
+*Danse Macabre* is a necromancy spell that allows you to animate and control up to five undead creatures, turning them into your temporary minions for the duration of the spell.
+
+### Effects:
+- You can target up to five corpses within range.
+- The spell animates the corpses, creating skeletons or zombies (your choice).
+- The animated undead follow your commands, acting on your initiative count.
+- You can mentally command them (no action required) to move and act, giving the same command to all or issuing different commands to each one.
+- The undead remain animated for the duration, after which they become inanimate once more.
+
+### Components:
+- **Verbal (V)**: Incantations are necessary to raise and control the dead.
+- **Somatic (S)**: Gestures are required to direct the necromantic energies that animate the corpses.
+
+## Strategic Applications:
+- **Instant Undead Minions**: Quickly create a small army of undead to aid in combat, scouting, or other tasks.
+- **Combat Enhancement**: The undead can provide flanking bonuses, absorb damage, and create distractions during battle.
+- **Versatile Control**: You can command the undead to perform various actions, from fighting to opening doors or triggering traps.
+
+### Limitations:
+- **Concentration**: The spell requires concentration, meaning you cannot maintain other concentration spells simultaneously.
+- **Undead Limit**: You are limited to animating five undead creatures with this spell.
+- **Duration**: The spell lasts for up to 1 hour, after which the undead revert to being lifeless corpses.
+
+## Notes:
+- The type of undead (skeleton or zombie) can be chosen based on the needs of the situation—skeletons are more agile, while zombies are more durable.
+- Consider casting *Danse Macabre* in environments where corpses are readily available, such as battlefields or graveyards.
+- Be mindful of the concentration requirement, as taking damage could cause you to lose control of your undead minions prematurely.
+- This spell can be particularly useful for necromancers or characters seeking to control the battlefield through sheer numbers.
+
+****
+
+
+# Dawn
+
+- **Level**: 5th-level
+- **School**: Evocation
+- **Casting Time**: 1 action
+- **Range**: 60 feet
+- **Components**: V, S, M (a sunburst pendant worth at least 100 gp)
+- **Duration**: Concentration, up to 1 minute
+
+## Description
+*Dawn* is an evocation spell that summons a cylinder of radiant light, dealing damage to creatures caught within its area of effect and creating a potent area denial tool.
+
+### Effects:
+- **Area of Effect**: A cylinder of bright light with a 30-foot radius and 40-foot height appears centered on a point you choose within range.
+- **Damage**: Each creature in the cylinder must make a Constitution saving throw. On a failed save, a creature takes 4d10 radiant damage, or half as much on a successful save.
+- **Movement**: As a bonus action on subsequent turns, you can move the cylinder up to 60 feet in any direction, allowing you to reposition the area of effect as needed.
+
+### Components:
+- **Verbal (V)**: A command or incantation that channels the energy of the dawn.
+- **Somatic (S)**: Gestures required to shape and direct the radiant light.
+- **Material (M)**: A sunburst pendant worth at least 100 gp, which the spell consumes.
+
+## Strategic Applications:
+- **Area Denial**: *Dawn* creates a large zone of radiant light that can force enemies to move or take significant damage, making it useful for controlling the battlefield.
+- **Undead and Fiend Counter**: Creatures vulnerable to radiant damage, such as undead or fiends, are particularly susceptible to the effects of this spell.
+- **Tactical Flexibility**: The ability to move the cylinder each round allows you to adapt to changing combat conditions, keeping pressure on enemies or protecting allies.
+
+### Limitations:
+- **Concentration**: Requires concentration, limiting the caster to this spell while active.
+- **Line of Sight**: The point of origin must be visible, which can restrict placement in complex terrain.
+- **Material Component**: The sunburst pendant is consumed upon casting, making the spell somewhat costly to use frequently.
+
+## Notes:
+- *Dawn* is highly effective in open areas where enemies have limited cover and are forced to either move or take damage.
+- The ability to move the cylinder each turn allows you to chase down fleeing enemies or protect key areas, such as choke points or objectives.
+- Consider combining *Dawn* with other spells or effects that restrict movement, such as *Web* or *Entangle*, to maximize its damage potential.
+- This spell is especially potent against enemies with lower Constitution saves, as they are more likely to fail the saving throw and take full damage.
+
+
+
+
+*****
+
 - **Destructive Wave**
   - **School**: Evocation
   - **Casting Time**: 1 action

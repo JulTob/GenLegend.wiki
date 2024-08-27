@@ -1,4 +1,46 @@
 ### 5th Level
+***
+
+# Enervation
+
+- **Level**: 5th-level
+- **School**: Necromancy
+- **Casting Time**: 1 action
+- **Range**: 60 feet
+- **Components**: V, S
+- **Duration**: Concentration, up to 1 minute
+
+## Description
+*Enervation* is a 5th-level necromancy spell that siphons the life force from a target, dealing damage and restoring health to the caster.
+
+### Effects:
+- **Target**: One creature within range.
+- **Ranged Spell Attack**: The caster makes a ranged spell attack against the target.
+- **Hit**: On a hit, the target takes 4d8 necrotic damage, and the caster regains hit points equal to half the amount of necrotic damage dealt.
+- **Miss**: On a miss, the target takes half as much damage, and the caster doesn't regain any hit points.
+- **Concentration**: While the caster maintains concentration on this spell, they can use their action on subsequent turns to deal 4d8 necrotic damage again, repeating the process each turn.
+
+### Components:
+- **Verbal (V)**: The caster utters words of dark power, invoking necromantic energies.
+- **Somatic (S)**: The caster makes gestures that direct the necrotic energy toward the target.
+
+### Higher Levels:
+- **Increased Damage**: When *Enervation* is cast using a spell slot of 6th level or higher, the damage increases by 1d8 for each slot level above 5th.
+
+## Strategic Applications:
+- **Sustained Damage and Healing**: *Enervation* is particularly effective in long battles where the caster needs to maintain both offensive pressure and their own health.
+- **Targeting High-Value Enemies**: This spell can be used to drain the life from powerful enemies, potentially extending the caster's longevity in battle.
+- **Concentration Management**: Since the spell requires concentration, it's crucial to minimize incoming damage to maintain the spell’s effects over multiple rounds.
+
+### Limitations:
+- **Ranged Spell Attack**: The spell requires a successful ranged spell attack roll to deal full damage and trigger healing, making it less reliable against targets with high AC.
+- **Concentration**: The caster must maintain concentration, making them vulnerable to losing the spell if they take damage or are otherwise distracted.
+- **Necrotic Damage Resistance/Immunity**: The spell is less effective against creatures resistant or immune to necrotic damage, as it reduces or nullifies the spell's damage and healing potential.
+
+## Notes:
+- *Enervation* is an excellent choice for necromancers or other spellcasters looking to sustain themselves in battle while dealing consistent damage.
+- The ability to deal damage and heal each turn makes this spell particularly valuable in prolonged encounters or when facing tough opponents.
+- As with other concentration spells, the caster should be cautious of maintaining their concentration, particularly in chaotic combat situations where they may be targeted by multiple enemies.
 
 ****
 

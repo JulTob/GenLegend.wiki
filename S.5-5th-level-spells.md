@@ -1,4 +1,49 @@
 ### 5th Level
+
+****
+
+
+# Far Step
+
+- **Level**: 5th-level
+- **School**: Conjuration
+- **Casting Time**: 1 bonus action
+- **Range**: Self
+- **Components**: V
+- **Duration**: Concentration, up to 1 minute
+
+## Description
+*Far Step* is a 5th-level conjuration spell that allows the caster to teleport short distances repeatedly for the duration of the spell.
+
+### Effects:
+- **Teleportation**: On each of your turns, including the turn when you cast *Far Step*, you can use a bonus action to teleport up to 60 feet to an unoccupied space you can see.
+- **Repetition**: This teleportation can be done every turn for up to 1 minute, as long as you maintain concentration.
+
+### Components:
+- **Verbal (V)**: The caster speaks a word that warps space around them, allowing instantaneous movement.
+
+## Strategic Applications:
+- **Mobility**: *Far Step* is a powerful mobility tool, allowing the caster to traverse large distances in combat quickly or escape from dangerous situations.
+- **Evasion**: The ability to teleport as a bonus action makes it easy to avoid attacks, traps, or other hazards on the battlefield.
+- **Positioning**: This spell is ideal for getting into advantageous positions, such as high ground or cover, or for quickly closing the distance to engage or retreat from enemies.
+
+### Limitations:
+- **Concentration**: Since the spell requires concentration, it can be disrupted if the caster takes damage or is otherwise forced to make a concentration check.
+- **Line of Sight**: The teleportation is limited to spaces the caster can see, so it can be hindered by obstacles, darkness, or other vision impairments.
+- **Duration**: While the spell lasts up to 1 minute, the caster must use the teleportation each turn to maximize its benefit.
+
+## Notes:
+- *Far Step* is particularly useful for casters who need to stay out of range of enemies or who require constant repositioning to maintain strategic advantages.
+- It's also effective in navigating difficult terrain or bypassing obstacles that would otherwise take multiple turns to traverse.
+- This spell can be a game-changer in encounters where mobility and quick reactions are key, such as against ranged opponents or when needing to avoid large-area effects.
+- Remember that concentration is key, so be wary of effects that can break your focus and cancel the spell prematurely.
+
+
+
+
+
+
+
 ***
 
 # Enervation

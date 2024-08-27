@@ -1,11 +1,9 @@
 <img src="https://media.giphy.com/media/FyergqcsGuBnLjMHep/giphy.gif"
-width= 400 align="right">
+width= 300 align="right">
 
 
 # Feats
 
-****
-****
 
 
 
@@ -22,7 +20,7 @@ width= 400 align="right">
 # Spell Sniper
 
 <img src="https://media2.giphy.com/media/j45buM1Qd8hOcClJJi/giphy.gif?cid=ecf05e47v0z6k0w9u6v23pc4gdnwik86j6gig5sd3qwjqik6&rid=giphy.gif&ct=g"
-width= 400 align="right">
+width= 300 align="right">
 
 _Prerequisite: The ability to cast at least one spell_
 You have learned techniques to enhance your attacks with certain kinds of spells, gaining the following benefits:

@@ -1,11 +1,51 @@
-### 4th Level
-- **Charm Monster**
-  - **School**: Enchantment
-  - **Casting Time**: 1 action
-  - **Range**: 30 feet
-  - **Components**: V, S
-  - **Duration**: 1 hour
-  - **Description**: You attempt to charm a creature you can see within range. It must make a Wisdom saving throw, and it does so with advantage if you or your companions are fighting it. If it fails the saving throw, it is charmed by you until the spell ends or until you or your companions do anything harmful to it.
+# 4th Level
+
+
+***
+
+
+# Charm Monster
+
+- **Level**: 4th-level
+- **School**: Enchantment
+- **Casting Time**: 1 action
+- **Range**: 30 feet
+- **Components**: V, S
+- **Duration**: 1 hour
+
+## Description
+You attempt to charm a creature you can see within range. It must make a Wisdom saving throw, and it does so with advantage if you or your companions are fighting it. If it fails the saving throw, it is charmed by you until the spell ends or until you or your companions do anything harmful to it. The charmed creature is friendly to you.
+
+## Special Features
+- **No Restriction on Creature Type**: Unlike the *Charm Person* spell, *Charm Monster* can affect any creature type, not just humanoids.
+- **Friendly Disposition**: While charmed, the creature is friendly towards you, which can be useful for non-combat interactions or to avoid conflict.
+- **Ending the Effect**: The effect ends if you or your allies harm the charmed creature, or if the duration (1 hour) expires.
+
+## Components:
+- **Verbal (V)**: The caster must speak an incantation to cast the spell.
+- **Somatic (S)**: The caster must perform a gesture to charm the target.
+
+## Saving Throw:
+- **Wisdom**: The target must make a Wisdom saving throw to resist the spell. If the target is currently engaged in combat with you or your allies, it has advantage on the saving throw.
+
+## Practical Uses:
+- **Combat Avoidance**: This spell is useful for avoiding combat with a powerful or dangerous creature.
+- **Gaining Allies**: Temporarily charm a creature to gain its assistance or cooperation.
+- **Information Gathering**: Use the charmed creature to gain information that it might not otherwise share.
+
+### Limitations:
+- **Duration**: The charm only lasts for 1 hour, limiting its long-term effectiveness.
+- **Combat Restrictions**: The spell is less effective in combat due to the target having advantage on its saving throw if you’re fighting it.
+- **One Creature**: The spell can only affect one creature at a time, unlike *Mass Suggestion* or other area-effect enchantments.
+
+### Strategic Applications:
+- **Stealth Missions**: Charm a guard or monster to bypass them without conflict.
+- **Interrogation**: Use the spell to make an unwilling creature more cooperative during questioning.
+- **Escape**: Charm a pursuer to make them lose interest in chasing you.
+
+
+*****
+
 
 - **Elemental Bane**
   - **School**: Transmutation

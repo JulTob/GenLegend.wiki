@@ -1,6 +1,12 @@
 # 1st Level
 
 
+
+
+
+***
+
+
 - ##  Absorb Elements
   - **Level**: 1st-level
   - **School**: Abjuration
@@ -211,6 +217,50 @@ You hurl an undulating, warbling mass of chaotic energy at one creature in range
 ### Strategic Applications:
 - **Combat Versatility**: Useful for dealing with enemies that have resistances, as the damage type is varied.
 - **Potential for Multiple Targets**: In situations with clustered enemies, the chaotic leap effect can help in hitting multiple foes.
+
+
+***
+
+
+
+# Earth Tremor
+
+- **Level**: 1st-level
+- **School**: Evocation
+- **Casting Time**: 1 action
+- **Range**: 10 feet
+- **Components**: V, S
+- **Duration**: Instantaneous
+
+## Description
+*Earth Tremor* is a 1st-level evocation spell that causes a localized tremor in the ground, potentially knocking creatures prone and creating difficult terrain.
+
+### Effects:
+- **Area of Effect**: The spell affects a 10-foot radius centered on the caster.
+- **Saving Throw**: Each creature other than the caster within the affected area must make a Dexterity saving throw.
+- **Damage**: On a failed save, a creature takes 1d6 bludgeoning damage and is knocked prone.
+- **Difficult Terrain**: If the ground in the area is loose earth or stone, it becomes difficult terrain until cleared. Each 5-foot square portion requires at least 1 minute to clear by hand.
+
+### Components:
+- **Verbal (V)**: The caster must utter a magical phrase to invoke the tremor.
+- **Somatic (S)**: The caster must perform a specific gesture to cause the ground to shake.
+
+## Strategic Applications:
+- **Crowd Control**: *Earth Tremor* is useful for controlling groups of enemies in close proximity, particularly when they are clustered around the caster.
+- **Knocking Prone**: Knocking creatures prone can be especially advantageous for melee allies, granting them advantage on attack rolls against prone targets.
+- **Terrain Manipulation**: Creating difficult terrain can slow down pursuing enemies or hinder their ability to escape, providing strategic advantages during combat.
+
+### Limitations:
+- **Short Range**: The spell only affects a 10-foot radius around the caster, requiring close proximity to enemies.
+- **Limited Damage**: The damage output (1d6 bludgeoning) is relatively low, especially considering the spell's area of effect.
+- **Dexterity Saving Throw**: The effectiveness of the spell depends on the enemies failing their Dexterity saving throws, making it less reliable against agile foes.
+- **Self-Centered Effect**: The tremor originates from the caster, which means they need to be in the middle of the action, potentially putting themselves at risk.
+
+## Notes:
+- *Earth Tremor* is a solid choice for early-level spellcasters who want a combination of damage, crowd control, and terrain manipulation in a single spell.
+- The spell's ability to create difficult terrain can be leveraged in tactical situations, such as blocking narrow passages or controlling chokepoints.
+- While not the most powerful spell in terms of raw damage, *Earth Tremor* excels in situations where knocking enemies prone or altering the battlefield can turn the tide of combat.
+
 
 
 ***

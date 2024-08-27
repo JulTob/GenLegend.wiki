@@ -105,7 +105,7 @@ You learn one cantrip and one 1st-level artificier spell (cast without slot), pr
 # Athlete
 You have undergone extensive physical training to gain the following benefits:
 
-   - Increase your Strength or Dexterity score by 1, to a maximum of 20.
+   - Increase your $\color{crimson}Strength$ or Dexterity score by 1, to a maximum of 20.
    - When you are prone, standing up uses only 5 feet of your movement.
    - Climbing doesn’t halve your speed.
    - You can make a running long jump or a running high jump after moving only 5 feet on foot, rather than 10 feet.
@@ -434,7 +434,7 @@ Whenever you reach a level that grants the Ability Score Improvement feature, yo
 
 
 # Grappler
-_Prerequisite: Strength 13 or higher_   
+_Prerequisite: $\color{crimson}Strength$ 13 or higher_   
 You've developed the skills necessary to hold your own in close-quarters grappling. You gain the following benefits:
 - You have advantage on attack rolls against a creature you are grappling.
 - You can use your action to try to pin a creature grappled by you. To do so, make another grapple check. If you succeed, you and the creature are both restrained until the grapple ends.
@@ -501,7 +501,7 @@ _Prerequisite: Proficiency with medium armor_
 
 You have trained to master the use of heavy armor, gaining the following benefits:
 
-   - Increase your Strength score by 1, to a maximum of 20.
+   - Increase your $\color{crimson}Strength$ score by 1, to a maximum of 20.
    - You gain proficiency with heavy armour.
 ***
 
@@ -517,7 +517,7 @@ _Prerequisite: Proficiency with heavy armor_
 
 You can use your armor to deflect strikes that would kill others. You gain the following benefits:
 
-  -  Increase your Strength score by 1, to a maximum of 20.
+  -  Increase your $\color{crimson}Strength$ score by 1, to a maximum of 20.
   -  While you are wearing heavy armor, bludgeoning, piercing, and slashing damage that you take from non magical weapons is reduced by 3.
 
 ***
@@ -594,7 +594,7 @@ You have a mind that can track time, direction, and detail with uncanny precisio
 
 You have trained to master the use of light armor, gaining the following benefits:
 
-   - Increase your Strength or Dexterity score by 1, to a maximum of 20.
+   - Increase your $\color{crimson}Strength$ or Dexterity score by 1, to a maximum of 20.
    - You gain proficiency with light armor.
 ***
 
@@ -706,7 +706,7 @@ ____
 # Mobile
 
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTUwYzRjM2ZhZWMwYTRmMjVhMGU5OGE2ZTk3YzQ2ODU2MTFkNjYyMSZjdD1n/XdAaGgl8pK0CiR8RZX/giphy.gif"
-width= 400 align="right">
+width= 300 align="right">
 
 You are exceptionally speedy and agile. You gain the following benefits:
 
@@ -766,10 +766,37 @@ Quick to notice details of your environment, you gain the following benefits:
 
 
 
-# Orcish Fury
-_Prerequisite: Half-orc_
 
-+1 in Str. or Con., add one of the weapon's damage dice, and use a reaction to attack after using Relentless Endurance.
+
+
+
+
+
+
+
+
+# Orcish Fury
+
+<img src="https://cards.scryfall.io/art_crop/front/c/7/c7e6915b-2077-45aa-93e7-29b5f14beb51.jpg?1572374034"
+width= 300 align="right">
+
+
+
+> **Prerequisite:** $\color{PaleGreen}Half-Orc$
+
+> Your relentless fury fuels your attacks, granting the following benefits:
+
+- **Ability Score Increase:** Increase your $\color{crimson}Strength$ or $\color{lime}Constitution$ score by 1, to a maximum of 20.
+- **Furious Strikes:** When you hit with an attack using a simple or martial weapon, you can roll one of the weapon’s damage dice an additional time and add it as extra damage of the weapon’s damage type. Once you use this ability, you can’t use it again until you finish a short or long rest.
+- **Relentless Assault:** Immediately after you use your Relentless Endurance trait, you can use your reaction to make one weapon attack.
+
+
+
+
+
+
+
+
 
 ***
 # Piercer
@@ -958,7 +985,7 @@ _Prerequisite: Dwarf or a Small race_
 
 # Tavern Brawler
 Accustomed to rough-and-tumble fighting using whatever weapons happen to be at hand, you gain the following benefits:
-- Increase your Strength or $\color{lime}Constitution$ score by 1, to a maximum of 20.
+- Increase your $\color{crimson}Strength$ or $\color{lime}Constitution$ score by 1, to a maximum of 20.
 - You are proficient with improvised weapons and unarmed strikes.
 - Your unarmed strike uses a d4 for damage.
 - When you hit a creature with an unarmed strike or an improvised weapon on your turn, you can use a bonus action to attempt to grapple the target.
@@ -999,7 +1026,7 @@ You have practiced casting spells in the midst of combat, learning techniques th
 
 You have practiced extensively with a variety of weapons, gaining the following benefits:
 
-  -  Increase your Strength or Dexterity score by 1, to a maximum of 20.
+  -  Increase your $\color{crimson}Strength$ or Dexterity score by 1, to a maximum of 20.
   -  You gain proficiency with four weapons of your choice.
 
 ***

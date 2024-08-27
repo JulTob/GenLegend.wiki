@@ -199,7 +199,7 @@ When you are wielding a finesse weapon with which you are proficient and another
 
 When your power surges, you can unleash a terrifying presence. You gain the following benefits:
 
-* Increase your $\color{crimson}Strength$, $\color{lime}Constitution$, or $\color{cyan}Charisma$ score by 1, to a maximum of 20.
+* Increase your $\color{crimson}Strength$, $\color{lime}Constitution$, or $\color{magenta}Charisma$ score by 1, to a maximum of 20.
 
 * Instead of releasing destructive energy, you can use your Breath Weapon trait to emit a fearsome roar. Each creature of your choice within 30 feet must make a Wisdom saving throw (`DC 8 + your proficiency bonus + your Charisma modifier`). 
    * If a creature cannot see or hear you, it automatically succeeds on the save. 

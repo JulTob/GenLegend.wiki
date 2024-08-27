@@ -15,12 +15,10 @@ width= 300 align="right">
 
 
 
-
-
 # Spell Sniper
 
 <img src="https://media2.giphy.com/media/j45buM1Qd8hOcClJJi/giphy.gif?cid=ecf05e47v0z6k0w9u6v23pc4gdnwik86j6gig5sd3qwjqik6&rid=giphy.gif&ct=g"
-width= 300 align="right">
+width= 300 align="left">
 
 _Prerequisite: The ability to cast at least one spell_
 You have learned techniques to enhance your attacks with certain kinds of spells, gaining the following benefits:
@@ -105,7 +103,7 @@ You learn one cantrip and one 1st-level artificier spell (cast without slot), pr
 # Athlete
 You have undergone extensive physical training to gain the following benefits:
 
-   - Increase your $\color{crimson}Strength$ or Dexterity score by 1, to a maximum of 20.
+   - Increase your $\color{crimson}Strength$ or $\color{Gold}Dexterity$ score by 1, to a maximum of 20.
    - When you are prone, standing up uses only 5 feet of your movement.
    - Climbing doesn’t halve your speed.
    - You can make a running long jump or a running high jump after moving only 5 feet on foot, rather than 10 feet.
@@ -177,7 +175,7 @@ Thanks to extensive practice with the crossbow, you gain the following benefits:
 
 
 # Defensive Duelist
-*Prerequisite: Dexterity 13 or higher*    
+*Prerequisite: $\color{Gold}Dexterity$ 13 or higher*    
 When you are wielding a finesse weapon with which you are proficient and another creature hits you with a melee attack, you can use your reaction to add your proficiency bonus to your AC for that attack, potentially causing the attack to miss you. 
 ***
 
@@ -594,7 +592,7 @@ You have a mind that can track time, direction, and detail with uncanny precisio
 
 You have trained to master the use of light armor, gaining the following benefits:
 
-   - Increase your $\color{crimson}Strength$ or Dexterity score by 1, to a maximum of 20.
+   - Increase your $\color{crimson}Strength$ or $\color{Gold}Dexterity$ score by 1, to a maximum of 20.
    - You gain proficiency with light armor.
 ***
 
@@ -667,7 +665,7 @@ You learn two maneuvers from Battle Master archetype and gain one superiority di
 
 You have martial training that allows you to perform special combat maneuvers. You gain the following benefits:
 
-  -  You learn two maneuvers of your choice from among those available to the Battle Master archetype in the fighter class. If a maneuver you use requires your target to make a saving throw to resist the maneuver’s effects, the saving throw DC equals 8 + your profi ciency bonus + your Strength or Dexterity modifier (your choice).
+  -  You learn two maneuvers of your choice from among those available to the Battle Master archetype in the fighter class. If a maneuver you use requires your target to make a saving throw to resist the maneuver’s effects, the saving throw DC equals `8 + your proficiency bonus + your Strength or Dexterity modifier` (your choice).
   -  If you already have superiority dice, you gain one more; otherwise, you have one superiority die, which is a d6. This die is used to fuel your maneuvers. A superiority die is expended when you use it. You regain your expended superiority dice when you finish a short or long rest.
 
 ***
@@ -680,12 +678,12 @@ You have martial training that allows you to perform special combat maneuvers. Y
 # Medium Armor Master
 _Prerequisite: Proficiency with medium armor_
 
-No disadvantage to Stealth checks wearing medium armor and Dexterity bonus max to +3 instead of +2.
+No disadvantage to Stealth checks wearing medium armor and $\color{Gold}Dexterity$ bonus max to +3 instead of +2.
 
 You have practiced moving in medium armor to gain the follow ing benefits:
 
-  -  Wearing medium armor doesn’t impose disadvantage on your Dexterity (Stealth) checks.
-  -  When you wear medium armor, you can add 3, rather than 2, to your AC if you have a Dexterity of 16 or higher.
+  -  Wearing medium armor doesn’t impose disadvantage on your $\color{Gold}Dexterity (Stealth)$ checks.
+  -  When you wear medium armor, you can add 3, rather than 2, to your AC if you have a $\color{Gold}Dexterity$ of 16 or higher.
 ***
 
 
@@ -743,7 +741,7 @@ You are a dangerous foe to face while mounted. While you are mounted and aren’
 
    - You have advantage on melee attack rolls against any unmounted creature that is smaller than your mount.
    - You can force an attack targeted at your mount to target you instead.
-   - If your mount is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails.
+   - If your mount is subjected to an effect that allows it to make a $\color{Gold}Dexterity$ saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails.
 ***
 
 
@@ -929,8 +927,8 @@ Attack also allows to shove, shield bonus to Dex. saving throws againts spells, 
 You use shields not just for protection but also for offense. You gain the following benefits while you are wielding a shield:
 
    - If you take the Attack action on your turn, you can use a bonus action to try to shove a creature within 5 feet of you with your shield.
-   - If you aren’t incapacitated, you can add your shield’s AC bonus to any Dexterity saving throw you make against a spell or other harmful effect that targets only you. 
-   - If you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you can use your reaction to take no damage if you succeed on the saving throw, interposing your shield between yourself and the source of the effect.
+   - If you aren’t incapacitated, you can add your shield’s AC bonus to any $\color{Gold}Dexterity$ saving throw you make against a spell or other harmful effect that targets only you. 
+   - If you are subjected to an effect that allows you to make a $\color{Gold}Dexterity$ saving throw to take only half damage, you can use your reaction to take no damage if you succeed on the saving throw, interposing your shield between yourself and the source of the effect.
 
 ***
 # Skill Expert
@@ -968,9 +966,41 @@ You are expert at slinking through shadows. You gain the following benefits:
 
 ***
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Squat Nimbleness
-_Prerequisite: Dwarf or a Small race_
-+1 in Str. or Dex., your speed increases by 5 ft, and proficiency and advantage to escape with Acrobatics or Athletics checks.
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/1/9/191a73b3-9efc-4f79-bf10-e8e2d6951c6c.jpg?1681158642"
+width= 300 align="right">
+
+> **Prerequisite:** $\color{brown}Dwarf$ or a $\color{Silver}Small$ race
+
+> Your agility is remarkable for your size, granting the following benefits:
+
+- **Ability Score Increase:** Increase your $\color{crimson}Strength$ or $\color{Gold}Dexterity$ score by 1, to a maximum of 20.
+- **Increased Speed:** Your walking speed increases by 5 feet.
+- **Skill Proficiency:** You gain proficiency in the Acrobatics or Athletics skill (your choice).
+- **Escaping Grapples:** You have advantage on any 
+$\color{crimson}Strength (Athletics)$
+or 
+$\color{Gold}Dexterity (Acrobatics)$ check you make to escape from being grappled.
+
 
 ***
 
@@ -1026,7 +1056,7 @@ You have practiced casting spells in the midst of combat, learning techniques th
 
 You have practiced extensively with a variety of weapons, gaining the following benefits:
 
-  -  Increase your $\color{crimson}Strength$ or Dexterity score by 1, to a maximum of 20.
+  -  Increase your $\color{crimson}Strength$ or $\color{Gold}Dexterity$ score by 1, to a maximum of 20.
   -  You gain proficiency with four weapons of your choice.
 
 ***

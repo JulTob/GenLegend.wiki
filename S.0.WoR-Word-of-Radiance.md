@@ -7,13 +7,19 @@
 - **Duration**: Instantaneous
 
 **Description**:
-You utter a divine word, and burning radiance erupts from you. 
+You utter a divine word, and burning radiance erupts from you.
 
-- **Effects**:
-  - Each creature of your choice that you can see within range (5 feet) must succeed on a Constitution saving throw or take radiant damage.
-  - The damage is 1d6, and it increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
-
+- **Area of Effect**: Each creature of your choice that you can see within range (5 feet).
+- **Saving Throw**: Constitution saving throw.
+  - On a failed save, the creature takes 1d6 radiant damage.
+  - On a successful save, the creature takes no damage.
+  
+**Damage Increases**:
+- The spell’s damage increases by 1d6 when you reach certain levels:
+  - 5th level: 2d6
+  - 11th level: 3d6
+  - 17th level: 4d6
+  
 **Notes**:
-- The spell's range and effect make it ideal for dealing with multiple foes in close quarters.
-- The saving throw is Constitution-based, making it less effective against hardy creatures with high Constitution scores.
-- It's a useful spell for clerics who find themselves surrounded in combat.
+- The spell is effective against multiple creatures within a 5-foot radius of the caster.
+- It targets only those creatures that you choose within the area of effect, making it useful in situations where allies are nearby.

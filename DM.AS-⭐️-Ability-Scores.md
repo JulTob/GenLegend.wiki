@@ -5,32 +5,32 @@
 <img src="https://cards.scryfall.io/art_crop/front/a/c/ac0987b8-755e-42f1-bd6d-1401fecd4171.jpg?1562471381"
 width= 300 align="right">
 
-## $\color{Gold} Strength$
+## $\color{Crimson} Strength$
 Measures: Natural athleticism, bodily power
 
-- ### $\color{Gold} Athletics$
+- ### $\color{Crimson} Athletics$
 
 
 ***
 
 
-## $\color{Lime} Dexterity$
+## $\color{Gold} Dexterity$
 
 <img src="https://cards.scryfall.io/art_crop/front/4/0/4091a3cf-8a7d-4104-bd41-f0d893188730.jpg?1646016122"
 width= 200 align="left">
 
 Measures: Physical agility, reflexes, balance, poise
 
-- ### $\color{Lime} Acrobatics$
-- ### $\color{Lime} Sleight⠀ of⠀ Hand$
-- ### $\color{Lime} Stealth$
+- ### $\color{Gold} Acrobatics$
+- ### $\color{Gold} Sleight⠀ of⠀ Hand$
+- ### $\color{Gold} Stealth$
 
 ***
 
 
 
 
-## $\color{Aqua} Constitution$
+## $\color{Lime} Constitution$
 <img src="https://cards.scryfall.io/art_crop/front/e/0/e086a062-d39b-4e2a-bde0-f4d6d1797a5f.jpg?1562836168"
 width= 300 align="right">
 
@@ -55,33 +55,33 @@ Measures: Mental acuity, information recall, analytical skill, reasoning, memory
 ________
 
 
-## $\color{MediumPurple} Wisdom$
+## $\color{Emerald} Wisdom$
 <img src="https://cards.scryfall.io/art_crop/front/0/6/06f9f54d-b8c7-407d-bc25-dad4db833208.jpg?1562628483"
 width= 300 align="right">
 
 Measures: Awareness, intuition, insight, perception, insight, Moral Arguments
 
-- ### $\color{MediumPurple} Animal ⠀Handling$
-- ### $\color{MediumPurple} Insight$
-- ### $\color{MediumPurple} Medicine$
-- ### $\color{MediumPurple} Perception$
-- ### $\color{MediumPurple} Survival$
+- ### $\color{Emerald} Animal ⠀Handling$
+- ### $\color{Emerald} Insight$
+- ### $\color{Emerald} Medicine$
+- ### $\color{Emerald} Perception$
+- ### $\color{Emerald} Survival$
 
 ________
 
 
 
-## $\color{Red} Charisma$
+## $\color{Magenta} Charisma$
 
 <img src="https://cards.scryfall.io/art_crop/front/7/1/712c64bc-ba0c-4bab-9329-54805f4efa8a.jpg?1562705286"
 width= 200 align="left">
 
 Confidence, eloquence, leadership, force of personality, Emotionality, Emotional Arguments, Will, Conviction
 
-- ### $\color{Red} Deception$
-- ### $\color{Red} Intimidation$
-- ### $\color{Red} Performance$
-- ### $\color{Red} Persuasion$
+- ### $\color{Magenta} Deception$
+- ### $\color{Magenta} Intimidation$
+- ### $\color{Magenta} Performance$
+- ### $\color{Magenta} Persuasion$
 
 
 # Ability Modifiers

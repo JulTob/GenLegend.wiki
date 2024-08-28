@@ -8,6 +8,10 @@ alt="Druid"  width= 300 align="right">
 > 🌱 Swinging a blade formed of pure fire, a half-elf charges into a mass of skeletal soldiers, sundering the unnatural magic that gives the foul creatures the mocking semblance of life.  
 > 🌱 Whether calling on the elemental forces of nature or emulating the creatures of the animal world, druids are an embodiment of nature’s resilience, cunning, and fury. They claim no mastery over nature. Instead, they see themselves as extensions of nature’s indomitable will.  
 
+<img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2024/07/dnd-5e-2024-player-s-handbook-kneeling-druid-with-animals.jpg?q=49&fit=crop&w=735&h=413&dpr=2"
+alt="Druid"  width= 300 align="left">
+
+
 🎍 Druids are the stewards of the natural world, protectors of the delicate balance that sustains all life. As the archdruid Safhran said, “Even in death, each creature plays its part in maintaining the Great Balance.” Druids understand that this balance is constantly threatened, especially by the destructive behaviors of mortal races, who often stray far from the harmony of nature. Though they are generally peaceful and dedicated to teaching and preservation, druids know that there are times when they must rise up and act decisively to eradicate threats to the natural order.
 
 [![Multiclass Video](https://img.youtube.com/vi/aFWAxkl1Ms8/maxresdefault.jpg)](https://youtu.be/aFWAxkl1Ms8)
@@ -66,7 +70,7 @@ For many druids, their connection to nature is symbolized by a treasured item—
 # Guiding Aspect
 
 <img src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-001.doric.png"
-alt="Druid" width= 400 align="right">
+alt="Druid" width= 300 align="right">
 
 Every druid feels a strong affinity with a particular aspect of the natural world, whether it’s a body of water, a type of tree, or an animal. This aspect serves as a guiding force, an example to emulate in their own life and actions.
 
@@ -86,6 +90,9 @@ Every druid feels a strong affinity with a particular aspect of the natural worl
 
 # Mentor
 
+<img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2024/05/dnd-te-circle-of-spores-druid-collage-feature.jpg?q=49&fit=crop&w=735&h=413&dpr=2"
+alt="Druid" width= 300 align="right">
+
 Druids often begin their training under the guidance of a mentor—a wise elder, a mystical creature, or a being deeply connected to nature. The mentor not only teaches the druid the ways of nature and magic but also shapes their worldview, instilling beliefs and attitudes that will guide them on their path.
 
 
@@ -98,6 +105,9 @@ Druids often begin their training under the guidance of a mentor—a wise elder,
 - A Werebear: Taught you to treat all living things with equal regard.
 
 # Role of the Druid
+
+<img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2021/09/DD-Druid-in-Woods-With-Creature.jpg?q=49&fit=crop&w=735&h=413&dpr=2"
+alt="Druid" width= 300 align="right">
 
 Druids play a vital role in the world, often misunderstood or feared for their mysterious powers. They embody the natural forces they revere, producing magical phenomena that link them to the spirit of nature and the flow of life. Whether your druid character is a devout worshiper of nature, who scorns civilization and finds solace in the wild, or a city dweller striving to harmonize the civilized world with nature, these aspects can help flesh out their backstory and personality.
 

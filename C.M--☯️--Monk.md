@@ -14,6 +14,10 @@ Monks are martial artists who harness the energy within their bodies to achieve 
 
 # Monastery
 
+
+<img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2023/09/a-dnd-druid-casting-a-spell.jpg?q=70&fit=crop&w=735&h=413&dpr=1"
+alt="Druid"  width= 300 align="right">
+
 Monasteries are the sacred grounds where monks dedicate their lives to the pursuit of inner mastery. These places, isolated from the mundane world, serve as both homes and sanctuaries for those who seek spiritual and physical perfection. The nature of the monastery where a monk trained often shapes their philosophy and approach to life. Each one is unique, steeped in ancient tradition, and imbued with the quiet power of discipline.
 
 * Monastic Life: 

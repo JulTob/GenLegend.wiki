@@ -9,6 +9,9 @@ width= 300 align="right">
 
 ## The Calling
 
+<img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2024/08/underwater-cleric-in-d-d-5e-2024-player-s-handbook.jpg?q=49&fit=crop&w=943&dpr=2"
+width= 200 align="left">
+
 In the hearts of mortals, the gods place a sacred spark, and in a chosen few, this spark ignites into a burning flame. These are the clerics, those whose souls are touched by the divine, whose every action becomes a testament to the will of their deity. Whether the cleric is chosen for their unwavering devotion or is themselves the seeker of divine truth, their existence becomes a living prayer, a bridge between the mortal world and the eternal.
 
 # The Temple: Sanctuaries of the Divine

@@ -71,6 +71,9 @@ As guardians against the forces of wickedness, paladins are rarely of any evil a
 
 # Paladin: The Eternal Crusader
 
+<img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2024/08/dnd-dwarven-fighter-with-a-sword-and-shield-charging-into-battle.jpg?q=49&fit=crop&w=943&dpr=2"
+width= 300 align="right">
+
 The path of the Paladin is one of unwavering resolve and sacred duty, a journey where every decision echoes through the realms of gods and men. A Paladin’s life is marked by trials of both the flesh and spirit, where temptation and righteousness are forever at odds. To walk this path is to carry the weight of a divine oath upon one’s shoulders, an oath that shapes their very essence. Below are the tools and challenges that define the eternal crusader.
 
 ## Temptations: The Shadows of the Soul

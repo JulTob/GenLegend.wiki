@@ -1,3 +1,6 @@
+<img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2024/07/dnd-bard.jpg?q=70&fit=crop&w=943&dpr=1"
+width= 300 align="right">
+
 > You thrive in front of an audience. You know how to entrance them, entertain them, and even inspire them. Your poetics can stir the hearts of those who hear you, awakening grief or joy, laughter or anger. Your music raises their spirits or captures their sorrow. Your dance steps captivate, your humor cuts to the quick. Whatever techniques you use, your art is your life.
 
 ### Entertainer: Why Did You Become an Entertainer?

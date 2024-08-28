@@ -66,7 +66,15 @@ Consider what personal totems your barbarian might carry. These objects could in
 | An egg-sized stone in the shape of your spirit animal that mysteriously appeared in your belt pouch one day. It hums with an unsettling energy, its purpose yet unknown.
 
 # Tattoos
+
+<img 
+src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2024/07/barbarian.jpg?q=70&fit=crop&w=943&dpr=1"
+alt="Barbarian" 
+width= 200
+align="left">
+
 > Marks of the Beast
+
 
 In many barbarian clans, the body is a canvas upon which the stories of battle and survival are etched. Tattoos, whether related to an animal spirit or not, represent significant moments in a barbarian’s life or their ancestors’. These marks are not mere decoration; they are symbols of power, identity, and a connection to the primeval forces that shape their world.
 

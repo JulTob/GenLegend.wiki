@@ -126,6 +126,27 @@ graph TB
     B12 --> |Persuasion| I(Eloquence)
 ```
 
+```mermaid
+graph TB
+    direction TB
+    A{Bard} --> B(Where is your Faith?)
+    B --> |Preservation| C(Life)
+    B --> |Power| D(Light)
+    B --> |Battle| E(War)
+    B --> |Balance| F(Nature)
+    B --> |Fury| K(Tempest Domain)
+    B --> |Ilusion| G(Trickery)
+    B --> |Insight| H(Knowledge)
+    B --> |Mystery| I(Arcana)
+    B --> |Transformation| J(Forge)
+    B --> |Law| K(Order)
+    B --> |Harmony| L(Peace)
+    B --> |Transition| M(Grave)
+    B --> |Change| N(Twilight)
+
+```
+
+
 # Their Story
 
 

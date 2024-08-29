@@ -65,7 +65,7 @@ graph
 ```mermaid
 graph TB
     direction TB
-    A{Fighter Class} --> B(What is your mastery?)
+    A{Fighter} --> B(What is your mastery?)
     B --> C(Spellblade)
     C --> |Arcana| C1(Eldritch Knight)
     C --> |Psionics| C2(Eldritch Knight)
@@ -86,16 +86,29 @@ graph TB
 graph TB
     direction TB
     A{Barbarian} --> B(Where is your Fury?)
-    B2 --> B21(Natural)
-    B2 --> B22(Supernatural)
+
+
     B --> B1(Intrinsic)
-    B --> B2(Channeled)
+    B --> B20(🔥)
+    B20 --> B2(Channeled)
+
+    B2 --> B210(⚡)
+    B210 --> B21(Natural)
+    B2 --> B22(Supernatural)
+
     B1 --> |Frenzy| C(Berserker)
+    B1 --> |Idiocy| I(Battlerager)
+
+    B1 --> B11(Transformation)
+    B11 --> |Primal| H(Beast)
+    B11 --> |Awaken| J(Giant)
+
     B21 --> |Animalistic| D(Totem Warrior)
     B22 --> |Ancestry| E(Ancestral Guardian)
     B21 --> |Control| F(Storm Herald)
     B22 --> |Fervor| G(Zealot)
-    B1 --> |Primal| H(Beast)
+    B21 --> |Chaos| K(Wild Magic)
+
 ```
 ```mermaid
 graph TB
@@ -129,20 +142,26 @@ graph TB
 ```mermaid
 graph TB
     direction TB
-    A{Bard} --> B(Where is your Faith?)
-    B --> |Preservation| C(Life)
-    B --> |Power| D(Light)
-    B --> |Battle| E(War)
-    B --> |Balance| F(Nature)
-    B --> |Fury| K(Tempest Domain)
-    B --> |Ilusion| G(Trickery)
-    B --> |Insight| H(Knowledge)
-    B --> |Mystery| I(Arcana)
-    B --> |Transformation| J(Forge)
-    B --> |Law| K(Order)
-    B --> |Harmony| L(Peace)
-    B --> |Transition| M(Grave)
-    B --> |Change| N(Twilight)
+    A{Cleric} --> B(Where is your Faith?)
+    B --> B1(Will)
+    B --> B2(Balance)
+
+    B1 --> B11(Dominion)
+    B1 --> B12(Destruction)
+
+    B2 --> |Preservation| C(Life)
+    B12 --> |Power| D(Light)
+    B12 --> |Battle| E(War)
+    B2 --> |Balance| F(Nature)
+    B12 --> |Fury| K(Tempest Domain)
+    B11 --> |Ilusion| G(Trickery)
+    B11 --> |Insight| H(Knowledge)
+    B11 --> |Mystery| I(Arcana)
+    B11 --> |Transformation| J(Forge)
+    B2 --> |Law| K(Order)
+    B2 --> |Harmony| L(Peace)
+    B2 --> |Transition| M(Grave)
+    B2 --> |Change| N(Twilight)
 
 ```
 

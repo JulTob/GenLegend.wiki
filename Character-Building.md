@@ -1,49 +1,129 @@
+# Class Selector
+
 ```mermaid
 graph TB
 
 
     A[You Want to play D&D and become a Hero?] -->|Sure!| B(You Want to use Weapons or Magic?)
-     B --> |Weapons!| C(You Want to Get Close to the Action?)
-     B --> |Magic!| D(With Magic Tech, Nature, or Arcana?)
-     B --> |Maybe both?| E(You want to assist, heal, or utility?)
+     B --> |Weapons!| CGoTo(Go To Martials)
+     B --> |Magic!| DGoTo(Go To Magicians)
+     B --> |Maybe both?| E(Go To Spellswords)
+
+```
+
+```mermaid
+graph TB
+    A{Spellswords} --> B(Do You Want to Assist, Heal, or Deal Damage?)
+    B --> |Assist| C(Bard)
+
+    B --> |Heal| G(Cleric)
 
 
+    B --> |Deal Damage| K(Warlock)
 
-  subgraph Martials
-    direction LR
+
+```
+
+```mermaid
+graph 
+    direction TB 
+    A{Martial} --> C(You Want to Get Close to the Action?)
     C --> |First line!| F(Protect, Control, or Smash?)    
     F --> |Protect| G(Paladin)
     F --> |Control| H(Fighter)
     F --> |Smash| I(Barbarian)
 
-    subgraph Skillful
-      direction TB
+
  
-      C --> |Second line| J(Hit-and-run, sneacky, or flexible?)    
-      J --> |H&R| K(Monk)    
-      J --> |Sneacky| L(Rogue)   
-      J --> |Flexible| M(Ranger)
-    end
-
-  end 
+    C --> |Second line| J(Hit-and-run, sneacky, or flexible?)    
+    J --> |H&R| K(Monk)    
+    J --> |Sneacky| L(Rogue)   
+    J --> |Flexible| M(Ranger)
 
 
-  subgraph Magicians
+
+
+```
+```mermaid
+
+graph
     direction TB
+    DGoTo{Magicians} --> D(With Magic Tech, Nature, or Arcana?)
     D --> |Tech!| N(Artificer)
     D --> |Nature| O(Druid)
-    D --> |Arcana| R(Flexible magic or more magic?)
+    D --> |Arcana| R(Flexible, powerful or more magic?)
     R --> |Flexible| S(Sorcerer)
-    R --> |Quantity| S(Wizard)
-  end
+    R --> |Quantity| W(Wizard)
+    R --> |Powerful| Wl(Warlock)
 
-  subgraph Spellswords
+
+
+```
+
+
+# Subclass selector
+```mermaid
+graph TB
     direction TB
-    E --> |Assist| P(Bard)
-    E --> |Heal| T(Cleric)
-    E --> |Utility| Q(Warlock)
-    R --> Q
-  end
+    A{Fighter Class} --> B(What is your mastery?)
+    B --> C(Spellblade)
+    C --> |Arcana| C1(Eldritch Knight)
+    C --> |Psionics| C2(Eldritch Knight)
+    C --> |Shadows| C3(Echo Knight)
+
+    B --> D0(Physical)
+    D0 --> D1(Honorable)
+    D1 --> D2(Maybe not)
+    D2 --> |Tactics| E(Battle Master)
+    D1 --> |Excellence| G(Champion)
+    D1 --> |Defense| H(Cavalier)
+    D2 --> |Precision| J(Arcane Archer)
+    D1 --> |Resolve| I(Samurai)
+
+```
+
+```mermaid
+graph TB
+    direction TB
+    A{Barbarian} --> B(Where is your Fury?)
+    B2 --> B21(Natural)
+    B2 --> B22(Supernatural)
+    B --> B1(Intrinsic)
+    B --> B2(Channeled)
+    B1 --> |Frenzy| C(Berserker)
+    B21 --> |Animalistic| D(Totem Warrior)
+    B22 --> |Ancestry| E(Ancestral Guardian)
+    B21 --> |Control| F(Storm Herald)
+    B22 --> |Fervor| G(Zealot)
+    B1 --> |Primal| H(Beast)
+```
+```mermaid
+graph TB
+    direction TB
+    A{Bard} --> B(What is your Inspiration?)
+    B --> B1(Influence)
+    B --> B2(Craft)
+
+    B1 --> B110(Manipulation)
+    B1 --> B12(Connection)
+
+    B2 --> B210(Heroism)
+    B2 --> B22(Legend)
+
+    B210(⚔️) --> B21(Heroism)
+    B110(🪶) --> B11(Manipulation)
+
+    B22 --> |Story| C(Lore)
+    B22 --> |Myth| G(Creation)
+
+    B21 --> |Warfare| J(Swords)
+    B21 --> |Glory| D(Valor)
+
+    B11 --> |Charm| E(Glamour)
+    B11 --> |Intrigue| F(Whispers)
+
+    B12 --> |Mysticism| H(Spirits)
+    B12 --> |Persuasion| I(Eloquence)
 ```
 
 # Their Story

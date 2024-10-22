@@ -45,3 +45,11 @@ flame, which you can use to light a candle, torch, or campfire. Using the device
 Music Box. When opened, this music box plays a single song at a moderate volume. The box stops playing when it
 reaches the song's end or
 when it is c1osed.
+
+
+
+
+<a href="https://youtu.be/YtpUMzWtTuE">
+Gnome Guide
+  <img src="https://img.youtube.com/vi/YtpUMzWtTuE/hqdefault.jpg" alt="Gnome Video" width="500" align="right" />
+</a>

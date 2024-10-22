@@ -14,7 +14,7 @@ alt="Druid"  width= 300 align="left">
 
 🎍 Druids are the stewards of the natural world, protectors of the delicate balance that sustains all life. As the archdruid Safhran said, “Even in death, each creature plays its part in maintaining the Great Balance.” Druids understand that this balance is constantly threatened, especially by the destructive behaviors of mortal races, who often stray far from the harmony of nature. Though they are generally peaceful and dedicated to teaching and preservation, druids know that there are times when they must rise up and act decisively to eradicate threats to the natural order.
 
-[![Multiclass Video](https://img.youtube.com/vi/aFWAxkl1Ms8/maxresdefault.jpg)](https://youtu.be/aFWAxkl1Ms8)
+[![Druid Video](https://img.youtube.com/vi/aFWAxkl1Ms8/maxresdefault.jpg)](https://youtu.be/aFWAxkl1Ms8)
 
 
 
@@ -443,5 +443,13 @@ alt="Druid" width= 300 align="right">
 🐕 Additionally, you can ignore the verbal and somatic components of your druid spells, as well as any material components that lack a cost and aren’t consumed by a spell.  
 🦤 You gain this benefit in both your normal shape and your beast shape from Wild Shape.
 
+
+
+
+
+<a href="https://youtu.be/WMo_gCRMSfA">
+Druid Guide
+  <img src="https://img.youtube.com/vi/WMo_gCRMSfA/hqdefault.jpg" alt="Druid Video" width="500" align="right" />
+</a>
 
 

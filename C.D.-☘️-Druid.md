@@ -446,6 +446,8 @@ alt="Druid" width= 300 align="right">
 
 
 
+***
+# Resources:
 
 <a href="https://youtu.be/WMo_gCRMSfA">
 Druid Guide

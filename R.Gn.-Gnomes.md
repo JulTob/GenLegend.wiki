@@ -1,50 +1,104 @@
 [![Multiclass Video](https://img.youtube.com/vi/Qky3ZqepvvU/maxresdefault.jpg)](https://youtu.be/Qky3ZqepvvU)
 
-# GNOME TRAITS
+# 🧙 GNOMES
 
-Your gnome character has certain characteristics in common with all other gnomes.
+# Traits
 
-Ability Scare increase. Your Intelligence score increases by 2.
+Gnomes, with their quirky charm and clever minds, share some common traits across their kind. Let’s dive in:
 
-Age. Gnomes mature at the same rate humans do, and most are expected to settle down into an adult life by around age 40. They can live 350 to almost 500 years.
+* Ability Score Increase: 
 
-Alignment. Gnomes are most often good. Those who lend toward law are sages, engineers, researchers, scholars, investigators, or inventors. Those who lend toward chaos are minstrels, tricksters, wanderers,
-or fanciful jewellers. Gnomes are good-hearted, and even the tricksters among them are more playful than vicious.
-Size. Gnomes are between 3 and 4 feet tall and average about 40 pounds. Your size is Small.
-Speed. Your base walking speed is 25 feet.
-Darkvision. Accustomed to life underground, you have superior vision in dark and dim conditions. You can
-see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern colour in darkness, only shades of grey.
-Gnome Cunning. You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic.
-Languages. You can speak, read, and write Common and Gnomish. The Gnomish language, which uses the Dwarvish script, is renowned for its technical treatises and its catalogues of knowledge about the natural world.
-Subrace. Two subraces of gnomes are found among the worlds of D&D: forest gnomes and rock gnomes. Choose one of these subraces.
+  - +2 to Intelligence. 🧠✨
 
 
-# FOREST GNOME
-As a forest gnome, you have a natural knack for illusion and inherent quickness and stealth. In the worlds of 0&0, forest gnomes are rare and secretive. They gather in hidden communities in sylvan forests, using illusions and trickery to conceal themselves from threats ar
-to mask their escape should they be detected. Forest gnomes tend to be friendly with other good-spirited woodland folks, and they regard elves and good feys as their most important allies. These gnomes also befriend small forest animals and rely on them for information about threats that might prowl their lands.
-Ability Score Increase. Your Dexterity score increases by 1.
-Natural I1lusionist. You know the minor illusion cantrip. intelligence is your spellcasting ability for il. 
-Speak with Small Beasts. Through sounds and
-gestures, you can communicate simple ideas with Small or smaller beasts. Forest gnomes love animals and often keep squirrels, badgers, rabbits, moles, woodpeckers,
-and other creatures as beloved pets.
+* Age
 
-# ROCK GNOME
-As a rock gnome, you have a natural inventiveness and hardiness beyond that of other gnomes. Most gnomes in the worlds of D&D are rock gnomes, including the tinker gnomes of the Dragonlance setting.
+  - Gnomes mature similarly to humans but aren’t in a rush—most settle into adult life around 40. They live long, vibrant lives, often reaching 350 to 500 years. ⏳🌲
 
-AbiJity Score Increase. Your Constitution score increases by 1.
-Artificer's Lore. Whenever you make an Intelligence (History) check related to magic items, alchemical objects, or technological devices, you can add twice your proficiency bonus, instead of any proficiency bonus you normally apply.
-Tinker. You have proficiency with artisan's tools (tinker's tools). Using those tools, you can spend 1 hour and 10 gp worth of materials to construct a Tiny c1ockwork device (AC 5, 1 hp). The device ceases
-to function after 24 hours (unless you spend 1 hour repairing it to keep the device functioning), or when
-you use your action to dismantle it; at that time, you can reclaim the materials used to create it. You can have up to three such devices active at a time.
-When you create a device, choose one of the following options:
-Clockwork Toy. This toy is a c1ockwork animal, monster, or person, such as a frog, mouse, bird, dragon, or soldier. When placed on the ground, the toy moves
-5 feet across the ground on each of your turns in a random direction. lt makes noises as appropriate
-to the creature it represents.
-Fire Starter. The device produces a miniature
-flame, which you can use to light a candle, torch, or campfire. Using the device requires your action.
-Music Box. When opened, this music box plays a single song at a moderate volume. The box stops playing when it
-reaches the song's end or
-when it is c1osed.
+
+* Alignment
+
+  - Generally good-hearted, gnomes vary from lawful sages, engineers, and inventors to chaotic tricksters, minstrels, and wanderers. Even the most mischievous among them lean towards playful pranks rather than malice. 🎭💡
+
+
+* Size
+
+  - Standing at 3 to 4 feet tall and weighing around 40 pounds, gnomes are classified as Small. 🧍‍♂️🧍‍♀️
+
+
+* Speed
+
+  - Base walking speed of 25 feet. 🚶‍♂️
+
+
+* Darkvision
+
+  - Accustomed to underground life, gnomes can see in the dark up to 60 feet. They perceive dim light as bright and total darkness as shades of grey. 🌑👁️
+
+
+* Gnome Cunning
+
+  - Advantage on all Intelligence, Wisdom, and Charisma saving throws against magic. 🛡️🧠🔮
+
+
+* Languages
+
+  - Speak, read, and write Common and Gnomish. Gnomish, written in the Dwarvish script, is known for its technical precision and deep catalog of natural knowledge. 📚🔧
+
+
+* Subrace
+
+  - Choose between Forest Gnomes and Rock Gnomes, each with their own unique abilities and flair.
+
+
+
+
+## 🌳 FOREST GNOME
+
+Forest gnomes are secretive, nimble, and masters of illusion. They’re rare to find, hidden in sylvan forests, using trickery to stay out of sight or slip away from danger. They’re friendly with other woodland creatures and count elves and good-hearted fey among their closest allies. 🌲🧚
+
+* Ability Score Increase
+  - +1 to Dexterity. 🏃‍♀️
+
+
+* Natural Illusionist: 
+  - You know the minor illusion cantrip. Intelligence is your spellcasting ability for it. 🎩✨
+
+
+* Speak with Small Beasts
+  - Through simple sounds and gestures, you can communicate with Small or smaller animals. Many forest gnomes keep squirrels, rabbits, moles, and other little critters as their beloved companions. 🐿️🕊️
+
+
+
+
+## 🪨 ROCK GNOME
+
+Rock gnomes are sturdy, inventive, and practical. They are the most common gnomes, often found tinkering away with gadgets and gizmos. Known for their resilience, they make excellent tinkerers and craftsmen. 🛠️🏰
+
+* Ability Score Increase: 
+  - +1 to Constitution. 💪
+
+* Artificer’s Lore
+  -  When making an Intelligence (History) check related to magic items, alchemy, or technology, you can add double your proficiency bonus. 📜🔍🧪
+
+* Tinker
+
+  - Proficient with tinker’s tools, you can spend 1 hour and 10 gp worth of materials to create a Tiny clockwork device (AC 5, 1 hp). Each device lasts for 24 hours (unless you repair it), or until you dismantle it to reclaim materials. You can have up to three devices active at once. ⚙️⏲️
+
+  - Here are your options:
+
+    + Clockwork Toy
+      * This tiny toy mimics an animal, monster, or person (e.g., frog, bird, dragon). It moves 5 feet in a random direction on your turn, making appropriate noises. 🐸🕹️
+
+    + Fire Starter
+      * Produces a miniature flame for lighting candles, torches, or campfires. 🔥🕯️
+
+    + Music Box
+      * Plays a single song at a moderate volume when opened. It stops when the song ends or when closed. 🎶🎵
+
+🌟  Gnomes, whether forest or rock, are imaginative, intelligent, and resourceful. Forest gnomes weave spells and commune with nature, while rock gnomes craft, tinker, and delve into the mysteries of invention. Both embody the whimsical spirit and sharp wit that makes gnome-kind so fascinating!
+
+
 
 
 

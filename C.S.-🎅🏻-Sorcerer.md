@@ -273,3 +273,11 @@ When you reach 5th level, you can tap into your inner wellspring of magic to try
 # Sorcerous Restoration
 
 At 20th level, you regain 4 expended sorcery points whenever you finish a short rest.
+
+
+# Resources
+
+<a href="https://youtu.be/EHJGJL40cQs">
+Sorcerer Guide
+  <img src="https://img.youtube.com/vi/EHJGJL40cQs/hqdefault.jpg" alt="Ranger Video" width="500" align="right" />
+</a>

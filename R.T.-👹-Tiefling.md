@@ -1,4 +1,4 @@
-## $Tiefling$
+# $\color{red}Tiefling$
 <img src="https://5e.tools/img/races/XPHB/Tiefling.webp"
 width= 500 align="right">
 

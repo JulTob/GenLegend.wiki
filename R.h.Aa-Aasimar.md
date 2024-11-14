@@ -5,11 +5,14 @@
 width= 500 align="right">
 
 
-    Creature Type: Humanoid
+- ### Creature Type: 
+  - Humanoid
 
-    Size: Medium (about 4-7 feet tall) or Small (about 2-4 feet tall), chosen when you select this species
+- ### Size: 
+  - Medium (about 4-7 feet tall) or Small (about 2-4 feet tall), chosen when you select this species
 
-    Speed: 30 feet 
+- ### Speed:
+  - 30 feet 
 
 ### Celestial [Resistance](https://5e.tools/variantrules.html#resistance_xphb). 
 - You have Resistance to Necrotic damage and Radiant damage.

@@ -1,5 +1,8 @@
 ## Halfling
 
+<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWZtcm01d2FkY3hoN25tcjQ3MHh6cmdvOGhsOG1rOThvMTlwMDM0ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zGnnFpOB1OjMQ/giphy.webp"
+width= 400 align="right">
+
 - **Ability Scores.** 
 - **Size.** Small
 - **Speed.** 30 ft.
@@ -14,10 +17,14 @@
 
 ---
 
+> Legacy
 
 
+# HALFLING TRAITS
 
-HALFLING TRAITS
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGMyYWNkdGFxd3kxejRiZ2llZDh1bHdjdHl0ODA3anJ3cGhtbHh4MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/14bWswbeWGzYEo/giphy.webp"
+width= 300 align="right">
+
 Your halfling character has a number of traits in common with all other halflings.
 Ability Score Increase. Your Dexterity score increases by 2.
 Age. A halfling reaches adulthood at the age of 20 and generally lives into the middle of his or her second century.

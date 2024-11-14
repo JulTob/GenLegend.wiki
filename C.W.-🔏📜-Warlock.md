@@ -10,8 +10,7 @@ $⠀magical⠀effects⠀both⠀subtle⠀and⠀spectacular.$
 
 Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
 
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXlza3c4cGNxcWMzbDF2dHF4MXFpZjZxbGM3aTllOWJxdXFkZDRqNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/yxp0rJWBvd3WdhQScr/giphy.webp"
-alt="Warlock" width= 300 align="right">
+
 
 A warlock is defined by a pact with an otherworldly being. Sometimes the relationship between warlock and patron is like that of a cleric and a deity, though the beings that serve as patrons for warlocks are not gods.
 
@@ -20,6 +19,9 @@ More often, though, the arrangement is similar to that between a master and an a
 Some warlocks find messages from their patrons etched on trees, mingled among tea leaves, or adrift in the clouds—messages that only the warlock can see. Other warlocks converse with their patrons in dreams or waking visions, or deal only with intermediaries.
 
 # The Warlock: Bargains in the Dark
+
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXlza3c4cGNxcWMzbDF2dHF4MXFpZjZxbGM3aTllOWJxdXFkZDRqNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/yxp0rJWBvd3WdhQScr/giphy.webp"
+alt="Warlock" width= 300 align="right">
 
 In the shadowy corners of the world, where the lines between reality and nightmare blur, the Warlock treads a perilous path. Unlike wizards who gain their power through study or sorcerers who are born with it, a Warlock’s magic comes from a pact—a deal struck with a being of unimaginable power. This pact is a bond that can grant immense power but at a price, often one that is not fully understood until it is too late. A Warlock’s patron could be a demon lord, an archfey, or something far older and more alien, and this relationship shapes the Warlock’s fate.
 
@@ -31,6 +33,8 @@ Every Warlock is defined by the patron they serve. This being is not a god, but 
 
 
 ## The Pact: The Warlock’s Bond
+
+
 
 A Warlock’s pact is more than just a source of power; it is a binding contract that defines the terms of their relationship with their patron. These pacts vary in nature, ranging from formal contracts to strange, whimsical demands that must be met to maintain the patron’s favor. The nature of the pact often reflects the personality of the patron and can significantly impact the Warlock's life.
 
@@ -164,6 +168,10 @@ Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | Spell Slo
 _You must have a Charisma score of 13 or higher in order to multiclass in or out of this class._
 
 # Class Features
+
+<img src="https://5e.tools/img/classes/XPHB/Warlock.webp"
+alt="Warlock" width= 400 align="right">
+
 As a warlock, you gain the following class features.
 ## Hit Points
 ### Hit Dice: 
@@ -384,6 +392,11 @@ score above 20 using this feature.
 
 
 # Mystic Arcanum
+
+<img 
+src="https://5e.tools/img/classes/XPHB/114-04-029.skull-spiders.webp"
+width= 300
+align="right">
 
 At 11th level, your patron bestows upon you a magical secret called an arcanum.
 

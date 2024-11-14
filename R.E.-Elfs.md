@@ -1,4 +1,32 @@
+## Elf
 
+<img src="https://cards.scryfall.io/art_crop/front/4/b/4b81165e-f091-4211-8b47-5ea6868b0d4c.jpg?1562435427"
+width= 300 align="right">
+
+- **Ability Scores.** 
+- **Size.** Medium
+- **Speed.** 30 ft.
+
+***Darkvision.*** You have Darkvision with a range of 60 feet.
+
+***Elven Lineage.*** You are part of a lineage that grants you supernatural abilities. Choose a lineage from the Elven Lineages table. You gain the level 1 benefit of that lineage.
+
+When you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.
+
+Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage).
+
+##### Elven Lineages
+| Lineage  | Level 1                                                                                                                                                     | Level 3        | Level 5              |
+|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|----------------------|
+| Drow     | The range of your Darkvision increases to 120 feet. You also know the *Dancing Lights* cantrip.                                                             | *Faerie Fire*  | *Darkness*           |
+| High Elf | You know the *Prestidigitation* cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | *Detect Magic* | *Misty Step*         |
+| Wood Elf | Your Speed increases to 35 feet. You also know the *Druidcraft* cantrip.                                                                                    | *Longstrider*  | *Pass without Trace* |
+
+***Fey Ancestry.*** You have Advantage on saving throws you make to avoid or end the Charmed condition.
+
+***Keen Senses.*** You have proficiency in the Insight, Perception, or Survival skill.
+
+***Trance.*** You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.
 
 
 [![Multiclass Video](https://img.youtube.com/vi/wVhthZ4a0t0/maxresdefault.jpg)](https://youtu.be/wVhthZ4a0t0)
@@ -18,8 +46,7 @@ Your elf character has a variety of natural abilities, the result of thousands o
 __Ability Score Increase__. Your Dexterity score
 increases by 2.
 
-<img src="https://cards.scryfall.io/art_crop/front/4/b/4b81165e-f091-4211-8b47-5ea6868b0d4c.jpg?1562435427"
-width= 300 align="right">
+
 
 __Age__. Although elves reach physical maturity at about
 the same age as humans, the elven understanding of adulthood goes beyond physical growth to encompass worldly experience. Ao elf typically c1aims adulthood and an adult name around the age of 100 and can live to be 750 years old.

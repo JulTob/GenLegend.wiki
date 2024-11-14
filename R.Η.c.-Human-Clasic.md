@@ -1,3 +1,21 @@
+## Human
+
+- **Ability Scores.** 
+- **Size.** Small/Medium
+- **Speed.** 30 ft.
+
+***Resourceful.*** You gain Heroic Inspiration whenever you finish a Long Rest.
+
+***Skillful.*** You gain proficiency in one skill of your choice.
+
+***Versatile.*** You gain an Origin feat of your choice.
+
+---
+> Legacy
+
+
+
+
 # Human Traits
 It’s hard to make generalizations about humans, but your human character has these traits.
 

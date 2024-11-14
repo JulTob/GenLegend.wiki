@@ -1,6 +1,6 @@
-## Tiefling
-<img src="https://5e.tools/img/races/XPHB/157-05-028.armored-tiefling.webp"
-width= 300 align="right">
+## $Tiefling$
+<img src="https://5e.tools/img/races/XPHB/Tiefling.webp"
+width= 500 align="right">
 
 
 - **Ability Scores.** 

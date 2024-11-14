@@ -1,4 +1,8 @@
-## Orc
+# $\color{olive}Orc$
+
+<img src="https://5e.tools/img/races/XPHB/Orc.webp"
+width= 600 align="right">
+
 
 - **Ability Scores.** 
 - **Size.** Medium

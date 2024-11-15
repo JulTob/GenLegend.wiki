@@ -45,6 +45,11 @@ align="right">
 
 # The Wizard: Weavers of Reality
 
+<img 
+src="https://i0.wp.com/dungeonsanddragonsfan.com/wp-content/uploads/2024/11/dnd-stats-5e-2024-1.png?w=800&ssl=1"
+width= 300
+align="right">
+
 To be a wizard is to walk a path steeped in mystery, where the pursuit of knowledge is both a privilege and a burden. Wizards are the architects of magic, shaping the world through their mastery of the arcane. They stand as scholars in a universe woven with threads of magic, each spell a stitch in the grand tapestry of existence. Their spellbooks are more than mere collections of incantations; they are living tomes, repositories of the ancient and the unknown, where each page turned brings them closer to understanding the hidden mechanics of the cosmos.
 
 

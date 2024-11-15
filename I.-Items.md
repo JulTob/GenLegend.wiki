@@ -1,3 +1,7 @@
+<img 
+src="https://i0.wp.com/dungeonsanddragonsfan.com/wp-content/uploads/2024/09/dnd-weapons-2024-rules-4.png?w=800&ssl=1"
+alt="DD" >
+
 # Buying a Magic Item
 
 Purchasing a magic item requires time and money to seek out and contact people willing to sell items. Even then, there is no guarantee a seller will have the items a character desires.

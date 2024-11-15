@@ -1,6 +1,6 @@
 ## Elf
 
-<img src="https://cards.scryfall.io/art_crop/front/4/b/4b81165e-f091-4211-8b47-5ea6868b0d4c.jpg?1562435427"
+<img src="https://i0.wp.com/dungeonsanddragonsfan.com/wp-content/uploads/2024/09/dnd-weapons-2024-rules-1.png?w=800&ssl=1"
 width= 300 align="right">
 
 - **Ability Scores.** 
@@ -103,7 +103,19 @@ Ability Score Increase. Your lotelligeoce score iocreases by I.
 ElfWeapon Training. Vou have proficiency with lhe longsword, shortsword, shortbow, and longbow Cantrip. Vou know one Canlrip of your choice from lhe wizard spelllisl. Inlelligence is your spellcasling abilily for il. ',."
 Extra Language. Vou can speak, read, and wrile one exlra language of your choice.
 
+
+
+
+
+
+
+
+
 # WOOD ELF
+
+<img src="https://cards.scryfall.io/art_crop/front/4/b/4b81165e-f091-4211-8b47-5ea6868b0d4c.jpg?1562435427"
+width= 300 align="right">
+
 As a wood elf, you have keen senses and inluilion, and your fleel feel carry you quickly and sleallhily lhrough your nalive foresls. This calegory includes lhe wild elves (grugach) of Greyhawk and lhe Kagonesli of Dragonlance, as well as lhe races called wood elves in Greyhawk and lhe Forgolten Realms. [n Faenln, wood elves (also called wild elves. green elves, or foresl elves) are reclusive and dislrusling of non-elves.
 Wood elves' skin lends lo be copperish in hue, somelimes wilh lraces of green. Their hair lends loward browns and blacks, bul il is occasionally blond or copper-colored. Their eyes are green, brown, or hazel.
 Ability Score Increase. Your Wisdom score increases by 1.

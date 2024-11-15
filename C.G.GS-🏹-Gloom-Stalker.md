@@ -1,5 +1,8 @@
 # Gloom Stalker: The Shadow in the Dark
 
+<img src="https://i0.wp.com/dungeonsanddragonsfan.com/wp-content/uploads/2024/09/dnd-weapons-2024-rules-5.png?w=800&ssl=1"
+width= 300 align="right">
+
 Gloom Stalkers are most at home in the darkest places, where others fear to tread. Whether in the depths of the earth or the alleys of a forsaken city, they strike from the shadows, dealing swift and silent death to those who threaten the world. Masters of ambush, they excel at striking first and ensuring their prey never gets the chance to retaliate.
 
 

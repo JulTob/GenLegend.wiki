@@ -1,7 +1,8 @@
 ## Oath of Conquest
 
-<img src="https://cards.scryfall.io/art_crop/front/4/5/4516b87a-b7de-4dfe-9aa0-0c176dec4d64.jpg?1573510138"
+<img src="https://i0.wp.com/dungeonsanddragonsfan.com/wp-content/uploads/2024/09/dnd-weapons-2024-rules-3.png?w=800&ssl=1"
 width= 300 align="right">
+
 
 The Oath of Conquest calls to those Paladins who seek glory in battle and the subjugation of their enemies. These Paladins, known as knight tyrants or iron mongers, are relentless in their pursuit of victory, breaking the will of their foes and ruling with an iron fist.
 

@@ -1,5 +1,8 @@
 ### Scout: The Wilderness Spy
 
+<img src="https://i0.wp.com/dungeonsanddragonsfan.com/wp-content/uploads/2024/09/dnd-weapons-2024-rules-9.png?w=800&ssl=1"
+width= 300 align="right">
+
 Scouts are Rogues who have learned to survive far from the city streets. They are as comfortable in the wilderness as any ranger, using their skills to ambush, spy, and outmaneuver their enemies. For a Scout, the world is a game of cat and mouse, and they are always one step ahead.
 
 

@@ -23,7 +23,7 @@ Strength represents physical might. Such as lifting, pushing, or smashing throug
 ## $\color{Gold} Dexterity$
 
 <img src="https://cards.scryfall.io/art_crop/front/4/0/4091a3cf-8a7d-4104-bd41-f0d893188730.jpg?1646016122"
-width= 200 align="left">
+width= 200 align="right">
 
 Measures: Physical agility, reflexes, balance, poise
 
@@ -75,7 +75,7 @@ ________
 
 ## $\color{Cyan} Intelligence$
 <img src="https://cards.scryfall.io/art_crop/front/5/5/554c0b9b-3c92-44b3-90b4-a725c7b68a73.jpg?1675648462"
-width= 200 align="left">
+width= 200 align="right">
 Measures: Mental acuity, information recall, analytical skill, reasoning, memory, Logical Arguments
 
 - ### $\color{Cyan} Arcana$
@@ -83,7 +83,7 @@ Measures: Mental acuity, information recall, analytical skill, reasoning, memory
 - ### $\color{Cyan} Investigation$
 - ### $\color{Cyan} Nature$
 - ### $\color{Cyan} Religion$
-- ##### $\color{Cyan} Technology$
+- $\color{Cyan} Technology$
 
 Intelligence represents your character’s capacity to reason and recall information. Wizards, scholars, and detectives thrive with high Intelligence, as it allows them to piece together ancient lore or solve tricky puzzles.
 
@@ -134,7 +134,7 @@ ________
 ## $\color{Magenta} Charisma$
 
 <img src="https://cards.scryfall.io/art_crop/front/7/1/712c64bc-ba0c-4bab-9329-54805f4efa8a.jpg?1562705286"
-width= 200 align="left">
+width= 300 align="right">
 
 Confidence, eloquence, leadership, force of personality, Emotionality, Emotional Arguments, Will, Conviction
 
@@ -188,7 +188,7 @@ With _Expertise_ you double the proficiency bonus
 
 <img 
 src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/810a1c0d-6325-42d4-8a49-31df8aed013e/d8fd3m4-75a42274-a1e5-4192-8f03-6424aa60ec4d.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzgxMGExYzBkLTYzMjUtNDJkNC04YTQ5LTMxZGY4YWVkMDEzZVwvZDhmZDNtNC03NWE0MjI3NC1hMWU1LTQxOTItOGYwMy02NDI0YWE2MGVjNGQuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.JXsQG1btP4YBHmgQw5-xuNOT6TzmhGBkwz-CgKpZzb4"
-width= 200 align="left">
+width= 200 align="right">
 
 
 Your proficiency bonus makes you generally cool and heroic.

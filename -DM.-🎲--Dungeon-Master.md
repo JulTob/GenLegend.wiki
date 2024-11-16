@@ -226,4 +226,4 @@ Check out these great D&D videos to learn more:
 [![Video](https://img.youtube.com/vi/rlLzr53_wv4/maxresdefault.jpg)](https://youtu.be/rlLzr53_wv4)
 
 
-Being a Dungeon Master means balancing multiple roles, embracing creativity, and most of all—having fun with your friends. So, grab your dice, get your imagination flowing, and create an epic adventure that everyone will remember!
+Being a Dungeon Master means balancing multiple roles, embracing creativity, and most of all: having fun with your friends. So, grab your dice, get your imagination flowing, and create an epic adventure that everyone will remember!

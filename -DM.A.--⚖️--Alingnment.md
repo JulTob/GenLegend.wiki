@@ -1,59 +1,62 @@
 
 
-
-
-
-
-
-
-
-
-
-
-
 # 👼🏻 Alignment
 
 <img src="https://media1.giphy.com/media/cTkInt2o7fussUon0C/giphy.gif?cid=790b76116a16e8df670efb708d996f9dd9a9e6eeb138bcbf&rid=giphy.gif&ct=g"
 width= 300 align="right">
 
-
-👩🏻‍⚖️ Alignment is a philosophical nightmare.
-
-
-👩🏼‍⚖️ This said, generally speaking, the two INDEPENDENT alignment dimensions are
+👩🏻‍⚖️ Alignment is one of the most debated and misunderstood aspects of Dungeons & Dragons. It's a tool that helps players and Dungeon Masters understand character motivations, but it can also be a philosophical nightmare. Let's break it down and make sense of this complex topic!
 
 
+## 👩🏼‍⚖️ Alignment Dimensions
+
+<img src="https://media1.giphy.com/media/sDvehH9mRGvaJMevs4/giphy.gif?cid=ecf05e473iyumaqy7ql560blqzsgr3vzs9ngm48oohfawifg&rid=giphy.gif&ct=g"
+width= 300 align="right">
+
+D&D alignment is built on two independent dimensions that shape a character's moral and ethical compass:
+
+1. **Law vs. Chaos**
+   - This describes how a character approaches rules and structure.
+2. **Good vs. Evil**
+   - This describes how a character's actions impact others.
+
+These dimensions work together to determine alignment, but remember: They're guidelines, not absolute definitions.
 
 Lawful | Neutral | Chaotic 
 ------ | ------- | -------
 They Follow a Code | They Consider Benefits | They Follow their Feelings
 
+* $\color{#00A1F1}Lawful$ characters are dedicated to following a set of principles or codes.
+
+* $\color{#7CBB00}Neutral$ characters weigh options pragmatically, often based on outcomes or benefits.
+
+* $\color{#FFBB00}Chaotic$ characters prioritize their personal freedom and emotions.
 
 
-<img src="https://media1.giphy.com/media/sDvehH9mRGvaJMevs4/giphy.gif?cid=ecf05e473iyumaqy7ql560blqzsgr3vzs9ngm48oohfawifg&rid=giphy.gif&ct=g"
-width= 300 align="right">
 
 
+## Evil vs. Neutral vs. Good
 
 Evil             | Neutral           | Good
 ---------------- | ----------------- | --------------- 
 Prioritizes Self | Prioritizes Tribe | Prioritizes All
 
+* $\color{#ED1C16}Evil$ characters put their own needs and desires above everyone else.
+* $\color{lime}Neutral$ characters care about their group or "tribe" (family, team, guild, etc.) but don't sacrifice much for outsiders.
+* $\color{aqua}Good$ characters care about everyone and aim for the greatest good.
 
-
-
-> 👩🏽‍⚖️ _Tribe_ can be any ingroup the character belongs to, such as Family, City, Team, Party, or Guild..., while _All_ stands for the "general good".
-
-
-
-
-
+> 👩🏽‍⚖️ _Tribe_ can be any ingroup the character belongs to, such as Family, City, Team, Party, or Guild..., while _All_ stands for the "greater good".
 
 
 
 
 
-👩🏾‍⚖️ The main point of morality is the choices we make as we give priority to one consequence over another, as compared to our personal objectives. We can claim to be Evil but then get out of our way to feed a puppy in the rain, to no benefit to us. Or process to be Good, but maintain a structure of hierarchies that ultimately benefits us, but produces great pains to the disempowered. I have to mention that this example would include the archetypical Paladin, a noble knight that fights for a system (monarchy) that is ultimately unfair and damaging to the peasantry. ¡This is how you can have Lawful Good enemies!
+
+
+
+
+# 👩🏾‍⚖️ Alignment and Morality: Choices Matter
+👩🏾‍⚖️ The main point of morality in D&D is the choices characters make as they weigh  one consequence over another. We can claim to be Evil but then get out of our way to feed a puppy in the rain, to no benefit to us. Or process to be Good, but maintain a structure of hierarchies that ultimately benefits us, but produces great pains to the disempowered. I have to mention that this example would include the archetypical Paladin, a noble knight that fights for a system (monarchy) that is ultimately unfair and damaging to the peasantry. ¡This is how you can have Lawful Good enemies!
 
 
 

@@ -687,6 +687,8 @@ These systems can be combined for greater effect. A Blessed Fortress, for exampl
     - Images of Dwarfs are reserved to tombs and funerary contexts.
     - Instead of images, dwarven magic focuses on the written word. 
     - Words and abstract forms are used to convey meaning and invoke power.
+<img src="https://cards.scryfall.io/art_crop/front/4/a/4a9555fe-fa1d-4af9-90a4-c3f91e0edd9b.jpg?1608908885"
+width= 300 align="right">
 
 - # Practical Application
   - ### Magical Scripts
@@ -733,6 +735,188 @@ These systems can be combined for greater effect. A Blessed Fortress, for exampl
   - ### Ritual Performances
     - Performances involving the recitation of powerful words and the illumination of inscriptions are common. 
     - These rituals reinforce community bonds and collective identity.
+
+# Examples of Calligraphic Magic Items
+<img src="https://cards.scryfall.io/art_crop/front/f/a/fa96b8dc-233a-4884-ab84-235cbc7df0b6.jpg?1624592210"
+width= 300 align="right">
+- Flameblade Sword:
+  - A finely crafted sword with the word for "$\color{red}fire$” inscribed along the blade in glowing calligraphy. 
+  - When the word is spoken, the blade bursts into flames, dealing additional fire damage.
+- Guardian Shield:
+  - A large shield inscribed with words of protection and resilience. 
+  - The inscriptions glow when activated, creating a protective barrier that absorbs incoming attacks.
+- Healing Amulet:
+  - An amulet inscribed with words of healing and vitality. 
+  - When the activation word is spoken, the amulet emits a soothing light that heals wounds and restores health.
+- Fortress Gates
+  - The massive gates of a dwarven fortress, inscribed with words of warding and strength. 
+  - The inscriptions glow when enemies approach, creating an impenetrable barrier.
+
+Geometric Magic System
+
+Core Principles
+
+1. 	Sacred Geometry:
+   * Inherent Power: Geometric shapes and patterns have inherent magical properties. These forms are believed to reflect the fundamental structure of the universe.
+   * Symmetry and Harmony: The effectiveness of geometric magic relies on perfect symmetry and harmony in the designs. The more precise and balanced the geometry, the stronger the magic.
+2. 	Patterns and Shapes:
+   * Common Shapes: Circles, triangles, hexagons, and other polygons are fundamental. Each shape has specific magical properties and uses.
+   * Complex Patterns: Interlocking and tessellated patterns, often seen in Islamic art and the Alhambra, are used to create powerful magical effects. These patterns can be inscribed on objects, drawn on surfaces, or even formed in three dimensions.
+
+Practical Application
+
+1. 	Magical Arrays:
+   * Spell Circles: Circles are drawn on the ground or inscribed on objects to create spell arrays. Different shapes within the circle focus and direct magical energy.
+   * Glyphs and Sigils: Individual geometric shapes serve as glyphs or sigils that represent specific spells or magical effects. These can be combined into more complex patterns for greater power.
+2. 	Enchanted Objects:
+   * Geometric Weapons and Armor: Weapons and armor are decorated with geometric patterns that enhance their effectiveness. For example, a shield with a hexagonal pattern might provide superior protection.
+   * Artifacts and Tools: Everyday objects, like tools and utensils, are also inscribed with geometric patterns to improve their functionality and durability.
+3. 	Constructs and Structures:
+   * Architectural Magic: Buildings and fortifications are designed with geometric patterns that enhance their strength and stability. These patterns also serve to channel magical energy throughout the structure.
+   * Automata: Mechanical constructs are built using geometric principles, with patterns inscribed to control and animate them.
+
+Cultural Integration
+
+1. 	Religious and Spiritual Practices:
+   * Temple Designs: Temples and holy sites are designed with intricate geometric patterns that enhance the spiritual energy of the space. These patterns are believed to connect the physical and divine realms.
+   * Meditative Patterns: Geometric patterns are used in meditation and prayer, helping dwarves to focus their minds and channel divine energy.
+2. 	Clan Symbols and Identities:
+   * Clan Insignias: Each clan has a unique geometric insignia that represents their heritage and values. These insignias are used in various forms, from banners to jewelry.
+   * Ancestral Patterns: Patterns passed down through generations are used to decorate clan holdings and personal items, reinforcing clan identity and continuity.
+3. 	Art and Craftsmanship:
+   * Mosaics and Frescoes: Public spaces and important buildings are adorned with mosaics and frescoes that feature geometric patterns. These works of art are not only beautiful but also imbued with magical properties.
+   * Textiles and Ceramics: Geometric patterns are woven into textiles and painted on ceramics, making everyday items both functional and magical.
+
+Examples of Geometric Magic Items
+
+1. 	Hexagonal Shield:
+   * Description: A shield decorated with a tessellated hexagonal pattern. When activated, the pattern glows, and the shield provides enhanced protection and reflects magical attacks.
+   * Usage: Used by defenders and frontline warriors in battle, especially effective against magical foes.
+2. 	Triangular Amulet:
+   * Description: An amulet with an intricate triangular pattern inscribed on its surface. The pattern focuses the wearer’s magical energy, increasing the potency of their spells.
+   * Usage: Worn by mages and clerics to enhance their spellcasting abilities.
+3. 	Geometric Staff:
+   * Description: A staff engraved with a series of interlocking geometric patterns. The staff channels and amplifies magical energy, allowing the caster to perform powerful spells.
+   * Usage: Carried by powerful wizards and sorcerers, used in both combat and ritual magic.
+4. 	Patterned Gateway:
+   * Description: A large gateway inscribed with complex geometric patterns. When activated, the gateway opens a portal to another location or dimension.
+   * Usage: Used to create portals for transportation and exploration, often guarded by powerful wards.
+
+
+Integration with Calligraphic Magic
+
+1. 	Combined Arrays:
+   * Word and Shape: Magical circles and arrays can combine both calligraphic scripts and geometric patterns, enhancing the power and versatility of the spells.
+   * Dynamic Activation: The activation of these combined arrays might involve both speaking a word of power and tracing a shape in the air or on the ground.
+2. 	Hybrid Artifacts:
+   * Inscribed Weapons: Weapons can bear both calligraphic inscriptions and geometric patterns, making them incredibly powerful and versatile. For example, a sword might have a geometric pattern for strength and a calligraphic inscription for elemental magic.
+   * Enchanted Armor: Armor pieces decorated with both systems provide superior protection and magical resistance, adapting to different threats as needed.
+3. 	Rituals and Ceremonies:
+   * Complex Rituals: Major rituals might involve drawing large geometric patterns on the ground, inscribing calligraphic prayers within the shapes, and performing a coordinated activation through speech and movement.
+   * Ceremonial Spaces: Temples and ceremonial spaces are designed to incorporate both systems, with calligraphic murals and geometric floor designs creating a harmonious and powerful environment.
+
+Calligraphic Magic System
+
+Focus: Intentionality and Divine Power
+
+   * Core Principles:
+   * Power of Words: The calligraphic magic system is based on the belief that words have inherent power. By carefully crafting and speaking these words, dwarves can invoke divine favor and manipulate reality.
+   * Divine Connection: This system involves invoking the names of gods, prayers, and holy texts to draw on divine power. The intention behind the words is crucial, and the caster’s faith and sincerity enhance the magic’s potency.
+   * Applications:
+   * Blessings and Curses: Inscribing holy texts or the names of gods on objects or in specific locations to bless or curse them. For example, a sword with a blessing inscription might deal extra damage to evil creatures.
+   * Healing and Protection: Using calligraphy to create talismans, amulets, and charms that offer healing, protection, and divine favor. These items might glow or emit a comforting aura when activated.
+   * Rituals and Ceremonies: Performing elaborate rituals that involve inscribing prayers and divine names in specific patterns, then speaking the words to activate the magic. These rituals can call down divine intervention, sanctify places, or empower individuals.
+
+Geometric Magic System
+
+Focus: Passive and Elemental Forces
+
+   * Core Principles:
+   * Sacred Geometry: Geometric shapes and patterns have inherent magical properties. These forms are believed to reflect the fundamental structure of the universe and channel elemental forces.
+   * Symmetry and Harmony: The effectiveness of geometric magic relies on perfect symmetry and balance in the designs. The more precise and harmonious the geometry, the stronger the magic.
+   * Applications:
+   * Elemental Control: Using geometric patterns to harness and manipulate elemental forces like fire, water, earth, and air. For example, a shield with a hexagonal pattern might provide enhanced protection against fire.
+   * Structural Enhancements: Integrating geometric patterns into buildings, fortifications, and everyday objects to increase their durability, stability, and functionality. These patterns might subtly glow or shimmer when active.
+   * Automata and Constructs: Creating mechanical constructs and automata that are powered and controlled by geometric patterns. These creations can perform tasks, protect areas, or serve in battle.
+
+Mathematical Magic System
+
+Core Principles
+
+	-   Numerology:
+	   * Mystical Numbers: Certain numbers are believed to hold special power and significance. Numerology involves using these numbers to create and enhance spells, artifacts, and rituals.
+	   * Prime Numbers and Sacred Sequences: Prime numbers, Fibonacci sequences, and other mathematically significant series are used in magic for their inherent properties.
+
+1. 	Mathematical Formulas and Algorithms:
+   * Magic Algorithms: Spells are crafted using complex algorithms. These algorithms define the steps and processes to achieve the desired magical effect, much like a computer program.
+   * Formulas and Equations: Mathematical formulas and equations are used to represent and manipulate magical forces. Precision in these calculations is key to the success of the spell.
+2. 	Geometric Shapes and Transformations:
+   * Sacred Geometry: Geometric shapes and patterns, such as circles, triangles, and fractals, are used to channel and control magical energy. Transformations and tessellations play a significant role.
+   * Shape Manipulation: Magic allows the transformation of shapes and forms, both physical and abstract. This can include altering the structure of objects or even creating new shapes from pure magical energy.
+3. 	Linguistic Constructs and Symbolic Logic:
+   * Magic Syntax: Spells are written in a precise magical language that follows strict syntactical rules. This language combines words, symbols, and numbers to create powerful incantations.
+   * Symbolic Representation: Magical effects are encoded in symbols and glyphs that represent various mathematical and logical concepts. These symbols can be inscribed on objects, drawn in the air, or written in spellbooks.
+
+Applications
+
+1. 	Spellcrafting:
+   * Algorithmic Spells: Spells are crafted using detailed algorithms that specify the sequence of magical operations. For example, a spell to create fire might include steps to gather energy, convert it to heat, and sustain the flame.
+   * Geometric Arrays: Spellcasters draw geometric patterns on the ground or in the air to form spell arrays. These arrays focus and amplify the magical energy, directing it to the desired effect.
+2. 	Enchanted Objects:
+   * Mathematical Artifacts: Objects are enchanted using mathematical formulas and geometric patterns. For instance, a sword might be inscribed with a fractal pattern that increases its cutting power exponentially.
+   * Adaptive Tools: Tools and devices are enchanted to adapt their shape and function based on mathematical algorithms. A pickaxe might change its form to optimize mining efficiency.
+3. 	Constructs and Automatons:
+   * Programmable Golems: Golems and other constructs are controlled by embedded algorithms. These magical programs define their behavior, allowing them to perform complex tasks autonomously.
+   * Geometric Guardians: Constructs are designed with geometric precision, making them highly efficient and resilient. These guardians can change their form based on situational requirements.
+
+Cultural Integration
+
+1. 	Education and Scholarship:
+   * Mathematical Academies: Dwarves establish academies where young dwarves learn mathematics, geometry, and magic. These institutions produce scholars who advance the understanding and application of mathematical magic.
+   * Master Artisans: Skilled artisans and enchanters are revered for their ability to integrate mathematical principles into their work. They create masterpieces that combine beauty, functionality, and magical power.
+2. 	Rituals and Ceremonies:
+   * Ritual Calculations: Major rituals involve complex calculations and the drawing of intricate geometric patterns. Participants chant mathematical sequences and incantations to invoke powerful magical effects.
+   * Ceremonial Artifacts: Ritual items are crafted with mathematical precision, enhancing their magical properties. These artifacts are used in important ceremonies and public works.
+3. 	Architecture and Engineering:
+   * Geometric Architecture: Dwarven buildings and fortifications are designed using principles of sacred geometry. These structures are not only aesthetically pleasing but also imbued with protective and enhancing magic.
+   * Mathematical Bridges: Bridges, tunnels, and other infrastructure are constructed with mathematical exactitude, making them incredibly strong and durable.
+
+Integration and Complementation
+
+Combined Use:
+
+   * Synergistic Effects: Combining calligraphic and geometric magic can create powerful synergistic effects. For example, a weapon inscribed with both divine names and geometric patterns might be able to cut through magical barriers or deal extra damage to elementals.
+   * Ritual Spaces: Designing ritual spaces that incorporate both systems. Geometric patterns on the floor and walls can create a stable environment for rituals, while calligraphic inscriptions focus and direct the divine energy.
+
+Examples:
+
+1. 	Blessed Fortress:
+   * Description: A dwarven fortress designed with geometric patterns for structural integrity and inscribed with calligraphic blessings for divine protection. The walls are nearly indestructible, and the fortress is protected from magical attacks.
+   * Activation: During a siege, the geometric patterns glow with elemental energy, while the calligraphic inscriptions emit a divine light, repelling invaders and shielding the inhabitants.
+2. 	Elemental Hammer:
+   * Description: A war hammer inscribed with geometric patterns that channel earth and fire elements, and calligraphic inscriptions invoking the strength of a dwarven god of war. The hammer can cause tremors and ignite targets upon impact.
+   * Activation: When the wielder speaks the activation word, the hammer’s head glows with fiery runes, and it gains the ability to smash through stone and metal with ease.
+3. 	Healing Sanctuary:
+   * Description: A healing sanctuary where the floors and walls are adorned with geometric patterns that channel restorative elemental forces, and calligraphic inscriptions that invoke healing and protection from a dwarven deity of health.
+   * Function: Visitors to the sanctuary experience accelerated healing and protection from disease. The patterns and inscriptions glow softly, creating a calming and restorative atmosphere.
+4. 	Guardian Automaton:
+   * Description: A mechanical guardian inscribed with geometric patterns for movement and durability, and calligraphic scripts for obedience and divine protection. The automaton serves as a sentinel, defending key locations.
+   * Activation: The automaton activates when a specific phrase is spoken, the geometric patterns light up, providing it with enhanced strength and agility, while the calligraphic inscriptions ensure its loyalty and protection against dark magic.
+
+Cultural Practices and Integration
+
+1. 	Religious Ceremonies:
+   * Divine and Elemental Harmony: Ceremonies often involve both calligraphic prayers and geometric arrangements. For example, a fertility ritual might be performed in a garden laid out in geometric patterns, with calligraphic inscriptions on stones around the perimeter.
+   * Ritual Items: Items used in rituals, such as chalices, altars, and vestments, are decorated with both systems, enhancing their spiritual and magical potency.
+2. 	Educational Institutions:
+   * Dual Training: Young dwarves are taught both systems in their educational institutions. They learn the art of calligraphy to harness divine power and the principles of geometry to control elemental forces.
+   * Apprenticeships: Apprenticeships involve working under master artisans and scribes who specialize in integrating both systems, ensuring that knowledge is passed down through generations.
+3. 	Art and Architecture:
+   * Integrated Designs: Public buildings, temples, and fortresses feature integrated designs where geometric patterns and calligraphic inscriptions work together to create both aesthetic beauty and magical functionality.
+   * Cultural Symbolism: The combination of these systems becomes a cultural symbol of dwarven identity, representing their mastery of both divine and elemental forces.
+
+
+
 
 
 
@@ -799,20 +983,11 @@ Temples and holy sites are adorned with both calligraphic and geometric designs,
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/4/a/4a9555fe-fa1d-4af9-90a4-c3f91e0edd9b.jpg?1608908885"
-width= 300 align="right">
-<img src="https://cards.scryfall.io/art_crop/front/d/8/d875881c-c285-47f1-8a37-e4a0239d47ec.jpg?1627706689"
-width= 300 align="right">
-<img src="https://cards.scryfall.io/art_crop/front/8/b/8b6f7b89-1648-4c2b-8d68-88ad43267c6f.jpg?1674141192"
-width= 300 align="right">
+
+
 <img src="https://cards.scryfall.io/art_crop/front/9/0/90307dd6-196d-4d51-9b3f-6ff339882d31.jpg?1608911232"
 width= 300 align="right">
-<img src="https://cards.scryfall.io/art_crop/front/4/3/4368b087-05a0-4a88-ab43-0cd16446239b.jpg?1631046167"
-width= 300 align="right">
-<img src="https://cards.scryfall.io/art_crop/front/4/6/464adbae-70ea-48e1-b8ae-b404766f7a5a.jpg?1572490459"
-width= 300 align="right">
-<img src="https://cards.scryfall.io/art_crop/front/f/a/fa96b8dc-233a-4884-ab84-235cbc7df0b6.jpg?1624592210"
-width= 300 align="right">
+
 
 
 
@@ -822,6 +997,9 @@ width= 300 align="right">
 width= 300 align="right">
 
 # Diplomacy and Trade:
+<img src="https://cards.scryfall.io/art_crop/front/d/8/d875881c-c285-47f1-8a37-e4a0239d47ec.jpg?1627706689"
+width= 300 align="right">
+
 - ### Trade Alliances
   - Dwarves establish extensive trade networks and alliances with other races, exchanging goods, knowledge, and magical items.
   - Their cities are hubs of commerce, attracting merchants from all over the world.
@@ -830,6 +1008,8 @@ width= 300 align="right">
   - These diplomats are skilled in both negotiation and subtle magic to influence outcomes.
 
 # Military Strategy:
+<img src="https://cards.scryfall.io/art_crop/front/8/b/8b6f7b89-1648-4c2b-8d68-88ad43267c6f.jpg?1674141192"
+width= 300 align="right">
 - ### Defensive Pacts
   - Dwarves form defensive alliances with neighboring kingdoms, ensuring mutual protection against common threats.
   - Their fortresses are key strongholds in these alliances.
@@ -841,7 +1021,10 @@ width= 300 align="right">
 
 Dwarves excel in diplomacy, establishing trade networks and forging defensive pacts with neighboring kingdoms and other races. Their cities often act as major commercial hubs, attracting merchants and fostering cross-cultural exchanges. They maintain alliances with magical creatures like Dao (earth elemental Genies), who assist in mining and construction, or Djinns. Griffons and hippogriffs are trained as mounts for their elite warriors, providing aerial mobility and adding a layer of tactical diversity.
 
-# Exploration and Colonization:
+# Exploration and Colonization
+<img src="https://cards.scryfall.io/art_crop/front/4/3/4368b087-05a0-4a88-ab43-0cd16446239b.jpg?1631046167"
+width= 300 align="right">
+
 - ### Colonial Outposts
   - Dwarves establish outposts in resource-rich areas, securing valuable minerals and strategic locations. These outposts often grow into fortified settlements.
 - ### Naval Expeditions
@@ -854,6 +1037,8 @@ Dwarves excel in diplomacy, establishing trade networks and forging defensive pa
 
 
 # Interaction with Magical Creatures
+<img src="https://cards.scryfall.io/art_crop/front/4/6/464adbae-70ea-48e1-b8ae-b404766f7a5a.jpg?1572490459"
+width= 300 align="right">
 
 
 

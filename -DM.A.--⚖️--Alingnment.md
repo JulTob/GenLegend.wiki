@@ -41,9 +41,9 @@ Evil             | Neutral           | Good
 ---------------- | ----------------- | --------------- 
 Prioritizes Self | Prioritizes Tribe | Prioritizes All
 
-* ❤️ $\color{#ED1C16}Evil$ characters put their own needs and desires above everyone else.
-* 🩷 $\color{#ff0097}Neutral$ characters care about their group or "tribe" (family, team, guild, etc.) but don't sacrifice much for outsiders.
-* 💜 $\color{violet}Good$ characters care about everyone and aim for the greatest good.
+* 💜 $\color{violet}Evil$ characters put their own needs and desires above everyone else.
+* ❤️ $\color{#ED1C16}Neutral$ characters care about their group or "tribe" (family, team, guild, etc.) but don't sacrifice much for outsiders.
+* 💛 $\color{gold}Good$ characters care about everyone and aim for the greatest good.
 
 > 👩🏽‍⚖️ _Tribe_ can be any ingroup the character belongs to, such as Family, City, Team, Party, or Guild..., while _All_ stands for the "greater good".
 

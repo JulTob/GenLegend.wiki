@@ -1,7 +1,7 @@
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-004.holga.png"
 alt="DD" 
-width= 300
+width= 250
 align="right">
 
 
@@ -161,7 +161,7 @@ Level | Proficiency Bonus | Features | Rages | Rage Damage
 
 
 <img src="https://cards.scryfall.io/art_crop/front/f/6/f670c380-6faa-42ec-ab41-6be8137169b2.jpg?1631048279"
-width= 300 align="right">
+width= 200 align="right">
 
 # Class Features
 
@@ -179,7 +179,7 @@ ___Hit Points at Higher Levels:___ 1d12 (or 7) + your Constitution modifier per 
 ### Proficiencies
 
 <img src="https://cards.scryfall.io/art_crop/front/c/1/c1c42d56-5b0e-4624-8831-77280f8d56cf.jpg?1674421262"
-width= 300 align="left">
+width=200 align="left">
 
 __Armor__: Light armor, medium armor, shields    
 __Weapons__: Simple weapons, martial weapons    
@@ -203,7 +203,7 @@ width= 300
 align="right">
 
 # Rage 	
-> $Lvl$ $1$
+> ### $Lvl$ $\color{gold}1$
 
 In battle, a barbarian’s rage is not merely an emotion; it is a primal force that consumes them, turning them into a juggernaut of fury. As the rage takes hold, their muscles swell, and their skin flushes with a deep crimson, veins bulging as the blood within surges with unnatural vitality. Their eyes burn with an inner fire, and their mind narrows to a singular focus: the destruction of their enemies. This transformation is as much a curse as it is a blessing, for in the throes of rage, the barbarian teeters on the edge of losing themselves entirely to the beast within.
 
@@ -228,10 +228,13 @@ Once you have raged the number of times shown for your barbarian level in the Ra
 
 
 
+
+
+# Unarmored Defense 	 
+> ### $Lvl$ $\color{gold}1$ 
+
 <img src="https://cards.scryfall.io/art_crop/front/6/8/683ca7f0-e9df-459b-a8e3-cf80b39c732d.jpg?1632335388"
 width= 200 align="left">
-
-# Unarmored Defense 	 $1$ 
 
 A barbarian’s body is a fortress, hardened by the rigors of survival. Even without armor, your body can absorb blows that would fell lesser warriors.
 
@@ -240,27 +243,37 @@ While you are not wearing any armor, your armor class equals 10 + your Dexterity
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/4/6/46e0c229-aa31-4c79-bafe-28a8d8e64c61.jpg?1627706830"
-width= 300 align="right">
 
-# Danger Sense 	 $2$
+# Danger Sense 	
+ 
+> ### $Lvl$ $\color{gold}2$
+
+<img src="https://cards.scryfall.io/art_crop/front/4/6/46e0c229-aa31-4c79-bafe-28a8d8e64c61.jpg?1627706830"
+width= 200 align="right">
 
 At 2nd level, you gain an uncanny sense of when things nearby aren't as they should be, giving you an edge when you dodge away from danger. You have advantage on Dexterity saving throws against effects that you can see, such as traps and spells. To gain this benefit, you can't be blinded, deafened, or incapacitated.
 
 
 
+
+
+# Reckless Attack 	
+> ### $Lvl$ $\color{gold}2$
+
 <img src="https://cards.scryfall.io/art_crop/front/f/7/f7c0aa86-fd3b-4e0f-9d37-ce1ea8922243.jpg?1627706385"
 width= 200 align="left">
 
-# Reckless Attack 	$2$
 Starting at 2nd level, you can throw aside all concern for defense to attack with fierce desperation. When you make your first attack on your turn, you can decide to attack recklessly. Doing so gives you advantage on melee weapon attack rolls using Strength during this turn, but attack rolls against you have advantage until your next turn.
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/0/9/09abb6df-2aa1-4999-b550-db2892faa8c7.jpg?1674136480"
-width= 300 align="right">
 
-# Primal Path 	$3$ 	$6$ 	$10$	 $14$
+
+# Primal Path 	
+> ###  $Lvls$ $\color{silver}3$ 	$\color{bronze}6$ 	$\color{brass}10$	 $\color{gold}14$
+
+<img src="https://cards.scryfall.io/art_crop/front/0/9/09abb6df-2aa1-4999-b550-db2892faa8c7.jpg?1674136480"
+width= 200 align="right">
 
 > When I stand amidst the bodies of the fallen, with their blood and entrails staining the earth, I know I am no longer fully human. The spirit of the wild has claimed me, and in my rage, I become something else—something ancient and terrible.
 
@@ -281,7 +294,8 @@ The Primal Path you choose will guide your rage, giving it form and purpose, whe
 <img src="https://cards.scryfall.io/art_crop/front/f/e/fe32f853-4afb-4a91-8b4c-0d647ce9c216.jpg?1562443282"
 width= 300 align="right">
 
-# Primal Knowledge $(Optional)$ 	$3$	$10$
+# Primal Knowledge $(Optional)$ 	
+> ### $\color{gold}3$	$\color{gold}10$
 
 When you reach 3rd level and again at 10th level, you gain proficiency in one skill of your choice from the list of skills available to barbarians at 1st level.
 
@@ -292,7 +306,8 @@ When you reach 3rd level and again at 10th level, you gain proficiency in one sk
 <img src="https://cards.scryfall.io/art_crop/front/e/4/e4b73092-0b65-4f59-b171-e5649b75a125.jpg?1638533712"
 width= 200 align="left">
 
-# Ability Score Improvement	$4$	$8$	$12$	$16$	$19$
+# Ability Score Improvement	
+> ### $4$	$8$	$12$	$16$	$19$
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 

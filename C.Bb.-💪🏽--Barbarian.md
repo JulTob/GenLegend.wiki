@@ -307,7 +307,7 @@ When you reach 3rd level and again at 10th level, you gain proficiency in one sk
 width= 200 align="left">
 
 # Ability Score Improvement	
-> ### $4$	$8$	$12$	$16$	$19$
+> ### $\color{SteelBlue}4$	$\color{Silver}8$	$\color{Brass}12$	$\color{Gold}16$	$\color{Goldenrod}19$
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 

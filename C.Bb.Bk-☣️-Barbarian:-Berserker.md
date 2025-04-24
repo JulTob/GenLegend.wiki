@@ -1,4 +1,4 @@
-# Path of the Berserker
+# $\color{crimson}\text{Path of the Berserker}$
 
 
 > ## $\color{crimson}\text{Berserkers burn their soul for strength, and light the world on fire.}$
@@ -36,24 +36,32 @@ Like Guts from Berserk, they rage not because they’re fearless, but because fe
 
 Rage is not their weakness. It’s the only thing that answered when they screamed.
 
-# Frenzy
+# $\color{crimson}\text{Frenzy}$
 ### Level $\color{crimson}3$
 <img src="https://cards.scryfall.io/art_crop/front/1/f/1f76d7c4-a5d6-4144-b5f3-e43b96b695b7.jpg"
 alt="Barbarian" width= 200 align="left">
 
 If you use Reckless Attack while your Rage is active, you deal extra damage to the first target you hit on your turn with a Strength-based attack. To determine the extra damage, roll a number of d6s equal to your Rage Damage bonus, and add them together. The damage has the same type as the weapon or [Unarmed Strike](https://5e.tools/variantrules.html#unarmed%20strike_xphb) used for the attack.
 
-# Mindless Rage
+# $\color{crimson}\text{Mindless Rage}$
 ### Level $\color{crimson}6$
+
+<img src="https://cards.scryfall.io/art_crop/front/f/9/f9f2029f-ffda-4374-9a78-79866ac23fca.jpg?1631047765"
+alt="Barbarian" width= 200 align="right">
 
 You have [Immunity](https://5e.tools/variantrules.html#immunity_xphb) to the [Charmed](https://5e.tools/conditionsdiseases.html#charmed_xphb) and [Frightened](https://5e.tools/conditionsdiseases.html#frightened_xphb) conditions while your Rage is active. If you're [Charmed](https://5e.tools/conditionsdiseases.html#charmed_xphb) or [Frightened](https://5e.tools/conditionsdiseases.html#frightened_xphb) when you enter your Rage, the condition ends on you.
 
-# Retaliation
-### Level 10
+# $\color{crimson}\text{Retaliation}$
+### Level $\color{crimson}10$
+<img src="https://cards.scryfall.io/art_crop/front/a/f/af41bf13-fe4b-4a77-93fb-1848f83d5968.jpg?1706239993"
+alt="Barbarian" width= 200 align="right">
+
 When you take damage from a creature that is within 5 feet of you, you can take a [Reaction](https://5e.tools/variantrules.html#reaction_xphb) to make one melee attack against that creature, using a weapon or an [Unarmed Strike](https://5e.tools/variantrules.html#unarmed%20strike_xphb).
 
-# Intimidating Presence
-### Level 14
+# $\color{crimson}\text{Intimidating Presence}$
+### Level $\color{crimson}14$
+<img src="https://cards.scryfall.io/art_crop/front/a/f/af41bf13-fe4b-4a77-93fb-1848f83d5968.jpg?1706239993"
+alt="Barbarian" width= 200 align="right">
 As a [Bonus Action](https://5e.tools/variantrules.html#bonus%20action_xphb), you can strike terror into others with your menacing presence and primal power. When you do so, each creature of your choice in a 30-foot [Emanation](https://5e.tools/variantrules.html#emanation%20%5barea%20of%20effect%5d_xphb) originating from you must make a Wisdom saving throw (DC 8 plus your Strength modifier and [Proficiency Bonus](https://5e.tools/variantrules.html#proficiency_xphb)). On a failed save, a creature has the [Frightened](https://5e.tools/conditionsdiseases.html#frightened_xphb) condition for 1 minute. At the end of each of the [Frightened](https://5e.tools/conditionsdiseases.html#frightened_xphb) creature's turns, the creature repeats the save, ending the effect on itself on a success.
 
 Once you use this feature, you can't use it again until you finish a [Long Rest](https://5e.tools/variantrules.html#long%20rest_xphb) unless you expend a use of your Rage (no action required) to restore your use of it.

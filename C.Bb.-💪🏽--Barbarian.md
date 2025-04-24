@@ -25,7 +25,7 @@ Whether this rage is a gift from animal spirits or born from a deep well of pers
 
 
 <img src="https://cards.scryfall.io/art_crop/front/8/b/8baf28ee-22d3-4bfe-84ee-ec3d2ad34179.jpg?1656629687"
-width= 300 align="right">
+width= 200 align="right">
 
 
 When creating a barbarian character, think about where your character comes from and his or her place in the world. Talk with your DM about an appropriate origin for your barbarian. Did you come from a distant land, making you a stranger in the area of the campaign?
@@ -39,7 +39,7 @@ Or is the campaign set in a rough-and-tumble frontier where barbarians are commo
 <img 
 src="https://cards.scryfall.io/art_crop/front/0/d/0d8097eb-518a-4b8e-8d6a-a139d4ddcc8f.jpg?1562550594"
 alt="Barbarian" 
-width= 300
+width= 200
 align="right">
 
 Barbarians are not ones to burden themselves with unnecessary possessions, yet the few items they carry are often steeped in meaning and power. These personal totems are relics of mystical origins, tied to pivotal moments in their past or ominous harbingers of what lies ahead. These objects, whether they are remnants of a spirit animal or artifacts of another nature, are more than mere trinkets—they are symbols of the barbarian’s connection to the ancient forces that guide them.
@@ -171,9 +171,6 @@ ___Hit Points at Higher Levels:___ $\color{DarkGoldenrod}1D12$ (or 7) + your $\c
 
 ### Proficiencies
 
-<img src="https://cards.scryfall.io/art_crop/front/c/1/c1c42d56-5b0e-4624-8831-77280f8d56cf.jpg?1674421262"
-width=200 align="left">
-
 __Armor__: Light armor, medium armor, shields    
 __Weapons__: Simple weapons, martial weapons    
 __Tools__: None   
@@ -181,6 +178,8 @@ __Saving Throws__: Strength, Constitution
 __Skills__: Choose two from Animal Handling, Athletics, Intimidation, Nature, Perception, and Survival
 
 # Equipment     
+
+
 
 You start with the following equipment, in addition to the equipment granted by your background:
 

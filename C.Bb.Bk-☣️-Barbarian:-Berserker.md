@@ -1,10 +1,10 @@
 # $\color{crimson}\text{Path of the Berserker}$
 
 
-> ## $\color{crimson}\text{Berserkers burn their soul for strength, and light the world on fire.}$
+> $\color{crimson}\text{Berserkers burn their soul for strength, and light the world on fire.}$
 
 <img 
-src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExajY2dGRiMG42bjl1dGIxMHk5MHBwbWljcTczMGt3ZnYydDRib2NmMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xFBnkMvpTM6m4/giphy.gif"
+src="https://cards.scryfall.io/art_crop/front/8/6/8644c60f-7d06-4026-bcf3-df054701ca0a.jpg?1561834730"
 alt="Barbarian" 
 width= 200
 align="left">
@@ -60,8 +60,8 @@ When you take damage from a creature that is within 5 feet of you, you can take 
 
 # $\color{crimson}\text{Intimidating Presence}$
 ### Level $\color{crimson}14$
-<img src="https://cards.scryfall.io/art_crop/front/a/f/af41bf13-fe4b-4a77-93fb-1848f83d5968.jpg?1706239993"
-alt="Barbarian" width= 200 align="right">
+<img src="https://cards.scryfall.io/art_crop/front/e/7/e7f22fe4-2390-4c3d-8b5e-0cf398d97f6a.jpg?1631049169"
+alt="Barbarian" width= 200 align="left">
 As a [Bonus Action](https://5e.tools/variantrules.html#bonus%20action_xphb), you can strike terror into others with your menacing presence and primal power. When you do so, each creature of your choice in a 30-foot [Emanation](https://5e.tools/variantrules.html#emanation%20%5barea%20of%20effect%5d_xphb) originating from you must make a Wisdom saving throw (DC 8 plus your Strength modifier and [Proficiency Bonus](https://5e.tools/variantrules.html#proficiency_xphb)). On a failed save, a creature has the [Frightened](https://5e.tools/conditionsdiseases.html#frightened_xphb) condition for 1 minute. At the end of each of the [Frightened](https://5e.tools/conditionsdiseases.html#frightened_xphb) creature's turns, the creature repeats the save, ending the effect on itself on a success.
 
 Once you use this feature, you can't use it again until you finish a [Long Rest](https://5e.tools/variantrules.html#long%20rest_xphb) unless you expend a use of your Rage (no action required) to restore your use of it.

@@ -310,7 +310,7 @@ When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can 
 width= 300 align="right">
 
 # Extra Attack 	
-> ### Lvl $\color{Goldenrod}5$
+> ### $Lvl$ $\color{Goldenrod}5$
 
 <img src="https://cards.scryfall.io/art_crop/front/3/e/3eeea9e5-3041-4439-bc52-fd00ec83c7a1.jpg?1592516987"
 width= 200 align="left">
@@ -323,16 +323,19 @@ Beginning at 5th level, you can attack twice, instead of once, whenever you take
 
 
 # Fast Movement 	
-> ### $\color{Goldenrod}5$
+> ### $Lvl$ $\color{Goldenrod}5$
+
+<img src="https://cards.scryfall.io/art_crop/front/b/3/b3c185b9-5d97-4a5a-af0b-8b9c44dcd235.jpg?1592516807"
+width= 200 align="right">
 
 Starting at 5th level, your speed increases by 10 feet while you aren't wearing heavy armor.
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/b/3/b3c185b9-5d97-4a5a-af0b-8b9c44dcd235.jpg?1592516807"
-width= 300 align="right">
 
-# Feral Instinct 	$7$ 
+
+# Feral Instinct 	
+> $Lvl$ $\color{Goldenrod}7$ 
 
 By 7th level, your instincts are so honed that you have advantage on initiative rolls.
 
@@ -342,15 +345,19 @@ Additionally, if you are surprised at the beginning of combat and aren't incapac
 <img src="https://cards.scryfall.io/art_crop/front/b/d/bd35667d-ac93-4d04-a45f-59a74b6d0925.jpg?1569004372"
 width= 200 align="left">
 
-# Instinctive Pounce _(Optional)_ 	$7$
+# Instinctive Pounce _(Optional)_ 	
+> ### $Lvl$ $\color{Goldenrod}7$
+
+<img src="https://cards.scryfall.io/art_crop/front/d/a/da9aa48f-c960-4148-b03a-026a027e436b.jpg?1622846371"
+width= 200 align="right">
 
 At 7th level, as part of the bonus action you take to enter your rage, you can move up to half your speed.
 
 
-<img src="https://cards.scryfall.io/art_crop/front/d/a/da9aa48f-c960-4148-b03a-026a027e436b.jpg?1622846371"
-width= 300 align="right">
 
-# Brutal Critical 	$9$ $13$ $17$
+
+# Brutal Critical 	
+> ### $Lvl$ $\color{Goldenrod}9$ $\color{SlateGray}13$ $\color{RosyBrown}17$
 
 Beginning at 9th level, you can roll one additional weapon damage die when determining the extra damage for a critical hit with a melee attack.
 
@@ -360,7 +367,8 @@ This increases to two additional dice at 13th level and three additional dice at
 <img src="https://cards.scryfall.io/art_crop/front/5/c/5c4fcde3-03c9-43e6-a34b-29f6ce44e7c4.jpg?1562800279"
 width= 200 align="left">
 
-# Relentless Rage	$11$
+# Relentless Rage	
+> ### $Lvl$ $\color{Peru}11$
 
 Starting at 11th level, your rage can keep you fighting despite grievous wounds. If you drop to 0 hit points while you're raging and don't die outright, you can make a DC 10 Constitution saving throw. If you succeed, you drop to 1 hit point instead.
 
@@ -371,7 +379,8 @@ Each time you use this feature after the first, the DC increases by 5. When you 
 <img src="https://cards.scryfall.io/art_crop/front/1/f/1f2f7d4b-aa65-42ed-a441-8e35be96743c.jpg?1626117901"
 width= 300 align="right">
 
-# Persistent Rage	$15$
+# Persistent Rage	
+> ### $\color{tan}15$
 
 Beginning at 15th level, your rage is so fierce that it ends early only if you fall unconscious or if you choose to end it.
 
@@ -379,7 +388,8 @@ Beginning at 15th level, your rage is so fierce that it ends early only if you f
 <img src="https://cards.scryfall.io/art_crop/front/4/3/436ce901-6ac6-4f8c-8ff0-18103f2642b8.jpg?1576382229"
 width= 200 align="left">
 
-# Indomitable Might	$18$
+# Indomitable Might	
+> ### $\color{Electric}18$
 
 Beginning at 18th level, if your total for a Strength check is less than your Strength score, you can use that score in place of the total.
 
@@ -387,7 +397,8 @@ Beginning at 18th level, if your total for a Strength check is less than your St
 <img src="https://cards.scryfall.io/art_crop/front/c/b/cb13420d-d295-4000-9c38-fa5d10e06ece.jpg?1584832449"
 width= 300 align="right">
 
-# Primal Champion	$20$
+# Primal Champion	
+> ### $\color{Gold}20$
 
 At 20th level, you embody the power of the wilds. Your Strength and Constitution scores increase by 4. Your maximum for those scores is now 24.
 

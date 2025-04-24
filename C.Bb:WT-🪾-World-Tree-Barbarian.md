@@ -2,7 +2,14 @@
 
 When a World Tree Barbarian roars, they echo through the branches of Yggdrasil itself, the tree that holds the realms in balance. Their fury is not isolation, it's connection. Life surges from them.
 
+They are a guardian of paths: between life and death, place and purpose, one realm and another. Like Yggdrasil’s limbs stretching across the cosmos, they reach beyond themselves, anchoring others to meaning, to movement, to protection.
 
+> “A tree that is unbending is easily broken. But the roots that yield, endure.”    
+> — Tao Te Ching
+
+Like the world tree itself, they endure. Not because they resist the storm, but because they carry it between realms.
+
+They are not the rage of collapse. They are the fury of life.
 
 # $\color{Electric}\text{Vitality of the Tree}$
 > ### Level 3

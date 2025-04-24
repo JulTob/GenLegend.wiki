@@ -1,20 +1,10 @@
+# Barbarian
+
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-004.holga.png"
 alt="DD" 
 width= 250
 align="right">
-
-
-
-
-
-
-
-
-
-# Barbarian
-
-
 
 
 > For some, their rage springs from a communion with fierce animal spirits. Others draw from a roiling reservoir of anger at a world full of pain. For every barbarian, rage is a power that fuels not just a battle frenzy but also uncanny reflexes, resilience, and feats of strength.
@@ -172,9 +162,9 @@ As a barbarian, you gain the following class features.
 
 ### Hit Points
 
-__Hit Dice:__ 1d12 per barbarian level   
-___Hit Points at 1st Level:___ 12 + your Constitution modifier   
-___Hit Points at Higher Levels:___ 1d12 (or 7) + your Constitution modifier per barbarian level after 1st   
+__Hit Dice:__ $\color{DarkGoldenrod}1D12$ per barbarian level   
+___Hit Points at 1st Level:___ $\color{DarkGoldenrod}12$ + your $\color{Jade}Constitution$ modifier   
+___Hit Points at Higher Levels:___ $\color{DarkGoldenrod}1D12$ (or 7) + your $\color{Jade}Constitution$$ modifier per barbarian level after 1st   
 
 ### Proficiencies
 

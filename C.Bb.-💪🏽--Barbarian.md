@@ -186,14 +186,16 @@ You start with the following equipment, in addition to the equipment granted by 
    - An explorer's pack 
    - Four javelins
 
-<img 
-src="https://media1.giphy.com/media/W7GVQmetyK7jkRfbOd/giphy.gif?cid=790b76111f56a3e22178fb688ca4190740f4145b19a6846a&rid=giphy.gif&ct=g"
-alt="Barbarian" 
-width= 300
-align="right">
+
 
 # Rage 	
 > ### $Lvl$ $\color{gold}1$
+
+<img 
+src="https://media1.giphy.com/media/W7GVQmetyK7jkRfbOd/giphy.gif?cid=790b76111f56a3e22178fb688ca4190740f4145b19a6846a&rid=giphy.gif&ct=g"
+alt="Barbarian" 
+width= 250
+align="right">
 
 In battle, a barbarian’s rage is not merely an emotion; it is a primal force that consumes them, turning them into a juggernaut of fury. As the rage takes hold, their muscles swell, and their skin flushes with a deep crimson, veins bulging as the blood within surges with unnatural vitality. Their eyes burn with an inner fire, and their mind narrows to a singular focus: the destruction of their enemies. This transformation is as much a curse as it is a blessing, for in the throes of rage, the barbarian teeters on the edge of losing themselves entirely to the beast within.
 
@@ -285,7 +287,7 @@ The Primal Path you choose will guide your rage, giving it form and purpose, whe
 width= 300 align="right">
 
 # Primal Knowledge $(Optional)$ 	
-> ### $\color{gold}3$	$\color{gold}10$
+> ### Lvl $\color{gold}3$	$\color{gold}10$
 
 When you reach 3rd level and again at 10th level, you gain proficiency in one skill of your choice from the list of skills available to barbarians at 1st level.
 
@@ -307,17 +309,21 @@ When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can 
 <img src="https://cards.scryfall.io/art_crop/front/3/9/3923708a-60b8-4fb0-beb2-9ab18f5fd381.jpg?1587784329"
 width= 300 align="right">
 
-# Extra Attack 	$5$
+# Extra Attack 	
+> ### Lvl $\color{Goldenrod}5$
+
+<img src="https://cards.scryfall.io/art_crop/front/3/e/3eeea9e5-3041-4439-bc52-fd00ec83c7a1.jpg?1592516987"
+width= 200 align="left">
 
 Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/3/e/3eeea9e5-3041-4439-bc52-fd00ec83c7a1.jpg?1592516987"
-width= 200 align="left">
 
-# Fast Movement 	$5$
+
+# Fast Movement 	
+> ### $\color{Goldenrod}5$
 
 Starting at 5th level, your speed increases by 10 feet while you aren't wearing heavy armor.
 

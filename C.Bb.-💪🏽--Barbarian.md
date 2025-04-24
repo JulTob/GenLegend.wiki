@@ -154,8 +154,9 @@ Level | Proficiency Bonus | Features | Rages | Rage Damage
 
 # Class Features
 
-<img src="https://cards.scryfall.io/art_crop/front/f/6/f670c380-6faa-42ec-ab41-6be8137169b2.jpg?1631048279"
+<img src="https://5e.tools/img/classes/XPHB/Berserker%20Barbarian.webp"
 width= 200 align="right">
+
 
 As a barbarian, you gain the following class features.
 

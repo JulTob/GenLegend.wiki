@@ -150,10 +150,12 @@ Level | Proficiency Bonus | Features | Rages | Rage Damage
 20th | +6 | Primal Champion | Unlimited | +4
 
 
-<img src="https://cards.scryfall.io/art_crop/front/f/6/f670c380-6faa-42ec-ab41-6be8137169b2.jpg?1631048279"
-width= 200 align="right">
+
 
 # Class Features
+
+<img src="https://cards.scryfall.io/art_crop/front/f/6/f670c380-6faa-42ec-ab41-6be8137169b2.jpg?1631048279"
+width= 200 align="right">
 
 As a barbarian, you gain the following class features.
 
@@ -273,6 +275,9 @@ At 3rd level, you choose a path that shapes the nature of your rage. Your choice
 
 The Primal Path you choose will guide your rage, giving it form and purpose, whether it is the unyielding ferocity of the Berserker, the mystical connection of the Totem Warrior, or the divine fervor of the Zealot.
 
+<img src="https://5e.tools/img/classes/XPHB/Barbarian.webp"
+width= 200 align="left">
+
 [Ancestral Guardian](http://dnd5e.wikidot.com/barbarian:ancestral-guardian) 	Xanathar's Guide to Everything       
 [Battlerager](http://dnd5e.wikidot.com/barbarian:battlerager) 	Sword Coast Adventurer's Guide        
 [Beast](http://dnd5e.wikidot.com/barbarian:beast) 	Tasha's Cauldron of Everything            
@@ -283,8 +288,7 @@ The Primal Path you choose will guide your rage, giving it form and purpose, whe
 [Zealot](http://dnd5e.wikidot.com/barbarian:zealot) 	Xanathar's Guide to Everything         
 
 
-<img src="https://cards.scryfall.io/art_crop/front/f/e/fe32f853-4afb-4a91-8b4c-0d647ce9c216.jpg?1562443282"
-width= 300 align="right">
+
 
 # Primal Knowledge $(Optional)$ 	
 > ### Lvl $\color{gold}3$	$\color{gold}10$
@@ -295,25 +299,31 @@ When you reach 3rd level and again at 10th level, you gain proficiency in one sk
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/e/4/e4b73092-0b65-4f59-b171-e5649b75a125.jpg?1638533712"
-width= 200 align="left">
+
 
 # Ability Score Improvement	
+
+<img src="https://cards.scryfall.io/art_crop/front/e/4/e4b73092-0b65-4f59-b171-e5649b75a125.jpg?1638533712"
+width= 200 align="right">
+
 > ### $\color{SteelBlue}4$	$\color{Silver}8$	$\color{Brass}12$	$\color{Gold}16$	$\color{Goldenrod}19$
+
+
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/3/9/3923708a-60b8-4fb0-beb2-9ab18f5fd381.jpg?1587784329"
-width= 300 align="right">
+
 
 # Extra Attack 	
+
+<img src="https://cards.scryfall.io/art_crop/front/3/e/3eeea9e5-3041-4439-bc52-fd00ec83c7a1.jpg?1592516987" width= 200 align="left">
+
 > ### $Lvl$ $\color{Goldenrod}5$
 
-<img src="https://cards.scryfall.io/art_crop/front/3/e/3eeea9e5-3041-4439-bc52-fd00ec83c7a1.jpg?1592516987"
-width= 200 align="left">
+
 
 Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
@@ -323,10 +333,13 @@ Beginning at 5th level, you can attack twice, instead of once, whenever you take
 
 
 # Fast Movement 	
-> ### $Lvl$ $\color{Goldenrod}5$
 
 <img src="https://cards.scryfall.io/art_crop/front/b/3/b3c185b9-5d97-4a5a-af0b-8b9c44dcd235.jpg?1592516807"
 width= 200 align="right">
+
+> ### $Lvl$ $\color{Goldenrod}5$
+
+
 
 Starting at 5th level, your speed increases by 10 feet while you aren't wearing heavy armor.
 
@@ -337,13 +350,15 @@ Starting at 5th level, your speed increases by 10 feet while you aren't wearing 
 # Feral Instinct 	
 > $Lvl$ $\color{Goldenrod}7$ 
 
+<img src="https://cards.scryfall.io/art_crop/front/3/9/3923708a-60b8-4fb0-beb2-9ab18f5fd381.jpg?1587784329"
+width= 200 align="right">
+
 By 7th level, your instincts are so honed that you have advantage on initiative rolls.
 
 Additionally, if you are surprised at the beginning of combat and aren't incapacitated, you can act normally on your first turn, but only if you enter your rage before doing anything else on that turn.
 
 
-<img src="https://cards.scryfall.io/art_crop/front/b/d/bd35667d-ac93-4d04-a45f-59a74b6d0925.jpg?1569004372"
-width= 200 align="left">
+
 
 # Instinctive Pounce _(Optional)_ 	
 > ### $Lvl$ $\color{Goldenrod}7$
@@ -357,6 +372,10 @@ At 7th level, as part of the bonus action you take to enter your rage, you can m
 
 
 # Brutal Critical 	
+
+<img src="https://cards.scryfall.io/art_crop/front/b/d/bd35667d-ac93-4d04-a45f-59a74b6d0925.jpg?1569004372"
+width= 200 align="left">
+
 > ### $Lvl$ $\color{Goldenrod}9$ $\color{SlateGray}13$ $\color{RosyBrown}17$
 
 Beginning at 9th level, you can roll one additional weapon damage die when determining the extra damage for a critical hit with a melee attack.
@@ -364,11 +383,12 @@ Beginning at 9th level, you can roll one additional weapon damage die when deter
 This increases to two additional dice at 13th level and three additional dice at 17th level.
 
 
-<img src="https://cards.scryfall.io/art_crop/front/5/c/5c4fcde3-03c9-43e6-a34b-29f6ce44e7c4.jpg?1562800279"
-width= 200 align="left">
+
 
 # Relentless Rage	
 > ### $Lvl$ $\color{Peru}11$
+
+<img src="https://cards.scryfall.io/art_crop/front/5/c/5c4fcde3-03c9-43e6-a34b-29f6ce44e7c4.jpg?1562800279" width= 200 align="left">
 
 Starting at 11th level, your rage can keep you fighting despite grievous wounds. If you drop to 0 hit points while you're raging and don't die outright, you can make a DC 10 Constitution saving throw. If you succeed, you drop to 1 hit point instead.
 
@@ -376,28 +396,36 @@ Each time you use this feature after the first, the DC increases by 5. When you 
 
 
 
-<img src="https://cards.scryfall.io/art_crop/front/1/f/1f2f7d4b-aa65-42ed-a441-8e35be96743c.jpg?1626117901"
-width= 300 align="right">
+
 
 # Persistent Rage	
+
+<img src="https://cards.scryfall.io/art_crop/front/1/f/1f2f7d4b-aa65-42ed-a441-8e35be96743c.jpg?1626117901" width= 300 align="right">
+
 > ### $\color{tan}15$
 
 Beginning at 15th level, your rage is so fierce that it ends early only if you fall unconscious or if you choose to end it.
 
 
+
+
+# Indomitable Might	
+
 <img src="https://cards.scryfall.io/art_crop/front/4/3/436ce901-6ac6-4f8c-8ff0-18103f2642b8.jpg?1576382229"
 width= 200 align="left">
 
-# Indomitable Might	
 > ### $\color{Electric}18$
 
 Beginning at 18th level, if your total for a Strength check is less than your Strength score, you can use that score in place of the total.
 
 
+
+
+# Primal Champion	
+
 <img src="https://cards.scryfall.io/art_crop/front/c/b/cb13420d-d295-4000-9c38-fa5d10e06ece.jpg?1584832449"
 width= 300 align="right">
 
-# Primal Champion	
 > ### $\color{Gold}20$
 
 At 20th level, you embody the power of the wilds. Your Strength and Constitution scores increase by 4. Your maximum for those scores is now 24.

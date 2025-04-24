@@ -1,23 +1,33 @@
-Path of the World Tree PHB'24 p56
+# $\color{Electric}\text{Path of the World Tree}$
 
-Trace the Roots and Branches of the Multiverse
+When a World Tree Barbarian roars, they echo through the branches of Yggdrasil itself, the tree that holds the realms in balance. Their fury is not isolation, it's connection. Life surges from them.
 
-Barbarians who follow the Path of the World Tree connect with the cosmic tree Yggdrasil through their Rage. This tree grows among the Outer Planes, connecting them to each other and the Material Plane. These Barbarians draw on the tree's magic for vitality and as a means of dimensional travel.
-Level 3: Vitality of the Tree PHB'24 p56
+
+
+# $\color{Electric}\text{Vitality of the Tree}$
+> ### Level 3
 
 Your Rage taps into the life force of the World Tree. You gain the following benefits.
 
-Vitality Surge. When you activate your Rage, you gain a number of Temporary Hit Points equal to your Barbarian level.
+$\color{Electric}\text{Vitality Surge:}$
+- When you activate your Rage, you gain a number of Temporary Hit Points equal to your Barbarian level.
 
-Life-Giving Force. At the start of each of your turns while your Rage is active, you can choose another creature within 10 feet of yourself to gain Temporary Hit Points. To determine the number of Temporary Hit Points, roll a number of d6s equal to your Rage Damage bonus, and add them together. If any of these Temporary Hit Points remain when your Rage ends, they vanish.
-Marcela Medeiros
-Level 6: Branches of the Tree PHB'24 p56
+$\color{Electric}\text{Life-Giving Force.}$
+- At the start of each of your turns while your Rage is active, you can choose another creature within 10 feet of yourself to gain Temporary Hit Points. To determine the number of Temporary Hit Points, roll a number of d6s equal to your Rage Damage bonus, and add them together. If any of these Temporary Hit Points remain when your Rage ends, they vanish.
+
+# $\color{Electric}\text{Branches of the Tree}$
+### Level 6
 
 Whenever a creature you can see starts its turn within 30 feet of you while your Rage is active, you can take a Reaction to summon spectral branches of the World Tree around it. The target must succeed on a Strength saving throw (DC 8 plus your Strength modifier and Proficiency Bonus) or be teleported to an unoccupied space you can see within 5 feet of yourself or in the nearest unoccupied space you can see. After the target teleports, you can reduce its Speed to 0 until the end of the current turn.
-Level 10: Battering Roots PHB'24 p56
+
+# $\color{Electric}\text{Battering Roots}$
+### Level 10
 
 During your turn, your reach is 10 feet greater with any Melee weapon that has the Heavy or Versatile property, as tendrils of the World Tree extend from you. When you hit with such a weapon on your turn, you can activate the Push or Topple mastery property in addition to a different mastery property you're using with that weapon.
-Level 14: Travel Along the Tree PHB'24 p56
+
+
+# $\color{Electric}\text{Travel Along the Tree}$
+### Level 14
 
 When you activate your Rage and as a Bonus Action while your Rage is active, you can teleport up to 60 feet to an unoccupied space you can see.
 

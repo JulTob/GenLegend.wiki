@@ -4,7 +4,7 @@
 > $\color{crimson}\text{Berserkers burn their soul for strength, and light the world on fire.}$
 
 <img 
-src="https://cards.scryfall.io/art_crop/front/8/6/8644c60f-7d06-4026-bcf3-df054701ca0a.jpg?1561834730"
+src="https://5e.tools/img/classes/XPHB/Berserker%20Barbarian.webp"
 alt="Barbarian" 
 width= 200
 align="left">

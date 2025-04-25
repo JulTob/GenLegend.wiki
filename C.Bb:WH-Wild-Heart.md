@@ -8,14 +8,16 @@ A Wild Heart Barbarian channels the primal energy that drives wolves to protect 
 
 They fight because the group is sacred, because strength isn't something held alone, it's something grown together. Their anger is the raw urgency of a wolf defending its cubs, of geese flying in perfect formation against fierce winds, of creatures that know survival depends on unity, coordination, and loyalty.
 
-> $\color{Emerald}\text{"For the strength of the Pack is the Wolf,}$
-> $\color{Emerald}\text{and the strength of the Wolf is the Pack."}$
-> - $\color{Emerald}\text{Rudyard Kipling, The Jungle Book}$
 
 To be a Wild Heart Barbarian is to understand that true power comes from bonds deeper than words. To be a Wild Heart Barbarian is to return home.
 To say, with every strike: I belong. They rage to stand together.
 
  
+
+> $\color{Emerald}\text{"For the strength of the Pack is the Wolf,}$
+> $\color{Emerald}\text{and the strength of the Wolf is the Pack."}$
+> - $\color{Emerald}\text{Rudyard Kipling, The Jungle Book}$
+
 # $\color{Emerald}\text{Animal Speaker}$
 > ### Level 3
 

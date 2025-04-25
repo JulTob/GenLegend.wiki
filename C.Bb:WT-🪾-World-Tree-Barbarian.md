@@ -1,15 +1,25 @@
 # $\color{Electric}\text{Path of the World Tree}$
 
-When a World Tree Barbarian roars, they echo through the branches of Yggdrasil itself, the tree that holds the realms in balance. Their fury is not isolation, it's connection. Life surges from them.
+> $\color{Electric}\text{The Will to Live is not gentle. It claws. It climbs. It rages.}$
+
+The World Tree Barbarian fights because to exist is to fight. They are roots. Buried deep beneath the surface of being. Older than names. Wilder than gods. They tap into the Will that drives all life to grow, to reach, to resist entropy. The primordial, relentless will to live. They rage because life itself rages: against death, against oblivion, against meaninglessness. Their Rage is life’s refusal to surrender.
+
+
+Their fury is the ancient pulse that drives the roots of Yggdrasil deeper into the void, pushing branches ever outward, seeking sun, seeking meaning, evolving constantly toward something greater. They understand, instinctively, that life does not ask permission, it persists.
+
 
 They are a guardian of paths: between life and death, place and purpose, one realm and another. Like Yggdrasil’s limbs stretching across the cosmos, they reach beyond themselves, anchoring others to meaning, to movement, to protection.
 
-> “A tree that is unbending is easily broken. But the roots that yield, endure.”    
-> — Tao Te Ching
+> $\color{Electric}\text{“A tree that is unbending is easily broken. But the roots that yield, endure.”}$
+> - $\color{Electric}\text{Tao Te Ching}$
 
-Like the world tree itself, they endure. Not because they resist the storm, but because they carry it between realms.
+They alone can harness rage in this uniquely generative form because they've seen beyond mere survival: their fury becomes affirmation. They rage not from hatred of the world, but from love of existence itself. They fight not to conquer—but because life itself is a fight.
 
-They are not the rage of collapse. They are the fury of life.
+> $\color{Electric}\text{“Whoever has a why can endure almost any how.”}$
+> - $\color{Electric}\text{Friedrich Nietzsche}$
+
+To be a World Tree Barbarian is to embody life's first and deepest vow:
+$\color{Electric}\text{I will live.}$
 
 # $\color{Electric}\text{Vitality of the Tree}$
 > ### Level 3

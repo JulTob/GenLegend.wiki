@@ -1,6 +1,6 @@
 # $\color{Emerald}\text{Path of the Wild Heart}$
 <img src="https://5e.tools/img/classes/XPHB/Wild%20Heart%20Barbarian.webp"
-width= 300 align="left">
+width= 300 align="right">
 
 The Wild Heart barbarian walks the world as one of many, neither above nor below the beasts of fur, feather, and fang. Their rage is not madness, it is the voice of instinct, a sacred return to the ancient, wordless truth of the wild. They fight with the fury of a thousand hearts beating as one.
 

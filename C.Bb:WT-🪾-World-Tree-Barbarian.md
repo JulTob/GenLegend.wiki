@@ -2,6 +2,9 @@
 
 > $\color{Electric}\text{The Will to Live is not gentle. It claws. It climbs. It rages.}$
 
+<img src="https://5e.tools/img/classes/XPHB/World%20Tree%20Barbarian.webp"
+width= 300 align="left">
+
 The World Tree Barbarian fights because to exist is to fight. They are roots. Buried deep beneath the surface of being. Older than names. Wilder than gods. They tap into the Will that drives all life to grow, to reach, to resist entropy. The primordial, relentless will to live. They rage because life itself rages: against death, against oblivion, against meaninglessness. Their Rage is life’s refusal to surrender.
 
 
@@ -10,9 +13,6 @@ Their fury is the ancient pulse that drives the roots of Yggdrasil deeper into t
 
 They are a guardian of paths: between life and death, place and purpose, one realm and another. Like Yggdrasil’s limbs stretching across the cosmos, they reach beyond themselves, anchoring others to meaning, to movement, to protection.
 
-> $\color{Electric}\text{“A tree that is unbending is easily broken. But the roots that yield, endure.”}$
-> - $\color{Electric}\text{Tao Te Ching}$
-
 They alone can harness rage in this uniquely generative form because they've seen beyond mere survival: their fury becomes affirmation. They rage not from hatred of the world, but from love of existence itself. They fight not to conquer—but because life itself is a fight.
 
 > $\color{Electric}\text{“Whoever has a why can endure almost any how.”}$
@@ -20,6 +20,9 @@ They alone can harness rage in this uniquely generative form because they've see
 
 To be a World Tree Barbarian is to embody life's first and deepest vow:
 $\color{Electric}\text{I will live.}$
+
+   > $\color{Electric}\text{“A tree that is unbending is easily broken. But the roots that yield, endure.”}$
+  > - $\color{Electric}\text{Tao Te Ching}$
 
 # $\color{Electric}\text{Vitality of the Tree}$
 > ### Level 3

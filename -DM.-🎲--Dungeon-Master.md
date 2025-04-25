@@ -10,7 +10,7 @@ align="char">
 
 
 <img src="https://media0.giphy.com/media/bejokZvIRj1HjLv8dK/giphy.gif?cid=790b7611a47cfeb6cac657aed19d4eec8112107ee6a7c287&rid=giphy.gif&ct=g"
-width= 300 align="right">
+width= 250 align="right">
 
 Being a Dungeon Master (DM) is one of the most rewarding roles in Dungeons & Dragons. You hold the story in your hands, guiding players through an epic adventure filled with danger, mystery, and wonder. This article dives into some of the core responsibilities and mindset of a great DM.
 

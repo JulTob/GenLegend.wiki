@@ -400,7 +400,7 @@ Each time you use this feature after the first, the DC increases by 5. When you 
 
 # Persistent Rage	
 
-<img src="https://cards.scryfall.io/art_crop/front/1/f/1f2f7d4b-aa65-42ed-a441-8e35be96743c.jpg?1626117901" width= 300 align="right">
+<img src="https://cards.scryfall.io/art_crop/front/1/f/1f2f7d4b-aa65-42ed-a441-8e35be96743c.jpg?1626117901" width= 200 align="right">
 
 > ### $\color{tan}15$
 
@@ -424,7 +424,7 @@ Beginning at 18th level, if your total for a Strength check is less than your St
 # Primal Champion	
 
 <img src="https://cards.scryfall.io/art_crop/front/c/b/cb13420d-d295-4000-9c38-fa5d10e06ece.jpg?1584832449"
-width= 300 align="right">
+width= 200 align="right">
 
 > ### $\color{Gold}20$
 
@@ -438,8 +438,8 @@ At 20th level, you embody the power of the wilds. Your Strength and Constitution
 <img 
 src="https://cdn.britannica.com/64/182864-004-4C7205C2/Scene-The-Incredible-Hulk-Louis-Leterrier.jpg?s=1500x700&q=85"
 alt="Barbarian" 
-width= 500
-align="char">
+width= 200
+align="left">
 > **Doctor Bruce Banner, *alias* The Hulk**, a physics-based barbarian of the Path of the Berserker
 
 ***

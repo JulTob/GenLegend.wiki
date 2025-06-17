@@ -4,6 +4,8 @@ Magic is the core of all fantasy.
 
 ### What Is Magic?
 
+> ### The will of the caster manifesting into the world.
+
 There are many different ways to express magic, and that is key to understanding it. Magic is expression. Magic is actualization of ideas. Magic is materialization of will. 
 
 When someone wants to exert control, express his will, or create his ideas, magic is the actualization of that will. 
@@ -29,7 +31,9 @@ Bards explore the power of music to change the world. The will is expressed by m
 * Beauty, in its purest form, alters the world.
 
 #### **Warlocks**  
+
 Warlocks take power from sacrifice, manifesting into contracts with beings of great power. By these Deals they we take contracts as magic bounds and responsibilities. They express their will as an exchange for something valuable. We can use Warlocks to analyze systems like capitalism and the flux of power.
+
 * Magic through **agreement, debt, and power exchange**.
 * They explore the philosophical nature of *power dynamics*
 * How surrendering part of one’s will can paradoxically strengthen it.
@@ -45,6 +49,7 @@ Paladins explore transcendence in oaths and promises, expressing the will as com
 
 #### **Clerics** 
 > Faith
+
 The magic of clerics is a curious though. They conduct their will through the will of their gods. They have faith, but maybe not proof, of the existence of gods. And still, their faith claims power.  
 
 * Magic through **devotion and shared belief**.
@@ -53,7 +58,9 @@ The magic of clerics is a curious though. They conduct their will through the wi
 
 #### **Sorcerers**
 > The Raw Will
+
 Sorcerers are pure force of will over the world. Pure access and expression of will without language or mediators. 
+
 * Magic through **innate force**, without intermediaries.
 * Their will is instinctual, fractal, and elemental. They change the world simply because they *are*.
 

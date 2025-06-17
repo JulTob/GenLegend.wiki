@@ -1,14 +1,14 @@
 # $\color{olive}Orc$
 
 <img src="https://5e.tools/img/races/XPHB/Orc.webp"
-width= 600 align="right">
+width= 500 align="right">
 
 
-- **Ability Scores.** 
 - **Size.** Medium
 - **Speed.** 30 ft.
 
-***Adrenaline Rush.*** You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus.
+### ***Adrenaline Rush.*** 
+You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus.
 
 You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.
 
@@ -18,26 +18,109 @@ You can use this trait a number of times equal to your Proficiency Bonus, and yo
 
 
 
+
+
+![Orc Image](https://5e.tools/img/races/XPHB/Orc.webp)
+
 ---
-> Legacy
+
+### **Race: Orc (Playbook Entry)**
+
+* **Size:** Medium
+* **Speed:** 30 ft.
+* **Darkvision:** 120 feet
+
+#### **Adrenaline Rush**
+
+You can take the Dash action as a Bonus Action. When you do so, you gain Temporary Hit Points equal to your Proficiency Bonus. You may use this trait a number of times equal to your Proficiency Bonus, regaining all uses after a Short or Long Rest.
+
+#### **Relentless Endurance**
+
+When you are reduced to 0 HP but not killed outright, you instead drop to 1 HP. This trait recharges on a Long Rest.
+
+---
+
+## **Cultural Overview: The Orcish Drift**
+
+Orcs in this world are not mindless marauders or evil brutes—they are **nomadic peoples of immense spiritual depth**, caught between the **winds of freedom** and the **burdens of displacement**.
+
+### **Origins & Mythos**
+
+* Once inhabitants of fertile heartlands, orcs were **pushed to the margins** by expanding human nations.
+* Some tell stories that orcs are **children of the horizon**, born where the sun touches the earth—forever moving, forever seeking.
+
+### **Cultural Themes**
+
+* **Nomadism**: Orc societies are built around **migrating herds, shifting camps**, and oral tradition.
+* **Survival and Honor**: Strength is revered not for domination, but for **protecting the clan**.
+* **Courage in Motion**: To pause too long is to stagnate. To wander is to live.
+
+### **Spirituality**
+
+* Orcs believe in a **sky-path**, a metaphysical route each soul must walk to find meaning.
+* Ancestors are honored as **wayfarers who reached a final horizon**, and dreams are seen as **signposts** from those who walked before.
+
+---
+
+## **Playable Notes**
+
+* Orc characters often reflect a deep connection to **instinct, resilience, and personal freedom**.
+* They may have a fraught or fascinating relationship with more static cultures.
+* Perfect for **fighters, barbarians, rangers, and shamans**—but any class can reflect their spirit.
+
+---
+
+---
+
+**Tagline**: *“We do not settle. We carry our sky on our backs.”*
+**Wiki Entry: Orcs — Wanderers of the Horizon**
+
+![Orc Image](https://5e.tools/img/races/XPHB/Orc.webp)
+
+---
+
+### **Race: Orc (Playbook Entry)**
+
+* **Size:** Medium
+* **Speed:** 30 ft.
+* **Darkvision:** 120 feet
+
+#### **Adrenaline Rush**
+
+You can take the Dash action as a Bonus Action. When you do so, you gain Temporary Hit Points equal to your Proficiency Bonus. You may use this trait a number of times equal to your Proficiency Bonus, regaining all uses after a Short or Long Rest.
+
+#### **Relentless Endurance**
+
+When you are reduced to 0 HP but not killed outright, you instead drop to 1 HP. This trait recharges on a Long Rest.
+
+---
+
+## **Cultural Overview: The Orcish Drift**
+
+Orcs in this world are not mindless marauders or evil brutes—they are **nomadic peoples of immense spiritual depth**, caught between the **winds of freedom** and the **burdens of displacement**.
+
+### **Origins & Mythos**
+
+* Once inhabitants of fertile heartlands, orcs were **pushed to the margins** by expanding human nations.
+* Some tell stories that orcs are **children of the horizon**, born where the sun touches the earth—forever moving, forever seeking.
+
+### **Cultural Themes**
+
+* **Nomadism**: Orc societies are built around **migrating herds, shifting camps**, and oral tradition.
+* **Survival and Honor**: Strength is revered not for domination, but for **protecting the clan**.
+* **Courage in Motion**: To pause too long is to stagnate. To wander is to live.
+
+### **Spirituality**
+
+* Orcs believe in a **sky-path**, a metaphysical route each soul must walk to find meaning.
+* Ancestors are honored as **wayfarers who reached a final horizon**, and dreams are seen as **signposts** from those who walked before.
+
+---
+
+## **Playable Notes**
+
+* Orc characters often reflect a deep connection to **instinct, resilience, and personal freedom**.
+* They may have a fraught or fascinating relationship with more static cultures.
+* Perfect for **fighters, barbarians, rangers, and shamans**—but any class can reflect their spirit.
 
 
-
-# Half Orc
-
-[![Multiclass Video](https://img.youtube.com/vi/feR2BWWJou4/maxresdefault.jpg)](https://youtu.be/feR2BWWJou4)
-
-Ability Score increase. Your Strength score increases by 2, and your Constitution score increases by 1.
-Age. Half-ores mature a little faster than humans, reaching adulthood around age 14. They age noticeably faster and rarely live longer than 75 years.
-Alignment. Half-ores inherit a tendency toward chaos from their orc parents and are not strongly inclined toward good. Half-orcs raised among orcs and willing to live out their lives among them are usually evil.
-Size. Half-ores are somewhat larger and bulkier than humans, and they range from 5 to well over ti feet tall. Your size is Medium.
-Speed. Your base walking speed is 30 feet.
-Darkvision. Thanks to your ore blood. you have superior vision in dark and dim conditions. You can
-see in dim light within 60 feet of you as if it were bright light. and in darkness as if it were dim light. You can't discern colour in darkness, only shades of grey.
-Menacing. You gain proficiency in the Intimidation skill.
-Relentless Endurance. When you are reduced to Ohit points but not killed outright. you can drop to I hit point instead. You can't use this feature again until! you finish a long resto
-Savage Attacks. When you score a critical hit with
-a melee weapon attack, you can roll one of the weapon's damage dice one additional time and add it to the extra damage of the critical hit.
-Languages. You can speak. read, and write Common and Ore. Orc is a harsh. grating language with
-hard consonants. It has
-no script of its own but is written in the Dwarvish or Elvish script.

@@ -1,3 +1,6 @@
+
+<img src="https://static.wikia.nocookie.net/kingdomhearts/images/1/13/Gearbit_KHUX.png/revision/latest?cb=20191111173924" 
+align="right" width = 300 >
 ___
 >## Tiny Servant
 >*Tiny construct, unaligned*

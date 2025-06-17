@@ -234,7 +234,7 @@ Embrace the strange, the bizarre, and the unexpected. Whether it's a sudden rift
 
 
 # 👥 Meeting Strangers
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXEzcWkzc2NzYXVlc3RzNzdmYmxsdXp1bWVwcjRxcXR2ZjhoMDJwdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gK8uLfPCl6YdADu7cL/giphy.webp" 
+<img src="https://static.wikia.nocookie.net/kingdomhearts/images/5/58/Ferry_Reaper_KHUX.png/revision/latest?cb=20191101163659" 
 align="right" 
 width = 300 >
 ## Populate the World

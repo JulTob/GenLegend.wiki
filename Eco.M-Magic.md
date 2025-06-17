@@ -18,6 +18,9 @@ In fantasy worlds, magic is not a system of external laws, but the manifestation
 
 Wizards explore the importance of the will expressed in words, imposing this will even over nature. 
 
+Wizards study the rules by which it manifest, and develop confidence in their will as they understand the world and themselves further. Still, study is needed to understand the underlying connections of the will of all beings, so your will doesn't conflict with the general "vibe" (the wave), so your will manifests more effectively. 
+
+
 * Magic through **language and knowledge**.
 * Will is channeled through studied formulas, ancient runes, and conceptual alignment with reality's underlying script.
 * They seek truth through *understanding* and impose change through *precision*.
@@ -41,7 +44,7 @@ Warlocks take power from sacrifice, manifesting into contracts with beings of gr
 #### **Paladins** 
 > The Sacred Oath
 
-Paladins explore transcendence in oaths and promises, expressing the will as commitment to a cause or purpose. They can access something so sacred as an ideal, independently of the wills of the gods. Or they can express faith through deeds. 
+Paladins have such a strong believe and will manifested into their believes and goals that it empowers them.  Paladins explore transcendence in oaths and promises, expressing the will as commitment to a cause or purpose. They can access something so sacred as an ideal, independently of the wills of the gods. Or they can express their will over the world through deeds. 
 
 * Magic through **promises, values, and commitment**.
 * Their will is transcendent, rooted in unwavering belief.
@@ -59,13 +62,13 @@ The magic of clerics is a curious though. They conduct their will through the wi
 #### **Sorcerers**
 > The Raw Will
 
-Sorcerers are pure force of will over the world. Pure access and expression of will without language or mediators. 
+Sorcerers just have a will naturally in tune with a source of power. Pure access and expression of will without language or mediators. They can do subtle alterations that magnify into butterfly effects and fractal retro-feeds that manifest in great effects.
 
 * Magic through **innate force**, without intermediaries.
 * Their will is instinctual, fractal, and elemental. They change the world simply because they *are*.
 
 #### **Monks**
-Monks are self-focused will. The flow of perfection through introspection. Free flow of will through the physical and transcendent spirit. Meditation and loss of self only make the will more primal and pure, but they still exert their will. 
+Monk have their will to live focused on themselves. The flow of perfection through introspection. Free flow of will through the physical and transcendent spirit. Meditation and loss of self only make the will more primal and pure, but they still exert their will. 
 * Magic through **discipline, introspection, and motion**.
 * They harmonize their will with the Tao of existence: unbound, self-contained, radiant.
 
@@ -78,7 +81,7 @@ Druids are deeply attuned to the will of nature and they express their magic to 
 #### **Barbarians**
 >  The Rage of Will
 
-Barbarians take strength from rage, which is a pure expression of emotions.
+Barbarians take strength from rage, which is a pure expression of emotions. Barbarians have explosions of will so strong it alters the physical world around them, so they become immune to the damage it would bring.
 
 * Magic through **emotion and instinct**.
 * Rage is their conduit—a primordial force that shapes their body and destiny.

@@ -53,7 +53,9 @@ Paladins have such a strong believe and will manifested into their believes and 
 #### **Clerics** 
 > Faith
 
-The magic of clerics is a curious though. They conduct their will through the will of their gods. They have faith, but maybe not proof, of the existence of gods. And still, their faith claims power.  
+Clerics have a collective will, expressing in their faith or religion. This collective will manifests in their gods becoming real, birthing from the collective subconscious. Gods, therefore, are manifestations of collective will and believe, and true believers can perceive them by linking to that unconscious of the collective, but unbelievers cannot interact as they are not linked, they do not define the gods.
+
+The magic of clerics is a curious though. They conduct their will through the will of their gods. They have faith. And their faith claims will.  
 
 * Magic through **devotion and shared belief**.
 * They do not *prove* their gods; they *believe* so fiercely that belief itself manifests power.

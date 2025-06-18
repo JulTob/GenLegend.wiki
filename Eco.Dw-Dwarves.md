@@ -1067,3 +1067,112 @@ width= 300 align="right">
 
 
 
+### **Overview: The Lost Foundations**
+
+The true origin of the dwarves has been **buried deeper than their deepest mines**, but echoes remain in the mountain halls and ancestral hymns sung in a tongue that rolls like stone and resounds like drums.
+
+Where once they were cave bound masons and smiths, many have **risen to the world stage** as conquistadors, bankers, explorers, and titans of technomagical industry. Gold is sacred to them. Not just as currency, but as **divine power**, **social bond**, and **magical conductor**.
+
+#### **Gold as Divinity**
+
+* Gold is a symbol for **permanence**: a metal that does not tarnish, that never fades.
+* Religious relics, family heirlooms, and even contracts are sealed in gold.
+* Gold is present  in many alloys used for magic technology.
+
+#### **Gemcraft and Technomagic**
+
+* Crystals and precious stones are used to store spells, channel magic, or power machines.
+* Steam engines, gearworks, and artificery are common in dwarven cities.
+* Magitech suits, alchemical furnaces, and railed fortresses are relics of the **Guilded Era**.
+
+#### **Clan Above All**
+
+* A dwarf alone is a stone in a stream. A dwarf among kin is a **mountain**.
+* Clans form around **crafts, banks, ships, or expeditions**, not always blood.
+* Honor and reputation are the truest currencies.
+
+---
+
+### **Societal Branches**
+
+No living Dwarves remember the Guilded Era. But they all know about it. A time when Dwarves colonized and ruled the world. The Dwarven empire was always shinning, as the sun always shinned on it. And so did Gold. Some say that all the gold of the world eventually belonged to the Empire. And some say that, because of it, still belongs to the dwarves. Some say it was enchanted, as all it's mechanical engines and magic was dependent on the sacred metal. But the Empire grew too big, too ambitious. And one day, without any alert or cry, the Great Mountain (the Dwarven Capital) vanished, and the empire fractured. Thousand of years passed, and clans found their niches, with every Dwarf marked by the ruins of the Empire. 
+
+#### **The Mountain Dwarves**
+
+* The most ancient dwarves, often mountain bound. Known for their Euskerric runes and long memory.
+* Believe deeply in ancestral spirits and **ritual fire rites**.
+* Isolationist, believing that the Old Ways of the Empire should be maintained.
+
+#### **The Seawolfs**
+
+* Sea roving dwarves with a pirate’s cunning and a merchant’s charm.
+* Their ships run on steam, sails marked with magic tessellations, and wind spells. 
+
+#### **The Templars**
+
+* Bankers, architects, and arcanoengineers.
+* Integrated into other cultures, as the dwarven diaspora forced them to find their destiny without the Empire.  
+* Speak in contracts and trade oaths. Many elves and humans trust them to mint currency.
+
+---
+
+### **Spiritual Beliefs**
+
+* They whisper to stones and engrave their ancestors’ names on the inside of their shields.
+* They pray by **building offerings**.
+
+#### Philosophy of the Soul-Metals
+
+Dwarves believe each soul is forged from a metaphysical metal, shaped by the divine forge of the cosmos. These soul-metals determine a dwarf’s essence, destiny, and ideal role in society.
+
+#### The Four basic Soul-Metals
+
+****Gold-Souled**** 
+– Leaders, sages, and visionaries. 
+- Born to inspire, guide, and bear the weight of decisions.
+
+****Silver-Souled**** 
+– Guardians and judges. 
+- The shield of society, dedicated to justice, honor, and preservation.
+
+****Bronze-Souled**** 
+– Crafters, traders, and builders. 
+- Their hands shape the world and sustain all others.
+
+****Iron-Souled**** 
+– Wanderers, outliers, and philosophers. 
+- Enduring, questioning, and often misunderstood
+— Capable of becoming something truly unique.
+
+"The gods placed gold in some hearts, silver in others, but even the humblest iron may become adamant through the forge of will."
+
+#### Rituals and Culture
+
+- Soul-testing rites: 
+  - Adolescents undergo trials to reveal their dominant metal
+  — Some carry this knowledge with pride, others resist it.
+
+- Symbolic metals: 
+  - Armor and adornments often represent the soul-metal, though not always literally.
+
+Dwarves respect all metals; variety is harmony, not hierarchy.
+
+---
+
+### **Narrative Hooks**
+
+* A massive gear-engine sealed for generations begins to move—who built it? Why now?
+* A forge-clan goes silent after a mysterious gem mine is opened.
+* A dwarven pirate seeks to buy back her ancestral vault—but a demon made a prior claim.
+
+---
+
+### **Questions for the DM**
+
+* What kind of dwarf society is in play—mercantile, militant, monastic?
+* How do their machines affect local magic and ecology?
+* What was their role in colonizing (or liberating) a region?
+
+---
+
+**Tagline**: *"We carve our names in stone, but it is gold that remembers."*

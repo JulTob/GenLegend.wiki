@@ -2,6 +2,12 @@
 
 Magic is the core of all fantasy. 
 
+<img 
+src="https://5e.tools/img/book/XPHB/177-07-003.arcane-focus.webp"
+alt="DD" 
+width= 500
+align="right">
+
 The world is born from ideas, not mere symbols, from the actualization of philosophy. When a thought becomes strong enough, focused enough, or shared by many, it takes root in the World of Forms, manifesting across the Veil. Magic is not external... it is inherent. Every class becomes a lens through which a type of will is shaped and expressed.
 
 ### What Is Magic?

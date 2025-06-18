@@ -1,6 +1,6 @@
 Cults of sorcery and wizardry, either white or black magic, practiced mostly by African Americans in the Antilles, especially Haiti. 
 
-Coming from the French _vaudoux__ (doctor-witch in French), which is what the slavers would call the black wizards.  
+Coming from the French _vaudoux_  (doctor-witch in French), which is what the slavers would call the black wizards.  
 
 The ancestral traditions of Vudú are traced to ancient magical and religious traditions of western Africa, from Gambia to Angola.  
 

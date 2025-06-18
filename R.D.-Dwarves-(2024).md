@@ -1,5 +1,8 @@
 ## Dwarf
 
+<img src="https://cards.scryfall.io/art_crop/front/c/d/cdb6beb3-1669-4e7b-9c76-65424673eb36.jpg?1576380928"
+width= 200 align="right">
+
 - **Ability Scores.** 
 - **Size.** Medium
 - **Speed.** 30 ft.
@@ -16,7 +19,8 @@
 
 You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 
-[![Multiclass Video](https://img.youtube.com/vi/KB0ZuQ3s1OI/maxresdefault.jpg)](https://youtu.be/KB0ZuQ3s1OI)
+
+
 
 **Player Guide: Dwarves — Forging Your Legend**
 
@@ -49,3 +53,4 @@ Dwarves are resilient, honorable, and driven by deep traditions (or determined t
 * **Innovation vs. Tradition** 
   — some dwarves forge, some preserve.
 
+[![Multiclass Video](https://img.youtube.com/vi/KB0ZuQ3s1OI/maxresdefault.jpg)](https://youtu.be/KB0ZuQ3s1OI)

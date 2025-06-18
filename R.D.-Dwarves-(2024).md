@@ -21,3 +21,35 @@ align="right">
 You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 
 [![Multiclass Video](https://img.youtube.com/vi/KB0ZuQ3s1OI/maxresdefault.jpg)](https://youtu.be/KB0ZuQ3s1OI)
+
+**Player Guide: Dwarves — Forging Your Legend**
+
+---
+
+### **Why Play a Dwarf?**
+
+Dwarves are resilient, honorable, and driven by deep traditions (or determined to defy them). Whether you're a stoic smith, a wandering philosopher, or a gold-souled tactician, playing a dwarf means wielding willpower like a forgehammer.
+
+* Do you uphold your clan’s legacy? or forge a new one?
+* Do you hoard, spend, or protect sacred gold?
+* Is your soul metal a burden, or your guiding star?
+
+---
+
+### **Cultural Questions for Character Creation**
+
+1. What metal is your soul made from?
+2. What clan or company do you hail from?
+3. Do you follow dwarven traditions or reject them?
+4. What does gold mean to you?
+6. What invention or creation are you most proud of? or ashamed of?
+
+---
+
+### **Dwarven Ideals to Explore**
+
+* **Loyalty to Kin**
+* **Duty and Legacy**
+* **Innovation vs. Tradition** 
+  — some dwarves forge, some preserve.
+

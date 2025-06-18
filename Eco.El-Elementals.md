@@ -1,3 +1,115 @@
+# Elementals
+
+**Overview:**
+Elementals are not merely raw forces of nature. They are ancient, sentient manifestations of the philosophical and metaphysical will of the cosmos. They are shaped by the **classical elements** (Earth, Water, Fire, Air, and Aether/Void), informed by **Greek atomism, Daoist harmony, and Platonic idealism**. These primordial beings reflect not just the elements themselves, but the *virtues, wisdoms, and temperaments* associated with them.
+
+---
+
+### Origins and Nature:
+
+* Elementals emerge when natural forces and metaphysical ideas align in perfect resonance.
+* **Platonic Essence**: Each elemental is a partial echo of a greater Ideal—the perfect form of Earth, Fire, etc. These Ideals are not just physical but moral: Earth represents Endurance, Fire represents Will, etc.
+* **Daoist Flow**: Elementals embody the dao of their element. Earth follows the Path of Stillness; Fire, the Path of Transformation; Water, the Path of Adaptation.
+* **Soul-Matter**: Elementals are made of soul-stuff (qi) that is aligned with a particular virtue and element. They are living philosophies.
+
+---
+
+### Core Elements & Their Virtues:
+
+* **Earth**: Stability, Endurance, Reliability. "Be the Rock."
+* **Water**: Adaptability, Empathy, Depth. "Be the Flow."
+* **Fire**: Passion, Innovation, Courage. "Be the Flame."
+* **Air**: Curiosity, Freedom, Lightness. "Be the Wind."
+* **Aether**: Transcendence, Balance, Unity. "Be the Breath of Stars."
+
+These mantras guide both elemental thought and their magic.
+
+---
+
+### Elemental Orders & Society:
+
+* Organized into **monastic orders** or **philosopher clans**, each devoted to mastering their element.
+* Governed by a **Council of Elements** that enforces harmony across disciplines.
+* Orders live communally, train via martial and magical arts, and emphasize cultivation of soul and self.
+
+**Each Elemental Order trains through:**
+
+* Element-themed **martial arts**.
+* Meditation and breathing techniques.
+* **Ritual harmonies** that echo celestial and seasonal rhythms.
+
+---
+
+### The Titans:
+
+* The **Titans** are archetypal masters of all elemental forms. Not gods, but sages who embody all elements in balance.
+* Worship of Titans is more aspiration than devotion—elementals seek to *become like them*.
+* Temples to the Titans often serve as schools and epicenters of power.
+
+---
+
+### The Atlantean Legacy:
+
+* Elemental societies trace their scholarly and magical lineage to **Atlantis**.
+* Atlantean **crystal technology**, magical runes, and soul-reactive stones serve as relics and catalysts.
+* Pilgrimages to ruined Atlantean temples are considered spiritual and intellectual tests.
+
+---
+
+### Elemental Subtypes (Selected Highlights):
+
+* **Gaian**: Earth-focused builders and guardians. Speak in proverbs. Slow to anger. Quick to protect.
+* **Oceanians**: Oceanic water elementals, their moods tied to lunar rhythms.
+* **Zephyrians**: Air spirits tied to freedom. Often scholars or scouts.
+* **Prometheans**: Fire and lightning hybrids. Visionaries and rebels. Associated with revolution.
+* **Etherians**: Aether-based beings. Meditative, glowing, and nearly translucent. Considered oracles.
+* **Tartarians**: Deep sea or abyssal water elementals. Dangerous and wise. Keepers of secrets.
+
+---
+
+### Rituals and Cultural Practices:
+
+* **Seasonal Festivals**: To honor shifts in elemental balance. Competitions, feasts, and martial demonstrations.
+* **Elemental Incantations**: Performed using a blend of philosophy, intention, and physical motion. "To cast is to align."
+* **Harmonization Ceremonies**: Restore spiritual balance between rival factions or corrupted elements.
+* **Rites of Mastery**: Dangerous quests and philosophical trials to attain the rank of Master.
+
+---
+
+### Magic System - Qi and Elemental Manipulation:
+
+* **Qi** is the soul-energy fueling all magic. Elementals **cultivate** qi through physical, spiritual, and philosophical growth.
+* **Elemental Bending**: Magic is fluid and expressed through focused movement and intent.
+* **Martial Invocation**: The blending of martial forms and incantation.
+* **Soul Alignment**: Over time, an elemental (or even a mortal) may shift elemental alignment.
+
+---
+
+### Elementals in Campaign Use (DM Guidelines):
+
+* **Diplomatic Complexity**: Elementals value harmony over conquest, but debates may escalate into ritual duels.
+* **Ritual Conflict Resolution**: Encourage players to resolve conflicts with philosophy, challenges, and tournaments.
+* **Artifacts and Lore Hooks**:
+
+  * A shattered Atlantean soul-crystal must be restored.
+  * A rogue Titan may be awakening beneath a dormant volcano.
+  * The Council of Elements has splintered. A new balance must be restored.
+* **Elemental Dungeons**: Based on philosophical trials, not just hazards. Each chamber challenges a virtue.
+
+---
+
+### DM Notes:
+
+* **Elementals aren't just combatants; they're worldbuilders.**
+* Treat them like manifestations of a theme. If fire is destruction *and* rebirth, its elemental will both burn and nurture.
+* A fight against an elemental is a philosophical debate made physical.
+* Every elemental faction should embody a unique *tone and aesthetic* to evoke their virtue.
+
+---
+
+**Tagline**: *"To meet an elemental is to meet an ideal that has learned to breathe."*
+
+
 # Inspiration
 
 ## Elemental Society

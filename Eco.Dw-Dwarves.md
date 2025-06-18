@@ -1,9 +1,13 @@
 # ⚒️ $\color{#0ea5e9}\text{The Dwarves}$
 ![](https://uicolors.app/browse/tailwind-colors)
-<img src="https://cards.scryfall.io/art_crop/front/c/d/cdb6beb3-1669-4e7b-9c76-65424673eb36.jpg?1576380928"
-width= 300 align="right">
+
 ### A Rich Cultural Mosaic
 
+<img 
+src="https://5e.tools/img/races/XPHB/Dwarf.webp"
+alt="DD" 
+width= 600
+align="right">
 
 The dwarves are envisioned through the lens of several major historical and cultural influences, particularly drawing inspiration from the Spanish Golden Age, the adventurous spirit of Portuguese maritime expansion, the artistic and intellectual explosion of the Italian Renaissance, and the resilience and ingenuity of civilizations like Mahuritania and Carthage. By blending these diverse influences, dwarves emerge as a multifaceted culture with a deep sense of tradition, artistry, military prowess, and exploration. This cultural amalgamation provides a rich tapestry for their clan dynamics, political alliances, and broader interactions with the game world, making them vividly engaging for players. The historical inspirations shape the dwarves into a society that embodies conquest, creativity, exploration, and resilience,.
 

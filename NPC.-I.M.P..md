@@ -1,7 +1,9 @@
-> First of all, go watch the webseries. It's free. Second, this is homage / Inspired by Helluva Boss, yeah. 
+<h1>🩸 I.M.P – Immediate Murder Professionals</h1>
 
-_Group of Assasins For Hire, I.M.P (Immediate Murder Professionals) is a group of (incompetent) assassins from hell that come to the land of the living for hit jobs._ 
+> ⚠️ Builds inspired by <strong>Helluva Boss</strong><br>
+> Go watch the webseries and support the creators of these characters. This is homage inspired by Helluva Boss. 
 
+A group of (mostly incompetent) assassins-for-hire from Hell. They teleport to the mortal world for hit jobs, leaving chaos and confused survivors in their wake.
 
 
 # Looni
@@ -10,50 +12,66 @@ _Group of Assasins For Hire, I.M.P (Immediate Murder Professionals) is a group o
 <img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/0/0d/Loona2.png/revision/latest?cb=20241118061720"
 width= 250 align="left">
 
-> Hellhound
+> Hellhound Enforcer
 
-Medium Fiend (Gnoll), Chaotic Evil
+**Medium Fiend** (Gnoll), Chaotic Evil
+> CR 4 (1,100 XP)
 
 
  
-Armor Class 14 (hide armor)
-Hit Points 65 (10d8 + 20)
-Speed 30 ft.
+**Armor Class** 14 (hide armor) <br>
+**Hit Points** 65 (10d8 + 20)   <br>
+**Speed** 30 ft.                <br>
  
-STR	| DEX	| CON	| INT	| WIS	| CHA
+𝗦𝗧𝗥	| 𝗗𝗘𝗫	| 𝗖𝗢𝗡	| 𝗜𝗡𝗧	| 𝗪𝗜𝗦	| 𝗖𝗛𝗔
 --------|-------|-------|-------|-------|------
-17 (+3) | 15 (+2) | 15 (+2) | 10 (+0) | 11 (+0) | 13 (+1)
+17      | 15    | 15    | 10    | 11    | 13  
++3      |  +2   | +2    |  +0   |  +0   |  +1 
 
 
-Medium Fiend (Gnoll), Chaotic Evil
+𝚂𝚊𝚟𝚒𝚗𝚐 𝚃𝚑𝚛𝚘𝚠𝚜 |
+-------------| 
+𝗖𝗢𝗡 +4    |
+𝗪𝗜𝗦 +2    |
+𝗖𝗛𝗔 +3    |
 
-Saving Throws Con +4, Wis +2, Cha +3
-Senses darkvision 60 ft., passive Perception 10
-Languages Abyssal, Gnoll
-Challenge 4 (1,100 XP)
 
-Proficiency Bonus +2
+𝗦𝗲𝗻𝘀𝗲𝘀   |
+------  |
+Darkvision 60 ft. |
+passive Perception 10 |
 
-Rampage.
+𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲𝘀 |
+------- |
+Abyssal |
+Gnoll   |
 
-When Looni reduces a creature to 0 hit points with a melee attack on its turn, Looni can take a bonus action to move up to half its speed and make a bite attack.
+𝗣𝗿𝗼𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝘆 𝗕𝗼𝗻𝘂𝘀
+-------- |
+ +2 |
 
-Actions
+𝙍𝙖𝙢𝙥𝙖𝙜𝙚 |
+-------- |
+When Looni reduces a creature to 0 hit points with a melee attack on its turn, Looni can take a bonus action to move up to half its speed and make a bite attack. |
 
-Multiattack.
+## Aᴄᴛɪᴏɴꜱ
 
-Looni makes three attacks: one with its bite and two with its claws.
+𝘔𝘶𝘭𝘵𝘪𝘢𝘵𝘵𝘢𝘤𝘬 |
+------- |
+Looni makes three attacks: one with its bite and two with its claws. |
 
-Bite.
+𝘉𝘪𝘵𝘦 |
+--- |
+𝙼𝚎𝚕𝚎𝚎 𝚆𝚎𝚊𝚙𝚘𝚗 𝙰𝚝𝚝𝚊𝚌𝚔: +5 to hit , reach 5 ft , One creature | 
+𝗛𝗶𝘁: 6 (1d6 + 3) piercing damage, and the target must succeed on a DC 12 Constitution saving throw or take 7 (2d6) poison damage. |
 
-Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 6 (1d6 + 3) piercing damage, and the target must succeed on a DC 12 Constitution saving throw or take 7 (2d6) poison damage.
+𝘾𝙡𝙖𝙬 |
+---- |
+𝙼𝚎𝚕𝚎𝚎 𝚆𝚎𝚊𝚙𝚘𝚗 𝙰𝚝𝚝𝚊𝚌𝚔: +5 to hit, reach 5 ft., one target. |
+𝗛𝗶𝘁: 7 (1d8 + 3) slashing damage. |
 
-Claw.
-
-Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage.
-Environment: Desert, Forest, Grassland, Hill
-
-Pack Tactics
+𝙋𝙖𝙘𝙠 𝙏𝙖𝙘𝙩𝙞𝙘𝙨 |
+------------ |
 
 # Moxxie
 
@@ -200,7 +218,8 @@ Speed 40 ft., fly 60 ft.
 STR	| DEX	| CON	| INT	| WIS	| CHA
 --------|-------|-------|-------|-------|-----
 19 (+4) | 22 (+6) | 17 (+3) | 24 (+7) | 22 (+6) | 26 (+8)
- 
+
+
 Saving Throws Dex +11, Con +8, Wis +11, Cha +13
 Skills Deception +13, Insight +11, Intimidation +13, Persuasion +13
 Damage Resistances cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered
@@ -350,3 +369,15 @@ Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) slashi
 **Teleport.**
 
 Stollas teleports, along with any equipment it is wearing or carrying, up to 60 feet to an unoccupied space it can see.
+
+
+
+
+
+
+
+
+
+
+
+

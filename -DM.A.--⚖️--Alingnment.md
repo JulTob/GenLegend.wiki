@@ -3,7 +3,7 @@
 # 👼🏻 Alignment
 
 <img src="https://media1.giphy.com/media/cTkInt2o7fussUon0C/giphy.gif?cid=790b76116a16e8df670efb708d996f9dd9a9e6eeb138bcbf&rid=giphy.gif&ct=g"
-width= 300 align="right">
+width= 300 align="left">
 
 👩🏻‍⚖️ Alignment is one of the most debated and misunderstood aspects of Dungeons & Dragons. It's a tool that helps players and Dungeon Masters understand character motivations, but it can also be a philosophical nightmare. Let's break it down and make sense of this complex topic!
 

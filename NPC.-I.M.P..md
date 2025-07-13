@@ -79,15 +79,26 @@ Looni makes three attacks: one with its bite and two with its claws. |
 width= 250 align="left">
 
 > Medium Fiend (Shapechanger), Neutral Evil
- 
-Armor Class 15 (natural armor)
 
-Hit Points 66 (12d8 + 12)
-Speed 30 ft., fly 60 ft.
+
+Armor Class |
+----------- |
+15 (natural armor) |
+
+Hit Points |
+----------- |
+66 (12d8 + 12)
+
+Speed |
+----------- |
+30 ft. |
+fly: 60 ft. |
  
+
 STR	| DEX	| CON	 | INT	 | WIS	| CHA
--------|---------|--------|---------|----------|-------
-8 (-1) | 17 (+3) | 13 (+1) | 15 (+2) | 12 (+1) | 20 (+5)
+-------|---------|--------|------|-----|-------
+8      | 17     | 13      | 15   | 12  | 20 
+-1     | +3     |  +1     |  +2  |  +1  | +5
 
 
 Skills Deception +9, Insight +5, Perception +5, Persuasion +9, Stealth +7

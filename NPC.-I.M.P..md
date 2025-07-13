@@ -270,6 +270,9 @@ Blitzo can take 3 legendary actions, choosing from the options below. Only one l
 ---
 
 # Stollas
+<img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/7/70/Stolas2.png/revision/latest?cb=20241118061918"
+width= 250 align="left">
+
 
 > Hellish Royalty, Warlock, Extremely powerful Grimore. 
 

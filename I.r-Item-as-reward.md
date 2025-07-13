@@ -1,5 +1,8 @@
 ### Piecemeal Selection Method
 
+<img src="https://5e.tools/img/book/XPHB/013-02-002.character-choices.webp"
+width= 250 align="left">
+
 1. **Free-Form Selection**:
    - Select magic items as you see fit during the campaign. When characters obtain an item, immediately update the Magic Items Awarded by Rarity table by deducting the item from your notes.
 

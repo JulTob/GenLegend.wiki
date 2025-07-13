@@ -2,7 +2,13 @@
 
 _Group of Assasins For Hire, I.M.P (Immediate Murder Professionals) is a group of (incompetent) assassins from hell that come to the land of the living for hit jobs._ 
 
+
+
 # Looni
+
+
+<img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/0/0d/Loona2.png/revision/latest?cb=20241118061720"
+width= 250 align="left">
 
 > Hellhound
 
@@ -26,7 +32,7 @@ Senses darkvision 60 ft., passive Perception 10
 Languages Abyssal, Gnoll
 Challenge 4 (1,100 XP)
 
-	Proficiency Bonus +2
+Proficiency Bonus +2
 
 Rampage.
 
@@ -49,9 +55,12 @@ Environment: Desert, Forest, Grassland, Hill
 
 Pack Tactics
 
-# Moxi
+# Moxxie
 
-Medium Fiend (Shapechanger), Neutral Evil
+<img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/4/41/Punished_Moxxie.png/revision/latest?cb=20230607015032"
+width= 250 align="left">
+
+> Medium Fiend (Shapechanger), Neutral Evil
  
 Armor Class 15 (natural armor)
 
@@ -117,6 +126,8 @@ The fiend magically enters the Ethereal Plane from the Material Plane, or vice v
 
 # Millie
 						
+<img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/9/97/Millie2.png/revision/latest?cb=20241118062026"
+width= 250 align="left">
 
 Medium Fiend (Shapechanger), Neutral Evil
  
@@ -175,6 +186,8 @@ The fiend magically enters the Ethereal Plane from the Material Plane, or vice v
 
 
 # Blitz'o
+<img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/1/10/Blitz.png/revision/latest?cb=20241118062313"
+width= 250 align="left">
 
 
 Medium Fiend (Devil), Lawful Evil

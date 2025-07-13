@@ -1,17 +1,16 @@
-Standard Languages
-
-1d12	| Language	| Origin
-------- | ------------- | ------
-—	| [Common](https://5e.tools/languages.html#common_xphb)	| Sigil
-1	| [Common Sign Language](https://5e.tools/languages.html#common%20sign%20language_xphb)	| Sigil
-2	| [Draconic](https://5e.tools/languages.html#draconic_xphb)	| Dragons
-3-4	| [Dwarvish](https://5e.tools/languages.html#dwarvish_xphb)	| Dwarves
-5-6	| [Elvish](https://5e.tools/languages.html#elvish_xphb)	| Elves
-7	| [Giant](https://5e.tools/languages.html#giant_xphb)	| Giants
-8	| [Gnomish](https://5e.tools/languages.html#gnomish_xphb)	| Gnomes
-9	| [Goblin](https://5e.tools/languages.html#goblin_xphb)	| Goblinoids
-10-11	| [Halfling](https://5e.tools/languages.html#halfling_xphb)	| Halflings
-12	| [Orc](https://5e.tools/languages.html#orc_xphb)	| Orcs
+> ## Standard Languages
+> 1d12	| Language	| Origin
+> ------- | ------------- | ------
+> —	| [Common](https://5e.tools/languages.html#common_xphb)	| Sigil
+> 1	| [Common Sign Language](https://5e.tools/languages.html#common%20sign%20language_xphb)	| Sigil
+> 2	| [Draconic](https://5e.tools/languages.html#draconic_xphb)	| Dragons
+> 3-4	| [Dwarvish](https://5e.tools/languages.html#dwarvish_xphb)	| Dwarves
+> 5-6	| [Elvish](https://5e.tools/languages.html#elvish_xphb)	| Elves
+> 7	| [Giant](https://5e.tools/languages.html#giant_xphb)	| Giants
+> 8	| [Gnomish](https://5e.tools/languages.html#gnomish_xphb)	| Gnomes
+> 9	| [Goblin](https://5e.tools/languages.html#goblin_xphb)	| Goblinoids
+> 10-11	| [Halfling](https://5e.tools/languages.html#halfling_xphb)	| Halflings
+> 12	| [Orc](https://5e.tools/languages.html#orc_xphb)	| Orcs
 
 
 

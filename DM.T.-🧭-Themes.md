@@ -1,11 +1,22 @@
 
 # 🧭 Theme ✵
+
+### Your Compass in Storytelling
+
+<a href="https://youtu.be/pURrup121Xk">
+<img 
+src="https://img.youtube.com/vi/pURrup121Xk/maxresdefault.jpg"
+alt="DD" 
+width= 300
+align="right"></a>
+
 Find a Theme. When you are lost, "the theme" is your compass 
 
 In any great story, the theme is your compass. It helps keep the narrative focused, unites the elements of the plot, and adds emotional depth. As a Dungeon Master, having a strong theme gives your game a sense of purpose and consistency. When you're not sure where to take the story next, look back to your theme for guidance. Let's explore some possible themes that can help shape the adventures of your campaign.
 
 
-[![Video](https://img.youtube.com/vi/pURrup121Xk/maxresdefault.jpg)](https://youtu.be/pURrup121Xk)
+
+
 
 
 # 📝 LIST OF THEMES

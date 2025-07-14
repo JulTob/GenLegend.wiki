@@ -218,12 +218,27 @@ align="left">
 
 Check out these great D&D videos to learn more:
 
-[![Video](https://img.youtube.com/vi/sig8X_kojco/maxresdefault.jpg)](https://youtu.be/sig8X_kojco)
+<a href="https://youtu.be/sig8X_kojco">
+<img 
+src="https://img.youtube.com/vi/sig8X_kojco/maxresdefault.jpg"
+alt="DD" 
+width= 300
+align="right"></a>
 
-[![Video](https://img.youtube.com/vi/P8EcS0WYbuc/maxresdefault.jpg)](https://youtu.be/P8EcS0WYbuc)
+<a href="https://youtu.be/P8EcS0WYbuc">
+<img 
+src="https://img.youtube.com/vi/P8EcS0WYbuc/maxresdefault.jpg"
+alt="DD" 
+width= 300
+align="right"></a>
 
+<a href="https://youtu.be/rlLzr53_wv4">
+<img 
+src="https://img.youtube.com/vi/rlLzr53_wv4/maxresdefault.jpg"
+alt="DD" 
+width= 300
+align="right"></a>
 
-[![Video](https://img.youtube.com/vi/rlLzr53_wv4/maxresdefault.jpg)](https://youtu.be/rlLzr53_wv4)
 
 
 Being a Dungeon Master means balancing multiple roles, embracing creativity, and most of all: having fun with your friends. So, grab your dice, get your imagination flowing, and create an epic adventure that everyone will remember!

@@ -2,7 +2,7 @@
 
 
 <img src="https://www.mtgpics.com/pics/art/clb/366.jpg"
-width= 250 align="right">
+width= 250 align="left">
 
 > _The death of a dragon can result in its power taking root in a character, whether that person is the dragon's chosen heir or the dragon's killer. The result of this investiture can vary widely in power and impact, from a minor charm to a complete transformation._
 

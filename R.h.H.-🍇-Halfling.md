@@ -3,7 +3,7 @@
 
 
 <img src="https://www.mtgpics.com/pics/art/ltr/028.jpg"
-width= 300 align="right">
+width= 250 align="right">
 
 > Halflings are known for their adventurous spirit, quick feet, and a heart full of courage. Their tenacity and luck guide them through it all."
 
@@ -18,7 +18,7 @@ You have Advantage on saving throws you make to avoid or end the Frightened cond
 
 ### ***𝓗𝔞𝔩𝔣𝔩𝔦𝔫𝔤 𝓝𝔦𝔪𝔟𝔩𝔢𝔫𝔢𝔰𝔰.*** 
 <img src="https://www.mtgpics.com/pics/art/ltr/023.jpg"
-width= 300 align="right">
+width= 250 align="right">
 
 You can move through the space of any creature that is a size larger than you, but you can't stop in the same space.
 

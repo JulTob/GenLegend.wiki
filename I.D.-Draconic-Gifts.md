@@ -1,5 +1,9 @@
 # $Draconic⠀Gifts$
 
+
+<img src="https://www.mtgpics.com/pics/art/clb/366.jpg"
+width= 250 align="right">
+
 > _The death of a dragon can result in its power taking root in a character, whether that person is the dragon's chosen heir or the dragon's killer. The result of this investiture can vary widely in power and impact, from a minor charm to a complete transformation._
 
 > _Sometimes, a draconic gift has an obvious visual manifestation, such as when a character is transformed into a dragonborn. Other gifts are invisible, but no less potent. But on some worlds, the investiture of draconic power is accompanied by some kind of physical manifestation, especially if it's derived from slaying a dragon. It might be small and easily hidden, but those who know to look can usually identify a dragonslayer (or another character who carries a draconic gift) by a telltale sign. The Draconic Marks table suggests some possibilities of what these marks might look like._

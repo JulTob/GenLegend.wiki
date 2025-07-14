@@ -23,7 +23,7 @@ Strength represents physical might. Such as lifting, pushing, or smashing throug
 ## $\color{Gold} Dexterity$
 
 <img src="https://cards.scryfall.io/art_crop/front/4/0/4091a3cf-8a7d-4104-bd41-f0d893188730.jpg?1646016122"
-width= 200 align="right">
+width= 300 align="right">
 
 Measures: Physical agility, reflexes, balance, poise
 
@@ -75,7 +75,7 @@ ________
 
 ## $\color{Cyan} Intelligence$
 <img src="https://cards.scryfall.io/art_crop/front/5/5/554c0b9b-3c92-44b3-90b4-a725c7b68a73.jpg?1675648462"
-width= 200 align="right">
+width= 300 align="right">
 Measures: Mental acuity, information recall, analytical skill, reasoning, memory, Logical Arguments
 
 - ### $\color{Cyan} Arcana$

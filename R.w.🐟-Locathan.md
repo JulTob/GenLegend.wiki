@@ -1,4 +1,4 @@
-# $\color{skyblue}𝔏𝔬𝔠𝔞𝔱𝔥𝔞𝔫$
+# $\color{skyblue}𝔏𝔬𝔠𝔞𝔱𝔥𝔞𝔥$
 
 <img src="https://5e.tools/img/bestiary/tokens/GoS/Locathah%20Hunter.webp"
 width= 200 align="right">

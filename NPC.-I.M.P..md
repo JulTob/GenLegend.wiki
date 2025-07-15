@@ -6,7 +6,7 @@
 A group of (mostly incompetent) assassins-for-hire from Hell. They teleport to the mortal world for hit jobs, leaving chaos and confused survivors in their wake.
 
 
-# 𝓛𝖔𝖔𝖓𝖆 
+# 𝓛𝖔𝖔𝖓𝖆 🐺 
 
 
 <img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/0/0d/Loona2.png/revision/latest?cb=20241118061720"
@@ -18,147 +18,135 @@ width= 250 align="left">
 > CR 4 (1,100 XP)
 
 
- 
-**Armor Class** 14 (hide armor) <br>
-**Hit Points** 65 (10d8 + 20)   <br>
-**Speed** 30 ft.                <br>
- 
+𝗣𝗿𝗼𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝘆 𝗕𝗼𝗻𝘂𝘀   | +2 
+----------------|------------------| 
+**Armor Class** | 14 (natural armor)
+**Hit Points** | 65 (10d8 + 20)
+**Speed**      | 30 ft.              
+
+
 𝗦𝗧𝗥	| 𝗗𝗘𝗫	| 𝗖𝗢𝗡	| 𝗜𝗡𝗧	| 𝗪𝗜𝗦	| 𝗖𝗛𝗔
 --------|-------|-------|-------|-------|------
 17      | 15    | 15    | 10    | 11    | 13  
 +3      |  +2   | +2    |  +0   |  +0   |  +1 
 
 
-𝚂𝚊𝚟𝚒𝚗𝚐 𝚃𝚑𝚛𝚘𝚠𝚜 |
--------------| 
-𝗖𝗢𝗡 +4    |
-𝗪𝗜𝗦 +2    |
-𝗖𝗛𝗔 +3    |
+ 𝚂𝚊𝚟𝚒𝚗𝚐  𝚃𝚑𝚛𝚘𝚠𝚜 |  𝗖𝗢𝗡   | 𝗪𝗜𝗦 |  𝗖𝗛𝗔 |
+---------------|--------|-----|------| 
+·              |  +4    | +2  |  +3  |   
 
+ 
+
+ Skills | Perception | Athletics |
+--------|------------|------------| 
+·       |  +2        |  +5    |
 
 𝗦𝗲𝗻𝘀𝗲𝘀   |
 ------  |
 Darkvision 60 ft. |
 passive Perception 10 |
 
-𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲𝘀 |
-------- |
-Abyssal |
-Gnoll   |
+𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲𝘀: | Abyssal | Gnoll   |
+------- |------- |------- |
 
-𝗣𝗿𝗼𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝘆 𝗕𝗼𝗻𝘂𝘀
--------- |
- +2 |
 
-𝙍𝙖𝙢𝙥𝙖𝙜𝙚 |
--------- |
-When Looni reduces a creature to 0 hit points with a melee attack on its turn, Looni can take a bonus action to move up to half its speed and make a bite attack. |
+
+
+
+### Traits
+
+𝙍𝙖𝙢𝙥𝙖𝙜𝙚 | When Loona reduces a creature to 0 hit points with a melee attack on its turn, Loona can take a bonus action to move up to half its speed and make a bite attack. |
+-------- | ---- |
+
+𝙋𝙖𝙘𝙠 𝙏𝙖𝙘𝙩𝙞𝙘𝙨 | Loona has advantage on an attack roll against a creature if at least one of her allies is within 5 feet of the creature and isn't incapacitated. |
+------------ | ------------ |
 
 ## Aᴄᴛɪᴏɴꜱ
 
-𝘔𝘶𝘭𝘵𝘪𝘢𝘵𝘵𝘢𝘤𝘬 |
-------- |
-Looni makes three attacks: one with its bite and two with its claws. |
+𝘔𝘶𝘭𝘵𝘪𝘢𝘵𝘵𝘢𝘤𝘬 | Loona makes three attacks: one with its bite and two with its claws. |
+------- | ------- |
 
-𝘉𝘪𝘵𝘦 |
---- |
-𝙼𝚎𝚕𝚎𝚎 𝚆𝚎𝚊𝚙𝚘𝚗 𝙰𝚝𝚝𝚊𝚌𝚔: +5 to hit , reach 5 ft , One creature | 
-𝗛𝗶𝘁: 6 (1d6 + 3) piercing damage, and the target must succeed on a DC 12 Constitution saving throw or take 7 (2d6) poison damage. |
 
-𝘾𝙡𝙖𝙬 |
----- |
-𝙼𝚎𝚕𝚎𝚎 𝚆𝚎𝚊𝚙𝚘𝚗 𝙰𝚝𝚝𝚊𝚌𝚔: +5 to hit, reach 5 ft., one target. |
-𝗛𝗶𝘁: 7 (1d8 + 3) slashing damage. |
+𝘉𝘪𝘵𝘦 | 𝙼𝚎𝚕𝚎𝚎 𝚆𝚎𝚊𝚙𝚘𝚗 𝙰𝚝𝚝𝚊𝚌𝚔: +5 to hit , reach 5 ft , One creature | 
+--- | --- |
+𝗛𝗶𝘁: | 6 (1d6 + 3) piercing damage, and the target must succeed on a DC 12 Constitution saving throw or take 7 (2d6) poison damage. |
 
-𝙋𝙖𝙘𝙠 𝙏𝙖𝙘𝙩𝙞𝙘𝙨 |
------------- |
+𝘾𝙡𝙖𝙬 | 𝙼𝚎𝚕𝚎𝚎 𝚆𝚎𝚊𝚙𝚘𝚗 𝙰𝚝𝚝𝚊𝚌𝚔: +5 to hit, reach 5 ft., one target. |
+---- | ---- |
+𝗛𝗶𝘁: | 7 (1d8 + 3) slashing damage. |
+
+
+
+
 
 # ℳ𝔬𝔁𝔁𝔦𝔢
 
 <img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/4/41/Punished_Moxxie.png/revision/latest?cb=20230607015032"
 width= 250 align="left">
 
-> Medium Fiend (Shapechanger), Neutral Evil       
-> Challenge: 4 (1,100 XP)     
-> Proficiency Bonus +2     
+> Neurotic Sharpshooter, Demonic Marksman
 
-Armor Class | Hit Points |
------------ | ----------- |
-15 (natural armor) | 66 (12d8 + 12) |
+Medium Fiend (Devil), Neutral Evil   
 
-Speed |
------------ |
-30 ft. |
-
-𝗦𝗧𝗥	| 𝗗𝗘𝗫	| 𝗖𝗢𝗡	| 𝗜𝗡𝗧	| 𝗪𝗜𝗦	| 𝗖𝗛𝗔
-------- |-------|-------|------|-----|-------
-8      | 17     | 13    | 15   | 12  | 20 
--1     | +3     |  +1   |  +2  | +1  | +5
+> Challenge Rating: 4 (1,100 XP)     
 
 
-𝚂𝚔𝚒𝚕𝚕𝚜 | 
------------ |
-Deception +9 |
-Insight +5   |
-Perception +5 |
-Persuasion +9 |
-Stealth +7 |
+| 𝗣𝗿𝗼𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝘆 𝗕𝗼𝗻𝘂𝘀                     | +2                        |
+| --------------------------------- | ------------------------- |
+| **Armor Class**                   | 15 (leather coat, nimble) |
+| **Hit Points**                    | 78 (12d8 + 24)            |
+| **Speed**                         | 30 ft.                    |
 
-Damage Resistances |
-------------------- |
-cold |
-fire |
-lightning |
-poison |
-bludgeoning, piercing, and slashing from nonmagical attacks  |
 
-Damage Immunities  |
-------------------- |
-Fire |
+| 𝗦𝗧𝗥    | 𝗗𝗘𝗫    | 𝗖𝗢𝗡    | 𝗜𝗡𝗧    | 𝗪𝗜𝗦     | 𝗖𝗛𝗔    |
+| ------ | ------ | ------ | ------ | ------ | ------ |
+| 8      | 18     | 14     | 15     | 13     | 14     |
+| -1     | +4     | +2     | +2     | +1     | +2     |
 
-𝚂𝚎𝚗𝚜𝚎𝚜 |
--------| 
-darkvision 60 ft. |
-passive Perception 15 |
+ 𝚂𝚊𝚟𝚒𝚗𝚐  𝚃𝚑𝚛𝚘𝚠𝚜 |  𝗗𝗘𝗫   | 𝗜𝗡𝗧  | 
+---------------|--------|-----| 
+·              |  +6    | +4  |   
 
-𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 |
--------| 
-Abyssal |
-Common | 
-Infernal |
-telepathy 60 ft. (with Millie only) |
+𝚂𝚔𝚒𝚕𝚕𝚜 |  Stealth   | Investigation | Perception | Arcana  | Sleight of Hand |
+-------| --------- | -------------- | --------- |-------- | --------------- | 
+·      | +6        | +4             |  +5       |     +4 |               +6 |
 
 
 
+Damage Resistances:  | Fire  | Poison | Bludgeoning, piercing, and slashing  from nonmagical attacks  |
+------------------- | -------|--------|---------|
+Damage Immunities  | Fire |
+Condition Immunities | Charmed | Frightened |
 
-Hit Points|
------------ |
- 66 (12d8 + 12)
+
+𝚂𝚎𝚗𝚜𝚎𝚜 | darkvision 60 ft. | passive Perception 11 |
+-------| -------| -------| 
+
+𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 | Common |  Abyssal | Infernal | telepathy 60 ft. (with Millie only) |
+-------| -------|------------| ---------| ----- |
 
 
-Shapechanger.
-------------- |
-The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.
+🎯 Gunslinger’s Precision | When Moxxie makes a ranged weapon attack and hits, he can choose to deal an additional 1d10 damage once per turn. 
+------------- | ------------- |
+💥 Combat Quip | Moxxie can use a bonus action to deliver a sharp-tongued insult or morale booster. One creature of his choice within 30 feet who can hear him must succeed on a DC 13 Wisdom saving throw or have disadvantage on its next attack roll before the end of its turn. |
+📎 Quick Reload | Moxxie ignores the loading property of firearms he wields. |
+💝 Team Tactics (with Millie). | Moxxie has advantage against any enemy that has attacked Millie since Moxxie's last turn.
 
 
 ### Actions
 
-𝙲𝚕𝚊𝚠 
------ |
-𝙼𝚎𝚕𝚎𝚎 𝚆𝚎𝚊𝚙𝚘𝚗 𝙰𝚝𝚝𝚊𝚌𝚔: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.
+Multiattack | Moxxie makes two ranged weapon attacks with his pistols.
+----- | ----- |
 
-Charm.
------ |
-One humanoid the fiend can see within 30 feet of it must succeed on a DC 15 Wisdom saving throw or be magically [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) for 1 day. The [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) target obeys the fiend's verbal or telepathic commands. If the target suffers any harm or receives a suicidal command, it can repeat the saving throw, ending the effect on a success. If the target successfully saves against the effect, or if the effect on it ends, the target is immune to this fiend's Charm for the next 24 hours. |
-The fiend can have only one target [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) at a time. If it charms another, the effect on the previous target ends. |
-
-Draining Kiss.
-------------- |
-The fiend kisses a creature [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) by it or a willing creature. The target must make a DC 15 Constitution saving throw against this magic, taking 32 (5d10 + 5) psychic damage on a failed save, or half as much damage on a successful one. The target's hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.
+Pistol | Ranged Weapon Attack | +6 to hit, range 60/240 ft., one target. | **Hit:** 9 (1d10 + 4) piercing damage.
+------ | -------------------- | -------------------- | --------------------
+**Dagger** | Melee or Thrown Weapon Attack | +6 to hit, reach 5 ft. or range 20/60 ft., one target. | **Hit:** 6 (1d4 + 4) piercing damage.
 
 
-Pack Tactics (With Millie only)
-------------- |
+-------------------------- | ----- |
+
+
+
 
 
 # Millie

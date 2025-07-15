@@ -143,243 +143,246 @@ Pistol | Ranged Weapon Attack | +6 to hit, range 60/240 ft., one target. | **Hit
 **Dagger** | Melee or Thrown Weapon Attack | +6 to hit, reach 5 ft. or range 20/60 ft., one target. | **Hit:** 6 (1d4 + 4) piercing damage.
 
 
--------------------------- | ----- |
 
 
 
 
 
-# Millie
+# 𝓜𝓲𝓵𝓵𝓲𝓮 🔪
 						
 <img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/9/97/Millie2.png/revision/latest?cb=20241118062026"
 width= 250 align="left">
 
-Medium Fiend (Shapechanger), Neutral Evil
- 
-Armor Class 15 (natural armor)
-Hit Points 66 (12d8 + 12)
-Speed 30 ft., fly 60 ft.
- 
+> Imp Assassin
 
- 
-Skills Deception +9, Insight +5, Perception +5, Persuasion +9, Stealth +7
-Damage Resistances cold, fire, lightning, poison; bludgeoning, piercing, and slashing from nonmagical attacks
-Damage Immunities fire   
-Senses darkvision 60 ft., passive Perception 15
-Languages Abyssal, Common, Infernal, telepathy 60 ft.
-Challenge 			4 (1,100 XP)
+**Medium Fiend** (Devil), Neutral Evil
+> CR 4 (1,100 XP)
 
+| 𝗣𝗿𝗼𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝘆 𝗕𝗼𝗻𝘂𝘀                     | +2                         |
+| --------------------------------- | -------------------------- |
+| **Armor Class**                   | 15 (natural armor)         |
+| **Hit Points**                    | 66 (12d8 + 12)             |
+| **Speed**                         | 30 ft., climb 20 ft.       |
 
-STR	| DEX	| CON	| INT	| WIS	| CHA
---------|-------|-------|-------|-------|-----
-8 (-1)	| 17 (+3)	| 13 (+1)	| 15 (+2)	| 12 (+1)	| 20 (+5)
+| 𝗦𝗧𝗥 | 𝗗𝗘𝗫 | 𝗖𝗢𝗡 | 𝗜𝗡𝗧 | 𝗪𝗜𝗦 | 𝗖𝗛𝗔 |
+| ------ | ------ | ------ | ------ | ------ | ------ |
+| 14     | 18     | 15     | 11     | 10     | 14     |
+| +2     | +4     | +2     | +0     | +0     | +2     |
 
+Saving Throws | 𝗗𝗘𝗫  | 𝗖𝗢𝗡 |  
+------------- | ---- | --- |  
+·             | +6   |  +4 | 
 
-	Proficiency Bonus +2
+Skills | Acrobatics  | Intimidation | Athletics | 
+------ | ---------- | ------------- | ----------| 
+·      | +6         |  +4           |  +4       |
 
+**Senses**: | Darkvision 60 ft. | passive Perception 10 |
+------------|-------------------|-----------------------|
 
-Shapechanger.
+**Languages**: | Infernal | Abyssal | Common | telepathy 60 ft. (with Moxxie only) 
+-------------- | -------- | ------- | ------ | ----
 
-The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Without wings, the fiend loses its flying speed. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.
+Damage Resistances | fire | poison | bludgeoning, piercing, and slashing from nonmagical attacks
+------------------ | ---- | ------- | ------
+Damage Immunities  | fire   
 
-Telepathic Bond.
+Traits  | .      |
+------- | ------- |
+**💢 Berserker’s Love.** | If Moxxie is below half hit points, Millie has **advantage** on melee attack rolls and gains resistance to all damage from opportunity attacks. |
+**🔪 Unrelenting.** | When Millie reduces a creature to 0 HP, she can move up to her speed as a reaction and make one additional melee attack against a different creature.
+**🩸 Pack Instinct.** |  Millie has advantage on attack rolls against creatures that are adjacent to Moxxie.
 
-The fiend ignores the range restriction on its telepathy when communicating with a creature it has [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb). The two don't even need to be on the same plane of existence.
-Actions
+Aᴄᴛɪᴏɴꜱ          | .      |
+---------------- | ------- |
+**Multiattack.** | Millie makes three melee attacks with her cleavers or claws. |
 
+**Twin Cleavers** |  (Melee Weapon Attack): | +6 to hit, reach 5 ft., one target. | **Hit:** 8 (1d8 + 4) slashing damage.
+----------------- | ----------------------- | ----------------------------------- | -----------------
+**Spiked Heel Kick** |  (Melee Weapon Attack): | +6 to hit, reach 5 ft., one target. | **Hit:** 6 (1d6 + 4) bludgeoning damage, and the target must succeed on a **DC 13 Strength saving throw** or be knocked prone.
 
-Claw (Fiend Form Only).
-
-Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.
-
-
-Charm.
-
-One humanoid the fiend can see within 30 feet of it must succeed on a DC 15 Wisdom saving throw or be magically [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) for 1 day. The [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) target obeys the fiend's verbal or telepathic commands. If the target suffers any harm or receives a suicidal command, it can repeat the saving throw, ending the effect on a success. If the target successfully saves against the effect, or if the effect on it ends, the target is immune to this fiend's Charm for the next 24 hours.
-
-The fiend can have only one target [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) at a time. If it charms another, the effect on the previous target ends.
-Draining Kiss.
-
-The fiend kisses a creature [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) by it or a willing creature. The target must make a DC 15 Constitution saving throw against this magic, taking 32 (5d10 + 5) psychic damage on a failed save, or half as much damage on a successful one. The target's hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.
-Etherealness.
-
-The fiend magically enters the Ethereal Plane from the Material Plane, or vice versa.
-
- Pack Tactics With Moxi
-
-
+Reaction | · |
+-------- | - |
+**Ride or Die.** | When a creature within 5 ft. hits Moxxie, Millie can use her reaction to make one melee attack against the attacker.
+*Team Tactics (with Moxxie)* | Millie has **advantage** on melee attack rolls against a creature that has **damaged Moxxie** since her last turn.
 
 
 
-# Blitz'o
+# 𝘉𝘭𝘪𝘵𝘻ø 🎪
 <img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/1/10/Blitz.png/revision/latest?cb=20241118062313"
 width= 250 align="left">
 
+> Hellish Showman
 
-Medium Fiend (Devil), Lawful Evil
---
- 
-Armor Class 20 (natural armor)   
-Hit Points 150 (20d8 + 60)   
-Speed 40 ft., fly 60 ft.   
- 
-STR	| DEX	| CON	| INT	| WIS	| CHA
---------|-------|-------|-------|-------|-----
-19 (+4) | 22 (+6) | 17 (+3) | 24 (+7) | 22 (+6) | 26 (+8)
+**Medium Fiend** (Devil), Chaotic Evil
+> CR 10 (5,900 XP)
+
+| 𝗣𝗿𝗼𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝘆 𝗕𝗼𝗻𝘂𝘀                     | +4                                           |
+| --------------------------------- | -------------------------------------------- |
+| **Armor Class**                   | 18 (natural armor + flair)                   |
+| **Hit Points**                    | 126 (12d10 + 60)                             |
+| **Speed**                         | 40 ft., teleport 120 ft.                     |
 
 
-Saving Throws Dex +11, Con +8, Wis +11, Cha +13
-Skills Deception +13, Insight +11, Intimidation +13, Persuasion +13
-Damage Resistances cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered
-Damage Immunities fire, poison
-Condition Immunities charmed, exhaustion, frightened, poisoned
-Senses darkvision 120 ft., passive Perception 16
-Languages all, telepathy 120 ft.
-Challenge 			16 (15,000 XP)
+| 𝗦𝗧𝗥    | 𝗗𝗘𝗫    | 𝗖𝗢𝗡    | 𝗜𝗡𝗧     | 𝗪𝗜𝗦    | 𝗖𝗛𝗔 |
+| ------ | ------ | ------ | ------ | ------ | ------ |
+| 14     | 22     | 20     | 16     | 14     | 20     |
+| +2     | +6     | +5     | +3     | +2     | +5     |
 
-	Proficiency Bonus +5
 
-Legendary Resistance (3/Day).
+**Saving Throws**: | Dex +10, Cha +9
+------------------ | ----------------
+**Skills**: | Deception +9, Insight +6, Acrobatics +10, Performance +9
+**Senses**: | Darkvision 120 ft., passive Perception 12
+**Languages**: | All, Telepathy 120 ft.
+**Damage Resistances**: | Cold, Fire, Lightning; nonmagical physical
+**Condition Immunities**: | Charmed, Frightened, Exhaustion
+### Traits
 
-If Blitzo fails a saving throw, he can choose to succeed instead.
-Magic Resistance.
+**🎭 Master of Mayhem.**
+When Blitzø casts an illusion spell (like *mirror image* or *major image*), he can teleport up to 30 feet as part of the casting. This movement does not provoke opportunity attacks.
 
-Blitzo has advantage on saving throws against spells and other magical effects.
+**💥 Explosive Entrance.**
+Once per short rest, Blitzø can teleport into an unoccupied space within 120 ft., creating a blast of chaotic energy. Each creature within 10 feet must succeed a DC 15 Dexterity saving throw or take 4d8 force damage and be knocked prone.
 
-Regeneration.
+**🧠 Infernal Focus.**
+Blitzø has advantage on saving throws to maintain concentration on spells and illusions.
 
-Titivilus regains 10 hit points at the start of his turn. If he takes cold or radiant damage, this trait doesn't function at the start of his next turn. Titivilus dies only if he starts his turn with 0 hit points and doesn't regenerate.
+---
 
-Ventriloquism.
+## Aᴄᴛɪᴏɻs
 
-Whenever Titivilus speaks, he can choose a point within 60 feet of him; his voice emanates from that point.
-Actions
+**Multiattack.**
+Blitzø makes two attacks with his **Infernal Lance** or a ranged weapon, and can cast a cantrip.
 
-Multiattack.
+**Infernal Lance** (Melee Weapon Attack):
++9 to hit, reach 5 ft., one target.
+**Hit:** 11 (1d10 + 6) piercing damage + 9 (2d8) psychic damage.
+On a critical hit, the target must succeed a DC 15 Charisma saving throw or be **stunned until the end of its next turn.**
 
-Titivilus makes one Silver Sword attack, and he uses Frightful Word.
+**Pistol Shot** (Ranged Weapon Attack):
++8 to hit, range 60/180 ft., one target.
+**Hit:** 10 (2d6 + 3) piercing damage.
 
-Silver Sword.
+---
 
-Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) force damage, or 9 (1d10 + 4) force damage if used with two hands, plus 16 (3d10) necrotic damage. If the target is a creature, its hit point maximum is reduced by an amount equal to half the necrotic damage taken.
+## 🔮 Spellcasting (Charisma, DC 17)
 
-Frightful Word.
+Blitzø casts spells **without material components**, using the chaos around him as flavor.
 
-Titivilus targets one creature he can see within 10 feet of him. The target must succeed on a DC 21 Wisdom saving throw or become [frightened](https://5e.tools/conditionsdiseases.html#frightened_phb) of him for 1 minute. While [frightened](https://5e.tools/conditionsdiseases.html#frightened_phb) in this way, the target must take the [Dash](https://5e.tools/actions.html#dash_phb) action and move away from Titivilus by the safest available route on each of its turns, unless there is nowhere to move, in which case it needn't take the [Dash](https://5e.tools/actions.html#dash_phb) action. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
+* **At will**: *mirror image*, *disguise self*, *minor illusion*, *prestidigitation*
+* **3/day**: *major image*, *suggestion*, *misty step*
+* **1/day**: *mislead*, *modify memory*, *dimension door*
 
-Spellcasting.
+## 🔁 Reactions
 
-Blitzo casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 21):
+**Slippery Bastard.**
+When targeted by an attack he can see, Blitzø can impose disadvantage as he momentarily vanishes in a puff of smoke or distraction (once per round).
 
-    At will: [alter self](https://5e.tools/spells.html#alter%20self_phb), [major image](https://5e.tools/spells.html#major%20image_phb), [nondetection](https://5e.tools/spells.html#nondetection_phb), [sending](https://5e.tools/spells.html#sending_phb), [suggestion](https://5e.tools/spells.html#suggestion_phb)
+---
 
-    3/day each: [mislead](https://5e.tools/spells.html#mislead_phb), [modify memory](https://5e.tools/spells.html#modify%20memory_phb)
+## Legendary Action (Optional Boss Fight)
 
-Teleport.
+Blitzø can take **1 legendary action per round**, at the end of another creature’s turn:
 
-Blitzo teleports, along with any equipment he is wearing or carrying, up to 120 feet to an unoccupied space he can see.
-Twisting Words.
-
-Titivilus targets one creature he can see within 60 feet of him. The target must succeed on a DC 21 Charisma saving throw or become [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) by Titivilus for 1 minute. The [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) target can repeat the saving throw if Titivilus deals any damage to it. A creature that succeeds on the saving throw is immune to Titivilus's Twisting Words for 24 hours.
-
-Legendary Actions
-Blitzo can take 3 legendary actions, choosing from the options below. Only one legendary action can be used at a time and only at the end of another creature's turn. Titivilus regains spent legendary actions at the start of its turn.
-
-    Corrupting Guidance. Blitzo uses Twisting Words. Alternatively, he targets one creature [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) by him that is within 60 feet of him; that [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) target must succeed on a DC 21 Charisma saving throw, or Titivilus decides how the target acts during its next turn.
-
-    Teleport. Blitzo uses Teleport.
-
-    Assault (Costs 2 Actions). Titivilus makes one Silver Sword attack, or he uses Frightful Word.
+* **Flashstep.** Teleport up to 30 feet and make one melee attack.
+* **Verbal Abuse (Costs 2).** Deliver an insult so cutting it rattles reality. One creature that can hear Blitzø within 60 feet must make a DC 17 Wisdom saving throw or have **disadvantage on all attacks** until the end of its next turn.
 
 
 
 
 ---
 
-# Stollas
+# 𝓢𝓽𝓸𝓵𝓪𝓼 📖🦉 
 <img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/7/70/Stolas2.png/revision/latest?cb=20241118061918"
 width= 250 align="left">
 
 
-> Hellish Royalty, Warlock, Extremely powerful Grimore. 
+> Goetial Noble of the Ars Goetia                  <br>
+> Astral Lorekeeper, Hell’s Grimoire Keeper
 
-_Large Fiend, Lawful Neutral_
+**Large Fiend** (Goetian Noble), Lawful Neutral
+
+> CR 12 (8,400 XP)
+
+| 𝗣𝗿𝗼𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝘆 𝗕𝗼𝗻𝘂𝘀                     | +4                         |
+| --------------------------------- | -------------------------- |
+| **Armor Class**                   | 17 (magic ward)            |
+| **Hit Points**                    | 136 (16d10 + 48)           |
+| **Speed**                         | 30 ft., fly 60 ft.         |
 
 
-Armor Class 18
-Hit Points 104 (16d8 + 32)
-Speed 15 ft., fly 60 ft.
+
  
-STR     | DEX	  | CON	    | INT     | WIS     | CHA
---------|---------|---------|---------|---------|--------
-13 (+1) | 18 (+4) | 18 (+4) | 16 (+3) | 13 (+1) | 19 (+4)
-
-Saving Throws Dex +6, Int +5, Wis +6, Cha +8
-
-Skills Perception +6, Stealth +6, Persuasion +4, Arcana +13, Insight +11
-     
-Senses darkvision 120 ft., passive Perception 17, blindsight 60 ft.     
+| 𝗦𝗧𝗥    | 𝗗𝗘𝗫    | 𝗖𝗢𝗡    | 𝗜𝗡𝗧     | 𝗪𝗜𝗦    | 𝗖𝗛𝗔    |
+| ------ | ------ | ------ | ------ | ------ | ------ |
+| 12     | 16     | 17     | 20     | 14     | 18     |
+| +1     | +3     | +3     | +5     | +2     | +4     |
 
 
+**Saving Throws**: | Int +9, Cha +8, Wis +6
+------------------ | -----------------------
+**Skills**: |  Arcana +13, History +9, Insight +6, Persuasion +8
+**Senses**: |  Darkvision 120 ft., passive Perception 14
+**Languages**: |  Abyssal, Infernal, Celestial, Telepathy 120 ft.
+**Damage Resistances**: |  Fire, Cold, Psychic
+**Condition Immunities**: |  Charmed, Frightened
+### Traits
 
-Damage Resistance from nonmagical attacks
+**📚 Grimoire Reliant.**
+Stolas requires his **Book of Stars** to cast any non-cantrip spell. If the book is taken or suppressed (e.g., antimagic), he cannot cast leveled spells. If destroyed, it reforms in his possession after a long rest.
 
-Languages Giant Owl, Abyssal, Infernal, telepathy 60 ft.
+**🌌 Astral Awareness.**
+Stolas can see into the Ethereal and Astral planes simultaneously and has **truesight 60 ft.**
 
-  
-Challenge 9 (5,000 XP)
+**🦉 Flyby.**
+Stolas does not provoke opportunity attacks when flying out of a creature’s reach.
 
+**🔁 Planar Recall.**
+Once per long rest, Stolas can automatically succeed on a saving throw against any teleportation, banishment, or forceful planar travel effect.
 
-Proficiency Bonus +2      
+---
 
-**Devil's Sight.**
+## 🔮 Spellcasting (Mixed Warlock/Wizard, DC 17, +9 to hit)
 
-Magical darkness doesn't impede the abishai's darkvision.
+**Spellcasting Ability**: INT (for Wizard spells), CHA (for innate powers)
+**Spell Save DC**: 17
+**Attack Mod**: +9
 
-** Magic Resistance.**
-The yagnoloth has advantage on saving throws against spells and other magical effects.
+### At will:
 
-**Flyby.**
+*Eldritch Blast*, *Mage Hand*, *Minor Illusion*, *Detect Magic*, *Prestidigitation*
 
-The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach.
-Keen Hearing and Sight.
+### 3/day:
 
-The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight.
+*Fear*, *Suggestion*, *Counterspell*, *Dispel Magic*, *Fly*, *Clairvoyance*, *Wall of Fire*
 
-**Innate Spellcasting.**
+### 1/day each:
 
-The Owl innate spellcasting ability is Charisma (spell save DC 17). Can innately cast the following spells, requiring no material components:
+*Fire Storm*, *Mass Suggestion*, *Plane Shift* (self or willing creatures only), *Dominate Monster*
 
+---
 
-Cantrips (at will): [fire bolt](https://5e.tools/spells.html#fire%20bolt_phb), [mage hand](https://5e.tools/spells.html#mage%20hand_phb), [minor illusion](https://5e.tools/spells.html#minor%20illusion_phb), [prestidigitation](https://5e.tools/spells.html#prestidigitation_phb)
-At will: [alter self](https://5e.tools/spells.html#alter%20self_phb), [clairvoyance](https://5e.tools/spells.html#clairvoyance_phb), [darkness](https://5e.tools/spells.html#darkness_phb), [detect magic](https://5e.tools/spells.html#detect%20magic_phb), [detect thoughts](https://5e.tools/spells.html#detect%20thoughts_phb), [dispel magic](https://5e.tools/spells.html#dispel%20magic_phb), [invisibility](https://5e.tools/spells.html#invisibility_phb) (self only), [suggestion](https://5e.tools/spells.html#suggestion_phb)
+## Aᴄᴛɪᴏɴꜱ
 
-3/day each: [dimension door](https://5e.tools/spells.html#dimension%20door_phb), [fear](https://5e.tools/spells.html#fear_phb), [wall of fire](https://5e.tools/spells.html#wall%20of%20fire_phb)
+**📖 Grimoire Blast** (Ranged Spell Attack):
++9 to hit, range 120 ft., one target.
+**Hit:** 14 (4d6) force damage + 7 (2d6) psychic damage.
+On a hit, the target must succeed a **DC 15 Int saving throw** or have **disadvantage on concentration checks** for 1 minute.
 
-1/day each: [fire storm](https://5e.tools/spells.html#fire%20storm_phb), [mass suggestion](https://5e.tools/spells.html#mass%20suggestion_phb)
+**🌀 Dimensional Spiral** (Recharge 5–6):
+Stolas unfurls a page from his grimoire, warping space. Each creature of his choice within 30 feet must make a DC 17 Wisdom saving throw or become **banished to a mirror plane** for 1 round. At the start of their next turn, they return and take **5d10 psychic damage** as their minds realign.
 
+---
 
+## 🛡️ Reactions
 
-**Magic Weapons.**
+**📜 Hellbound Law.**
+When a creature casts *Counterspell* or *Dispel Magic*, Stolas can force a **DC 17 Intelligence saving throw**. On a failure, the spell fizzles and is wasted — he rebinds it to infernal law.
 
-The nycaloth's weapon attacks are magical.
-
-### Actions
-
-**Talons.**
-
-Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) slashing damage.
-
- **Claws**.
-
-
-
-**Teleport.**
-
-Stollas teleports, along with any equipment it is wearing or carrying, up to 60 feet to an unoccupied space it can see.
-
-
-
+---
+**Noble Presence.**
+All allies within 60 ft. of Stolas gain +1 to all saving throws, and can reroll a failed saving throw once per short rest while he is conscious.
 
 
 

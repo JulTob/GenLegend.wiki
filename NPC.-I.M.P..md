@@ -6,7 +6,7 @@
 A group of (mostly incompetent) assassins-for-hire from Hell. They teleport to the mortal world for hit jobs, leaving chaos and confused survivors in their wake.
 
 
-# Looni
+# 𝓛𝖔𝖔𝖓𝖆 
 
 
 <img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/0/0d/Loona2.png/revision/latest?cb=20241118061720"
@@ -73,84 +73,92 @@ Looni makes three attacks: one with its bite and two with its claws. |
 𝙋𝙖𝙘𝙠 𝙏𝙖𝙘𝙩𝙞𝙘𝙨 |
 ------------ |
 
-# Moxxie
+# ℳ𝔬𝔁𝔁𝔦𝔢
 
 <img src="https://static.wikia.nocookie.net/hazbin-hotel-journey-to-the-light/images/4/41/Punished_Moxxie.png/revision/latest?cb=20230607015032"
 width= 250 align="left">
 
-> Medium Fiend (Shapechanger), Neutral Evil
+> Medium Fiend (Shapechanger), Neutral Evil       
+> Challenge: 4 (1,100 XP)     
+> Proficiency Bonus +2     
 
-
-Armor Class |
------------ |
-15 (natural armor) |
-
-Hit Points |
------------ |
-66 (12d8 + 12)
+Armor Class | Hit Points |
+----------- | ----------- |
+15 (natural armor) | 66 (12d8 + 12) |
 
 Speed |
 ----------- |
 30 ft. |
-fly: 60 ft. |
+
+𝗦𝗧𝗥	| 𝗗𝗘𝗫	| 𝗖𝗢𝗡	| 𝗜𝗡𝗧	| 𝗪𝗜𝗦	| 𝗖𝗛𝗔
+------- |-------|-------|------|-----|-------
+8      | 17     | 13    | 15   | 12  | 20 
+-1     | +3     |  +1   |  +2  | +1  | +5
 
 
-STR	| DEX	| CON	 | INT	 | WIS	| CHA
--------|---------|--------|------|-----|-------
-8      | 17     | 13      | 15   | 12  | 20 
--1     | +3     |  +1     |  +2  |  +1  | +5
+𝚂𝚔𝚒𝚕𝚕𝚜 | 
+----------- |
+Deception +9 |
+Insight +5   |
+Perception +5 |
+Persuasion +9 |
+Stealth +7 |
+
+Damage Resistances |
+------------------- |
+cold |
+fire |
+lightning |
+poison |
+bludgeoning, piercing, and slashing from nonmagical attacks  |
+
+Damage Immunities  |
+------------------- |
+Fire |
+
+𝚂𝚎𝚗𝚜𝚎𝚜 |
+-------| 
+darkvision 60 ft. |
+passive Perception 15 |
+
+𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 |
+-------| 
+Abyssal |
+Common | 
+Infernal |
+telepathy 60 ft. (with Millie only) |
 
 
-Skills Deception +9, Insight +5, Perception +5, Persuasion +9, Stealth +7
-Damage Resistances cold, fire, lightning, poison; bludgeoning, piercing, and slashing from nonmagical attacks
-Damage Immunities fire   
-Senses darkvision 60 ft., passive Perception 15
-Languages Abyssal, Common, Infernal, telepathy 60 ft.
-Challenge 			4 (1,100 XP)
-
-Medium Fiend (Shapechanger), Neutral Evil
-Armor Class 15 (natural armor)
-Hit Points 66 (12d8 + 12)
-Speed 30 ft., fly 60 ft.
 
 
-	Proficiency Bonus +2
+Hit Points|
+----------- |
+ 66 (12d8 + 12)
+
 
 Shapechanger.
+------------- |
+The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.
 
-The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Without wings, the fiend loses its flying speed. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.
 
-Telepathic Bond.
+### Actions
 
-The fiend ignores the range restriction on its telepathy when communicating with a creature it has [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb). The two don't even need to be on the same plane of existence.
-
-Actions
-
-Claw (Fiend Form Only).
-
-Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.
+𝙲𝚕𝚊𝚠 
+----- |
+𝙼𝚎𝚕𝚎𝚎 𝚆𝚎𝚊𝚙𝚘𝚗 𝙰𝚝𝚝𝚊𝚌𝚔: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.
 
 Charm.
-
-One humanoid the fiend can see within 30 feet of it must succeed on a DC 15 Wisdom saving throw or be magically [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) for 1 day. The [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) target obeys the fiend's verbal or telepathic commands. If the target suffers any harm or receives a suicidal command, it can repeat the saving throw, ending the effect on a success. If the target successfully saves against the effect, or if the effect on it ends, the target is immune to this fiend's Charm for the next 24 hours.
-
-The fiend can have only one target [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) at a time. If it charms another, the effect on the previous target ends.
+----- |
+One humanoid the fiend can see within 30 feet of it must succeed on a DC 15 Wisdom saving throw or be magically [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) for 1 day. The [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) target obeys the fiend's verbal or telepathic commands. If the target suffers any harm or receives a suicidal command, it can repeat the saving throw, ending the effect on a success. If the target successfully saves against the effect, or if the effect on it ends, the target is immune to this fiend's Charm for the next 24 hours. |
+The fiend can have only one target [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) at a time. If it charms another, the effect on the previous target ends. |
 
 Draining Kiss.
-
+------------- |
 The fiend kisses a creature [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb) by it or a willing creature. The target must make a DC 15 Constitution saving throw against this magic, taking 32 (5d10 + 5) psychic damage on a failed save, or half as much damage on a successful one. The target's hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.
 
-Etherealness.
 
-The fiend magically enters the Ethereal Plane from the Material Plane, or vice versa.
-
-
-
-
-
-
- Pack Tactics With Milli
-
+Pack Tactics (With Millie only)
+------------- |
 
 
 # Millie
@@ -185,6 +193,7 @@ STR	| DEX	| CON	| INT	| WIS	| CHA
 Shapechanger.
 
 The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Without wings, the fiend loses its flying speed. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.
+
 Telepathic Bond.
 
 The fiend ignores the range restriction on its telepathy when communicating with a creature it has [charmed](https://5e.tools/conditionsdiseases.html#charmed_phb). The two don't even need to be on the same plane of existence.

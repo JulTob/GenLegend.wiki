@@ -1,7 +1,7 @@
 <img 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-002.edgin.png"
 alt="DD" 
-width= 400
+width= 300
 align="right">
 
 

@@ -1,23 +1,23 @@
 # 🐉 DRAGONS
 > Nietzsche's Übermensch, Jung's Individuation, Sartre's radical freedom.
 
-Dragons are the ultimate individuated beings—creatures whose will has completely overcome constraint. They are pure manifestations of self-actualized transcendence, each a vision of personal divinity.
+Dragons are the ultimate individuated beings. Creatures whose will has completely overcome constraint. They are pure manifestations of self-actualized transcendence, each a vision of personal divinity.
 
 Every dragon sees itself as a sovereign axis around which the world turns.
 
 Their hoards are not just wealth, but symbols of personal achievement, embodiments of meaning as self-defined.
 
-Metallic Dragons lean toward benevolent transcendence—helping others unlock their will.
+Metallic Dragons lean toward benevolent transcendence, helping others unlock their will.
 
-Chromatic Dragons reflect will corrupted by ego—domination as a form of transcendence.
+Chromatic Dragons reflect will corrupted by ego. Domination as a form of transcendence.
 
 Dragons may resist becoming gods, as gods are bound by the wills of others. Dragons are bound only by their own.
 
-Role in the World:
+### Role in the World:
 
-Ancient dragons are worshipped as gods despite themselves.
+Ancient dragons are worshiped as gods despite themselves.
 
-Some are advisors, others tyrants, some seekers of absolute solitude—each one a philosophical challenge made flesh.
+Some are advisors, others tyrants, some seekers of absolute solitude, each one a philosophical challenge made flesh.
 
 ---
 

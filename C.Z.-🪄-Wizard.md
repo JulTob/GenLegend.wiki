@@ -27,7 +27,7 @@ Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 
 src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-006.sofina.png"
 alt="DD" 
 width= 300
-align="right">
+align="left">
 
 
 
@@ -69,8 +69,8 @@ Wizards are defined by their spells, each one a thread in the tapestry of their 
 
 # Arcane Traditions
 
-<img src="https://cards.scryfall.io/art_crop/front/b/4/b443504e-1b25-4565-bad7-2575826c7bb9.jpg?1657266320"
-width= 200 align="left">
+<img src="https://www.mtgpics.com/pics/art/2x2/081_1.jpg"
+width= 300 align="left">
 
 The study of wizardry is as old as the first spark of fire, as ancient as the earliest whispers of magic. Across the worlds, wizards have shaped and refined their craft, creating traditions that reflect the many facets of the arcane. These traditions, known as schools of magic, are not just institutions but ways of understanding the world. Whether in grand academies where students compete for knowledge, or in the solitary towers of reclusive masters, these schools organize the vast array of spells into eight disciplines, each requiring its own unique mastery. Through these schools, the legacy of magic is passed down, one generation to the next, a timeless pursuit of the mysteries that lie beyond the veil.
 
@@ -79,10 +79,12 @@ The study of wizardry is as old as the first spark of fire, as ancient as the ea
 
 
 
+
 # The Lure of Knowledge
 
-<img src="https://cards.scryfall.io/art_crop/front/6/e/6e7b0e29-09d9-4b3e-ab94-f1f4a61d9159.jpg?1675202675"
+<img src="https://www.mtgpics.com/pics/art/stm/058.jpg"
 width= 300 align="right">
+
 
 A wizard’s life is rarely ordinary. Some may find themselves teaching in libraries or universities, sharing the secrets of the cosmos with eager minds. Others might sell their skills as diviners, serve in armies, or even walk darker paths of crime and conquest. Yet, the call of the unknown is irresistible. Even the most cautious wizards are drawn from their studies into ancient ruins and forgotten cities, driven by the belief that lost secrets from ages past hold the key to powers beyond anything known today. It is this pursuit—of knowledge, of power—that pulls wizards from the safety of their books into the wilds of the world.
 

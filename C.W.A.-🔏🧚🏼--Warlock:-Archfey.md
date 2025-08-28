@@ -1,10 +1,12 @@
+# $Patrons$
+
 <img 
 src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/06ddd1a6-53a5-47c2-9347-8026855b87c9/dard1kv-ffec0bc6-b791-47ae-ba39-a2a594d1903c.jpg/v1/fill/w_1024,h_665,q_75,strp/oberon_and_titania_by_bobgreyvenstein_dard1kv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjY1IiwicGF0aCI6IlwvZlwvMDZkZGQxYTYtNTNhNS00N2MyLTkzNDctODAyNjg1NWI4N2M5XC9kYXJkMWt2LWZmZWMwYmM2LWI3OTEtNDdhZS1iYTM5LWEyYTU5NGQxOTAzYy5qcGciLCJ3aWR0aCI6Ijw9MTAyNCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.2MU3W1tatHIZzH8YeRfYyClIfbISiSbSP8BoHsE84NU"
 alt="Warlock" 
-width= 500
-align="left">
+width= 300
+align="right">
 
-# $Patrons$
+
 $Nimue$ - The Lady Of The Lake  
 $Titania$ - Queen of Light, Fae Queen, Lady Of Summer  
 $Jadis$ - Lady Of Winter, White Witch   
@@ -17,8 +19,8 @@ $Oberon$ - Beasts' King, Green Lord
 <img 
 src="https://media0.giphy.com/media/aRub447VqVyuSygFBY/giphy.gif?cid=ecf05e47tc51kmv84ylkhr4lmqw83paff2glxoluv824ieyx&rid=giphy.gif&ct=g"
 alt="Warlock" 
-width= 300
-align="right">
+width= 200
+align="left">
 
 
 Your patron is a lord or lady of the fey, a creature of legend who holds secrets that were forgotten before the mortal races were born.
@@ -32,7 +34,7 @@ Beings of this sort include the Prince of Frost; the Queen of Air and Darkness, 
 <img 
 src="https://media2.giphy.com/media/84Tf198TNCrBu/200w.webp?cid=ecf05e475bs86f2rupovdt8bibp4qdj2x2102aeq2va3zmav&rid=200w.webp&ct=g"
 alt="Warlock" 
-width= 300
+width= 200
 align="left">
 
 The Archfey lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.
@@ -68,7 +70,7 @@ Once you use this feature, you can’t use it again until you finish a short or 
 <img 
 src="https://media4.giphy.com/media/26gJAb32poF4VDJWE/giphy.gif?cid=ecf05e478fqqierscpaqw1usr2nrrurz3v7hso7tai8cees7&rid=giphy.gif&ct=g"
 alt="Warlock" 
-width= 300
+width= 200
 align="left">
 
 Starting at 6th level, you can vanish in a puff of mistin response to harm. When you take damage, you can use your reaction to turn invisible and teleport up to 60 feet to an unoccupied space you can see.
@@ -90,7 +92,7 @@ The creature must succeed on a Wisdom saving throw against your warlock spell sa
 <img 
 src="https://media4.giphy.com/media/l0HlMhQhszxFRhihO/giphy.gif?cid=ecf05e473n7su5zd6hurgzndk7hck0yiai81z6f443ed6ilf&rid=giphy.gif&ct=g"
 alt="Warlock" 
-width= 300
+width= 200
 align="right">
 
 Starting at 14th level, you can plunge a creature into an illusory realm. As an action, choose a creature that you can see within 60 feet of you. It must make a Wisdom saving throw against your warlock spell save DC.

@@ -18,6 +18,8 @@ Hexblade Expanded Spells
 4th | Phantasmal Killer, Staggering Smite
 5th | Banishing Smite, Cone of Cold
 
+<img src="https://cards.scryfall.io/art_crop/front/d/8/d8b718d8-fca3-4b3e-9448-6067c8656a9a.jpg?1651951703"
+width= 300 align="right">
 
 <h3 id="toc1"><span>Hexblade's Curse</span></h3>
 <p>Starting at 1st level, you gain the ability to place a baleful curse 

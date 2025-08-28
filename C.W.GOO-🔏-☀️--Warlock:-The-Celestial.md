@@ -1,8 +1,9 @@
 
 
   
-<img src="https://cards.scryfall.io/art_crop/front/d/8/d8b718d8-fca3-4b3e-9448-6067c8656a9a.jpg?1651951703"
-width= 300 align="right">
+<img src="https://www.mtgpics.com/pics/art/stm/006.jpg"
+width= 300 align="left">
+
 
     
 

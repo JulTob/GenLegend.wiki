@@ -231,3 +231,67 @@ max of 15
 
 ***
 Ability scores are the heart of your character's capabilities. Whether you're an acrobatic rogue, a wise cleric, or a charismatic bard, understanding these attributes will make your roleplaying deeper and your gameplay more strategic. Use them wisely, and may your dice rolls be ever in your favor!
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/4/c/4c565076-5db2-47ea-8ee0-4a4fd7bb353d.jpg?1562302134"
+alt="DD" 
+width= 300
+align="right">
+
+
+
+
+
+
+
+
+
+
+# 🎲 Improvising Ability Checks
+
+🎯 Ability checks only come into play if there's a genuine chance of succeeding or failing at the task. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## ♟️ How Hard Is It? 
+
+<img src="https://cards.scryfall.io/art_crop/front/9/1/91e14952-1a6a-4c6a-8def-54846108b542.jpg?1608909502"
+width= 200 align="left">
+
+- ### 🔨 DC 10 (Easy). 
+  🔨 An easy task requires a minimal level of competence or a modicum of luck to accomplish.
+
+- ### 🔧 DC 15 (Moderate). 
+  🔧 A moderate task requires a higher level of competence to accomplish.    
+  🔧 A character with natural aptitude and specialized training can accomplish a moderate task more often than not.
+
+
+
+<img src="https://cards.scryfall.io/art_crop/front/4/1/41dd0b55-3dbb-4b65-a949-20c2a12f7edd.jpg?1674661873"
+width= 300 align="right">
+
+- ### 🪛 DC 20 (Hard). 
+  🪛 Hard tasks include things beyond the capabilities of most people without aid or exceptional ability.    
+  🪛 Even with aptitude and training, a character needs some amount of luck or a lot of specialized training to pull off a hard task.
+
+
+
+# 🎲 Ability Checks
+
+[![Multiclass Video](https://img.youtube.com/vi/WoV5iM7peOg/maxresdefault.jpg)](https://youtu.be/WoV5iM7peOg)
+
+# 🎻 Skills
+
+[![Multiclass Video](https://img.youtube.com/vi/MdndSpFbzCU/maxresdefault.jpg)](https://youtu.be/MdndSpFbzCU)

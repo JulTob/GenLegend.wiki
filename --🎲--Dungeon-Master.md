@@ -16,7 +16,9 @@ Being a Dungeon Master (DM) is one of the most rewarding roles in Dungeons & Dra
 
 
 
+# Dungeon Master Rules
 
+As the Dungeon Master, you oversee the game and weave together the story experienced by your players. While these tools are meant to make your life easier, feel free to ignore anything that doesn't serve your needs. The rules are here to serve you and your game.
 
 
 
@@ -514,3 +516,5 @@ Players love shiny things! Use magic items as rewards to make victories satisfyi
 
 
 Creating compelling encounters involves balancing combat, narrative, and creativity. Keep your players engaged by using diverse settings, crafting unique challenges, and staying open to their choices. Whether it's a daring escape through a crumbling ruin or a heart-to-heart negotiation with a rival, every encounter is a chance to make your D&D campaign unforgettable.
+
+

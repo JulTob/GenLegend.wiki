@@ -1,7 +1,9 @@
+# 🧙‍♂️ Session 0 
+
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5a583a6c-cac4-44ca-aef7-6ae627f09696/ddvb7zz-851e8708-71f5-4c27-b344-c8318776e80a.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzVhNTgzYTZjLWNhYzQtNDRjYS1hZWY3LTZhZTYyN2YwOTY5NlwvZGR2Yjd6ei04NTFlODcwOC03MWY1LTRjMjctYjM0NC1jODMxODc3NmU4MGEuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.o5g2atyhJFz-R_ZYeHXfKfjFbZbwUihjeLGb3Hr553c" 
 align="left" width = 200 >
 
-# 🧙‍♂️ Session 0 
+
 
 Session 0 is one of the most important parts of starting a Dungeons & Dragons game. It's when players create their characters, build relationships, and set up what they expect from the game. As a Dungeon Master (DM), helping players through this part makes sure everyone feels excited, comfortable, and ready to jump into the adventure. Let’s look at some ways to make Session 0 a success.
 

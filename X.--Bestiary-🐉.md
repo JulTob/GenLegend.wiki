@@ -5,17 +5,20 @@ align="left">
 
 # D&D Bestiary & Creatures
 
-<img 
-src="https://media0.giphy.com/media/M5qk4eOz4fCXuXWJe4/giphy.gif?cid=790b76117042e80547f02b963121d5678b06ad421659d89c&rid=giphy.gif&ct=g"
-alt="DD" 
-width= 300
-align="right">
+
 
 [Library Of Monsters](https://donjon.bin.sh/5e/monsters/)
 
 [Library Of Monsters](https://www.aidedd.org/dnd-filters/monsters.php )
 
 # Monster design
+
+<img 
+src="https://www.artofmtg.com/wp-content/uploads/2024/12/Dragonhawk-Fates-Tempest-2-Bloomburrow-MtG-Art.jpg"
+alt="DD" 
+width= 300
+align="right">
+
 > - ### Type 
 > - ### Alignment
 > - ### Armour Class
@@ -30,6 +33,13 @@ align="right">
 
 
 # Type
+
+<img 
+src="https://media0.giphy.com/media/M5qk4eOz4fCXuXWJe4/giphy.gif?cid=790b76117042e80547f02b963121d5678b06ad421659d89c&rid=giphy.gif&ct=g"
+alt="DD" 
+width= 300
+align="right">
+
 A monster's type speaks to its fundamental nature. Certain spells, magic items, class features, and other effects in the game interact in special ways with creatures of a particular type.
 
 - __Aberrations__ are utterly alien beings.
@@ -49,6 +59,9 @@ A monster's type speaks to its fundamental nature. Certain spells, magic items, 
 
 
 # Hit Points
+
+
+
 
 A monster's size determines the die used to calculate its hit points, as shown in the Hit Dice by Size table.
 

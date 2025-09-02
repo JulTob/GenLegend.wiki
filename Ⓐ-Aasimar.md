@@ -2,7 +2,7 @@
 # Aasimar
 
 <img src="https://5e.tools/img/races/XPHB/Aasimar.webp"
-width= 500 align="right">
+width= 200 align="right">
 
 
 - ### Creature Type: 

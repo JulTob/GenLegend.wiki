@@ -2,7 +2,7 @@
 
   
 <img src="https://www.mtgpics.com/pics/art/stm/006.jpg"
-width= 300 align="left">
+width= 250 align="left">
 
 
     

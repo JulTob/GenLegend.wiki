@@ -1,19 +1,68 @@
-<img src="https://media.giphy.com/media/FyergqcsGuBnLjMHep/giphy.gif"
-width= 300 align="right">
-
 
 # Feats
 
+<img src="https://media.giphy.com/media/FyergqcsGuBnLjMHep/giphy.gif"
+width= 300 align="right">
+
+> You can take a feat **only once** unless it says otherwise.
+
+- ### **Origin Feats** 
+  - From your **Background** at character creation.  
+- ### **General Feats** 
+  - Chosen at class ASI levels (4, 8, …).  
+- ### **Fighting Style Feats** 
+  - Granted by a **class feature** (e.g., Fighter 1).  
+- ### **Epic Boon Feats** 
+  - Endgame picks at level 19+.  
+- ### *Ability Score Improvement*
+  - **ASI is a repeatable feat**.  
+- ### **Prerequisites** 
+  - Must be met when you take a feat.
+
+----
+
+# Origin Feat
+Your Background gives you an **Origin Feat** at level 1. If you use a legacy  background, pick an appropriate Origin Feat to match the story.  
+
+> # $\color{gold}Alert$ 
+> Add your **PB** to **initiative**; after rolling initiative you can **swap** your initiative with a willing ally (neither can be **Incapacitated**). 
+
+**Crafter.** Master of gear and markets: craft faster/cheaper and get better prices for mundane items. *(Short entry—keep your table’s full text inline.)* :contentReference[oaicite:1]{index=1}
+
+**Healer.** As a **Utilize** action with a **Healer’s Kit**, an ally spends a **Hit Point Die**; you roll it and they regain that roll **+ PB**; when you roll healing (spell or this feat), you **reroll 1s**. :contentReference[oaicite:2]{index=2}
+
+**Lucky.** **Luck Points = PB**; spend 1 to give **your own d20** roll **Advantage**, or to impose **Disadvantage** on an **attack vs you**. Refresh on Long Rest. :contentReference[oaicite:3]{index=3}
+
+**Magic Initiate [Repeatable].** Learn **2 cantrips** + **one 1st-level spell** (Cleric, Druid, or Wizard list). Cast the 1st-level spell **1/day** without a slot; can also cast it with slots; you can **swap** one chosen spell when you **level up**. :contentReference[oaicite:4]{index=4}
+
+**Musician.** Tools + morale: proficiency with an instrument; during a rest, **bolster allies** (Heroic Inspiration hook at many tables). *(Keep your exact text brief.)* :contentReference[oaicite:5]{index=5}
+
+**Savage Attacker.** **Once/turn** when you **hit** with a weapon, roll its **damage dice twice** and use either result. :contentReference[oaicite:6]{index=6}
+
+**Skilled [Repeatable].** Gain proficiency in **any three** skills/tools. :contentReference[oaicite:7]{index=7}
+
+**Tavern Brawler.** +1 **STR/CON**; proficient with **improvised weapons & unarmed**; on hit, **bonus action grapple**. *(Use your concise version.)* :contentReference[oaicite:8]{index=8}
+
+**Tough.** +**2 HP/level now**; +**2 HP** on every future level. :contentReference[oaicite:9]{index=9}
+
+
+**DM Tip:** Put a one-line “why this Background gets that Origin Feat” under each Background so players see the fiction → mechanics link.
+
+### 2) ASI levels → General Feat (Level 4+)
+Whenever your class would grant an ASI, you now **pick a feat**. Most **General feats** require **Level 4+** and grant **+1** to a listed ability.  
+Include **Ability Score Improvement** in this section (it’s a General feat and **repeatable**):  
+> *Ability Score Improvement (General, L4+):* increase **+2** to one ability or **+1/+1** to two abilities (max 20).
+
+### 3) Class features → Fighting Style Feats
+Classes that used to grant “Fighting Style” now grant a **Fighting Style feat** via a class feature (e.g., **Fighter 1**, **Paladin 2**, **Ranger 2**). List your available styles here (Defense, Dueling, Great Weapon Fighting, Archery, TWF, Protection, Thrown Weapon, Unarmed, etc.) with 1-liners.
+
+### 4) Level 19 → Epic Boon Feats
+At **Level 19**, characters gain access to **Epic Boon feats** (high-impact capstones). Keep a short list with 1-line summaries: *Boon of Fortitude (big HP), Boon of Spell Recall (slot trickle), Boon of the Night Spirit (stealth/invisibility), Boon of Truesight*, etc.
+---
 
 
 
-
-
-
-
-
-
-
+# GENERAL FEATS
 
 # Spell Sniper
 

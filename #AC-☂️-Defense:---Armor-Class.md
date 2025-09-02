@@ -83,4 +83,4 @@ If you use Light/Medium/Heavy armor (or a shield) **without proficiency**:
 
 - **Dodge doesn’t raise AC.** It gives **Disadvantage** to attacks vs you and **Advantage** on your DEX saves until your next turn; it ends if you’re **Incapacitated** or your **Speed = 0**. :contentReference[oaicite:11]{index=11}
 - **Only one base AC at a time.** If a feature or spell **sets** base AC, choose it **instead of** armor’s base AC—don’t add them together. :contentReference[oaicite:12]{index=12}
-- **Cover stacks with AC; shields add to AC.** But **two shields** don’t stack, and you still need **proficiency** for shields/armor. :contentReference[oaicite:13]{index=13}
+- **Cover stacks with AC; shields add to AC.** But **two shields** don’t stack, and you still need **proficiency** for shields/armor.  

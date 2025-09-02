@@ -1,6 +1,7 @@
 ## Falling
 
-
+<img src="https://www.artofmtg.com/wp-content/uploads/2024/11/Exemplar-of-Light-Foundations-MtG-Art.jpg" 
+align="right" width = 300 >
 
 Falling from great heights can be dangerous. The basic rule states that a creature takes 1d6 bludgeoning damage for every 10 feet fallen, up to a maximum of 20d6. The creature also lands prone unless it avoids taking damage. Below are optional rules that expand on this basic rule.
 

@@ -156,6 +156,9 @@ When you make a ranged attack with a weapon, a spell, or some other means, you h
 
 # Melee Attacks
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2024/11/Elenda-Saint-of-Dusk-Foundations-MtG-Art-1536x1152.jpg"
+width= 300 align="right">
+
 Used in hand-to-hand combat, a melee attack allows you to attack a foe within your reach. 
 
 A melee attack typically uses a handheld weapon such as a sword, a warhammer, or an axe. 

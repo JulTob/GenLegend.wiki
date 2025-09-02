@@ -2,6 +2,9 @@
 
 # The Fiend
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/02/Demonic-Tutor-Japanese-Version-2-Strixhaven-MtG-Art.jpg" 
+align="right" width = 300 >
+
 You have made a pact with a fiend from the lower planes of existence, a being whose aims are evil, even if you strive against those aims. Such beings desire the corruption or destruction of all things, ultimately including you.
 
 Fiends powerful enough to forge a pact include demon lords such as Demogorgon, Orcus, Fraz’Urb-luu, and Baphomet; archdevils such as Asmodeus, Dispater, Mephistopheles, and Belial; pit fiends and balors that are especially mighty; and ultroloths and other lords of the yugoloths.

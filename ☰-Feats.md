@@ -2,7 +2,7 @@
 # Feats
 
 <img src="https://media.giphy.com/media/FyergqcsGuBnLjMHep/giphy.gif"
-width= 300 align="right">
+width= 250 align="right">
 
 > You can take a feat **only once** unless it says otherwise.
 
@@ -53,21 +53,21 @@ At **Level 19**, characters gain access to **Epic Boon feats** (high-impact caps
 > # $\color{gold}Lucky$
 > **Luck Points = PB**; spend 1 to give **your own d20** roll **Advantage**, or to impose **Disadvantage** on an **attack vs you**. Refresh on Long Rest. 
 
-> # $\color{gold}Magic Initiate$
-> $\color{teal}Repeatable$ 
+> # $\color{gold}Magic⠀Initiate$
+> $\color{teal}Repeatable$    
 > Learn **2 cantrips** + **one 1st-level spell** (Cleric, Druid, or Wizard list). Cast the 1st-level spell **1/day** without a slot; can also cast it with slots; you can **swap** one chosen spell when you **level up**.  
 
 > # $\color{gold}Musician$ 
 > Tools + morale: proficiency with an instrument; during a rest, **bolster allies** (Heroic Inspiration hook at many tables). *(Keep your exact text brief.)* 
 
-> # $\color{gold}Savage Attacker.$ 
+> # $\color{gold}Savage⠀Attacker.$ 
 > **Once/turn** when you **hit** with a weapon, roll its **damage dice twice** and use either result.  
 
 > # $\color{gold}Skilled$
-> $\color{teal}Repeatable$ 
+> $\color{teal}Repeatable$   
 > Gain proficiency in **any three** skills/tools.  
 
-> # $\color{gold}Tavern Brawler$
+> # $\color{gold}Tavern⠀Brawler$
 > +1 **STR/CON**; proficient with **improvised weapons & unarmed**; on hit, **bonus action grapple**. *(Use your concise version.)*  
 
 > # $\color{gold}Tough$
@@ -76,21 +76,37 @@ At **Level 19**, characters gain access to **Epic Boon feats** (high-impact caps
 
 ***
 
+## Fighting Style Feats 
 
-## Fighting Style Feats (gain via a class feature)
+> # $\color{gold}Archery.$
+> - +2 to ranged weapon **attack rolls**. 
+ 
+> # $\color{gold}Blind⠀Fighting.$
+> - **10-ft blindsense** fighting edge.  
 
-> “How you fight, distilled into a habit.”
+> # $\color{gold}Defense.$
+> - +1 **AC** while wearing armor.  
 
-**Archery.** +2 to ranged weapon **attack rolls**.  
-**Blind Fighting.** **10-ft blindsense** fighting edge.  
-**Defense.** +1 **AC** while wearing armor.  
-**Dueling.** +2 **damage** with one-handed melee (empty off-hand for weapons).  
-**Great Weapon Fighting.** **Reroll 1s** on damage dice for two-handed melee (keep new roll).  
-**Interception.** **Reaction** to reduce ally’s damage by **1d10 + PB**.  
-**Protection.** **Reaction** to impose **Disadvantage** on a creature within 5 ft that attacks your ally (while you wield a shield).  
-**Thrown Weapon Fighting.** Draw and throw as part of the attack; **+PB** to damage with thrown weapons.  
-**Two-Weapon Fighting.** Add your **mod** to the bonus attack’s **damage**.  
-**Unarmed Fighting.** Bigger **unarmed damage** and a **grapple rider**. 
+> # $\color{gold}Dueling.$
+> - +2 **damage** with one-handed melee (empty off-hand for weapons).  
+
+> # $\color{gold}Great⠀Weapon⠀Fighting.$
+> - **Reroll 1s** on damage dice for two-handed melee (keep new roll).  
+
+> # $\color{gold}Interception.$
+> - **Reaction** to reduce ally’s damage by **1d10 + PB**.  
+
+> # $\color{gold}Protection$
+> - **Reaction** to impose **Disadvantage** on a creature within 5 ft that attacks your ally (while you wield a shield).  
+
+> # $\color{gold}Thrown⠀Weapon⠀Fighting.$
+> - Draw and throw as part of the attack; **+PB** to damage with thrown weapons.  
+
+> # $\color{gold}Two-Weapon⠀Fighting.$
+> - Add your **mod** to the bonus attack’s **damage**.  
+
+> # $\color{gold}Unarmed⠀Fighting.$
+> - Bigger **unarmed damage** and a **grapple rider**. 
 
 
 ***

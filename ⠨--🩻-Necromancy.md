@@ -1,6 +1,6 @@
 
 <img src="https://cards.scryfall.io/art_crop/front/d/7/d75ebba8-34ca-47a0-bf13-8318ad73b343.jpg?1557576510"
-width= 400  align="left">
+width= 200  align="left">
 
 # School of Necromancy
 

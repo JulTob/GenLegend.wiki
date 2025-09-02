@@ -1155,3 +1155,20 @@ You have practiced extensively with a variety of weapons, gaining the following 
 
 
 ***
+
+## Epic Boon Feats (Level 19+)
+
+> “Myths wear your name now.”
+
+**Boon of Combat Prowess.** When you **miss**, you can **turn a miss into a hit** (limited uses).  
+**Boon of Dimensional Travel.** **Short-range teleport** on demand.  
+**Boon of Energy Resistance.** Choose a damage type; gain **resistance**.  
+**Boon of Fate.** Add a **d10** to rolls as destiny nudges outcomes.  
+**Boon of Fortitude.** **+40 HP** (and potent healing interactions).  
+**Boon of Irresistible Offense.** Your weapon attacks **ignore resistances**.  
+**Boon of Recovery.** **Self-heal** features between fights.  
+**Boon of Skill.** Reliable excellence: **Expertise-like** boosts.  
+**Boon of Speed.** **Speed up**, act with shocking quickness.  
+**Boon of Spell Recall** *(Spellcasting required).* Recover **spell slots** periodically.  
+**Boon of the Night Spirit.** **Invisibility**/stealthy gifts in darkness.  
+**Boon of Truesight.** Permanent **truesight** (range per feat). 

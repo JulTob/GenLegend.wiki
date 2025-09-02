@@ -13,21 +13,20 @@ You set AC by choosing **one base formula**, then applying **modifiers** (like a
 
 ## How you get your AC
 
-### 1) Unarmored (default)
+### ♔1) Unarmored (default)
 - Without armour or a shield, your character's AC equals 10 + his or her Dexterity modifier. 
 - $$Base AC = 10 + DEX mod$$  
 Use this when you’re not wearing armor and no other feature sets your base AC.  
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2023/01/Inquisitor-Greyfax-Warhammer-40000-MtG-Art-1536x1128.jpg" width="300" align="right" />
 
-- # ♔ Unequiped AC
-  - $10 + DEX⁒$
  
-### 2) Armor (Light / Medium / Heavy)
+### ♕2) Armor (Light / Medium / Heavy)
 - Each armor **sets your base AC** (some add DEX up to a cap).  
 - **Strength requirement:** if you don’t meet it, your **Speed –10 ft** while wearing that armor.  
 - Some armors impose **Stealth (Disadvantage)**.  
 
-### 3) Features & Spells that set base AC
+### ♖3) Features & Spells that set base AC
 - Examples: **Mage Armor** (base **13 + DEX**), **class features** like Unarmored Defense, some **natural armor** traits.  
 
 - **Important:** if multiple things set a **base AC**, you **choose one** at a time—they don’t stack.  
@@ -35,15 +34,14 @@ Use this when you’re not wearing armor and no other feature sets your base AC.
 ### ⛨ Shield
 - **+2** bonus to AC while you wield it. Requires **shield training**.  
 
-<img src="https://www.artofmtg.com/wp-content/uploads/2023/01/Inquisitor-Greyfax-Warhammer-40000-MtG-Art-1536x1128.jpg" width="300" align="right" />
----
+
 
 ## Wearing armor (or a shield) without training
 If you use Light/Medium/Heavy armor (or a shield) **without proficiency**:
 - You have **Disadvantage on any d20 Test involving STR or DEX**.  
 - If you can cast spells, **you can’t cast them** while wearing that armor/shield.  
 
----
+
 
 ## Cover (pairs with AC)
 - **Half cover:** **+2** bonus to **AC** **and** **DEX saves**.  

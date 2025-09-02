@@ -1,3 +1,5 @@
+
+
 <h1>Vampire Spawn</h1>
 <div class="description" bis_skin_checked="1"><p><em>Medium undead, neutral evil</em></p><p><strong>Armor Class</strong> 15 (natural armor)</p><p><strong>Hit Points</strong> 82 (11d8 + 33)</p><p><strong>Speed</strong> 30 ft.</p>
 
@@ -103,6 +105,9 @@ Change Shape | The jiangshi polymorphs into a Beast, a Hu­manoid, or an Undead 
 
 
 ***
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/10/Count-Dracula-Innistrad-Crimson-Vow-MtG-Art.jpg"
+width= 250 align="right">
 
 <h1>Vampire</h1>
 <div class="description" bis_skin_checked="1"><p><em>Medium undead (shapechanger), lawful evil</em></p><p><strong>Armor Class</strong> 16 (natural armor)</p><p><strong>Hit Points</strong> 144 (17d8 + 68)</p><p><strong>Speed</strong> 30 ft.</p>

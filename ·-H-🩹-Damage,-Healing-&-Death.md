@@ -482,25 +482,6 @@ When a **melee attack** would reduce a creature to 0 HP, you can choose to:
 
 ---
 
-## Temporary Hit Points (THP)
-
-- **Buffer first:** THP are lost **before** real HP.
-- **Duration:** THP last **until depleted** or you finish a **Long Rest**.
-- **No stacking:** If you gain new THP while you have some, **choose one** pool (they don’t add).
-- **Not healing:** THP aren’t HP; you can have full HP **and** THP. THP **can’t** wake you from 0 HP.
-
----
-
-## DM Quick Rulings (copy to screen)
-
-- **Crits:** double **all attack damage dice**, add modifiers once.  
-- **Monster at 0 HP:** dead (unless you opt to treat it like a PC).  
-- **Massive damage:** leftover ≥ HP Max → instant death.  
-- **Death saves:** start of turn at 0 HP; nat 1 = 2 fails, nat 20 = 1 HP.  
-- **Stabilize:** Help (Medicine DC 10); 1 HP after 1d4 hours if not healed.  
-- **Nonlethal:** melee only → drop to 1 HP + Unconscious; starts a Short Rest.  
-- **THP:** burn first; expire on Long Rest; don’t stack; not healing.
-
 
 
 
@@ -537,6 +518,39 @@ They can still absorb damage directed at you while you're in that state, but onl
 
 Unless a feature that grants you temporary hit points has a duration, they last until they're depleted or you finish a long rest.
 
+
+- **Buffer first:** THP are lost **before** real HP.
+- **Duration:** THP last **until depleted** or you finish a **Long Rest**.
+- **No stacking:** If you gain new THP while you have some, **choose one** pool (they don’t add).
+- **Not healing:** THP aren’t HP; you can have full HP **and** THP. THP **can’t** wake you from 0 HP.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+## DM Quick Rulings (copy to screen)
+
+- **Crits:** double **all attack damage dice**, add modifiers once.  
+- **Monster at 0 HP:** dead (unless you opt to treat it like a PC).  
+- **Massive damage:** leftover ≥ HP Max → instant death.  
+- **Death saves:** start of turn at 0 HP; nat 1 = 2 fails, nat 20 = 1 HP.  
+- **Stabilize:** Help (Medicine DC 10); 1 HP after 1d4 hours if not healed.  
+- **Nonlethal:** melee only → drop to 1 HP + Unconscious; starts a Short Rest.  
+- **THP:** burn first; expire on Long Rest; don’t stack; not healing.
 
 
 

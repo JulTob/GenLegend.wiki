@@ -86,3 +86,53 @@ CHA
 Swarm. The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points.
 ActIons
 Bites. Melee Weapon Attack: +3 to hit, reach 0 ft., one target in the swarm's space. Hit: 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half of its hit points or fewer.
+
+
+
+# Giant Fire Beetle
+___Small beast, Unaligned___
+****************************
+
+
+# Habilities
+
+💀CR | 🛡️ Armor Class |  💚 Hit Points | 🏆 Exp  | 👍🏼 P.B. 
+-----|----------------|----------------|--------|----------
+0 🪲 | $13$           | $4(1D6+1)$     | 10Xp   | +2
+
+
+### Speed 
+- Speed 30 
+
+CR   | 🟥 STR | 🟧 DEX  | 🟨 CON  | 🟩 INT | 🟦 WIS  | 🟪 CHA 
+-----|--------|---------|---------|--------|---------|-------
+ 0 🐸| 8 (-1) | 10 (+0) | 12 (+1) | 1 (-5) | 7 (-2)  | 3 (-4)
+
+
+
+### Skills
+> - 
+
+### Senses 
+> - Blindsight 30 Ft.
+
+> - passive Perception 8
+
+
+
+###  Illumination. 
+The beetle sheds bright light in a 10-foot radius and dim light for an additional 10 ft..
+
+
+
+
+# ACTIONS
+
+### Bite.
+Melee Weapon Attack: $+X$ to hit, reach 5 ft., one target. Hit: $Y$ piercing damage.
+
+CR  |  $X$ | $Y$ 
+----|------|-------------
+0   | $+1$ | $(1d6 - 1)$
+
+

@@ -2,7 +2,7 @@
 
 # Ten Essential Rules to Remember
 
-<img src="https://cards.scryfall.io/art_crop/front/4/1/41ae20c0-b056-4c4f-a6d0-bbd72c37d0fc.jpg?1632182160"
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDFyazdtNmVwYzJxaWp1MmIzcWlvdW04Nnd2MDRoMXZnM21jdjlwZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8gJ28HfjAkc9y/giphy.gif"
 width= 300 align="right">
 
 1. **Exceptions > General Rules**

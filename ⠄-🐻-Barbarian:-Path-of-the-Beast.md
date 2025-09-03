@@ -89,7 +89,13 @@ one of the following effects (your choice):</p>
 </ul>
 <p>You can use this feature a number of times equal to your proficiency 
 bonus, and you regain all expended uses when you finish a long rest.</p>
+
+
 <h3 id="toc3"><span>Call the Hunt</span></h3>
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/10/Stalking-Predator-Innistrad-Midnight-Hunt-MtG-Art.jpg"
+width= 300 align="right"> 
+
 <p>At 14th level, the beast within you grows so powerful that you can 
 spread its ferocity to others and gain resilience from them joining your
  hunt. When you enter your rage, you can choose a number of other 

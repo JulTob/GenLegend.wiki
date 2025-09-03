@@ -70,11 +70,15 @@ The loss of hit points has no effect on a creature's capabilities until the crea
 
 
 
-<img src="https://www.dndbeyond.com/attachments/thumbnails/0/686/300/441/c3cleric2.png"
-width= 300 align="right">
+
 
 
 # Damage Rolls
+
+
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/686/300/441/c3cleric2.png"
+width= 300 align="right">
+
 
 Each weapon, spell, and harmful monster ability specifies the damage it deals. 
 

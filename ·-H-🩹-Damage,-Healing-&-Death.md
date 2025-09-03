@@ -31,10 +31,14 @@ The thrust of a sword, a well-placed arrow, or a blast of flame from a fireball 
 
 
 
+
+
+# Hit Points
+
+
 <img src="https://cards.scryfall.io/art_crop/front/1/8/18b8721c-371b-454c-8ccd-5e57779fc4d0.jpg?1674073985"
 width= 200 align="left">
 
-# Hit Points
 
 Hit points represent a combination of physical and mental durability, the will to live, and luck. 
 

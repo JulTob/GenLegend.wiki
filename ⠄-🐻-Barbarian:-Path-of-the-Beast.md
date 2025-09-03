@@ -1,7 +1,8 @@
 <div class="page-title page-header" bis_skin_checked="1"><span>Barbarian: Path Of The Beast</span></div>
           
           
-        
+<img src="https://www.artofmtg.com/wp-content/uploads/2023/01/Wolfkin-Outcast-MtG-Art.jpg"
+width= 300 align="right">        
             
 
 

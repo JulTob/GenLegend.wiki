@@ -47,4 +47,6 @@
 * Languages. Your character can speak, read, and write Common and one other language that you and your DM agree is appropriate for the character. The Player’s Handbook offers a list of languages to choose from. The DM is free to modify that list for a campaign.
 
 
-***
+<img src="https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/05-024.goliath_Hinchel_Or-copy.jpg"
+ align="right">"
+

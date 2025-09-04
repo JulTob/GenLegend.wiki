@@ -153,4 +153,5 @@ Skill VersatiJity. Vou gain proficiency in two skilIs ofyour choice.
 Languages. Voucan speak, read, and write Common, EIvish, and one extra language of your choice,
 
 
-
+<img src="https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/05-021.elf_Mike_Pape-copy.jpg"
+align="right">

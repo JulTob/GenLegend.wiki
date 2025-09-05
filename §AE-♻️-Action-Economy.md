@@ -71,7 +71,7 @@ width= 300 align="right">
   - pick up a weapon
   - open or close a door
   - light a torch
-  - drink a potion
+  - drink a potion 
   - sheathe a drawn weapon
   - put away a weapon
   - and so on.

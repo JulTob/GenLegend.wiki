@@ -67,18 +67,17 @@ If you use Light/Medium/Heavy armor (or a shield) **without proficiency**:
 
 - **Rogue in Studded Leather + Shield:**  
   Base **12 + DEX (+4)** = **16**, + **2** shield = **18**.  
-  (If the rogue lacks shield training, they suffer the training penalties above.) :contentReference[oaicite:8]{index=8}
+  (If the rogue lacks shield training, they suffer the training penalties above.)  
 
 - **Cleric in Chain Mail on a road chase with STR 12:**  
-  Base **16**; STR req not met → **Speed –10 ft** until they remove it or rest in different armor. :contentReference[oaicite:9]{index=9}
+  Base **16**; STR req not met → **Speed –10 ft** until they remove it or rest in different armor.  
 
 - **Wizard with Mage Armor:**  
-  Base **13 + DEX**. If they later don armor, Mage Armor **ends**. :contentReference[oaicite:10]{index=10}
-
+  Base **13 + DEX**. If they later don armor, Mage Armor **ends**. 
 ---
 
 ## Common pitfalls (fix these fast)
 
-- **Dodge doesn’t raise AC.** It gives **Disadvantage** to attacks vs you and **Advantage** on your DEX saves until your next turn; it ends if you’re **Incapacitated** or your **Speed = 0**. :contentReference[oaicite:11]{index=11}
-- **Only one base AC at a time.** If a feature or spell **sets** base AC, choose it **instead of** armor’s base AC—don’t add them together. :contentReference[oaicite:12]{index=12}
+- **Dodge doesn’t raise AC.** It gives **Disadvantage** to attacks vs you and **Advantage** on your DEX saves until your next turn; it ends if you’re **Incapacitated** or your **Speed = 0**.  
+- **Only one base AC at a time.** If a feature or spell **sets** base AC, choose it **instead of** armor’s base AC—don’t add them together. 
 - **Cover stacks with AC; shields add to AC.** But **two shields** don’t stack, and you still need **proficiency** for shields/armor.  

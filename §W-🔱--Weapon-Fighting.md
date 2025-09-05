@@ -69,7 +69,6 @@ Certain classes grant you the ability to exploit **Weapon Mastery**. Each master
 | Mastery    | Effect                                                                                  |
 | ---------- | --------------------------------------------------------------------------------------- |
 | **Cleave** | On a hit, deal damage to another creature within 5 feet of your target (lesser damage). |
-| **Flex**   | If wielded one-handed, deal the weapon’s two-handed damage die.                         |
 | **Graze**  | On a miss, still deal damage equal to ability modifier.                                 |
 | **Nick**   | Make an extra attack as part of the same Attack action (off-hand).                      |
 | **Push**   | On a hit, push target 10 feet if not more than one size larger.                         |
@@ -83,16 +82,16 @@ Certain classes grant you the ability to exploit **Weapon Mastery**. Each master
 
 Weapon | Cost | Damage | Weight | Properties | Mastery    |
 ------ | ---- | ------ | ------ | ---------- | -------    |
-Club   | 1 sp | 1d4 bludgeoning | 2 lb. | Light | **Sap**    |
-Dagger | 2 gp | 1d4 piercing | 1 lb. | Finesse, light, thrown (range 20/60) | **Vex**    |
+Club   | 1 sp | 1d4 bludgeoning | 2 lb. | Light | **Slow**    |
+Dagger | 2 gp | 1d4 piercing | 1 lb. | Finesse, light, thrown (range 20/60) | **Nick**    |
 Greatclub | 2 sp | 1d8 bludgeoning | 10 lb. | Two-handed | **Push**   |
 Handaxe | 5 gp | 1d6 slashing | 2 lb. | Light, thrown (range 20/60) | **Vex**  |
-Javelin | 5 sp | 1d6 piercing | 2 lb. | Thrown (range 30/120) | **Push**   |
-Light hammer | 2 gp | 1d4 bludgeoning | 2 lb. | Light, thrown (range 20/60) | **Sap**    |
+Javelin | 5 sp | 1d6 piercing | 2 lb. | Thrown (range 30/120) | **Slow**   |
+Light hammer | 2 gp | 1d4 bludgeoning | 2 lb. | Light, thrown (range 20/60) | **Nick**    |
 Mace | 5 gp | 1d6 bludgeoning | 4 lb. | — | **Sap**    |
-Quarterstaff | 2 sp | 1d6 bludgeoning | 4 lb. | Versatile (1d8)  | **Flex**   |
-Sickle | 1 gp | 1d4 slashing | 2 lb. | Light | **Sap**    |
-Spear | 1 gp | 1d6 piercing | 3 lb. | Thrown (range 20/60), versatile (1d8) | **Topple** |
+Quarterstaff | 2 sp | 1d6 bludgeoning | 4 lb. | Versatile (1d8)  | **Topple**   |
+Sickle | 1 gp | 1d4 slashing | 2 lb. | Light | **Nick**    |
+Spear | 1 gp | 1d6 piercing | 3 lb. | Thrown (range 20/60), versatile (1d8) | **Sap** |
 
 # Simple Ranged Weapons
 | Weapon          | Cost  | Damage          | Weight  | Properties                               | Mastery  |
@@ -108,24 +107,24 @@ Sling | 1 sp | 1d4 bludgeoning | — | Ammunition (range 30/120) | **Sap**  |
 
 | Weapon      | Cost  | Damage          | Weight | Properties                      | Mastery    |
 | ----------- | ----- | --------------- | ------ | ------------------------------- | ---------- |
-Battleaxe | 10 gp | 1d8 slashing | 4 lb. | Versatile (1d10) | **Flex** |
+Battleaxe | 10 gp | 1d8 slashing | 4 lb. | Versatile (1d10) | **Topple** |
 Flail | 10 gp | 1d8 bludgeoning | 2 lb. | — | __Sap__ |
-Glaive | 20 gp | 1d10 slashing | 6 lb. | Heavy, reach, two-handed | **Cleave** |
+Glaive | 20 gp | 1d10 slashing | 6 lb. | Heavy, reach, two-handed | **Graze** |
 Greataxe | 30 gp | 1d12 slashing | 7 lb. | Heavy, two-handed  | **Cleave** |
-Greatsword | 50 gp | 2d6 slashing | 6 lb. | Heavy, two-handed | **Cleave** |
+Greatsword | 50 gp | 2d6 slashing | 6 lb. | Heavy, two-handed | **Graze** |
 Halberd | 20 gp | 1d10 slashing | 6 lb. | Heavy, reach, two-handed | **Cleave** |
 Lance | 10 gp | 1d12 piercing | 6 lb. | Reach, special | **Topple** |
-Longsword | 15 gp | 1d8 slashing | 3 lb. | Versatile (1d10) | **Flex**   |
+Longsword | 15 gp | 1d8 slashing | 3 lb. | Versatile (1d10) | **Sap**   |
 Maul | 10 gp | 2d6 bludgeoning | 10 lb. | Heavy, two-handed | **Topple** |
 Morningstar | 15 gp | 1d8 piercing | 4 lb. | — | **Sap**    |
 Pike | 5 gp | 1d10 piercing | 18 lb. | Heavy, reach, two-handed | **Push**   |
 Rapier | 25 gp | 1d8 piercing | 2 lb. | Finesse  | **Vex**    |
 Scimitar | 25 gp | 1d6 slashing | 3 lb. | Finesse, light | **Nick**   |
 Shortsword | 10 gp | 1d6 piercing | 2 lb. | Finesse, light  | **Vex**    |
-Trident | 5 gp | 1d6 piercing | 4 lb. | Thrown (range 20/60), versatile (1d8) | **Flex**   |
-War pick | 5 gp | 1d8 piercing | 2 lb. | — | **Slow**   |
-Warhammer | 15 gp | 1d8 bludgeoning | 2 lb. | Versatile (1d10)  | **Flex**   |
-Whip | 2 gp | 1d4 slashing | 3 lb. | Finesse, reach | **Sap**    |
+Trident | 5 gp | 1d6 piercing | 4 lb. | Thrown (range 20/60), versatile (1d8) | **Topple**   |
+War pick | 5 gp | 1d8 piercing | 2 lb. | — | **Sap**   |
+Warhammer | 15 gp | 1d8 bludgeoning | 2 lb. | Versatile (1d10)  | **Push**   |
+Whip | 2 gp | 1d4 slashing | 3 lb. | Finesse, reach | **Slow**    |
 
 # Martial Ranged Weapons
 
@@ -133,7 +132,7 @@ Whip | 2 gp | 1d4 slashing | 3 lb. | Finesse, reach | **Sap**    |
 | ------ | ----- | ------ | ------ | ---------- | -------- |
 Blowgun | 10 gp | 1 piercing | 1 lb. | Ammunition (range 25/100), loading | **Vex**  |
 Crossbow, hand | 75 gp | 1d6 piercing | 3 lb. | Ammunition (range 30/120), light, loading | **Vex**  |
-Crossbow, heavy | 50 gp | 1d10 piercing | 18 lb. | Ammunition (range 100/400), heavy, loading, two-handed  | **Slow** |
+Crossbow, heavy | 50 gp | 1d10 piercing | 18 lb. | Ammunition (range 100/400), heavy, loading, two-handed  | **Push** |
 Longbow | 50 gp | 1d8 piercing | 2 lb. | Ammunition (range 150/600), heavy, two-handed  | **Slow** |
 Net | 1 gp | — | 3 lb. | Special, thrown (range 5/15) | —        |
 

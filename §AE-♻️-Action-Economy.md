@@ -101,14 +101,17 @@ Lastly, there are _readied actions_. A readied action is an action that a player
 - On your turn, take the **Ready** action: choose a **trigger** you can perceive and **either**:
   - **Take one Action** when it triggers **(no Extra Attack; that’s only on your turn)**, **or**
   - **Move up to your Speed** when it triggers.  
-- **Ready a Spell**: the spell must have **casting time = 1 action**; you **cast now**, **hold via Concentration**, and **release with your Reaction** when the trigger happens. If the trigger **doesn’t** happen by the start of your next turn, the **spell slot is spent**. :contentReference[oaicite:8]{index=8}
-- **You can’t Ready a Bonus Action.** :contentReference[oaicite:9]{index=9}
+- **Ready a Spell**: the spell must have **casting time = 1 action**; you **cast now**, **hold via Concentration**, and **release with your Reaction** when the trigger happens. If the trigger **doesn’t** happen by the start of your next turn, the **spell slot is spent**. 
+
+- **You can’t Ready a Bonus Action.** 
 
 ## Spellcasting economy  
 - **One Spell with a Spell Slot per Turn:** “On a turn, you can expend **only one spell slot** to cast a spell.”  
   - You can still cast **cantrips** freely.  
-  - If a spell is cast **without** expending a slot (feature, item, free casting), it doesn’t count against this limit. :contentReference[oaicite:10]{index=10}
-- **Action Surge can’t be Magic** (Fighter 2024): the extra action from **Action Surge** **can’t** be the **Magic** action. (You can still Attack, Dash, etc.) :contentReference[oaicite:11]{index=11}
+  - If a spell is cast **without** expending a slot (feature, item, free casting), it doesn’t count against this limit. 
+
+- **Action Surge can’t be Magic** (Fighter 2024): the extra action from **Action Surge** **can’t** be the **Magic** action. (You can still Attack, Dash, etc.) 
+
 
 ##  Does Wielding Two Weapons Grant a Bonus Action?
 $Yes.$
@@ -117,6 +120,6 @@ $Yes.$
 
 - If you **take the Attack action** and attack with a **Light** melee weapon in one hand, you can make **one extra attack as a Bonus Action** with a **different Light** melee weapon.  
 - You **don’t add** your ability mod to the **damage** of that Bonus Action attack (unless negative) **unless** you have the **Two-Weapon Fighting** Fighting Style feat.  
-- If either weapon has **Thrown**, you can throw it instead of making a melee attack. :contentReference[oaicite:12]{index=12}
+- If either weapon has **Thrown**, you can throw it instead of making a melee attack.  
 - **Ready** doesn’t give you **Extra Attack**; that only applies when you take the **Attack action on *your* turn**.
 - **You can’t ready a Bonus Action.** You can ready **an action or movement** only.

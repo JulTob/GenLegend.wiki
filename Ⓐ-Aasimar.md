@@ -39,6 +39,9 @@ Here are the transformation options:
   - Two spectral wings sprout from your back temporarily. Until the transformation ends, you have a [Fly Speed](https://5e.tools/variantrules.html#fly%20speed_xphb) equal to your [Speed](https://5e.tools/variantrules.html#speed_xphb).
 
 - ### Inner Radiance. 
+<img src="https://www.artofmtg.com/wp-content/uploads/2016/03/Descend-upon-the-Sinful-Shadows-over-Innistrad-Art.jpg" 
+align="right" width = 300 >
+
   - Searing light temporarily radiates from your eyes and mouth. For the duration, you shed [Bright Light](https://5e.tools/variantrules.html#bright%20light_xphb) in a 10-foot radius and [Dim Light](https://5e.tools/variantrules.html#dim%20light_xphb) for an additional 10 feet, and at the end of each of your turns, each creature within 10 feet of you takes Radiant damage equal to your [Proficiency Bonus](https://5e.tools/variantrules.html#proficiency_xphb).
 
 - ### Necrotic Shroud. 

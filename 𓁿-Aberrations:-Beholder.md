@@ -13,13 +13,22 @@ A beholder's spheroid body levitates at all times, and its great bulging eye sit
 ***Xenophobic Isolationists.*** Enemies abound, or so every beholder believes. Beholders are convinced that other creatures resent them for their brilliance and magical power, even as they dismiss those lesser creatures as crude and disgusting. Beholders always suspect others of plotting against them, even when no other creatures are around.
 
 <img 
-src="https://5e.tools/img/bestiary/MM/Beholder.jpg"
+src="https://www.mtgpics.com/pics/art/sld/1786.jpg"
 alt="DD" 
 width= 300
 align="right">
 
 
 The disdain a beholder has for other creatures extends to other beholders. Each beholder believes its form to be an ideal, and that any deviation from that form is a flaw in the racial purity of its kind. Beholders vary greatly in their physical forms, making conflict between them inevitable. Some beholders are protected by overlapping chitinous plates. Some have smooth hides. Some have eyestalks that writhe like tentacles, while others' stalks bear crustacean-like joints. Even slight differences of coloration in hide can turn two beholders into lifelong enemies.
+
+
+
+<img 
+src="https://www.mtgpics.com/pics/art/afr/101.jpg"
+alt="DD" 
+width= 200
+align="left">
+
 
 ***Eye Tyrant.*** Some beholders manage to channel their xenophobic tendencies into a terrible despotism. Rather than live in isolation, the aptly named eye tyrants enslave those other creatures, founding and controlling vast empires. An eye tyrant sometimes carves out a domain within or under a major city, commanding networks of agents that operate on their master's behalf.
 
@@ -35,6 +44,12 @@ When fighting inside its lair, a beholder can invoke the ambient magic to take l
 - A 50-foot-square area of ground within 120 feet of the beholder becomes slimy; that area is difficult terrain until initiative count 20 on the next round.
 - Walls within 120 feet of the beholder sprout grasping appendages until initiative count 20 on the round after next. Each creature of the beholder's choice that starts its turn within 10 feet of such a wall must succeed on a DC 15 Dexterity saving throw or be grappled. Escaping requires a successful DC 15 Strength (Athletics) or Dexterity (Acrobatics) check.
 - An eye opens on a solid surface within 60 feet of the beholder. One random eye ray of the beholder shoots from that eye at a target of the beholder's choice that it can see. The eye then closes and disappears.
+
+
+<img 
+src="https://www.artofmtg.com/wp-content/uploads/2021/12/Revealing-Eye-Innistrad-Crimson-Vow-MtG-Art.jpg"
+width= 300
+align="right">
 
 The beholder can't repeat an effect until they have all been used, and it can't use the same effect two rounds in a row.
 #### Regional Effects

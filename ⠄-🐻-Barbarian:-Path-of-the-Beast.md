@@ -32,6 +32,9 @@ Origin of the Beast |  
 <div class="col-lg-12" bis_skin_checked="1">
 <p>Source: Tasha's Cauldron of Everything</p>
 <h3 id="toc0"><span>Form of the Beast</span></h3>
+
+
+
 <p>Starting when you choose this path at 3rd level, when you enter your 
 rage, you can transform, revealing the bestial power within you. Until 
 the rage ends, you manifest a natural weapon. It counts as a simple 
@@ -54,7 +57,13 @@ you can see within 10 feet of you hits you with an attack roll, you can
 use your reaction to swipe your tail and roll a d8, applying a bonus to 
 your AC equal to the number rolled, potentially causing the attack to 
 miss you.</p>
+
+
 <h3 id="toc1"><span>Bestial Soul</span></h3>
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2014/06/Garruk-Apex-Predator-MtG-Art.jpg"
+width= 300 align="right">
+
 <p>Beginning at 6th level, the feral power within you increases, causing
  the natural weapons of your Form of the Beast to count as magical for 
 the purpose of overcoming resistance and immunity to nonmagical attacks 

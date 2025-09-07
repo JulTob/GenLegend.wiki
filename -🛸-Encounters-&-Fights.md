@@ -1,5 +1,8 @@
 # Encounter Building
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Laezel-Vlaakiths-Champion-Battle-for-Baldurs-Gate-MtG-Art.jpg"
+width= 250 align="right">
+
 This section introduces new guidelines for building combat encounters, offering an alternative to the rules in the Dungeon Master's Guide. This system uses the same underlying math but presents it in a more flexible way.
 
 ## Step 1: Assess the Characters

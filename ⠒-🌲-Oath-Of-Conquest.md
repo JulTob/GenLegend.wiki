@@ -8,8 +8,8 @@ The Oath of Conquest calls to those Paladins who seek glory in battle and the su
 
 # Oath of Conquest: The Iron Rule
 
-<img src="https://cards.scryfall.io/art_crop/front/c/3/c36a5462-3a21-4d64-af92-b541b425cdf5.jpg?1562936301"
-width= 200 align="left">
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/12/Thalia-Guardian-of-Thraben-Variant-2-Innistrad-Crimson-Vow-MtG-Art.jpg"
+width= 300 align="left">
 
 The **Oath of Conquest** is not for the faint of heart. It is the path of those who seek glory in battle, who yearn to crush their enemies and rule through sheer might and iron will. Paladins who swear this oath are often known as knight tyrants or iron mongers. For them, it is not enough to establish order—they must crush the forces of chaos and bring everything under their control. These paladins gather in grim orders dedicated to gods or philosophies that value war and well-ordered might above all else.
 

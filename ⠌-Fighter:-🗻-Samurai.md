@@ -1,5 +1,8 @@
 # Samurai: The Way of the Honorable Warrior
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/02/Organic-Extinction-Kamigawa-Neon-Dynasty-MtG-Art.jpg"
+width= 400 align="right">
+
 > “In the heart of battle, the mind must be clear as still water.
 > A warrior’s spirit is tempered in the fires of discipline and duty,
 > And in the face of death, one finds life’s truest clarity.

@@ -1,7 +1,7 @@
 # 🧙‍♂️ Session 0 
 
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5a583a6c-cac4-44ca-aef7-6ae627f09696/ddvb7zz-851e8708-71f5-4c27-b344-c8318776e80a.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzVhNTgzYTZjLWNhYzQtNDRjYS1hZWY3LTZhZTYyN2YwOTY5NlwvZGR2Yjd6ei04NTFlODcwOC03MWY1LTRjMjctYjM0NC1jODMxODc3NmU4MGEuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.o5g2atyhJFz-R_ZYeHXfKfjFbZbwUihjeLGb3Hr553c" 
-align="left" width = 200 >
+align="left" width = 300 >
 
 
 

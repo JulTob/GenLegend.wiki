@@ -6,6 +6,10 @@ width= 250 align="right">
 
 In a typical campaign, characters aren't driven mad by the horrors they face and the carnage they inflict day after day, but sometimes the stress of being an adventurer can be too much to bear. If your campaign has a strong horror theme, you might want to use madness as a way to reinforce that theme, emphasizing the extraordinarily horrific nature of the threats the adventurers face.
 
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2023/01/Intellect-Devourer-MtG-Art.jpg"
+width= 300 align="left">
+
 # Going Mad
 
 Various magical effects can inflict madness on an otherwise stable mind. Certain spells, such as [contact other plane](https://www.dndbeyond.com/spells/contact-other-plane) and [symbol](https://www.dndbeyond.com/spells/symbol), can cause insanity, and you can use the madness rules here instead of the spell effects of those spells. Diseases, poisons, and planar effects such as psychic wind or the howling winds of Pandemonium can all inflict madness. Some artifacts can also break the psyche of a character who uses or becomes attuned to them.

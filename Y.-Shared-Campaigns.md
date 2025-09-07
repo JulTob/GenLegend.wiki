@@ -1,5 +1,8 @@
 Shared Campaigns - Summary
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Elder-Brain-Variant-Battle-for-Baldurs-Gate-MtG-Art.jpg"
+width= 250 align="right">
+
 Overview: Appendix A of Xanathar’s Guide to Everything provides guidance on running a shared campaign, a framework that allows multiple Dungeon Masters (DMs) and players to participate in a single campaign without the need for continuity between sessions. This format is particularly useful for groups with fluctuating attendance or in organized play environments, such as the D&D Adventurers League.
 
 Key Points:

@@ -22,6 +22,10 @@ Lvl | Gloom Stalker Spells
 
 
 <h3 id="toc1"><span>Dread Ambusher</span></h3>
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/12/Vampire-Slayer-Innistrad-Crimson-Vow-MtG-Art-1.jpg"
+width= 300 align="right">
+
 <p>At 3rd level, you master the art of the ambush. You can give yourself
  a bonus to your initiative rolls equal to your Wisdom modifier.</p>
 <p>At the start of your first turn of each combat, your walking speed 

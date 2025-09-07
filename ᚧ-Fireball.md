@@ -1,4 +1,8 @@
 # Fireball
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Fireball-Battle-for-Baldurs-Gate-MtG-Art.jpg" 
+align="right" width = 400 >
+
 *Level 3 Evocation*
 ___
 - **Casting Time:** Action

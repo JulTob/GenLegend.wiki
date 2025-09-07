@@ -9,7 +9,7 @@ Key Points:
 
 ### Shared Campaign Concept:
 <img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Elder-Brain-Battle-for-Baldurs-Gate-MtG-Art.jpg"
-width= 300 align="right">
+width= 300 align="left">
 
 - A shared campaign is episodic rather than continuous, meaning each session is self-contained. Characters can be transferred between different DMs within the same campaign.
 - This setup ensures that a game session can occur as scheduled, even if some players or the usual DM are unavailable.

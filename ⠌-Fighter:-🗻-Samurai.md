@@ -19,6 +19,10 @@ At 3rd level, you embrace the grace and wisdom of the court, for a Samurai’s p
 
 # Tireless Spirit
 
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/01/Heiko-Yamazaki-the-General-Kamigawa-Neon-Dynasty-MtG-Art.jpg"
+width= 300 align="right">
+
 At 10th level, the unyielding resolve within you strengthens. When you call upon your Fighting Spirit and find that your reserves are spent, you may push beyond your limits. Once per long rest, when all your uses of Fighting Spirit have been expended, you can draw on this Tireless Spirit to use it once more. The warrior who endures, who can call upon their spirit when it is most needed, is the one who triumphs.
 
 # Rapid Strike

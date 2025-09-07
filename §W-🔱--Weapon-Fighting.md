@@ -1,6 +1,3 @@
-[![Multiclass Video](https://img.youtube.com/vi/XAAm3WEpwjI/maxresdefault.jpg)](https://youtu.be/XAAm3WEpwjI)
-
-[![Multiclass Video](https://img.youtube.com/vi/TcH7xoDmIu0/maxresdefault.jpg)](https://youtu.be/TcH7xoDmIu0)
 
 <img src="https://cards.scryfall.io/art_crop/front/0/7/0727f65b-cfbe-47d5-87c6-239cf8d93ca6.jpg?1627709289"
 width= 200 align="left">
@@ -214,3 +211,9 @@ A creature that drinks this via I of liquid gains advantage on saving throws aga
 
 <img src="https://i0.wp.com/dungeonsanddragonsfan.com/wp-content/uploads/2024/09/dnd-weapons-2024-rules-6.png?w=800&ssl=1"
  align="left">
+
+---- 
+
+[![Multiclass Video](https://img.youtube.com/vi/XAAm3WEpwjI/maxresdefault.jpg)](https://youtu.be/XAAm3WEpwjI)
+
+[![Multiclass Video](https://img.youtube.com/vi/TcH7xoDmIu0/maxresdefault.jpg)](https://youtu.be/TcH7xoDmIu0)

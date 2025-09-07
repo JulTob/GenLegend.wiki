@@ -1,5 +1,8 @@
 # Tool Proficiencies
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Robe-of-the-Archmagi-Battle-for-Baldurs-Gate-MtG-Art.jpg"
+width= 400 align="right">
+
 Tool proficiencies highlight a character's background and talents. They often overlap with skills, and this section provides various ways to integrate tools into gameplay.
 
 ## Tools and Skills Together

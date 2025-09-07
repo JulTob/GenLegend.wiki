@@ -5,9 +5,10 @@ width= 400 align="right">
 > 🔅 _Gods of light – including Helm, Lathander, Pholtus, Branchala, the Silver Flame, Belenus, Apollo, and Re-Horakhty – promote the ideals of rebirth and renewal, truth, vigilance, and beauty, often using the symbol of the sun. Some of these gods are portrayed as the sun itself or as a charioteer who guides the sun across the sky. Others are tireless sentinels whose eyes pierce every shadow and see through every deception. Some are deities of beauty and artistry, who teach that art is a vehicle for the soul's improvement. Clerics of a god of light are enlightened souls infused with radiance and the power of their gods' discerning vision, charged with chasing away lies and burning away darkness._
 
 
-
-
 # ☀️ Light Domain Spells
+
+<img src="https://cards.scryfall.io/art_crop/front/3/1/31b8f1da-c8ea-41d5-b1ad-b714c22d3683.jpg?1562552997"
+width= 300 align="right">  
 
 
 Cleric Level | Spells

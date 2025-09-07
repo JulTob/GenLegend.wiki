@@ -1,8 +1,8 @@
 # Cleric: Grave Domain
 
-
-<img src="https://cards.scryfall.io/art_crop/front/9/8/98951dea-df48-4f1b-a7cf-f14b2d36300f.jpg?1562791351"
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/12/Cemetery-Protector-MtG-Art.jpg"
 width= 300 align="right">
+
 
 > _Gods of the grave watch over the line between life and death. To these deities, death and the afterlife are a foundational part of the multiverse’s workings. To resist death, or to desecrate the dead’s rest, is an abomination. Deities of the grave include Kelemvor, Wee Jas, the ancestral spirits of the Undying Court, Hades, Anubis, and Osiris. These deities teach their followers to respect the dead and pay them due homage. Followers of these deities seek to put restless spirits to rest, destroy the undead wherever they find them, and ease the suffering of dying creatures. Their magic also allows them to stave off a creature’s death, though they refuse to use such magic to extend a creature’s lifespan beyond its mortal limits._
 
@@ -22,8 +22,10 @@ Cleric Level | Spells
 
 # Circle of Mortality $1$
 
-<img src="https://cards.scryfall.io/art_crop/front/3/1/31b8f1da-c8ea-41d5-b1ad-b714c22d3683.jpg?1562552997"
-width= 200 align="left">  
+
+<img src="https://cards.scryfall.io/art_crop/front/9/8/98951dea-df48-4f1b-a7cf-f14b2d36300f.jpg?1562791351"
+width= 300 align="right">
+
 
 At 1st level, you gain the ability to manipulate the line between life and death. When you would normally roll one or more dice to restore hit points with a spell to a creature at 0 hit points, you instead use the highest number possible for each die.
 
@@ -95,3 +97,6 @@ Starting at 8th level, you add your Wisdom modifier to the damage you deal with 
 width= 300 align="right">  
 
 At 17th level, you can seize a trace of vitality from a parting soul and use it to heal the living. When an enemy you can see dies within 30 feet of you, you or one ally of your choice that is within 30 feet of you regains hit points equal to the enemy’s number of Hit Dice. You can use this feature only if you aren't incapacitated. Once you use it, you can't do so again until the start of your next turn.
+
+
+

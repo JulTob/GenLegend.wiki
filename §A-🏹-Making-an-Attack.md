@@ -88,7 +88,7 @@ If the total of the roll plus modifiers equals or exceeds the target's Armor Cla
 The AC of a character is determined at character creation, whereas the AC of a monster is in its stat block.
 
 ### **Critical hits (damage)**  
-- Roll **all attack damage dice twice** (weapon die and any additional dice like Sneak Attack), then add modifiers once. :contentReference[oaicite:5]{index=5}
+- Roll **all attack damage dice twice** (weapon die and any additional dice like Sneak Attack), then add modifiers once.
 
 
 
@@ -167,7 +167,7 @@ If you are hidden--both unseen and unheard--when you make an attack, you give aw
 
 - **Attacking a target you can’t see** → **disadvantage**.  
 - **Target can’t see you** → **advantage** on your attack.  
-- If you’re **hidden**, your attack reveals your location whether it hits or misses. :contentReference[oaicite:8]{index=8}
+- If you’re **hidden**, your attack reveals your location whether it hits or misses.
 
 
 # Ranged Attacks
@@ -268,10 +268,10 @@ When you take the **Attack action**, you may **equip or unequip one weapon** **w
 ## Quick Rulings People Ask For
 
 - **“Does my spell attack crit?”**  
-  If it’s an **attack roll**, yes—crit rules apply. :contentReference[oaicite:19]{index=19}
+  If it’s an **attack roll**, yes—crit rules apply.  
 - **“Do I still get disadvantage for shooting in melee?”**  
-  Yes: within **5 ft**, seen by the enemy, and it’s a **ranged** attack → **disadvantage**. :contentReference[oaicite:20]{index=20}
+  Yes: within **5 ft**, seen by the enemy, and it’s a **ranged** attack → **disadvantage**. 
 - **“Can I draw/stow during Extra Attack?”**  
-  Yes—**one equip/unequip per attack** of the **Attack action** (before/after each). :contentReference[oaicite:21]{index=21}
+  Yes—**one equip/unequip per attack** of the **Attack action** (before/after each). 
 
 

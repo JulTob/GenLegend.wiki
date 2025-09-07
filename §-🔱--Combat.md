@@ -310,7 +310,7 @@ width= 300 align="right">
 
 
 
-
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Shadowheart-Dark-Justiciar-Battle-for-Baldurs-Gate-MtG-Art.jpg">
 
 
 

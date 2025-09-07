@@ -64,19 +64,21 @@ width= 300 align="right">
   - Split movement **before/after/between** actions.  
 
 - ## Free Item Interaction
-  Once per turn, not considered a proper action.   
+  Once per each turn, not considered a proper action, you have **One free object interaction**.   
   Every character can interact with ___one___ object during their turn.    
   This means that a character can be in the middle of combat and still:
-  - Drawing a weapon
-  - pick up a weapon
-  - open or close a door
-  - light a torch
-  - drink a potion 
-  - sheathe a drawn weapon
-  - put away a weapon
-  - and so on.
-  - **One free object interaction** each turn (draw/sheathe, open/close, pick up, drink a potion at your table if allowed as interaction or rule it “Utilize”).  
-  - Complex uses of items/objects = **Utilize** (costs your Action).
+  - Drawing a saber
+  - Sheathe a sword
+  - Pick up a hammer
+  - Open a chest
+  - Close a door
+  - Light a torch
+  - Throw a potion 
+  - Drop a crossbow
+  - Throw a potion to another character  
+  - etc
+
+Complex uses of items/objects = **Utilize** (costs your Action).
 
 
 ## Reactions & Actions Out Of Turn

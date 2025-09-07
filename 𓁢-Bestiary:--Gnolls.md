@@ -1,3 +1,6 @@
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/07/Targ-Nar-Demon-Fang-Gnoll-Adventures-in-the-Forgotten-Realms-MtG-Art.jpg"
+width= 400 align="right">
+
 <h1>Gnoll</h1>
 <div class="description" bis_skin_checked="1"><p><em>Medium humanoid (gnoll), chaotic evil</em></p><p><strong>Armor Class</strong> 15 (hide armor, shield)</p><p><strong>Hit Points</strong> 22 (5d8)</p><p><strong>Speed</strong> 30 ft.</p>
 

@@ -1,5 +1,8 @@
 # [Quests](https://www.fantasynamegenerators.com/quest-descriptions.php)
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Baldurs-Gate-Battle-for-Baldurs-Gate-MtG-Art.jpg"
+width= 350 align="right">
+
 ### Universals 
 1. Liberation From Slavery
 2. Learning

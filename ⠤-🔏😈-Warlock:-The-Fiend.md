@@ -25,6 +25,8 @@ Spell Level Spells
 
 ## Dark One’s Blessing
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2015/07/Altars-Reap-Battle-for-Zendikar-MtG-Art.jpg" width= 300 align="left">
+
 Starting at 1st level, when you reduce a hostile creature to 0 hit points, you gain temporary hit points equal to your Charisma modifier + your warlock level (minimum of 1).
 
 

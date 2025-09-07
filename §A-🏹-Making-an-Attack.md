@@ -2,6 +2,55 @@
 
 # Making an Attack
 
+```mermaid
+flowchart TD
+    pick@{ shape: notch-pent, label: "Pick a target in range"}
+    roll@{ shape: hex, label: "Roll"}
+    crithit@{ shape: hex, label: "d20 = 20"}
+    critmiss@{ shape: hex, label: "d20 = 1"}
+    roll1@{ shape: hex, label: "d20"}
+
+    roll2@{ shape: lean-r, label: "ability + other bonuses"}
+    roll3@{ shape: diam, label: "if trained"}
+    roll4@{ shape: lean-r, label: "proficiency"}
+   
+    rolledAC@{ shape: diam, label: "If ≥ target AC"}
+
+    hit@{ shape: curv-trap, label: "Hits"}
+    crit@{ shape: curv-trap, label: "Crit"}
+
+    miss@{ shape: div-rect, label: "Miss"}
+    dmg@{ shape: win-pane, label: "Roll damage"}
+   
+
+    pick --> roll
+
+    roll --> crithit
+    crithit --> crit
+    crit --> dmg
+    
+
+
+    roll --> roll1 --> roll2 --> roll3
+    roll3 --> roll4 --> rolledAC
+    roll3 --x rolledAC
+
+    rolledAC --> hit 
+    rolledAC --x miss 
+   
+    roll --> critmiss
+    critmiss --> miss
+
+    hit --> dmg
+
+```
+
+> 1) .  
+> 2)   
+> 3) .  
+> :contentReference[oaicite:0]{index=0}
+
+
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5a583a6c-cac4-44ca-aef7-6ae627f09696/ddnydkc-0c23a3af-f366-40e8-83ff-6cd894846b67.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzVhNTgzYTZjLWNhYzQtNDRjYS1hZWY3LTZhZTYyN2YwOTY5NlwvZGRueWRrYy0wYzIzYTNhZi1mMzY2LTQwZTgtODNmZi02Y2Q4OTQ4NDZiNjcuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.o1aBZq4kMPg1Eeee44DfDPl_6mer0CTwFAIXGBYGLWQ" 
 align="left" width = 300 >
 
@@ -184,7 +233,7 @@ You are proficient with your unarmed strikes.
 width= 300 align="right">
 
 In a fight, everyone is constantly watching for enemies
-to drop their guardo Vou can rarely move heedlessly past your foes without putting yourself in danger; doing so provokes an opportunity attack.
+to drop their guardo You can rarely move heedlessly past your foes without putting yourself in danger; doing so provokes an opportunity attack.
 Vou can make an opportunity attack when a hostile creature that you can see moves out of your reach. To make the opportunity attack, you use your reaction
 to make one melee atlack against the provoking
 creature. The atlack interrupts the provoking creature's movement, occurring right before the creature

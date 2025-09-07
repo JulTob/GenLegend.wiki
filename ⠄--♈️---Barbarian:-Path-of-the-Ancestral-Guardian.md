@@ -54,7 +54,7 @@ After you cast either spell in this way, you can't use this feature again until 
 # Vengeful Ancestors
 
 <img 
-src="https://cards.scryfall.io/art_crop/front/f/e/fe0ed348-e4ed-4b6a-b9d9-03539a6fb42a.jpg?1604194202"
+src="https://www.artofmtg.com/wp-content/uploads/2020/09/Jace-Mirror-Mage-Zendikar-Rising-MtG-Art.jpg"
 alt="Barbarian" 
 width= 300
 align="right">

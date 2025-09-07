@@ -303,7 +303,12 @@ Key Points:
 - Narrative and Combat Balance: While many encounters are combat-oriented, others offer narrative depth, such as encountering a peculiar object or weather event.
 - Customization Encouraged: DMs are encouraged to adjust these encounters to better fit their campaign’s story and player dynamics.
 
-Encounter Building Guidelines
+# Encounter Building Guidelines
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Firkraag-Cunning-Instigator-Battle-for-Baldurs-Gate-MtG-Art.jpg" 
+align="right" 
+width = 300 >
+
 
 Step 1: Assess Party Level and Size
 

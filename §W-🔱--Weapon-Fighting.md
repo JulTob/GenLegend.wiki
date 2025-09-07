@@ -69,13 +69,13 @@ Certain classes grant you the ability to exploit **Weapon Mastery**. Each master
 | Mastery    | Effect                                                                                  |
 | ---------- | --------------------------------------------------------------------------------------- |
 | **Cleave** | On a hit, deal damage to another creature within 5 feet of your target (lesser damage). |
-| **Graze**  | On a miss, still deal damage equal to ability modifier.                                 |
-| **Nick**   | Make an extra attack as part of the same Attack action (off-hand).                      |
-| **Push**   | On a hit, push target 10 feet if not more than one size larger.                         |
-| **Sap**    | On a hit, target has Disadvantage on its next attack.                                   |
-| **Slow**   | On a hit, reduce target’s speed by 10 feet until end of its next turn.                  |
-| **Topple** | On a hit, target makes a Strength save or is knocked Prone.                             |
-| **Vex**    | On a hit, you have Advantage on your next attack against that creature.                 |
+| **Graze**  | On a miss, still deal damage equal to ability modifier. |
+| **Nick**   | Make an extra attack as part of the same Attack action (off-hand). |
+| **Push**   | On a hit, push target 10 feet if not more than one size larger. |
+| **Sap**    | On a hit, target has Disadvantage on its next attack. |
+| **Slow**   | On a hit, reduce target’s speed by 10 feet until end of its next turn. |
+| **Topple** | On a hit, target makes a Strength save or is knocked Prone. |
+| **Vex**    | On a hit, you have Advantage on your next attack against that creature.  |
 
 
 # Simple Melee Weapons
@@ -99,7 +99,7 @@ Spear | 1 gp | 1d6 piercing | 3 lb. | Thrown (range 20/60), versatile (1d8) | **
 Crossbow, light | 25 gp | 1d8 piercing | 5 lb. | Ammunition (range 80/320), loading, two-handed | **Slow** |
 Dart | 5 cp | 1d4 piercing | 1/4 lb. | Finesse, thrown (range 20/60) | **Vex**  |
 Shortbow | 25 gp | 1d6 piercing | 2 lb. | Ammunition (range 80/320), two-handed  | **Vex**  |
-Sling | 1 sp | 1d4 bludgeoning | — | Ammunition (range 30/120) | **Sap**  |
+Sling | 1 sp | 1d4 bludgeoning | — | Ammunition (range 30/120) | **Slow**  |
 
 
 
@@ -147,8 +147,8 @@ align="right">
 
 Martial Ranged Weapons | Cost | Damage | Weight | Properties
 -- | -- | -- | -- | --
-Pistol | 250 gp | 1d10 piercing | 3 lb. | Ammunition (range 30/90), loading
-Musket | 500 gp | 1d12 piercing | 10 lb. | Ammunition (range 40/120), loading, two-handed
+Pistol | 250 gp | 1d10 piercing | 3 lb. | Ammunition (range 30/90), loading, (Vex)
+Musket | 500 gp | 1d12 piercing | 10 lb. | Ammunition (range 40/120), loading, two-handed (Topple)
 Bullets (10) | 3gp | - | 2 lb. | -
 
 <h1 id="toc2"><span>Futuristic Items</span></h1>
@@ -156,9 +156,9 @@ Bullets (10) | 3gp | - | 2 lb. | -
 
 Martial Ranged Weapons | Cost | Damage | Weight | Properties
 -- | -- | -- | -- | --
-Laser pistol | - | 3d6 radiant | 2 lb. | Ammunition (range 40/120), reload (50 shots)
-Antimatter rifle | - | 6d8 necrotic | 10 lb. | Ammunition (range 120/360), reload (2 shots), two-handed
-Laser rifle | - | 3d8 radiant | 7 lb. | Ammunition (range 100/300), reload (30 shots), two-handed
+Laser pistol | - | 3d6 radiant | 2 lb. | Ammunition (range 40/120), reload (50 shots), (Sap)
+Antimatter rifle | - | 6d8 necrotic | 10 lb. | Ammunition (range 120/360), reload (2 shots), two-handed, (Slow)
+Laser rifle | - | 3d8 radiant | 7 lb. | Ammunition (range 100/300), reload (30 shots), two-handed, (Push)
 Energy cell | - | - | 5oz. | -
 
 

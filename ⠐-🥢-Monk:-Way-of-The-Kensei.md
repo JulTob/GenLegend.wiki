@@ -8,6 +8,9 @@ width= 300 align="right">
 
 # Path of the Kensei
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2015/04/Graceblade-Artisan-Dragons-of-Tarkir-MtG-Artwork.jpg"
+width= 350 align="right">
+
 When you choose this tradition at 3rd level, your special martial arts training leads you to master the use of certain weapons. This path also includes instruction in the deft strokes of calligraphy or painting. You gain the following benefits:
 
 ### Kensei Weapons. 

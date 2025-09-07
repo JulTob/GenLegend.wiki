@@ -53,10 +53,6 @@ After you cast either spell in this way, you can't use this feature again until 
 
 # Vengeful Ancestors
 
-<img 
-src="https://www.artofmtg.com/wp-content/uploads/2020/09/Jace-Mirror-Mage-Zendikar-Rising-MtG-Art.jpg"
-alt="Barbarian" 
-width= 300
-align="right">
+
 
 At 14th level, your ancestral spirits grow powerful enough to retaliate. When you use your Spirit Shield to reduce the damage of an attack, the attacker takes an amount of force damage that your Spirit Shield prevents.

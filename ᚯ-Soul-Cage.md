@@ -1,5 +1,8 @@
 # Soul Cage
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Summon-Undead-Battle-for-Baldurs-Gate-MtG-Art.jpg"
+width= 300 align="left">
+
 **Level:** 6th  
 **School:** Necromancy  
 **Casting Time:** 1 reaction, which you take when a humanoid you can see within 60 feet of you dies  

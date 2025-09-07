@@ -1,4 +1,8 @@
 # Blur
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2022/05/Blur-Battle-for-Baldurs-Gate-MtG-Art.jpg"
+width= 400 align="right">
+
 *Level 2 Illusion*
 ___
 - **Casting Time:** Action

@@ -45,47 +45,33 @@ flowchart TD
 
 ```
 
-> 1) .  
-> 2)   
-> 3) .  
-> :contentReference[oaicite:0]{index=0}
-
+## The 3–Step Attack Flow
 
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5a583a6c-cac4-44ca-aef7-6ae627f09696/ddnydkc-0c23a3af-f366-40e8-83ff-6cd894846b67.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzVhNTgzYTZjLWNhYzQtNDRjYS1hZWY3LTZhZTYyN2YwOTY5NlwvZGRueWRrYy0wYzIzYTNhZi1mMzY2LTQwZTgtODNmZi02Y2Q4OTQ4NDZiNjcuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.o1aBZq4kMPg1Eeee44DfDPl_6mer0CTwFAIXGBYGLWQ" 
-align="left" width = 300 >
+align="right" width = 300 >
 
 Whether you're striking with a melee weapon, firing a weapon at range, or making an attack roll as part of a spell, an attack has a simple structure.
 
+1. **Choose a target**  
+   - A creature, object, or location within the attack’s range.
 
+2. **Determine modifiers**  
+   - The DM determines whether the target has cover and whether you have advantage or disadvantage against the target. Then you add:
+     - **Ability Modifier**
+       - STR or DEX.
+     - **Proficiency Bonus**
+       - Add it if you’re proficient with the weapon (or it’s a spell attack you’re proficient with). 
 
-1. ### Choose a target. 
-   - Pick a target within your attack's range: a creature, an object, or a location.
-
-
-
-2. ### Determine modifiers. 
-   - The DM determines whether the target has cover and whether you have advantage or disadvantage against the target. In addition, spells, special abilities, and other effects can apply penalties or bonuses to your attack roll.
-   - Ability Modifier
-     - `%DEX / %STR`
-   - Proficiency Bonus
-     - Add your Proficiency Bonus to the roll if you are proficient with the weapon. 
-
-
-
-3. ### Resolve the attack. 
-   - You make the attack roll. 
-   - On a hit, you roll damage, unless the particular attack has rules that specify otherwise. 
+3. **Resolve the attack**  
+   - Roll the attack. 
+     - Rolling a $1$ always misses.
+     - Rolling a $20$ always hits, and doubles the number of damage die.
+   - On a hit, roll damage and apply any extra effects the attack specifies.
    - Some attacks cause special effects in addition to or instead of damage.
 
+> If you’re rolling an **attack roll**, you’re **making an attack**.
+
 If there's ever any question whether something you're doing counts as an attack, the rule is simple: if you're making an attack roll, you're making an attack.
-
-
-4. ###  Criticals
-   - Rolling a $1$ always misses.
-   - Rolling a $20$ always hits.
-
-
-
 
 
 # Attack Rolls
@@ -101,7 +87,8 @@ If the total of the roll plus modifiers equals or exceeds the target's Armor Cla
 
 The AC of a character is determined at character creation, whereas the AC of a monster is in its stat block.
 
-
+### **Critical hits (damage)**  
+- Roll **all attack damage dice twice** (weapon die and any additional dice like Sneak Attack), then add modifiers once. :contentReference[oaicite:5]{index=5}
 
 
 
@@ -127,6 +114,13 @@ Some spells also require an attack roll.
 
 The ability modifier used for a spell attack depends on the spellcasting ability of the spellcaster.
 
+- **Ability modifier**  
+  - Melee weapon: usually **STR**  
+  - Ranged weapon: usually **DEX**  
+  - **Finesse**: choose STR or DEX  
+  - **Thrown** melee weapon used at range: still uses the melee ability. 
+- **Proficiency bonus**  
+  Add it if you’re proficient with the weapon or it’s your spell attack. 
 
 
 # Proficiency Bonus. 
@@ -169,6 +163,11 @@ When a creature can't see you, you have advantage on attack rolls against it.
 
 If you are hidden--both unseen and unheard--when you make an attack, you give away your location when the attack hits or misses.
 
+## Advantage, Stealth, and Not Seeing Each Other
+
+- **Attacking a target you can’t see** → **disadvantage**.  
+- **Target can’t see you** → **advantage** on your attack.  
+- If you’re **hidden**, your attack reveals your location whether it hits or misses. :contentReference[oaicite:8]{index=8}
 
 
 # Ranged Attacks
@@ -179,6 +178,9 @@ A monster might shoot spines from its tail.
 
 Many spells also involve making a ranged attack.
 
+- You can only attack **within the listed range**.  
+  If a weapon/spell shows two numbers (e.g., 80/320), the first is **normal range**; the second is **long range** (attacks beyond normal range are at **disadvantage**; beyond long range is **illegal**). 
+- **Close combat penalty:** if you’re **within 5 feet** of an enemy who can see you and isn’t incapacitated, your **ranged attack roll** (weapon or spell) has **disadvantage**.
 
 
 # Range
@@ -227,25 +229,49 @@ On a hit, an unarmed strike deals bludgeoning damage equal to 1 + your Strength 
 You are proficient with your unarmed strikes.
 
 
-# OPPORTUNITY ATTACKS
+# Opportunity Attacks (OA)
 
 <img src="https://cards.scryfall.io/art_crop/front/1/9/191a73b3-9efc-4f79-bf10-e8e2d6951c6c.jpg?1681158642"
 width= 300 align="right">
 
-In a fight, everyone is constantly watching for enemies
-to drop their guardo You can rarely move heedlessly past your foes without putting yourself in danger; doing so provokes an opportunity attack.
-Vou can make an opportunity attack when a hostile creature that you can see moves out of your reach. To make the opportunity attack, you use your reaction
-to make one melee atlack against the provoking
-creature. The atlack interrupts the provoking creature's movement, occurring right before the creature
-leaves your reach.
-
-Vou can avoid provoking an opportunity attack by taking the Disengage action. Vou also don't provoke an opportunity attack when you teleport or when someone or something moves you without using your movement, action, or reaction. For example, you don't provoke an opportunity atlack if an explosion huris you out of a foe's reach or if gravity causes you to fall past an enemy.
-
-# TWO-WEAPON FIGHTING
-When you take the Attack action and attack with a light melee weapon that you're holding in one hand, you can use a bonus action to atlack with a different light melee weapon that you're holding in the other hand. Vou don't add your ability modifier to the damage of the bonus atlack, unless that modifier is negative.
-If either weapon has the thrown property, you can throw the weapon, instead of making a melee atlack with il.
+- You can make an **OA** when a creature you can see **leaves your reach** (whether by action, bonus action, reaction, or a movement speed).  
+- Take a **reaction** to make **one melee weapon or unarmed** attack; it resolves **just before** the creature leaves your reach.  
+- **No OA** if it **Disengages**, **teleports**, or is moved without using its movement/action/bonus/reaction. 
 
 
+## Equipping and Stowing During the Attack (2024 change)
 
+When you take the **Attack action**, you may **equip or unequip one weapon** **with each attack** (before or after that attack).  
+- “Equip” includes drawing or picking up; “unequip” includes sheathing, stowing, or dropping.  
+- This makes **weapon swapping** within your multi-attack sequences explicit.
+
+
+## Two-Weapon Fighting 
+
+- **Light (property):**  
+  If you take the **Attack action** and attack with a **Light** weapon, you can make **one extra attack as a bonus action** later that turn with a **different Light** weapon.  
+  You **don’t add your ability modifier** to this bonus-action attack’s damage (unless negative).
+
+- **Nick (weapon mastery):**  
+  Lets you take that **extra Light attack as part of your Attack action** (not a bonus action). **Once per turn.** (Great to free your bonus action.)  
+
+- **Thrown (property) quality-of-life:**  
+  If a weapon has **Thrown**, you can **draw it as part of the attack** you throw—very handy for off-hand tosses. If the weapon is melee, you still use the **melee ability** for attack and damage. 
+
+> **Practical patterns**
+> - *Classic dual-wield:* shortsword (Attack) → dagger (bonus-action Light attack).  
+> - *Nick unlocked:* shortsword (Attack) → **Nick** off-hand attack **inside the Attack action**, keep your bonus for something else.  
+> - *Thrown off-hand:* handaxe (Attack) → draw & throw second Light weapon as the Light bonus-action attack.  
+
+---
+
+## Quick Rulings People Ask For
+
+- **“Does my spell attack crit?”**  
+  If it’s an **attack roll**, yes—crit rules apply. :contentReference[oaicite:19]{index=19}
+- **“Do I still get disadvantage for shooting in melee?”**  
+  Yes: within **5 ft**, seen by the enemy, and it’s a **ranged** attack → **disadvantage**. :contentReference[oaicite:20]{index=20}
+- **“Can I draw/stow during Extra Attack?”**  
+  Yes—**one equip/unequip per attack** of the **Attack action** (before/after each). :contentReference[oaicite:21]{index=21}
 
 

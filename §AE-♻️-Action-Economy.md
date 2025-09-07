@@ -49,7 +49,7 @@ Dungeons & Dragons allows abilities to be used in any order that the player wish
 - ## Bonus action. 
   - You have a **Bonus Action only if** something says you do (class, feat, spell, item).  
   - **You can’t take more than one Bonus Action** on a turn.  
-
+  - Many tables allow for 'Drinking a potion' to be a Bonus Action
 
 
 

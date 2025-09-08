@@ -86,7 +86,8 @@ is "traoce.") While meditatiog, you cao dream after a fashioo; such dreams are a
 Languages. Vou cao speak, read, and write Common aod Elvish. Elvish is fluid, wilh subtle iotonatioos aod iotricate grammar. Elveo literature is rich aod varied, aod their soogs aod poems are famous among other races. Maoy bards learo lheir laoguage so lhey cao add Elvish ballads lo lheir repertoires.
 Subrace. Aocieot divides amoog the elveo people resulled in lhree maio subraces: high elves, wood elves, aod dark elves, who are commooly called drow. Choose ooe of lhese subraces. lo some worlds, these subraces are divided slill further (such as lhe suo e1ves and mooo elves of the Forgotteo Realms), so if you wish, you can choose a oarrower subrace.
 
-
+<img src="https://www.artofmtg.com/wp-content/uploads/2020/11/Pride-of-the-Perfect-Commander-Legends-MtG-Art.jpg"
+width= 300 align="right">
 
 # HIGH ELF
 As a high elf, you have a keeo mind and a mastery of at least lhe basics of magic. In many of the worlds

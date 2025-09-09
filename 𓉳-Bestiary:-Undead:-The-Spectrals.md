@@ -1,6 +1,9 @@
 <h1>Shadow</h1>
 
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/11/Cipherbound-Spirit-Innistrad-Crimson-Vow-MtG-Art.jpg"
+width= 300 align="right">
+
 > _To light a candle is to cast a shadow._
 
 Shadows are undead that resemble dark exaggerations of humanoid shadows.

@@ -36,6 +36,9 @@ corpse 1d4 hours later.</p></div>
 
 <h1> Specter </h1>
 
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/11/Distracting-Geist-Innistrad-Crimson-Vow-MtG-Art.jpg"
+width= 300 align="right">
+
 A specter is the angry, unfettered spirit of a humanoid that has been prevented from passing to the afterlife.
 Specters no longer possess connections to who or what they were, yet are condemned to walk the world forever.
 Some are spawned when dark magic or the touch of a wraith rips a soul from a living body.

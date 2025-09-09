@@ -1,4 +1,8 @@
 # Psychic Scream
+<img 
+src="https://www.artofmtg.com/wp-content/uploads/2021/05/Eliminate-Strixhaven-MtG-Art.jpg"
+width= 300
+align="right">
 
 - **Level**: 9th-level
 - **School**: Enchantment

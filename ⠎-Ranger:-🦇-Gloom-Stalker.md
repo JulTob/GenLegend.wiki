@@ -49,6 +49,11 @@ Intelligence or Charisma saving throws (your choice).</p>
 you can turn a miss into another strike. Once on each of your turns when
  you miss with a weapon attack, you can make another weapon attack as 
 part of the same action.</p>
+
+
+<img src="https://www.artofmtg.com/wp-content/uploads/2021/10/Kaya-Geist-Hunter-Innistrad-Crimson-Vow-MtG-Art.jpg"
+width= 300 align="right">
+
 <h3 id="toc5"><span>Shadowy Dodge</span></h3>
 <p>Starting at 15th level, you can dodge in unforeseen ways, with wisps 
 of supernatural shadow around you. Whenever a creature makes an attack 

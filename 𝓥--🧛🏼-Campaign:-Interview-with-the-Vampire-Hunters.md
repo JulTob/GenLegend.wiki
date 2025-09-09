@@ -1,10 +1,12 @@
+# Chapter 1: Dining with a $vampire$
+
 <img 
-src="https://cards.scryfall.io/art_crop/front/1/3/13896468-e3d0-4bcb-b09e-b5c187aecb03.jpg?1562826506"
+src="https://www.artofmtg.com/wp-content/uploads/2021/10/Sorin-the-Mirthless-2-Innistrad-Crimson-Vow-MtG-Art.jpg"
 alt="DD" 
 width= 300
 align="right">
 
-# Chapter 1: Dining with a $vampire$
+
 
 > Location: `Innistrad`   
 > Plot Hooks:

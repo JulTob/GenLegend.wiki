@@ -76,8 +76,11 @@ If there's ever any question whether something you're doing counts as an attack,
 
 # Attack Rolls
 
-<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f9bfa2b0-79cf-4855-acd5-509e96a0cfd2/de0ciq5-663c79f1-017a-4065-aa06-f0bae1db0dcd.jpg/v1/fill/w_1029,h_777,q_70,strp/gwyllion_____dnd__commission___by_onyrica_de0ciq5-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTQ0OSIsInBhdGgiOiJcL2ZcL2Y5YmZhMmIwLTc5Y2YtNDg1NS1hY2Q1LTUwOWU5NmEwY2ZkMlwvZGUwY2lxNS02NjNjNzlmMS0wMTdhLTQwNjUtYWEwNi1mMGJhZTFkYjBkY2QuanBnIiwid2lkdGgiOiI8PTE5MjAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.FRMNqOWUZPGE4-_016cpWZxb6lSuf3QaNojBGBB5PRI" 
-align="right" width = 300 >
+<img 
+src="https://5e.tools/img/bestiary/XMM/Gargoyle.webp"
+alt="DD" 
+width= 300
+align="right">
 
 When you make an attack, your attack roll determines whether the attack hits or misses. 
 

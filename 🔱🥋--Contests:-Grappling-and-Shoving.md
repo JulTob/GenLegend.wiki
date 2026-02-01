@@ -17,7 +17,7 @@ The DM can use these contests as models for improvising others.
 # Grappling
 
    <img src="https://cards.scryfall.io/art_crop/front/6/f/6ffa795d-2211-49b0-a6df-812599758f7b.jpg?1631048809"
-width= 300 align="right">
+width= 300 align="left">
 
 When you want to grab a creature or wrestle with it, you can use the Attack action to make a special melee attack, a grapple. 
 
@@ -67,7 +67,7 @@ You succeed automatically if the target is incapacitated.
 
 If you succeed, you either knock the target prone or push it 5 feet away from you.
 
-
+<img src="https://5e.tools/img/bestiary/XMM/Gelatinous%20Cube.webp">
 
 
 

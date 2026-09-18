@@ -1,5 +1,11 @@
 # Bard
  
+<!--
+The Guild's core is **attention**, and each College does something different
+to it rather than spending it: Dance distracts, Glamour attracts, Lore keeps,
+Valor misdirects. Every text is a song, in the register the class settled on,
+and each carries a refrain that returns changed.
+-->
 
  
 Invoking magic through music, dance, and verse, Bards are expert at inspiring others, soothing hurts, disheartening foes, and creating illusions. Bards believe the multiverse was spoken into existence and that remnants of its Words of Creation still resound and glimmer on every plane of existence. Bardic magic attempts to harness those words, which transcend any language.

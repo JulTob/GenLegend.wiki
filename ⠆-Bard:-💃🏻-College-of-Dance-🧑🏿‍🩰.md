@@ -1,6 +1,6 @@
 # College of Dance
 
-**Source:** Player's Handbook
+**Source:** Player's Handbook (2024)
 
 > **Move in Harmony with the Cosmos**
 >

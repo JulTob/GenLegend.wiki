@@ -14,7 +14,7 @@ you say so and carry it without blinking, and the only work in the whole
 > 	You are the master of your destiny.<br>
 > 	The ruler of your own world.<br>
 > 	And you carry yourself as such.<br>
-> 	Your only job, to convince others you are right on that.\n\n
+> 	Your only job, to convince others you are right on that.<br><br>
 > 	You are a bright light.<br>
 > 	And it's better to burn out, than to fade away.
 

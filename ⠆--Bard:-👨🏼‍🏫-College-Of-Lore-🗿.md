@@ -1,5 +1,26 @@
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/392e9096-5ca7-4e9d-914b-15009548ea4c/dfrordn-3ad5e26e-143b-4430-9902-dc36fdc721ab.png/v1/fill/w_1095,h_730,q_70,strp/gateway_to_the_elven_realm_by_elbaha_dfrordn-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODU0IiwicGF0aCI6IlwvZlwvMzkyZTkwOTYtNWNhNy00ZTlkLTkxNGItMTUwMDk1NDhlYTRjXC9kZnJvcmRuLTNhZDVlMjZlLTE0M2ItNDQzMC05OTAyLWRjMzZmZGM3MjFhYi5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.F9cPTxnFWcdR4VLzvsSBK9FR8PAk-SPfXPMgE2D_2r0"
-width= 500 align="right">
+width= 300 align="right">
+
+<!--
+**Keeps.**  Memory is attention that survived, 
+-->
+
+> They are counting on you to forget.<br>
+> One night. One promise. One name nobody says out loud any more.<br>
+> One treaty nobody kept. One story everybody agreed to tell differently.<br>
+> You keep all of it. Word for word. For thirty years, if that is what it takes. <br>
+> The books burn. The witnesses die. The song gets the ending wrong.<br>
+> You are what is left.<br><br>
+> So follow the thread back, through the toasts and the very convenient silences,<br>
+> down to the one small true thing at the end.<br>
+> Then say it out loud at exactly the wrong moment,<br>
+> and watch a great house come apart on a single sentence.
+
+
+
+---
+2014
+---
 
 #  COLLEGE OF LORE
 Bards Of the College of Lore know something about most things, collecting bits of knowledge from sources as diverse as scholarly tomes and peasant tales. Whether singing folk ballads in taverns or elaborate compositions in royal courts, these bards use their gifts to hold audiences spellbound. When the applause dies down, the audience members might find themselves questioning everything they held to be true, from their faith in the priesthood of the local temple to their

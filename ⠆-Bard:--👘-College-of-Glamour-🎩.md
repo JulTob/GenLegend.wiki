@@ -1,19 +1,17 @@
 # College of Glamour
 
 <!--
-**Attracts.**  Attention is the weapon here rather
-than the means: they look, and then they comply.  The organising idea is
-royalty nobody ever audited.  You are the master of your destiny because
-you say so and carry it without blinking, and the only work in the whole
- College is convincing the room you are right about that.
+**Commands.** Attention that obeys. Attention is the weapon here rather than the means: they look, and then they comply.  The organising idea is royalty nobody ever audited.  You are the master of your destiny because you say so and carry it without blinking, and the only work in the whole College is convincing the room you are right about that. The pyrite problem
+
+song: Princes of the Universe
 -->
 > 	Here you are, born to shine.<br>
 > 	You pass like a shooting star.<br>
 > 	Head high. Hands gesturing.<br>
-> 	Presence is the word.<br><br>
+> 	Remember: Presence is the word.<br><br>
 > 	You are the master of your destiny.<br>
 > 	The ruler of your own world.<br>
-> 	And you carry yourself as such.<br>
+> 	And you must carry yourself as such.<br>
 > 	Your only job, to convince others you are right on that.<br><br>
 > 	You are a bright light.<br>
 > 	And it's better to burn out, than to fade away.

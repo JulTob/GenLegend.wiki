@@ -1,6 +1,15 @@
 # College of Valor
 
-*[Home](http://dnd2024.wikidot.com/home:home) » [Classes](http://dnd2024.wikidot.com/class:all) » [Bard](http://dnd2024.wikidot.com/bard:main) » College of Valor*
+> Nobody wants to live forever. Not in your line of work.
+>
+> Somebody has to fill the dreams.<br>
+> Somebody has to go out there and record the stories.<br>
+> Somebody has to inspire the heroes yet to be.<br>
+> Somebody has to stand up against an immense threat. And, hopefully, come out victorious.<br>
+> That should be you.<br>
+> You may get to live forever in a song.<br>
+> Make it worth writing down.<br>
+> Even when you will not be the one writing it down.
 
 **Source:** Player's Handbook
 

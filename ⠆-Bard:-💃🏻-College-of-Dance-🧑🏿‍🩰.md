@@ -2,9 +2,19 @@
 
 **Source:** Player's Handbook (2024)
 
-> **Move in Harmony with the Cosmos**
->
-> Bards of the College of Dance know that the Words of Creation can't be contained within speech or song; the words are uttered by the movements of celestial bodies and flow through the motions of the smallest creatures. These Bards practice a way of being in harmony with the whirling cosmos that emphasizes agility, speed, and grace.
+<!--
+Class Core: Attention
+College Core: Distraction. 
+-->
+
+> 	Do not speak.<br>
+>	Speaking would only slow you down.<br>
+>	No sound, but the sound of your feet.<br>
+>	There are plenty of ways you can win this.<br>
+>	Let them clap.<br>
+>	Let them think this is a party.<br>
+>	Stay on the beat.
+
 
 ## Level 3: Dazzling Footwork
 

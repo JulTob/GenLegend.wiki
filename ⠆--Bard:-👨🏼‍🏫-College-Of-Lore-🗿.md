@@ -16,7 +16,37 @@ width= 300 align="right">
 > Then say it out loud at exactly the wrong moment,<br>
 > and watch a great house come apart on a single sentence.
 
+# College of Lore
 
+*[Home](http://dnd2024.wikidot.com/home:home) » [Classes](http://dnd2024.wikidot.com/class:all) » [Bard](http://dnd2024.wikidot.com/bard:main) » College of Lore*
+
+**Source:** Player's Handbook
+
+> **Plumb the Depths of Magical Knowledge**
+>
+> Bards of the College of Lore collect spells and secrets from diverse sources, such as scholarly tomes, mystical rites, and peasant tales. The college's members gather in libraries and universities to share their lore with one another. They also meet at festivals or affairs of state, where they can expose corruption, unravel lies, and poke fun at self-important figures of authority.
+
+## Level 3: Bonus Proficiencies
+
+You gain proficiency with three skills of your choice.
+
+## Level 3: Cutting Words
+
+You learn to use your wit to supernaturally distract, confuse, and otherwise sap the confidence and competence of others. When a creature that you can see within 60 feet of yourself makes a damage roll or succeeds on an ability check or attack roll, you can take a Reaction to expend one use of your Bardic Inspiration; roll your Bardic Inspiration die, and subtract the number rolled from the creature's roll, reducing the damage or potentially turning the success into a failure.
+
+## Level 6: Magical Discoveries
+
+You learn two spells of your choice. These spells can come from the [Cleric](http://dnd2024.wikidot.com/cleric:spell-list), [Druid](http://dnd2024.wikidot.com/druid:spell-list), or [Wizard](http://dnd2024.wikidot.com/wizard:spell-list) spell list or any combination thereof (see a class's section for its spell list). A spell you choose must be a cantrip or a spell for which you have spell slots, as shown in the Bard Features table.
+
+You always have the chosen spells prepared, and whenever you gain a Bard level, you can replace one of the spells with another spell that meets these requirements.
+
+## Level 14: Peerless Skill
+
+When you make an ability check or attack roll and fail, you can expend one use of Bardic Inspiration; roll the Bardic Inspiration die, and add the number rolled to the d20, potentially turning a failure into a success. On a failure, the Bardic Inspiration isn't expended.
+
+---
+
+*This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.*
 
 ---
 2014

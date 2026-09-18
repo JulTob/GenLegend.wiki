@@ -7,7 +7,7 @@ song: Princes of the Universe
 -->
 > 	Here you are, born to shine.<br>
 > 	You pass like a shooting star.<br>
-> 	Head high. Hands gesturing.<br>
+> 	Head high. Hands wide open.<br>
 > 	Remember: Presence is the word.<br><br>
 > 	You are the master of your destiny.<br>
 > 	The ruler of your own world.<br>

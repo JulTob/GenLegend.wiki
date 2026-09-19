@@ -2,8 +2,8 @@ Welcome to $\color{crimson}GenLegend$
 # Paths through this guide
 
 ## Player path
-1. [Character Creation](6.-🎭-Character-Creation) — people, look, personality, Aureola
-2. [Backgrounds](⠀🛄--Backgrounds) — your life, then your **Hook** as its own entry
+1. [Character Creation](6.-🎭-Character-Creation) — people, look, personality, Aura
+2. [Backgrounds](⠀🛄--Backgrounds) — your life before the story, then your **Hook** to start a new adventure.
 3. [Classes](⠂-🚹-Classes) — then your Guild (example of the current voice: [Bard](Class:-Bard-🎭))
 4. Share the sheet link from the generator and bring one open question to Session 0
 

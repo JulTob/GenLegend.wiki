@@ -1,10 +1,9 @@
 # College of Dance
 
-**Source:** Player's Handbook (2024)
 
 <!--
 Class Core: Attention
-College Core: Distraction. 
+College Core: Watching. They watch you. You watch them. Your crew watches you watching.
 -->
 
 > 	Do not speak.<br>
@@ -17,6 +16,7 @@ College Core: Distraction.
 
 
 ## Level 3: Dazzling Footwork
+> Don't you dare look back. Just keep your eyes on me. 
 
 While you aren't wearing armor or wielding a Shield, you gain the following benefits.
 
@@ -26,6 +26,7 @@ While you aren't wearing armor or wielding a Shield, you gain the following bene
 - **Bardic Damage.** You can use Dexterity instead of Strength for the attack rolls of your Unarmed Strikes. When you deal damage with an Unarmed Strike, you can deal Bludgeoning damage equal to a roll of your Bardic Inspiration die plus your Dexterity modifier, instead of the strike's normal damage. This roll doesn't expend the die.
 
 ## Level 6: Inspiring Movement
+> Don't get so close
 
 When an enemy you can see ends its turn within 5 feet of you, you can take a Reaction and expend one use of your Bardic Inspiration to move up to half your Speed. Then one ally of your choice within 30 feet of you can also move up to half their Speed using their Reaction.
 
@@ -33,9 +34,13 @@ None of this feature's movement provokes Opportunity Attacks.
 
 ## Level 6: Tandem Footwork
 
+> On your marks.
+
 When you roll Initiative, you can expend one use of your Bardic Inspiration if you don't have the Incapacitated condition. When you do so, roll your Bardic Inspiration die; you and each ally within 30 feet of you who can see or hear you gains a bonus to Initiative equal to the number rolled.
 
 ## Level 14: Leading Evasion
+
+> Watch out!
 
 When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. If any creatures within 5 feet of you are making the same Dexterity saving throw, you can share this benefit with them for that save.
 

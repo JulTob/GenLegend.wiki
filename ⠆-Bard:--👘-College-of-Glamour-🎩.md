@@ -6,15 +6,16 @@
 song: Princes of the Universe
 -->
 > 	Here you are, born to shine.<br>
-> 	You pass like a shooting star.<br>
+> 	You glow like a shooting star.<br>
 > 	Head high. Hands wide open.<br>
-> 	Remember: Presence is the word.<br><br>
-> 	You are the master of your destiny.<br>
-> 	The ruler of your own world.<br>
+> 	Presence is the word.<br><br>
+> 	Master of your destiny.<br>
+> 	Ruler of your own world.<br>
 > 	And you must carry yourself as such.<br>
-> 	Your only job, to convince others you are right on that.<br><br>
+> 	They only have to believe you. <br> 
+> 	They do. They will.<br><br>
 > 	You are a bright light.<br>
-> 	And it's better to burn out, than to fade away.
+> 	Shining, glittering, just like gold.
 
 
 **Source:** Player's Handbook

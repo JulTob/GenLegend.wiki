@@ -5,11 +5,16 @@ width= 300 align="right">
 
 
 <!--
-The Guild's core is **attention**, and each College does something different
-to it rather than spending it: Dance distracts, Glamour attracts, Lore keeps,
-Valor misdirects. Every text is a song, in the register the class settled on,
+The Guild's core is **attention**, and each College does something different to it: 
+- Dance distracts, 
+- Glamour attracts, 
+- Lore keeps,
+- Valor misdirects. 
+Every text is a song, in the register the class settled on,
 and each carries a refrain that returns changed.
 -->
+
+
 > Start the beat.<br>
 > Put on a smile.<br>
 > The show is on.
@@ -41,7 +46,9 @@ A Bard's life is spent traveling, gathering lore, telling stories, and living on
 | **Tool Proficiencies** | Choose 3 Musical Instruments |
 | **Weapon Proficiencies** | Simple weapons |
 | **Armor Training** | Light armor |
-| **Starting Equipment** | Choose A or B: (A) Leather Armor, 2 Daggers, Musical Instrument of your choice, Entertainer's Pack, and 19 GP; or (B) 90 GP |
+| **Starting Equipment** | Choose A or B: 
+| (A) | Leather Armor, 2 Daggers, Musical Instrument of your choice, Entertainer's Pack, and 19 GP 
+| (B) | 90 GP |
  
 ## Becoming a Bard
  
@@ -171,16 +178,16 @@ You gain a Bard subclass of your choice. The College of Dance, College of Glamou
  
 | Name |
 | --- |
-| [College of Dance](http://dnd2024.wikidot.com/bard:college-of-dance) |
-| [College of Glamour](http://dnd2024.wikidot.com/bard:college-of-glamour) |
-| [College of Lore](http://dnd2024.wikidot.com/bard:college-of-lore) |
-| [College of Spirits](http://dnd2024.wikidot.com/bard:college-of-spirits) |
-| [College of the Moon](http://dnd2024.wikidot.com/bard:college-of-the-moon) |
-| [College of Valor](http://dnd2024.wikidot.com/bard:college-of-valor) |
+| [College of Dance](Class:-Bard:-College-of-Dance-💃🏻) |
+| [College of Glamour](Class:-Bard:-College-of-Glamour-🎩) |
+| [College of Lore](Class:-Bard:-College-Of-Lore-🗿) |
+| [College of Valor](Class:-Bard:-College-of-Valor-📝) |
+
  
 ### Level 4: Ability Score Improvement
  
 You gain the [Ability Score Improvement feat](http://dnd2024.wikidot.com/feat:ability-score-improvement) or another [feat of your choice](http://dnd2024.wikidot.com/feat:all) for which you qualify. You gain this feature again at Bard levels 8, 12, and 16.
+
  
 ### Level 5: Font of Inspiration
 > Passion, nap, repeat.
@@ -214,9 +221,24 @@ You gain an [Epic Boon feat](http://dnd2024.wikidot.com/feat:all) or another fea
 
 You have mastered two of the Words of Creation: the words of life and death. You therefore always have the [Power Word: Heal](http://dnd2024.wikidot.com/spell:power-word-heal) and [Power Word: Kill](http://dnd2024.wikidot.com/spell:power-word-kill) spells prepared. When you cast either spell, you can target a second creature with it if that creature is within 10 feet of the first target.
  
+
 ---
- 
-*Adapted from [Bard — D&D 5e (2024)](http://dnd2024.wikidot.com/bard:main). Content licensed under [Creative Commons Attribution-ShareAlike 3.0](http://creativecommons.org/licenses/by-sa/3.0/); this page is shared under the same license.*
+
+## On the sheet
+
+When you pick Bard in GenLegend, the sheet carries the Guild voice (the songs above the features), your Bardic Inspiration die, spellcasting, and — from level 3 — one College: Dance, Glamour, Lore, or Valor. College pages match what that specialization prints when selected.
+
+Draft PR #72 (“The Bard: 2024 rules, every choice rolled, and a voice of its own”) is the code companion to this page. Until it merges, treat the songs as wiki + Dialog voice; confirm with Julio whether they become the public sheet text.
+
+## Future moves
+
+- Wire the same voice pattern to every other Guild (this page is the template).
+- Replace remaining wikidot spell/feat links with GenLegend spell pages as those land.
+- Legacy wiki pages for College of Whispers and College of Swords (old `⠆` titles), plus any Spirits/Moon mentions, are **out of the generator roster**. Archive or delete; do not list them as live Colleges here.
+
+## Not in the generator
+
+Whispers, Swords, Spirits, Moon — not in `BardKit`. Do not present them as selectable.
  
 
 

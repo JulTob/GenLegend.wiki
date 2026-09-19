@@ -14,8 +14,6 @@ Welcome to $\color{crimson}GenLegend$
 4. [Encounters & Fights](7.-🛸-Encounters-&-Fights) and [Combat](8.-🔱--Combat) when the dice come out
 5. [Worldbuilding](◉-Worldbuilding) and the [Bestiary](𓀀--Bestiary-🐉) when you need place and opposition
 
-## Design and canon (authors)
-Living decisions live in the GenLegend repo (`Documenta/`, Agora, Mythos), not as player-facing dumps. Wiki Guild and Background pages should match **what the generator prints when that option is selected**. Mark provisional text until the matching PR or questa locks the voice.
 
 [![Preentation Video](https://i3.ytimg.com/vi/ZsPrUwcjxEw/maxresdefault.jpg)](https://youtu.be/ZsPrUwcjxEw?si=nmAe7jP24p4WnE1L)
 

@@ -1,5 +1,9 @@
 # Bard
  
+<img src="https://www.dndbeyond.com/attachments/thumbnails/0/684/400/406/c3bardintro.png"
+width= 300 align="right">
+
+
 <!--
 The Guild's core is **attention**, and each College does something different
 to it rather than spending it: Dance distracts, Glamour attracts, Lore keeps,
@@ -613,8 +617,7 @@ You learn two additional [Spells](https://roll20.net/compendium/dnd5e/Spells#h-S
 
 
 
-<img src="https://www.dndbeyond.com/attachments/thumbnails/0/684/400/406/c3bardintro.png"
-width= 400 align="right">
+
 
 # Superior [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) $20$
 At 20th level, when you roll [Initiative](https://roll20.net/compendium/dnd5e/Designing%20Complex%20Traps#h-Initiative) and have no uses of Bardic [Inspiration](https://roll20.net/compendium/dnd5e/Character%20Advancement#h-Inspiration) left, you regain one use.

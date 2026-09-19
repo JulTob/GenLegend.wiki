@@ -6,8 +6,20 @@ to it rather than spending it: Dance distracts, Glamour attracts, Lore keeps,
 Valor misdirects. Every text is a song, in the register the class settled on,
 and each carries a refrain that returns changed.
 -->
+> Start the beat.<br>
+> Put on a smile.<br>
+> The show is on.
+>
+> All eyes on you.<br>
+> And you have eyes on them.<br>
+> You get your spotlight. That is all you need.<br>
+> Time to show your own kind of magic.
+>
+> You have heard this one before. You remember how it ends.<br>
+> Then the beat stops. Take a bow. The show goes on.<br>
+> You will live this life for another day.
 
- 
+
 Invoking magic through music, dance, and verse, Bards are expert at inspiring others, soothing hurts, disheartening foes, and creating illusions. Bards believe the multiverse was spoken into existence and that remnants of its Words of Creation still resound and glimmer on every plane of existence. Bardic magic attempts to harness those words, which transcend any language.
  
 Anything can inspire a new song or tale, so Bards are fascinated by almost everything. They become masters of many things, including performing music, working magic, and making jests.

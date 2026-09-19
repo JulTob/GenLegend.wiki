@@ -145,7 +145,7 @@ If another Bard feature gives you spells that you always have prepared, those sp
  
 ### Level 2: Expertise
 
-> Learn your lines. Practice makes perfect. 
+> Learn your lines. Then we'll start. 
 
 You gain Expertise (see the rules glossary) in two of your skill proficiencies of your choice. Performance and Persuasion are recommended if you have proficiency in them.
  
@@ -179,8 +179,7 @@ You gain a Bard subclass of your choice. The College of Dance, College of Glamou
 You gain the [Ability Score Improvement feat](http://dnd2024.wikidot.com/feat:ability-score-improvement) or another [feat of your choice](http://dnd2024.wikidot.com/feat:all) for which you qualify. You gain this feature again at Bard levels 8, 12, and 16.
  
 ### Level 5: Font of Inspiration
-
-> Passion, rest, repeat.
+> Passion, nap, repeat.
 
 You now regain all your expended uses of Bardic Inspiration when you finish a Short or Long Rest.
  
@@ -198,7 +197,7 @@ You can use musical notes or words of power to disrupt mind-influencing effects.
 You've learned secrets from various magical traditions. Whenever you reach a Bard level (including this level) and the Prepared Spells number in the Bard Features table increases, you can choose any of your new prepared spells from the [Bard](http://dnd2024.wikidot.com/bard:spell-list), [Cleric](http://dnd2024.wikidot.com/cleric:spell-list), [Druid](http://dnd2024.wikidot.com/druid:spell-list), and [Wizard](http://dnd2024.wikidot.com/wizard:spell-list) spell lists, and the chosen spells count as Bard spells for you (see a class's section for its spell list). In addition, whenever you replace a spell prepared for this class, you can replace it with a spell from those lists.
  
 ### Level 18: Superior Inspiration
-> Breath in. You've got this. 
+> Breathe in. Breathe out. Easy. 
 
 When you roll Initiative, you regain expended uses of Bardic Inspiration until you have two if you have fewer than that.
  
@@ -207,7 +206,7 @@ When you roll Initiative, you regain expended uses of Bardic Inspiration until y
 You gain an [Epic Boon feat](http://dnd2024.wikidot.com/feat:all) or another feat of your choice for which you qualify. [Boon of Spell Recall](http://dnd2024.wikidot.com/feat:boon-of-spell-recall) is recommended.
  
 ### Level 20: Words of Creation
-> The poet is mightier than the warrior. 
+> You are no longer an instrument. You are the conductor. 
 
 You have mastered two of the Words of Creation: the words of life and death. You therefore always have the [Power Word: Heal](http://dnd2024.wikidot.com/spell:power-word-heal) and [Power Word: Kill](http://dnd2024.wikidot.com/spell:power-word-kill) spells prepared. When you cast either spell, you can target a second creature with it if that creature is within 10 feet of the first target.
  

@@ -69,4 +69,20 @@ Dwarves are resilient, honorable, and driven by deep traditions (or determined t
 * **Innovation vs. Tradition** 
   — some dwarves forge, some preserve.
 
-[![Multiclass Video](https://img.youtube.com/vi/KB0ZuQ3s1OI/maxresdefault.jpg)](https://youtu.be/KB0ZuQ3s1OI)
+<!--
+# Inspirations:
+
+Iberian Conquistadors:
+- Imperialist
+- Religious
+- Gold Driven
+
+Egypt:
+- Gold as a sacred metal
+
+Plato:
+- Soul Metals (the Republic)
+
+-->
+
+[![Dwarf Video](https://img.youtube.com/vi/KB0ZuQ3s1OI/maxresdefault.jpg)](https://youtu.be/KB0ZuQ3s1OI)

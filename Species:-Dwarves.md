@@ -37,8 +37,8 @@ You can use this Bonus Action a number of times equal to your Proficiency Bonus,
 
 ----
 
-# **Player Guide: Dwarves 
-> Forging Your Legend**
+# ***Player Guide: Dwarves*** 
+> Forging Your Legend
 
 ---
 

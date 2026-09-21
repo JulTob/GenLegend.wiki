@@ -4,7 +4,7 @@
 <img src="https://5e.tools/img/races/XPHB/Aasimar.webp"
 width= 300 align="right">
 
----
+<!---
 > 🔒 **LOCKED.** All 12 chapters settled. 📜 5 · 📚 2 · 📔 5
 > The eight flavour lines are 📘 in §0.
 > This page is the authority over `SpeciesKit/Aasimar/`: the code adapts to it,
@@ -25,16 +25,16 @@ width= 300 align="right">
 >   Curly brackets {} represent the resolution of the calculation.
 >   Game terms should be in **bold** text, and flavor in _italic_.
 
-----
+---->
 
+<!--
 *Wiki entry for the design team. Deep lore and settled direction, not page text.
 Compiled from the class analyses and the design notes. 
 Where a decision is settled it is stated as settled, and the chapter marks say which is which. 
 The companion entry for the Celestials themselves is [Celestials](Celestials.md).*
+-->
 
 
-<img src="https://cards.scryfall.io/art_crop/front/a/0/a0cd7438-fde2-4e26-9c34-52c476a971e9.jpg?1562653509"
-width= 300 align="right">
 
 
 > ### **In one sentence.**
@@ -49,11 +49,15 @@ width= 300 align="right">
 ### 📘 Description
 The presentation to the player:
 
-```txt
-Angels, Muses, Constellations, Celestials... different cultures call your people by different names. Truth is, you never lived among them. You are mortal, and you are part of one of the many cultures of the world. But you also have something in you from the Higher Planes. Your aspect resembles your mortal side, but you also have tells from your heavenly origin: Talaria, small vestigial wings, and Aureola, a barely perceptible shining halo around your head. You can hide them or empower them depending on your emotional state.
+<img src="https://cards.scryfall.io/art_crop/front/a/0/a0cd7438-fde2-4e26-9c34-52c476a971e9.jpg?1562653509"
+width= 300 align="right">
 
-All Celestials are inclined towards a higher ideal: Justice, Sacrifice, Freedom... Think about which ideal can inspire {name} and guide their path as an adventurer.
-```
+
+> Angels, Muses, Constellations, Celestials... different cultures call your people by different names. Truth is, you never lived among them. You are mortal, and you are part of one of the many cultures of the world. But you also have something in you from the Higher Planes. Your aspect resembles your mortal side, but you also have tells from your heavenly origin: Talaria, small vestigial wings, and Aureola, a barely perceptible shining halo around your head. You can hide them or empower them depending on your emotional state.
+>
+> All Celestials are inclined towards a higher ideal: Justice, Sacrifice, Freedom... Think about which ideal can inspire {name} and guide their path as an adventurer.
+
+
 ### 📗 Celestial Descent
 Generated text. One of the best features of the app. It makes each aasimar unique and characteristic in physical and evocative form at the same time. 
 
@@ -65,9 +69,10 @@ It presents:
 - It never mentions the specific Ideals, leaving the interpretation free for the player. It may inspire a more complex reading than a simple combination. 
 
 Example:
-```txt
-Your talaria and aureola resemble the traits of the Angel Barakiel, so you may belong to its lineage. At your heels you carry talaria that catch the light like verdigris, barred across with red iron, and folded they pass for the straps of your sandals. Your aureola is a star of many points, set like a compass rose, and it glows like aquamarine shading into ruby. It twinkles when you run, and beats when you fly.
-```
+
+> Your talaria and aureola resemble the traits of the Angel Barakiel, so you may belong to its lineage. At your heels you carry talaria that catch the light like verdigris, barred across with red iron, and folded they pass for the straps of your sandals. Your aureola is a star of many points, set like a compass rose, and it glows like aquamarine shading into ruby. It twinkles when you run, and beats when you fly.
+
+
 
 #### 📗 The Ideals
 

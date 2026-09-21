@@ -1,8 +1,9 @@
+<img src="https://5e.tools/img/races/MPMM/Aasimar.webp"
+width= 300 align="left">
+
 # ✨ Aasimar
 ##  The Mortal Angel
 
-<img src="https://5e.tools/img/races/MPMM/Aasimar.webp"
-width= 300 align="right">
 
 <!---
 > 🔒 **LOCKED.** All 12 chapters settled. 📜 5 · 📚 2 · 📔 5

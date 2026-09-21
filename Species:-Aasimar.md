@@ -241,6 +241,9 @@ generator gave it to an Assassin, which by the loaded-names rule is a story).
 
 ## 📜 2. Origin: the spark
 
+<img src="https://www.mtgpics.com/pics/art/12m/003_3.jpg"
+width= 300 align="left">
+
 A Celestial is an Ideal with a shape: not a god and not a servant of one, but
 Justice itself, or Mercy, standing where mortals can see it. Celestials are
 emanations of the Platonic Forms, incarnated by pure collective (jungian?) belief on the goodness of the concept, and each carries a Virtue level that defines their might. An Aasimar carries a *spark* of one.

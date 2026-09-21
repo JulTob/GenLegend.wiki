@@ -1,6 +1,8 @@
 <img src="https://5e.tools/img/races/MPMM/Aasimar.webp"
 width= 300 align="left">
 
+
+
 # ✨ Aasimar
 ##  The Mortal Angel
 
@@ -60,6 +62,10 @@ width= 300 align="right">
 
 
 ### 📗 Celestial Descent
+
+<img src="https://www.mtgpics.com/pics/art/bfz/019.jpg"
+width= 300 align="left">
+
 Generated text. One of the best features of the app. It makes each aasimar unique and characteristic in physical and evocative form at the same time. 
 
 It presents:
@@ -381,6 +387,9 @@ whose isolation is *hostile*. The Aasimar's is upward.
 ---
 
 ## 📜 5. Culture and registers
+
+<img src="https://www.mtgpics.com/pics/art/isd/003.jpg"
+width= 300 align="right">
 
 ### 📗📘 The Cultural references
 - Athens

@@ -453,6 +453,9 @@ both are welcome as wells:
   Aasimar to Minoan culture and enriches the Athens/Sparta split with the rest
   of the Greek world: Chios and Ionia, Alexandria, Rhodes.
 
+<img src="https://www.mtgpics.com/pics/art/mic/079.jpg"
+width= 300 align="right">
+
 **The Iliad's gods among men.** An Aasimar drinks from the Iliad's image of gods
 and heroes walking on the field and striking in the war. The Odyssey belongs to
 the Goliaths; or the **Trojans are the Titans**, and the Trojan War is a war of

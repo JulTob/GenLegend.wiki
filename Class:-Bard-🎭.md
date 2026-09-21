@@ -29,8 +29,17 @@ and each carries a refrain that returns changed.
 > You will live this life for another day.
 
 
+<img 
+src="https://www.dndbeyond.com/avatars/thumbnails/43940/759/420/618/638607457242601819.png"
+alt="DD" 
+width= 300
+align="left">
+
+
 Invoking magic through music, dance, and verse, Bards are expert at inspiring others, soothing hurts, disheartening foes, and creating illusions. Bards believe the multiverse was spoken into existence and that remnants of its Words of Creation still resound and glimmer on every plane of existence. Bardic magic attempts to harness those words, which transcend any language.
- 
+
+
+
 Anything can inspire a new song or tale, so Bards are fascinated by almost everything. They become masters of many things, including performing music, working magic, and making jests.
  
 A Bard's life is spent traveling, gathering lore, telling stories, and living on the gratitude of audiences, much like any other entertainer. But Bards' depth of knowledge and mastery of magic sets them apart.
@@ -52,6 +61,12 @@ A Bard's life is spent traveling, gathering lore, telling stories, and living on
  
 ## Becoming a Bard
  
+<img 
+src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-002.edgin.png"
+alt="DD" 
+width= 300
+align="right">
+
 ### As a Level 1 Character
  
 - Gain all the traits in the Core Bard Traits table.
@@ -228,8 +243,8 @@ You have mastered two of the Words of Creation: the words of life and death. You
 
 When you pick Bard in GenLegend, the sheet carries the Guild voice (the songs above the features), your Bardic Inspiration die, spellcasting, and — from level 3 — one College: Dance, Glamour, Lore, or Valor. College pages match what that specialization prints when selected.
 
-Draft PR #72 (“The Bard: 2024 rules, every choice rolled, and a voice of its own”) is the code companion to this page. Until it merges, treat the songs as wiki + Dialog voice; confirm with Julio whether they become the public sheet text.
 
+<!--
 ## Future moves
 
 - Wire the same voice pattern to every other Guild (this page is the template).
@@ -239,17 +254,13 @@ Draft PR #72 (“The Bard: 2024 rules, every choice rolled, and a voice of its o
 ## Not in the generator
 
 Whispers, Swords, Spirits, Moon — not in `BardKit`. Do not present them as selectable.
- 
+ -->
 
 
 ----
 2014
 ----
-<img 
-src="https://media.dndbeyond.com/compendium-images/tg/dnSPEOf6SP5DfmX5/00-002.edgin.png"
-alt="DD" 
-width= 300
-align="right">
+
 
 
 

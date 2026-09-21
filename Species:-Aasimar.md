@@ -103,7 +103,10 @@ width= 300 align="right">
 
 A Spark is the celestial side of the Aasimar, and it comes from two Ideals selected at uniform random from the list. The same ideal may be selected twice. 
 
-#### 📘 The talaria
+# 📘 The talaria
+
+<img src="https://www.mtgpics.com/pics/art/ana/001.jpg"
+width= 300 align="left">
 
 📘 Talaria are the small wings that greek gods like hermes and kairos have. For Aasimar, these are small and vestigial of their celestial origin. They may lie in places like the arms and the legs, and the back. They must always carry weight, as when unfolded by the level 3 transformation, where they grow into magnificent wings of great power. 
 

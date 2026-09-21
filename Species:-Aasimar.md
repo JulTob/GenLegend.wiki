@@ -75,7 +75,10 @@ Example:
 
 
 
-#### 📗 The Ideals
+# 📗 The Ideals
+
+<img src="https://www.mtgpics.com/pics/art/sld/1340.jpg"
+width= 300 align="right">
 
 📗🌟 The **metal** dresses the talaria, the **gem** is what the aureola glows like, the **form** is the aureola's shape, and the **tell** is the one thing that aureola does. All four are assigned by the spark: this table is the whole of what the Ideal decides. The tell never names the Ideal it belongs to.
 
@@ -184,9 +187,13 @@ align="right" width = 300 >
 
 📘 **The problem the rules set.** The Revelation is the demanding one. It forces a single body that can sprout wings, shed searing light and terrify a room, and that must pick between them at each transformation.
 
+
 📘 **Our answer is one source: the spark.** The spark is a connection to the stellar realm, and it brings two changes onto the carrier (as well as the aesthetic choices of the player):
 - The **talaria**: small vestigial wings sitting only where a wing could take a body's weight, each folding away as a seam. They carry the colors of the spark. Reminiscent of Hermes and Kairos winged feet.
 - The **aureola**: a halo, in a shape the spark lends, whose shine resembles a gem. Typical in christian art, but with themed variations.
+
+<img src="https://www.mtgpics.com/pics/art/m21/003.jpg"
+width= 300 align="right">
 
 📘 Between them the two account for the wings that grow, the light that blazes and the darkness that collapses, so the three Revelation options belong to one body rather than being three unrelated powers.
 

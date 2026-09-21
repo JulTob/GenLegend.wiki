@@ -29,22 +29,26 @@ Dragons are not mere monsters; they are *events* of mythic consequence. They are
 
 ---
 
-## **The Memetic Nature of Dragons**
-Dragons reproduce through culture, memory, trauma, and awe. A single sighting may birth generations of myths. The story of a dragon changes the people who tell it—and that story in turn changes the next dragon born of it.
+## **Dragon's Dogma: The Memetic Nature of Dragons**
+
+> The Dragons refer to the secret of self-realization as the "Dragons' Dogma". It is an ironic name indeed, as the Tripitaka's Scroll: It's an empty dogma. Only when you understand there is nothing on the scroll, nothing sacred, nothing dogmatic... then you can start writing your own code.   
+> It is a strange secret, for it is not kept very tightly. Some dragons try to communicate this to their followers, but the seekers of answers do not accept this in their hearts. When a follower understands _the Dogma_, then they become a Dragon Egg. They have started becoming a dragon themselves. In the end, only dragons truly know the Dogma.
+
+Dragons reproduce through culture, memory, trauma, and awe. A single sighting may birth generations of myths. The story of a dragon changes the people who tell it. And that story in turn changes the next dragon born of it.
 
 *To see a dragon is to be changed.*
 
-Where gods demand faith, dragons inspire belief. Where magic shapes the world, dragons are shaped by belief and shape it in turn. As such, every dragon carries its own ideological gravity, reshaping mortal lives and regional truths.
+Where gods demand faith, dragons inspire belief. Where magic shapes the world, dragons are shaped by belief the same way dragons shape myth in turn. As such, every dragon carries its own ideological gravity, reshaping mortal lives and regional truths.
 
 ---
 
 **Types of Dragons and Philosophical Reflections**
 
-Each type of dragon is an echo of a philosophical position or cultural event:
+Each type of dragon is an echo of a philosophical position. These names are not a biological classification, but a movement in the Dogma:
 
 ### 1. **Promethean Dragons**
 
-*"Fire belongs to all."*
+> *"Fire belongs to all."*
 
 * Represent the flame of innovation and rebellion.
 * Givers of forbidden knowledge. Inspire mortals to rise above gods.
@@ -54,27 +58,27 @@ Each type of dragon is an echo of a philosophical position or cultural event:
 
 ### 2. **Mainlander Dragons**
 
-\*"The truth must burn."
+> *"The truth must burn."*
 
 * Embody the philosophy of cosmic pessimism or liberation from illusion.
 * Apocalyptic: bring truth as devastation.
 * May view their destruction as mercy, or cleansing of stagnation.
-* Philosophical kin to Mainländer, Nietzsche, and existential crisis.
-* Rarely speak in mortal terms. Their language dissolves lies.
+* Philosophical kin to Mainländer, Nietzsche, and bring forth existential crisis.
+* Rarely speak in mortal terms, and use poetic language often.
 
 ### 3. **Laozian Dragons**
 
-*"To ride the wind is to know the way."*
+> *"To ride the wind is to know the way."*
 
 * Embody non-interventionist wisdom and the fluidity of Dao.
 * Rarely violent. Prefer parables and weather to swords.
-* Appear as forces of nature: storm, wind, whisper.
+* Appear as masters of the forces of nature: storm, wind, rivers...
 * Aid those who live with harmony, punish arrogance.
-* Their hoards are *understanding*, not gold.
+* Their hoards are *understanding*, not gold. Usually grimoires, scrolls, and items of great power
 
 ### 4. **Nietzschean Dragons**
 
-*"Become what you are."*
+> *"Become what you are."*
 
 * Catalysts for personal evolution. Face them to be transformed.
 * Symbolize eternal recurrence, the will to power.
@@ -84,7 +88,7 @@ Each type of dragon is an echo of a philosophical position or cultural event:
 
 ### 5. **Mythopoeic Dragons**
 
-*"The story is everything."*
+> *"The story is everything."*
 
 * The living embodiment of narrative power.
 * Shape reality through storytelling.
@@ -96,7 +100,7 @@ Each type of dragon is an echo of a philosophical position or cultural event:
 
 **Consequences of Dragon Existence**
 
-* **Sociopolitical:** Kingdoms form religions, cults, or militaries around dragons. Some societies are ruled by draconic mandates.
+* **Sociopolitical:** Kingdoms form religions, cults, or militaries around dragons. Some societies are ruled by draconic mandates. 
 * **Magical:** Areas near dragons warp with mythic resonance. Reality bends to the dragon's nature.
 * **Psychological:** Mortals exposed to dragon presence may suffer or transcend. Dreams, fears, ambitions are amplified.
 * **Memetic Spread:** A dragon need not act directly to change the world. The story of a dragon is more powerful than its breath.
@@ -107,20 +111,21 @@ Each type of dragon is an echo of a philosophical position or cultural event:
 Not all hoards are gold. Many dragons collect *meaning*:
 
 * Promethean hoards: blueprints, secrets, forbidden spells.
-* Mainlander hoards: burnt books, ashes, regrets.
-* Laozian hoards: forgotten names, memories.
-* Nietzschean hoards: oaths, choices not taken.
-* Mythopoeic hoards: relics of stories, cursed roles, plot seeds.
+* Mainlander hoards: forbidden books, crypts of renown heroes, ruins of great kingdoms.
+* Laozian hoards: True Names (spells of the grates power), knowledge of historic events, magic items of great power or significance.
+* Nietzschean hoards: swords of paladins, great weapons of legendary heroes, crowns of kings of old.
+* Mythopoeic hoards: relics of stories, tablets of records, monuments, ancient artifacts.
 
 ---
 
 **Using Dragons in Your Campaign**
 
-* Introduce them slowly: a shadow, a dream, a myth.
+* Introduce them slowly: a shadow, a dream, a myth. 
+* The story precedes the dragon. 
 * Let their presence ripple before the creature is seen.
 * Use them as catalysts for change, not just encounters.
 * Make slaying a dragon a moral, personal, and social event.
-* Never make a dragon a simple beast—they should *haunt* the world.
+* Never make a dragon a simple beast. They should *haunt* the world.
 
 ---
 
@@ -135,7 +140,7 @@ Not all hoards are gold. Many dragons collect *meaning*:
 
 ---
 
-**Final Thought**
+# **Final Thought**
 A dragon is not a challenge to be overcome. It is a question asked in fire, thunder, or silence. The answer is never easy, but always meaningful.
 
 *Dare not just to fight the dragon. Dare to understand it.*

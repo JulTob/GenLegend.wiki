@@ -158,7 +158,7 @@ Added Celestial subtype, as that is the core of the fantasy. Internally, an Aasi
 > > 📘 _Be not afraid, for you bear a star._
 >
 > 📙 **Talarian Wings** [renames **Heavenly Wings**]: You spread your talaria into fully grown wings. Until the transformation ends you have a **Fly Speed** equal to your **Speed**. Your extra damage is **Radiant**.
-> > 📘 _Something in you answers the sky's calling._ 
+> > 📘 _You spread your wings to show your true self._ 
 >
 > 📕 **Inner Radiance**: Your eyes shine brightly and your halo grows into a bright aurora. For the duration you shed Bright Light in a 10-foot radius and Dim Light for an additional 10 feet, and at the end of each of your turns each creature within 10 feet of you takes **{PB} Radiant damage**. Your extra damage is **Radiant**.
 > > 📘 _Your inner spark becomes an aurora of pure light._

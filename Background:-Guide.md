@@ -2,7 +2,7 @@
 
 <!-- Official PHB 2024 — settled in GenLegend (QST-0122.2) -->
 
-## The life
+## Description
 
 > You know the ways that are not on any map, and you made the maps for the ones that are. Far from roads and lanterns, you learned to move quietly enough that the wood forgets you are in it, to sleep light, to find water, and to be somewhere else by the time the thing that was following gives up. You have led pilgrims, smugglers, surveyors, and fools through country that kills the unprepared, and buried a few who would not listen. Out there you picked up something else, too: a word for the weather that sometimes answers, a way of asking the green things to let you pass. You do not talk about that part. You just know that the wild is not empty, and that it notices whoever walks through it.
 

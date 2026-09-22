@@ -2,7 +2,7 @@
 
 <!-- Official PHB 2024 — settled in GenLegend (QST-0122.2) -->
 
-## The life
+## Description
 
 You have never met a mark you couldn't read or a story you couldn't improve. Somewhere along the way you learned that the truth is not as important as your objective. Facts are to be used or set aside as the moment asks, and most people will believe a nice story over their own eyes. You mastered people, and learned how to move them, scare them, or even inspire them. Whether you turn that gift on the needy, the corrupt, or anyone with a full purse is your own affair. But a life of masks has shaped you into someone you barely recognize, and brought you enemies who would like their gold back.
 
@@ -19,7 +19,3 @@ You are never only one person. You can be a grieving widow, a visiting dignitary
 | **Tool** | Forgery Kit |
 | **Origin feat** | Skilled |
 
-## On the sheet
-
-- Life under **Charlatan**
-- Separate entry **False Identity** (Background Hook)

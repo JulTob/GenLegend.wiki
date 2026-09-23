@@ -31,6 +31,8 @@ Storm Giant | **Storm's Thunder.** When you take damage from a creature within 6
 
 ### ***Large Form.*** 
 
+- [Level 5]
+
 As a Bonus Action, and if there is room for you, you become **Large** for **10 minutes**, and you can end it early with no action required. While you are, you have **Advantage on Strength checks** and your Speed becomes 45 feet. Once you use this trait, you can't use it again until you finish a Long Rest.
 
 ### ***Powerful Build.*** 

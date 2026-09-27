@@ -50,8 +50,10 @@ At **Level 19**, characters gain access to **Epic Boon feats** (high-impact caps
 > # $\color{gold}Healer$ 
 > As a **Utilize** action with a **Healer’s Kit**, an ally spends a **Hit Point Die**; you roll it and they regain that roll **+ PB**; when you roll healing (spell or this feat), you **reroll 1s**. 
 
-> # $\color{gold}Lucky$
-> **Luck Points = PB**; spend 1 to give **your own d20** roll **Advantage**, or to impose **Disadvantage** on an **attack vs you**. Refresh on Long Rest. 
+# $\color{gold}Lucky$
+- Luck Points: {PB}
+
+You can spend 1 Luck Point to gain __Advantage__ on a __d20 Test__ you make, or to impose **Disadvantage** on an **attack vs you**. You regain all points on a __Long Rest__. 
 
 > # $\color{gold}Magic⠀Initiate$
 > $\color{teal}Repeatable$    

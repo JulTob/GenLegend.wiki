@@ -5,7 +5,7 @@
 **Source:** GenLegend custom (adapted mechanics from Astarion’s Book of Hungers: Carouser)  
 
 
-## The life
+## Gambler
 
 > Gambling has nothing to do with luck.
 >

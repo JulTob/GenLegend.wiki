@@ -1,17 +1,6 @@
-<div class="page-title page-header"><span>Druid</span></div>
-          <div class="breadcrumbs"><a href="https://dnd2024.wikidot.com/home:home">Home</a> » <a href="https://dnd2024.wikidot.com/class:all">Classes</a> » Druid</div>
-          
-        
-    
-            
-<div id="wad-tier3-above-content" class="wd-adunit wd-ad-np wd-adunit-above_content"></div>
+# Druid 🌿
 
-<div id="wad-tier3-above-content-mobile" class="wd-adunit wd-ad-np wd-adunit-above_content"></div>
 
-        
-    
-
-<div id="page-content">
 
 <p>Source: Player's Handbook</p>
 <p>Druids belong to ancient orders that call on the forces of nature. Harnessing the magic of animals, plants, and the four elements, Druids heal, transform into animals, and wield elemental destruction.</p>

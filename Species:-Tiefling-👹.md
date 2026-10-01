@@ -1,7 +1,7 @@
 # $\color{red}Tiefling$
 
 <img src="https://www.mtgpics.com/pics/art/afc/025.jpg"
-width= 300 align="right">
+width= 300 align="left">
 
 > Nobody teaches you what you are. There is no homeland where everyone has horns. You were born to ordinary parents, but the midwife went quiet, and that was how it began.
 > 
@@ -29,6 +29,12 @@ align="center">
 
 - **Size.** Small/Medium <!-- Small:5%, Medium 95% -->
 - **Speed.** 30 ft.
+- **Darkvision:** 60 ft.
+- **Tiefling Spells: [Mag]**: Thaumaturgy + {list of legacy spells}
+- **Resistance: **:+ {list resistance}
+
+> `Mag = max{INT,WIS,CHA}`
+
 
 ### ***Darkvision.*** 
 

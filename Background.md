@@ -2,7 +2,12 @@
 
 <!-- Audience: player picking a life + Hook; DM looking up what the sheet means -->
 
-In GenLegend a background is compossed of two entries: a **Description** and a **Hook**. The description prints under the background’s name. The Hook is a **separate titled entry** on the sheet.
+In GenLegend a background is compossed of two entries:
+ 
+- A **Description** 
+- And a **Hook**. 
+
+The description prints under the background’s name. The Hook is a **separate titled entry** on the sheet.
 
 ```md
 # {Background Name}

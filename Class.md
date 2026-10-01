@@ -1,3 +1,6 @@
+Class is the primary definition of what your character can do, It's not profession; it's your character's archetype. Class shapes the way you think about the
+world and interact with it and your relationship with other people and powers in the multiverse. A class determines how you do things, not what you do.  
+
 # Class: {Guild} {emoji}
 
 <!--

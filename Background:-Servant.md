@@ -7,7 +7,7 @@ GenLegend custom
 
 **Source:** GenLegend custom (based on Astarion’s Book of Hungers)  
 
-## The life
+## Servant
 
 > Power can last only in a strong dynasty. Your masters held power for as long as there was a country to rule. And that power is always hungry.
 >

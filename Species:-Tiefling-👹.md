@@ -1,7 +1,6 @@
 # $\color{red}Tiefling$
 
-<img src="https://www.mtgpics.com/pics/art/afc/025.jpg"
-width= 300 align="left">
+<img src="https://www.mtgpics.com/pics/art/afc/025.jpg">
 
 > Nobody teaches you what you are. There is no homeland where everyone has horns. You were born to ordinary parents, but the midwife went quiet, and that was how it began.
 > 

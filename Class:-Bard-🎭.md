@@ -25,7 +25,9 @@ and each carries a refrain that returns changed.
 > Time to show your own kind of magic.
 >
 > You have heard this one before. You remember how it ends.<br>
-> Then the beat stops. Take a bow. The show goes on.<br>
+> Then the beat stops. <br>
+> Take a bow. <br>
+> The show goes on.<br>
 > You will live this life for another day.
 
 

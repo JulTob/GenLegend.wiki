@@ -34,7 +34,7 @@ You learn to use your wit to supernaturally distract, confuse, and otherwise sap
 
 > Everyone keeps secrets. I keep copies.
 
-You learnt two extra spells: {Learnt Spells}
+You learnt two extra spells: {[Spells]}
 
 You always have these spells prepared.
 

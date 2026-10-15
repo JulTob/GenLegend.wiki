@@ -31,20 +31,8 @@ and each carries a refrain that returns changed.
 > You will live this life for another day.
 
 
-<img 
-src="https://www.dndbeyond.com/avatars/thumbnails/43940/759/420/618/638607457242601819.png"
-alt="DD" 
-width= 300
-align="left">
 
 
-Invoking magic through music, dance, and verse, Bards are expert at inspiring others, soothing hurts, disheartening foes, and creating illusions. Bards believe the multiverse was spoken into existence and that remnants of its Words of Creation still resound and glimmer on every plane of existence. Bardic magic attempts to harness those words, which transcend any language.
-
-
-
-Anything can inspire a new song or tale, so Bards are fascinated by almost everything. They become masters of many things, including performing music, working magic, and making jests.
- 
-A Bard's life is spent traveling, gathering lore, telling stories, and living on the gratitude of audiences, much like any other entertainer. But Bards' depth of knowledge and mastery of magic sets them apart.
  
 ### Core Bard Traits
  
@@ -131,21 +119,39 @@ As a Bard, you gain the following class features when you reach the specified Ba
 | 19 | 4 | 21 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |
 | 20 | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |
  
-### Level 1: Bardic Inspiration
+<img 
+src="https://www.dndbeyond.com/avatars/thumbnails/43940/759/420/618/638607457242601819.png"
+alt="DD" 
+width= 300
+align="left">
+
+### Bardic Inspiration
+- `Level 1`
+
+- **Bardic Die:** {DX}
+- **Inspiration Uses** {CHA}
 
 > Believe in them. You will see.
+
+Your Bardic Inspiration die is a {Bardic Die}.
+
+**Bonus Action:** inspire a creature within 60 feet that can see or hear you. That creature gains one Bardic Inspiration die. A creature can have only one Bardic Inspiration die at a time.
+
+Once within the next hour, when the creature fails a D20 Test, it can roll the die and add the number to the d20, potentially turning failure into success. The die is expended when rolled.
+
+You can confer a total of {CHA} Bardic Inspiration dice. You regain all expended uses when you finish a Short or Long Rest.
+
+
+| Level | Bardic Die |
+|-------|------------|
+| 1..4  | D6         |
+| 5..9  | D8         |
+| 10..14 | D10       |
+| 15...  | D12       |
+
  
-You can supernaturally inspire others through words, music, or dance. This inspiration is represented by your Bardic Inspiration die, which is a d6.
- 
-**Using Bardic Inspiration.** As a Bonus Action, you can inspire another creature within 60 feet of yourself who can see or hear you. That creature gains one of your Bardic Inspiration dice. A creature can have only one Bardic Inspiration die at a time.
- 
-Once within the next hour when the creature fails a D20 Test, the creature can roll the Bardic Inspiration die and add the number rolled to the d20, potentially turning the failure into a success. A Bardic Inspiration die is expended when it's rolled.
- 
-**Number of Uses.** You can confer a Bardic Inspiration die a number of times equal to your Charisma modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
- 
-**At Higher Levels.** Your Bardic Inspiration die changes when you reach certain Bard levels, as shown in the Bardic Die column of the Bard Features table. The die becomes a d8 at level 5, a d10 at level 10, and a d12 at level 15.
- 
-### Level 1: Spellcasting
+### Spellcasting
+`Level 1`
 
 > Anyone can say the words. Few can play the role. 
 

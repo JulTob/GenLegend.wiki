@@ -43,7 +43,9 @@ You always have these spells prepared.
 
 > Don't panic. Keep thinking. Fail better
 
-When you make an ability check or attack roll and fail, you can expend one use of Bardic Inspiration; roll the Bardic Inspiration die, and add the number rolled to the d20, potentially turning a failure into a success. On a failure, the Bardic Inspiration isn't expended.
+When you make an ability check or attack roll and fail, you can expend one use of Bardic Inspiration; roll the Bardic Inspiration die, and add the number rolled to the d20, potentially turning a failure into a success. 
+
+On a failure, the Bardic Inspiration isn't expended.
 
 ---
 
@@ -57,5 +59,3 @@ width= 500 align="right">
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/392e9096-5ca7-4e9d-914b-15009548ea4c/dfqqilq-815fd943-07a0-43e8-a468-6a31586ddb3d.png/v1/fill/w_1095,h_730,q_70,strp/step_into_the_beyond_by_elbaha_dfqqilq-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODU0IiwicGF0aCI6IlwvZlwvMzkyZTkwOTYtNWNhNy00ZTlkLTkxNGItMTUwMDk1NDhlYTRjXC9kZnFxaWxxLTgxNWZkOTQzLTA3YTAtNDNlOC1hNDY4LTZhMzE1ODZkZGIzZC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.EhqpFsS99fwyrxvZo6OFerMCiMDyoXKXL_cOVgg_XNs"
 width= 500 align="right">
 
-<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/392e9096-5ca7-4e9d-914b-15009548ea4c/dfrfagw-46919526-6561-411b-9823-72d5611a0fa7.png/v1/fill/w_1095,h_730,q_70,strp/gateway_to_the_unknown_by_elbaha_dfrfagw-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODUzIiwicGF0aCI6IlwvZlwvMzkyZTkwOTYtNWNhNy00ZTlkLTkxNGItMTUwMDk1NDhlYTRjXC9kZnJmYWd3LTQ2OTE5NTI2LTY1NjEtNDExYi05ODIzLTcyZDU2MTFhMGZhNy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.Kb3PL8c9Q8_c-1o88XBxo1-N8YDrfs4W4ITFHyccrF4"
-width= 500 align="left">

@@ -17,9 +17,9 @@ and each carries a refrain that returns changed.
 
 > Start the beat.<br>
 > Put on a smile.<br>
-> The show is on.
->
+> The show is on.<br>
 > All eyes on you.<br>
+>
 > And you have eyes on them.<br>
 > You get your spotlight. That is all you need.<br>
 > Time to show your own kind of magic.

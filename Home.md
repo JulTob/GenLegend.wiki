@@ -2,7 +2,7 @@ Welcome to $\color{crimson}GenLegend$
 # Paths through this guide
 
 ## Player path
-1. [Character Creation](6.-🎭-Character-Creation) — people, look, personality
+1. [Character Creation](6.-🎭-Character-Creation) — species, looks, personality
 2. [Backgrounds](⠀🛄--Backgrounds) — your trade, job, and life before the story. Your **Hook** to start a new adventure.
 3. [Classes](⠂-🚹-Classes) — Your Guild and archetype. It gives you the methods to achieve your goals. 
 4. Share the sheet link from the generator and bring one open question to Session 0

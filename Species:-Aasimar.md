@@ -1,11 +1,12 @@
-<img src="https://5e.tools/img/races/MPMM/Aasimar.webp"
-width= 200 align="left">
+
 
 
 
 # ✨ Aasimar
 ##  The Mortal Angel
 
+<img src="https://5e.tools/img/races/MPMM/Aasimar.webp"
+width= 200 align="left">
 
 <!---
 > 🔒 **LOCKED.** All 12 chapters settled. 📜 5 · 📚 2 · 📔 5
@@ -41,7 +42,7 @@ The companion entry for the Celestials themselves is [Celestials](Celestials.md)
 
 
 ### **What is an Aasimar?**
-An Aasimar is a mortal who carries within them a Spark from the Celestial Realm. The Spark is a link to something perfect beyond mortal reach. The Spark is the source of the Aasimar power and it is also the measuring bar. But the Aasimar is mortal, imperfect, and is, therefor, always short. Aasimars cannot be an angels, but people who **have to live**. 
+An Aasimar is a mortal who carries within them a Spark from the Celestial Realm. The Spark is a link to something perfect. The source of the Aasimar power, and also the measuring bar. But the Aasimar is mortal, imperfect, and is, therefor, always short from perfection. Aasimars cannot be an angels, but people who **have to live**. 
 
 ---
 
